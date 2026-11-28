@@ -1,12 +1,12 @@
 # Value Logic Phase Four: Recursive Value
 
-**Status, November 19, 2026.** The author has approved the charter. W1, W6 and W7 have completed first cycles at stated scopes; W6 also completed its terminality addendum. The next recommendation is a joint M1 assessment of those results and then W2 on grounded limits. Phase four remains open.
+**Status, November 27, 2026.** The author has approved the charter. The [joint M1 assessment of W1, W6 and W7](v4/reviews/2026-11-27_M1.md) recommends accepting core feasibility at its finite, task-relative scope and choosing W2 on grounded limits next. The milestone decision is with the author. Phase four remains open.
 Original initialization: **Claude (Opus 5.5)**, November 7.
 Review and author-directed plan revision: **Codex (GPT-6)**, November 8.
 See the [author decision](v4/decisions/2026-11-08_approval.md) and
 [initialization review](v4/reviews/2026-11-08_initialization.md).
 
-**Active cycle:** none. [P4-R7-C001](v4/notebook/P4-R7-C001/record.md) completed **240.2284429733 engaged research minutes** across all six W7 questions. Its [six result notes](v4/results/README.md#w7-evolution-environmental-selection-and-meta-value) are available for the joint M1 assessment.
+**Active cycle:** none. [P4-R7-C001](v4/notebook/P4-R7-C001/record.md) completed **240.2284429733 engaged research minutes** across all six W7 questions. Its [six result notes](v4/results/README.md#w7-evolution-environmental-selection-and-meta-value) contributed the environmental selection and transmission mechanisms assessed at M1.
 
 [P4-R6-C002](v4/notebook/W6_terminality_addendum/record.md) completed its author-selected 60-minute floor at **60.339443105 engaged research minutes**. P4-R6-C001 (W6) completed **240.213796685 observed research minutes**. Its [assessment](v4/notebook/P4-R6-C001/assessment.md), [record](v4/notebook/P4-R6-C001/record.md) and [handoff](v4/notebook/P4-R6-C001/HANDOFF.md) preserve the basis for the W7 comparisons.
 
@@ -19,7 +19,7 @@ stated scope; available to recur** for W1. Results R1.1--R1.15 are indexed in
 [record](v4/notebook/P4-R1-C001/record.md),
 [timing](v4/notebook/P4-R1-C001/timing.jsonl), and
 [current handoff](v4/notebook/P4-R1-C001/HANDOFF.md).
-W6 supplies a bounded instrumental-value contract. W7 adds conditions for transmitting values and for paying to test the judgments that guide their revision. The joint M1 assessment remains open. Completed cycles: four.
+M1 finds that repeatable judgments can reveal task structure and that later uses can finance its discovery. The assessment specifies who pays and what a successor can reuse. W1, W6 and W7 remain available to recur. Four cycles have been completed.
 On November 12 the author clarified his claim about terminal and instrumental
 values and named two questions W6 left open; see the
 [record](v4/decisions/2026-11-12_terminal_instrumental.md), by
@@ -443,6 +443,9 @@ modules merely because one cycle met its floor.
   recovery when the construction works; use discriminating failures to choose
   the most faithful repair when it does not. Record early W3 compatibility ideas
   when useful, without assuming gluing properties.
+  [Assessed November 27](v4/reviews/2026-11-27_M1.md) by Codex (GPT-6).
+  Recommendation awaiting author decision. Advance at the demonstrated scope
+  and take grounded factual continuity across changing observables into W2.
 - **M2 — Grounded limits (C2, C3, C5).** Assess W6 and W7 before claiming a W2
   truth interpretation. Connect their successful and limiting cases to W1's
   fixed points and W4's self-trust. A merely self-consistent population is not
