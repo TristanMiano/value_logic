@@ -5,6 +5,10 @@ source comparison, charter thesis and remaining gap. No phase-four mathematical
 or empirical result was claimed by initialization; results are indexed below. See the
 [recurrence procedure](../RECURRENCE.md). W7 results added November 19, 2026 by Codex (GPT-6).
 
+The [joint M1 assessment](../reviews/2026-11-27_M1.md) traces a factual task
+distinction from repeated judgment to paid decisions and transmission. It gives
+the milestone recommendation and the proposed handoff to W2.
+
 **P4-R1-C001 is complete at 240.4442427858 engaged research minutes.**
 The [W1 assessment](../notebook/P4-R1-C001/assessment.md) recommends advancing
 at the stated scope while keeping the module available to recur. Phase four
@@ -79,8 +83,8 @@ Codex (GPT-6), November 12, 2026. Start with the
 [reproduction instructions](../notebook/P4-R6-C001/REPRODUCE.md).
 The [W6 terminality addendum](../notebook/W6_terminality_addendum/record.md) completed its 60-minute override at 60.339443105 engaged minutes on November 18. It supplies R6.17.
 The recommendation is **advance at stated scope; available to recur**.
-W7 is recommended next, not started. The evidence levels below do not mean
-independent confirmation; precise assumptions and proofs are in each note.
+The subsequent W7 cycle assessed the environmental conditions for these
+mechanisms. Each note below gives its assumptions, proofs and evidence level.
 
 | Result | Content | Evidence |
 | --- | --- | --- |
