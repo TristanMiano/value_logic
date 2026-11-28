@@ -132,7 +132,7 @@ The [cycle assessment](../notebook/P4-R7-C001/record.md) maps the six questions,
 
 ## W2 grounded truth through changes of judge and observable
 
-Start with the [cycle assessment and open questions](../notebook/P4-R2-C001/assessment.md). It answers M1's question about two schools licensing the same physical statement. The [reproduction guide](../notebook/P4-R2-C001/reproduce.md) covers the exact checks, sampled markets and original empirical sources. All items below are P4-R2-C001, by Codex (GPT-6).
+Start with the [cycle assessment and open questions](../notebook/P4-R2-C001/assessment.md). It answers M1's question about two schools licensing the same physical statement. The [reproduction guide](../notebook/P4-R2-C001/reproduce.md) covers the exact checks, sampled markets and original empirical sources. The author-selected follow-up [How successful judgment can generate a new question](R2_questions_from_work.md) answers M2's five questions, including the NASA funding prediction, the 156-plate calibration replay and the unknown-question archive comparison. Its [cycle record](../notebook/P4-R2-C002/record.md) links the executable checks. The table below lists the earlier P4-R2-C001 results. Both cycles are by Codex (GPT-6).
 
 | Question | Principal evidence | Further results and limits |
 | --- | --- | --- |

@@ -1,12 +1,12 @@
 # Value Logic Phase Four: Recursive Value
 
-**Status, November 28, 2026.** The author approved the charter and [accepted M1](v4/decisions/2026-11-27_M1_acceptance.md) at its finite, task-relative scope. The [M2 assessment](v4/reviews/2026-11-28_M2.md) recommends accepting grounded, task-relative truth at the demonstrated scope. It identifies the origin of new distinctions and their independent tests as the most valuable question for a possible W2 return. M2 awaits the author's decision. Phase four remains open.
+**Status, November 28, 2026.** The author approved the charter and [accepted M1](v4/decisions/2026-11-27_M1_acceptance.md) at its finite, task-relative scope. The [M2 assessment](v4/reviews/2026-11-28_M2.md) recommends accepting grounded, task-relative truth at the demonstrated scope. The author then selected a W2 return on its [five frontier questions](v4/results/R2_questions_from_work.md), now complete. M2 awaits the author's decision. Phase four remains open.
 Original initialization: **Claude (Opus 5.5)**, November 7.
 Review and author-directed plan revision: **Codex (GPT-6)**, November 8.
 See the [author decision](v4/decisions/2026-11-08_approval.md) and
 [initialization review](v4/reviews/2026-11-08_initialization.md).
 
-**Active cycle:** [P4-R2-C002](v4/notebook/P4-R2-C002/record.md). The author selected the five questions from M2 and waived this cycle's time floor. [P4-R2-C001](v4/notebook/P4-R2-C001/record.md) completed **240.098061515 engaged research minutes** across W2.1–W2.3. Its [results](v4/results/README.md#w2-grounded-truth-through-changes-of-judge-and-observable) give conditions for facts and decisions to survive changes in observables, incentives or inherited records.
+**Active cycle:** none. [P4-R2-C002](v4/notebook/P4-R2-C002/record.md) completed the five questions selected from M2 in **23.5492781583 engaged research minutes** under the author's no-floor override. [P4-R2-C001](v4/notebook/P4-R2-C001/record.md) completed **240.098061515 engaged research minutes** across W2.1–W2.3. Its [results](v4/results/README.md#w2-grounded-truth-through-changes-of-judge-and-observable) give conditions for facts and decisions to survive changes in observables, incentives or inherited records.
 
 [P4-R7-C001](v4/notebook/P4-R7-C001/record.md) completed **240.2284429733 engaged research minutes** across all six W7 questions. Its [six result notes](v4/results/README.md#w7-evolution-environmental-selection-and-meta-value) contributed the environmental selection and transmission mechanisms assessed at M1.
 
@@ -21,7 +21,7 @@ stated scope; available to recur** for W1. Results R1.1--R1.15 are indexed in
 [record](v4/notebook/P4-R1-C001/record.md),
 [timing](v4/notebook/P4-R1-C001/timing.jsonl), and
 [current handoff](v4/notebook/P4-R1-C001/HANDOFF.md).
-M1 finds that repeatable judgments can reveal task structure and that later uses can finance its discovery. The assessment specifies who pays and what a successor can reuse. W1, W6, W7 and W2 remain available to recur. Five cycles have been completed.
+M1 finds that repeatable judgments can reveal task structure and that later uses can finance its discovery. The assessment specifies who pays and what a successor can reuse. W1, W6, W7 and W2 remain available to recur. Six cycles have been completed.
 On November 12 the author clarified his claim about terminal and instrumental
 values and named two questions W6 left open; see the
 [record](v4/decisions/2026-11-12_terminal_instrumental.md), by
@@ -147,7 +147,7 @@ into an inadequate simulation merely to claim integration.
 | P4-R1 / W1 | Recursive judgment, task recovery and T = J² | C1, C2, C5 | 4 research hours | C001 complete; advance at stated scope, available to recur |
 | P4-R6 / W6 | Instrumental convergence and shared value-relevant structure | C1, C2, C3, C5, C7 | 4 research hours unless overridden | C001 and C002 complete; advance at stated scope, available to recur |
 | P4-R7 / W7 | Evolution, environmental selection and meta-value | C1, C3, C4, C5, C7 | 4 research hours | C001 complete; advance at stated scope, available to recur |
-| P4-R2 / W2 | Truth as a limit or fixed point of successful judgment | C3, C2, C5 | 4 research hours | C001 complete, advance at stated scope, available to recur |
+| P4-R2 / W2 | Truth as a limit or fixed point of successful judgment | C3, C2, C5 | 4 research hours by default | C001 and the author-selected no-floor C002 complete. Advance at stated scope, available to recur. |
 | P4-R3 / W3 | Local supersession, licenses and ontology change | C4, C3 | 4 research hours | Not started |
 | P4-R4 / W4 | Reflection, cyclic self-trust and recursive value updates | C5, C2 | 4 research hours | Not started |
 | P4-R5 / W5 | Neural atlases and policy/value representation | C6, C7 | 4 research hours | Not started |
@@ -452,7 +452,7 @@ modules merely because one cycle met its floor.
   truth interpretation. Connect their successful and limiting cases to W1's
   fixed points and W4's self-trust. A merely self-consistent population is not
   yet factual recovery; seek the mechanisms under which that link is valid.
-  [Assessed November 28](v4/reviews/2026-11-28_M2.md) by Codex (GPT-6), following the [W2 cycle](v4/notebook/P4-R2-C001/assessment.md). The milestone traces a paid same-worker comparison through reassignment, tests finite reliance, and assesses the three W2 questions. Its recommendation and questions for a possible recurrence await the author's decision.
+  [Assessed November 28](v4/reviews/2026-11-28_M2.md) by Codex (GPT-6), following the [W2 cycle](v4/notebook/P4-R2-C001/assessment.md). The milestone traces a paid same-worker comparison through reassignment, tests finite reliance, and assesses the three W2 questions. The author selected the [five-question follow-up](v4/results/R2_questions_from_work.md). Its completion supports moving to W3 when selected. Formal M2 acceptance remains the author's decision.
 - **M3 — Ontologies, reflection and networks (C4--C7).** Assess W3--W5 and the
   necessary returns to W1/W6/W7. Compare fruitful integrations and mismatches,
   carrying repaired constructions forward. Every thesis receives an explicit
@@ -478,6 +478,7 @@ by these modules, protected floors and result-based milestone assessments.
 | [P4-R6-C002](v4/notebook/W6_terminality_addendum/record.md), November 18, 2026 | W6 terminality under permanent pressure, author override; **3,620,366,586,300 ns = 60.339443105 min** | C5/C7 advanced; bounded C3 judgment tested against outcomes | Advance at stated scope; available to recur. Starting with zero adoption and strictly positive revision rates, the checked model reaches **99.21%** adoption by generation 512. All 16 trained controllers accepted an extra one-third risk when it improved both final assessments. W7.6 asks whether agents still pay under matched downstream prospects. |
 | [P4-R7-C001](v4/notebook/P4-R7-C001/record.md), November 19, 2026 | W7.1–W7.6, 39.30–41.85 min per question; **14,413,706,578,400 ns = 240.2284429733 min** | C1/C2/C3/C5/C7 advanced at specified scopes; initial C4 translations | Advance W7 at stated scope. Of 67 groups whose changed best option was correctly licensed, 66 still admitted multiple change dates at first license. In a priced inheritance model, partly revisable direct survival premiums (.2/.6) strictly outperform both extremes. Joint M1 assessment and W2 on changing observables are recommended. |
 | [P4-R2-C001](v4/notebook/P4-R2-C001/assessment.md), November 27–28, 2026 | W2.1–W2.3, **14,405,883,690,900 ns = 240.098061515 min** | C3 advanced on grounded limits and Boolean decisions, C1/C2/C4/C5 on particular tasks, C7 on paid trades, C6 unchanged | Advance W2 at stated scope. On 45,180 held-out station days two temperature definitions reversed 938 decisions at 10°C. Buying the old record on 7.99% of modeled offers cut loss including fees from 10.381 to 2.866 per 1,000. M2 should test who finances and preserves the necessary physical comparison through succession. |
+| [P4-R2-C002](v4/notebook/P4-R2-C002/record.md), November 28, 2026 | Five M2 questions. Author waived the floor. **1,412,956,689,500 ns = 23.5492781583 min** | C3 advanced on inventing tests. C1/C2/C4/C5/C7 advanced at the demonstrated scopes. C6 held. | Advance W2, available to recur. A judge invented a separating test and transferred its recovered classes to new work. A tailored fixed panel won on cost under a known prior. A public funder, randomly recovered outcomes, fresh standards and records of unforeseen events supply distinct routes to grounded judgment. Next open question is the invention of an elementary observation when old operations erase the distinction. |
 
 An unfinished selected cycle retains the single active pointer above. Completing
 a cycle does not close its module or authorize another four-hour block.
