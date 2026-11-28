@@ -12,7 +12,7 @@ Suppose independent prices have density $`(\nu-1)2^{\nu-2}|U-1/2|^{\nu-2}`$ for 
 ```math
 F(z)=K_\nu a^\nu |z|^\nu,\qquad K_\nu=2^{\nu-2}/\nu .
 ```
-The baseline is the old one-half threshold. At $`\nu=1`$ place the price exactly at one-half. Averaged over a stopped posterior with mean zero the gain is $`aE|z|/2`$. The same formula applies. Stake or demand $`B`$ multiplies these material receipts.
+The baseline is the old one-half threshold. At $`\nu=1`$ place the price exactly at one-half. Averaged over a stopped posterior with mean zero the gain is $`aE|z|/2`$. The same formula applies. Stake or demand $`B`$ multiplies these material receipts. W7 already solved the sharp-choice, priced sequential calibration problem in its [dictionary example](R7_grounded_limits.md#when-the-judges-language-changes).
 
 ## Exact optimal study
 
