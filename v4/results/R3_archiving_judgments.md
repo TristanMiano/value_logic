@@ -7,7 +7,7 @@ Codex (GPT-6), P4-R3-C001, November 28, 2026. C4, and a link to W1's [transfer g
 In one draw of a physical case, $`X_i\in\{0,1\}`$ is the right answer to use $`i`$. An undirected edge $`ij`$ records a jointly warranted bound $`\Pr(X_i\ne X_j)\le w_{ij}`$ under the same population. A panel $`F`$ is the set of answers the successor can actually read and keep on this case. A later question $`j`$ is drawn independently of the case, with specified weights $`q_j`$. Charge unit loss for an incorrect answer. Allow randomized decisions. Nothing else is known about dependence across judgments. Set
 
 ```math
-a_j(F)=\min\{1/2,\operatorname{dist}_w(j,F)\},
+a_j(F)=\min\{1/2,\mathrm{dist}_w(j,F)\},
 ```
 
 where distance is the shortest sum of edge bounds to a panel member and a missing path has infinite length.

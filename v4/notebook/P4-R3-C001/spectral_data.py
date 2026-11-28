@@ -1,15 +1,12 @@
 """Primary measurement inputs for W3. Cache original bytes outside the checkout."""
 
 import gzip
-import hashlib
 import io
 import re
-import tempfile
-import urllib.request
-from pathlib import Path
 
 import numpy as np
 
+from source_cache import read_source
 
 CIE = "https://files.cie.co.at/Publications-datasets/"
 SOURCES = {
@@ -25,19 +22,7 @@ SOURCES = {
 
 def dataset(name):
     root, expected = SOURCES[name]
-    cache = Path(tempfile.gettempdir()) / "value_logic_w3_c001"
-    cache.mkdir(exist_ok=True)
-    path = cache / name
-    if path.exists():
-        data = path.read_bytes()
-    else:
-        with urllib.request.urlopen(root + name, timeout=45) as response:
-            data = response.read()
-    if hashlib.sha256(data).hexdigest() != expected:
-        raise ValueError(f"source bytes differ from the recorded version: {name}")
-    if not path.exists():
-        path.write_bytes(data)
-    return data
+    return read_source(name, root + name, expected)
 
 
 def cie_table(name, grid):

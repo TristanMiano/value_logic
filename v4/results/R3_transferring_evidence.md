@@ -13,7 +13,7 @@ Write $`p h=\sum_x p(x)h(x)`$ for a workload law $`p`$. At each measured law $`p
 **Proposition 1 (retaining a grant).** For a new law $`q`$, the recorded upper bounds certify $`q\ell\le\epsilon`$ for every admissible loss precisely when
 
 ```math
-q|_H\ \in\ \operatorname{conv}\{p_i|_H\}.
+q|_H\ \in\ \mathrm{conv}\{p_i|_H\}.
 ```
 
 **Proof.** The convex coefficients average the original bounds. If the target lies outside the compact convex hull, finite-dimensional separation gives an $`h\in H`$ with $`qh>\max_i p_i h`$. Subtract the constant $`\max_i p_i h`$ and multiply by a sufficiently small positive number. Adding the result to $`\epsilon`$ produces an admissible loss in $`[0,1]`$ for which every old test passes and the new one fails. The interior tolerance and the allowed variations of the loss are what make necessity possible. A particular better-performing rule can pass further tests.
