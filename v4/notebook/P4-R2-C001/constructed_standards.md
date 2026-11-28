@@ -8,7 +8,7 @@ Generate two kinds of standards. For the first, independently choose the high st
 
 ```math
 \mathbb E_F h_t(X)=(1-d)\mathbb E_{\rm first}h_t+d\mathbb E_{\rm second}h_t,\qquad
-d=\frac{\operatorname{Var}_F X}{\mu(1-\mu)} .
+d=\frac{\mathrm{Var}_F(X)}{\mu(1-\mu)} .
 ```
 
 The constant and linear terms are the same across all three populations; the quadratic term is linear in the second moment. The [four blinded trade receipts](../../results/R2_blind_standards.md) therefore test a threshold of the old physical heterogeneity $`d`$. The response slope is the difference in this employer's observable chances on the two standards. Signs can reverse as owners and their ends turn over. A user need not know a single private response law. It needs appreciable squared contrasts and control over **when** ordinary work is reassigned. Drawing a fresh worker for every assay would remove precisely the fact being tested.

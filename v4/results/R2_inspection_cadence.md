@@ -10,7 +10,7 @@ An inspection observes the present condition. Its age on the next jobs is $`j=0,
 
 With transition sign known, one inspection every $`n`$ jobs gives long-run incremental receipts $`(A S_n-c)/n`$, $`S_n=\sum_{j=0}^{n-1}q^j`$, $`q=r^2`$, at inspection fee $`c`$. Any successive predictable choice of lengths yields a length-weighted mixture of these cycle returns in expectation (up to its final boundary). The indifference point between $`n`$ and $`n+1`$ is $`c/A=S_n-nq^n`$, increasing in $`n`$. If $`c/A\ge1/(1-q)`$ no finite regular interval gives a positive improvement. For $`r=w=.8`$ and $`c=.112`$, inspection every four is strictly optimal with net .018235 per job. That privately desirable schedule systematically misses the sign.
 
-Let $`z=E[\operatorname{sgn}\theta\mid\text{public record}]`$. A forecast using an inspection of age $`j`$ multiplies its state by $`r^j`$, and by $`z`$ also if $`j`$ is odd. Compare two cycles of even length $`n`$ with cycles of lengths $`n-1,n+1`$. Both perform two inspections and operate for $`2n`$ jobs. Even ignoring any further sign learning, the expected gain from shifting the middle inspection is
+Let $`z=E[\mathrm{sgn}(\theta)\mid\text{public record}]`$. A forecast using an inspection of age $`j`$ multiplies its state by $`r^j`$, and by $`z`$ also if $`j`$ is odd. Compare two cycles of even length $`n`$ with cycles of lengths $`n-1,n+1`$. Both perform two inspections and operate for $`2n`$ jobs. Even ignoring any further sign learning, the expected gain from shifting the middle inspection is
 ```math
 A q^{n-1}(q-z^2).
 ```

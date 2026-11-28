@@ -38,7 +38,7 @@ A private policy which uses at most $`k`$ independent binary readings has a resp
 Obtain $`k+1`$ distinct reference rates $`s_j`$. For a proposed target value $`x`$ on the original rate scale, let $`L_j(x)`$ be its Lagrange weights and $`\Lambda=\sum|L_j(x)|`$. Take a target decision and a random standard decision, selecting $`j`$ with chance $`|L_j|/\Lambda`$. Their centered contrast
 
 ```math
-D=\frac{(Y_*-1/2)-\Lambda\,\operatorname{sign}(L_j)(Y_j-1/2)}
+D=\frac{(Y_*-1/2)-\Lambda\,\mathrm{sign}(L_j)(Y_j-1/2)}
          {(1+\Lambda)/2}
 ```
 
