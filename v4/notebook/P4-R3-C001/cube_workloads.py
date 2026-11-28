@@ -3,8 +3,7 @@ from bisect import bisect_left, bisect_right
 from collections import defaultdict
 from fractions import Fraction as F
 from itertools import combinations
-from math import gcd, lcm
-from math import isqrt
+from math import gcd, isqrt, lcm
 
 from source_cache import read_source
 

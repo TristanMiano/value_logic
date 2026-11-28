@@ -24,7 +24,7 @@ FULL_FIELDS = {
 }
 
 
-def tensor_frames(indices):
+def tensor_measurements(indices):
     """Load only the two measured tensor components, in MATLAB storage order."""
     fields = []
     for name, (p, sha) in FIELDS.items():
@@ -49,7 +49,12 @@ def tensor_frames(indices):
     q11, q12 = fields
     amp = np.hypot(q11, q12)
     assert np.all(np.isfinite(amp)) and np.min(amp) > 0
-    return np.rint(SCALE*np.arctan2(q12, q11)/(2*np.pi)).astype(np.int64) % SCALE
+    angles = np.rint(SCALE*np.arctan2(q12, q11)/(2*np.pi)).astype(np.int64) % SCALE
+    return angles, amp
+
+
+def tensor_frames(indices):
+    return tensor_measurements(indices)[0]
 
 
 def first_frame():

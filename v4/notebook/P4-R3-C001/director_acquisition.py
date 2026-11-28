@@ -18,7 +18,7 @@ def gap_score(g, first, last):
     return V*g*(SCALE//M) + 2*ERROR + min(d, SCALE-d)
 
 
-def online(y):
+def online_sites(y):
     # Start at the mesh-size lower bound, distributed as evenly as possible.
     # Only acquire values at selected locations. Split an unresolved gap using
     # its length and the angular difference at its already observed endpoints.
@@ -28,7 +28,7 @@ def online(y):
         vals = np.array([seen[i] for i in sites])
         wind = possible(vals, V, ERROR, sites)
         if len(wind) <= 1:
-            return len(sites), wind
+            return sites, wind
         unresolved = []
         for i, j in zip(sites, [*sites[1:], M+sites[0]]):
             g = j-i
@@ -36,10 +36,15 @@ def online(y):
             if g > 1 and score >= SCALE:
                 unresolved.append((score, -i, g))
         if not unresolved:
-            return len(sites), wind
+            return sites, wind
         _, neg_i, g = max(unresolved)
         new = (-neg_i+g//2) % M
         seen[new] = y[new]
+
+
+def online(y):
+    sites, wind = online_sites(y)
+    return len(sites), wind
 
 
 def safe_oracle(y):
