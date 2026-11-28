@@ -151,12 +151,17 @@ into an inadequate simulation merely to claim integration.
 | P4-R3 / W3 | Local supersession, licenses and ontology change | C4, C3 | 4 research hours | C001 complete. Advance at stated scope, available to recur. |
 | P4-R4 / W4 | Reflection, cyclic self-trust and recursive value updates | C5, C2 | 4 research hours | Not started |
 | P4-R5 / W5 | Neural atlases and policy/value representation | C6, C7 | 4 research hours | Not started |
+| P4-R9 / W9 | Which values can remain ungrounded across changes in pressure? | C3, C5, C7 | 4 research hours | Not started |
 | P4-R8 / integration | Connections among the theses in an actual construction | C1--C7 | 4 research hours | Not started |
 
 The default first-pass order is the order above. Original W1--W5 identifiers
 are retained; W6/W7 are new. Work may recur within a module or return to it
 when a dependent result exposes a new question. The order is guidance, not a
 requirement to finish every broad question before another module begins.
+
+P4-R9 extends the original eight-module plan under the same recurrence
+contract. Its first pass follows the joint W3–W5 assessment at M3 and
+precedes P4-R8 integration.
 
 ### P4-R1 — Recursive judgment and task recovery (W1)
 
@@ -413,6 +418,58 @@ same useful distinctions as the judgment and licensing constructions.
 **Recur on:** the geometric/semantic bridge, meaningful distributed value,
 representation complexity and generalization of successful constructions.
 
+### P4-R9 — Which values can remain ungrounded? (W9)
+
+W2 asks when successful judgment brings agents to the same facts. Once they
+agree on those facts, how much freedom remains in what they care about?
+Seek the strongest candidates for values that could remain wholly untethered
+from pressure or a meta-process. Use W6's instrumental incentives, W7's
+selection across generations and W4's reflective revision to ask what, if
+anything, favors one alternative. Give priority to cases that remain
+unresponsive across varied active pressures even when revision is possible
+and an established preference has been disturbed.
+
+- **W9.1 Trace the origin and the later history separately.** Compare a
+  stipulated goal such as red or blue paperclips, a goal favored by evolution
+  on one planet and carried into a wider universe, an unintended goal produced
+  by chance or a fault in alignment, and a goal deliberately found by searching
+  for arbitrariness. Engineered candidates are welcome. For each, ask how it
+  arose, which pressures still act, and whether an advantage in its original
+  environment persists or disappears at the wider scale. For a searched
+  example, distinguish our reason for picking it from the agent's reason to
+  keep it. Evidence of natural prevalence is a separate question.
+- **W9.2 Identify what can vary.** Explore equally cheap assignments of
+  symbols or indices to meanings, bounded aesthetic tastes with little effect
+  on others, equally costly left-hand and right-hand heuristics, and the order
+  of seemingly interchangeable operations. Seek other families too. Does the
+  alternative change a valued outcome, the means of reaching it, or only its
+  description? For language, compare an entire community changing labels
+  together with one speaker changing alone. How much pressure favors mutual
+  intelligibility, and how much favors these particular words?
+- **W9.3 Introduce, reverse and remove pressure.** Start with alternatives
+  matched on external payoffs. Change coordination costs or conditions of
+  selection to give one a measurable advantage, then reverse and remove it.
+  Start agents on either side. In a separate comparison, displace an established
+  preference and leave revision feasible. Does it return, drift, or follow the pressure?
+  Track what each agent will give up to keep its preference and which variants
+  spread across generations. Distinguish temporary shelter, a goal fixed by
+  design and a strong restoring attractor from weak response across these
+  interventions. If a strong attractor explains persistence, ask how arbitrary
+  the initial choice of basin was.
+- **W9.4 Build a graded taxonomy.** For each promising candidate, develop
+  both the strongest case for continued freedom and a comparably plausible
+  mechanism that would favor a particular alternative. Give both equal effort
+  and the same evidential standard under [AIM_BALANCE](v4/AIM_BALANCE.md).
+  Describe arbitrariness, subjectivity and responsiveness separately. A taste
+  may matter intensely to its holder while leaving others little reason to adopt it.
+  Identify the leading candidates, the pressures and timescales over which
+  each assessment holds, and the change that would move a case between
+  categories. Include intermediate cases and leave universal claims open
+  wherever the evidence covers only a specified range.
+
+**Recur when** a new pressure, environment or candidate could distinguish
+lasting arbitrariness from temporary insulation or entrenchment.
+
 ### P4-R8 — Integrated construction and thesis synthesis
 
 **Kernel:** the judgment, environmental selection, truth and revision mechanisms
@@ -425,6 +482,9 @@ may explain one another within a single explicitly compatible construction.
   a useful mapping, and how W6/W7 select or destabilize it. Seek an explicit
   correspondence with separating examples rather than relying on the word
   'frontier' in both descriptions.
+- Use W9's taxonomy to ask which factual judgments the integrated example
+  brings into agreement, which choices it leaves open, and what change of
+  pressure would move that boundary.
 - Select results for their charter significance and evidence, including
   informative repaired theses. Identify imported mathematics and the explicit
   interpretive, theorem, representation or unification delta. An ordinary
