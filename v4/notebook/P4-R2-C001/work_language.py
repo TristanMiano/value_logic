@@ -64,6 +64,10 @@ def menu_checks():
         print(name,identified,usable)
     assert conditioning([ones,a,b])[1] == [{0,1,2,3}]
     assert conditioning([ones,a,b,both])[0] == eye(4)
+    graded=Matrix([0,R(1,4),R(1,2),1])
+    projection,blocks=conditioning([ones,a,graded])
+    assert sum(projection*e==e for e in events)==4 and len(blocks)==1
+    assert projection*a.multiply_elementwise(graded)!=a.multiply_elementwise(graded)
 
     # Minimal completion that keeps each region of the A-partition usable.
     base = Matrix.vstack(ones.T,a.T,b.T)
