@@ -1,12 +1,12 @@
 # Value Logic Phase Four: Recursive Value
 
-**Status, November 27, 2026.** The author has approved the charter. The [joint M1 assessment of W1, W6 and W7](v4/reviews/2026-11-27_M1.md) recommends accepting core feasibility at its finite, task-relative scope and choosing W2 on grounded limits next. The milestone decision is with the author. Phase four remains open.
+**Status, November 27, 2026.** The author approved the charter and [accepted M1](v4/decisions/2026-11-27_M1_acceptance.md) at its finite, task-relative scope. The [joint assessment](v4/reviews/2026-11-27_M1.md) supplies W2's opening question on factual continuity when the observable changes. Phase four remains open.
 Original initialization: **Claude (Opus 5.5)**, November 7.
 Review and author-directed plan revision: **Codex (GPT-6)**, November 8.
 See the [author decision](v4/decisions/2026-11-08_approval.md) and
 [initialization review](v4/reviews/2026-11-08_initialization.md).
 
-**Active cycle:** none. [P4-R7-C001](v4/notebook/P4-R7-C001/record.md) completed **240.2284429733 engaged research minutes** across all six W7 questions. Its [six result notes](v4/results/README.md#w7-evolution-environmental-selection-and-meta-value) contributed the environmental selection and transmission mechanisms assessed at M1.
+**Active cycle:** [P4-R2-C001](v4/notebook/P4-R2-C001/record.md), a four-hour W2 recurrence. [P4-R7-C001](v4/notebook/P4-R7-C001/record.md) completed **240.2284429733 engaged research minutes** across all six W7 questions. Its [six result notes](v4/results/README.md#w7-evolution-environmental-selection-and-meta-value) contributed the environmental selection and transmission mechanisms assessed at M1.
 
 [P4-R6-C002](v4/notebook/W6_terminality_addendum/record.md) completed its author-selected 60-minute floor at **60.339443105 engaged research minutes**. P4-R6-C001 (W6) completed **240.213796685 observed research minutes**. Its [assessment](v4/notebook/P4-R6-C001/assessment.md), [record](v4/notebook/P4-R6-C001/record.md) and [handoff](v4/notebook/P4-R6-C001/HANDOFF.md) preserve the basis for the W7 comparisons.
 
@@ -145,7 +145,7 @@ into an inadequate simulation merely to claim integration.
 | P4-R1 / W1 | Recursive judgment, task recovery and T = J² | C1, C2, C5 | 4 research hours | C001 complete; advance at stated scope, available to recur |
 | P4-R6 / W6 | Instrumental convergence and shared value-relevant structure | C1, C2, C3, C5, C7 | 4 research hours unless overridden | C001 and C002 complete; advance at stated scope, available to recur |
 | P4-R7 / W7 | Evolution, environmental selection and meta-value | C1, C3, C4, C5, C7 | 4 research hours | C001 complete; advance at stated scope, available to recur |
-| P4-R2 / W2 | Truth as a limit or fixed point of successful judgment | C3, C2, C5 | 4 research hours | Not started |
+| P4-R2 / W2 | Truth as a limit or fixed point of successful judgment | C3, C2, C5 | 4 research hours | C001 active |
 | P4-R3 / W3 | Local supersession, licenses and ontology change | C4, C3 | 4 research hours | Not started |
 | P4-R4 / W4 | Reflection, cyclic self-trust and recursive value updates | C5, C2 | 4 research hours | Not started |
 | P4-R5 / W5 | Neural atlases and policy/value representation | C6, C7 | 4 research hours | Not started |
@@ -444,8 +444,8 @@ modules merely because one cycle met its floor.
   the most faithful repair when it does not. Record early W3 compatibility ideas
   when useful, without assuming gluing properties.
   [Assessed November 27](v4/reviews/2026-11-27_M1.md) by Codex (GPT-6).
-  Recommendation awaiting author decision. Advance at the demonstrated scope
-  and take grounded factual continuity across changing observables into W2.
+  [Accepted by the author](v4/decisions/2026-11-27_M1_acceptance.md) at the demonstrated scope.
+  W2 takes up grounded factual continuity across changing observables.
 - **M2 — Grounded limits (C2, C3, C5).** Assess W6 and W7 before claiming a W2
   truth interpretation. Connect their successful and limiting cases to W1's
   fixed points and W4's self-trust. A merely self-consistent population is not
