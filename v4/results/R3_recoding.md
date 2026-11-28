@@ -46,3 +46,5 @@ For a funded service with at most $`k`$ tag values and an **explicit exception f
 | 7 | 614 | 100% |
 
 The replay constructs and decodes the edge colors for **every accepted pair** at each capacity. The unrestricted two-way bottleneck is an old code with seven successors. The one-way bottleneck is a new code with six predecessors. The reference population's conditional entropies are only 0.16342 bits for new given old and 0.01952 bits for old given new. Average block-coding rates, one-case fixed tag capacity, and a priced exception service answer different procurement questions. The archive must observe a genuine paired code once for the two-way scheme. A tag made from a later guess faithfully preserves that guess. New allowed pairings, a changed population, or the need to infer an unobserved physical kind all warrant a new comparison. [Official Census methods and inputs](R3_crosswalks.md#the-census-bureaus-worked-occupational-conversion).
+
+Allowing the receiving office to choose *when* to file changes even the modeled population total. [Optional recoding, a fee and a historical-bit repair](R3_routes.md#what-if-the-office-decides-when-to-file).
