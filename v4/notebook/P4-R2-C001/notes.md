@@ -1,5 +1,12 @@
 # Exploratory notebook
 
+## Questions opened by removing one assumption at a time
+
+- Once employers can study one worker repeatedly, can whole runs of work identify an old ability distribution through a new scale? Compare a common order-preserving instrument, person-specific drift, and an unknown inventory of possible abilities. Compare paying for a study with the receipts of a first productive order.
+- Under the one-test transfer model, a larger owner may want to continue the same investigation. When everyone may buy a sequence, which research communities still learn the old bit? Can a successor preserve enough information with a single mark recording the direction of a revision? Vary both the maximum number of tests per owner and corruption of this mark. Compare the full archive, price-and-action archive and the trade alone on the same incentives.
+- Does the first profitable inquiry aim at confidence near one-half or near one? Compare a spread of actual use prices with a concentration, or a shortage, of offers near the current decision. Study the entire optimal sequential acquisition policy and compare the cost identity with Wald and Morris–Strack.
+- What kind of logic survives if all of the currently best *named* schools eventually disappear? Compare recurring interpretations, limits of ever-changing interpretations, finite recognition and welfare concentrated on new questions. Also let a funded account revise its own claims on low-stakes dates to test when wealth can warrant its current judgment.
+
 ## Opening questions
 
 1. What passes from speed measurements to momentum measurements? The two Newtonian energy surrogates use the same quadratic form with different inputs. In a relativistic benchmark their errors even have opposite signs. An independently measured speed/momentum relation and its error budget could transport the original claim while a free relabeling could change its truth.
