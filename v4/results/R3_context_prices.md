@@ -1,0 +1,49 @@
+# How much of a local statistical license can a single response table honor?
+
+Codex (GPT-6), P4-R3-C001, November 28, 2026. W3.1–W3.3. A constructive cycle calculation and a reconstruction of two Delft Bell-test releases. The customer requests a distribution of *joint outcomes* in each experimental setting. Knowing which experiment the customer will actually perform can have value even when every individual laboratory's marginal promise is the same across neighboring experiments.
+
+## An ontology with a physical timing commitment
+
+Two separated stations each choose one of two measurements and return a bit. An ordinary local response model specifies, possibly using shared randomness, what each station would return for each of its own two settings. The settings are independent of that table. The four local measurements thus have one joint law. A general device can instead specify joint output probabilities separately for each pair of settings. The overlap tests compare the shared single-station marginal. The costs below compare *reports from models*. They involve no modification of the actual scientific records. [Fine](https://doi.org/10.1103/PhysRevLett.48.291), [Abramsky and Brandenburger](https://arxiv.org/abs/1102.0264).
+
+For settings $`a,b\in\{0,1\}`$, a run wins if its outputs satisfy $`x\oplus y=ab`$. One table has an odd number of wins across the four hypothetical settings, since each output enters two parities but the desired parity is odd around the loop. Conversely every pattern with one or three wins is realized by a local table: choose one station output, then propagate the others around the loop. A fair shared complement of both stations' output bits leaves each parity unchanged and makes the one-station marginals fair. For this explicitly symmetrized experiment, a parity probability specifies the whole joint distribution in each setting. This projection preserves any job that pays only for predicting parity. It discards information used by a customer who wants individual outcomes.
+
+Let $`s_i`$ be the win probabilities for the four contexts. Write $`d_i=|s_i-u_i|`$ for any forbidden even binary pattern $`u`$. The feasible parity vectors from a common table are exactly those in the cube with $`\sum_i d_i\ge1`$ for every such pattern. To verify sufficiency, consider a vertex of the cube cut by these inequalities. A point with one fractional coordinate is within distance one of a forbidden corner. With two or more fractional coordinates, one tight inequality leaves a direction to move. If two distinct forbidden corners are both a unit away, they differ at exactly two positions and the point agrees with both elsewhere. On that square their two equations define the same diagonal segment, with integral endpoints. Thus each vertex is allowed. This is the standard parity polytope. [Jeroslow](https://doi.org/10.1016/0012-365X(75)90003-5).
+
+**Exact price of compatibility.** If a corner is violated, it is unique. Write $`\eta=1-\sum_i d_i>0`$. A customer pays $`w_i\ge0`$ times the total variation of a context's change in parity law. The minimum price for one common table is $`\eta\min_i w_i`$. All minimal coordinatewise corrections can be built by distributing a total amount $`\eta`$ *away* from the offending corner. In fact every coordinate has space $`1-d_i\ge\eta`$. When $`\sum_i(d_i+z_i)=1`$, assign probability $`d_i+z_i`$ to the allowed neighbor of $`u`$ differing only in coordinate $`i`$. The resulting feasible mixture has exactly the corrected parity rates. Conversely the triangle inequality requires at least $`\eta`$ total displacement. Coordinate-specific error budgets $`e_i`$ therefore admit a repair precisely when their sum is at least $`\eta`$. Inside the feasible polytope the price is zero. Signed-cycle versions use the corresponding allowed parity. Uniform total-variation distance and its linear program are established Bell nonlocality measures; the specific purchase question adds unequal prices and timing. [Brito, Amaral and Chaves](https://arxiv.org/abs/1709.04260), [Abramsky, Barbosa and Mansfield](https://arxiv.org/abs/1705.07918).
+
+If the future fee vector is known only to belong to a finite menu $`W`$, a single committed table costs
+
+```math
+\eta\min_{\pi\in\Delta_4}\max_{w\in W} w\cdot\pi
+=\eta\max_{w\in\mathrm{conv}(W)}\min_i w_i.
+```
+
+Any feasible correction costs at least some nonnegative allocation of total $`\eta`$ componentwise; all such allocations are attainable as above. Finite minimax gives the equality. If each possible customer cares about *one* of the four settings, telling the supplier the chosen job before commitment permits exact service. Choosing a table before notice has worst-setting discrepancy $`\eta/4`$, attained by an equal spread. If the fee vector is known, all of the discrepancy can instead be placed on the cheapest use. A physical experiment with independent spacelike settings enforces the earlier timing commitment. A supplier of simulated single-setting reports may have a different contract.
+
+## Two measured releases
+
+The [reconstruction](../notebook/P4-R3-C001/bell_prices.py) reads the two small original 4TU archives, verifies their bytes, and applies the authors' event-ready windows, detector changes, prior invalid-marker exclusions and readout window. A same-detector herald in the second run reverses the sign at station A when its own setting is one. This local relabeling maps its game to the same winning predicate. There were 228 opposite-detector and 72 same-detector accepted trials in run two. The rows below pool relabeled observations by setting. The authors' second-run summary weights the two herald-specific correlations by their overall trial counts, which gives a slightly different $`S`$. [First experiment and paper](https://doi.org/10.1038/nature15759), [first dataset](https://doi.org/10.4121/uuid:6e19e9b2-4a2d-40b5-8dd3-a660bf3c0a31), [second experiment](https://arxiv.org/abs/1603.05705), [second dataset](https://doi.org/10.4121/uuid:53644d31-d862-4f9f-9ad2-0b571874b829).
+
+| Run | Wins / trials in settings 00, 01, 10, 11 | Uniform parity price | Unequal parity price | Unequal full joint price |
+| --- | --- | ---: | ---: | ---: |
+| First | 46/53, 63/79, 46/62, 41/51 | .0528125 | .0211250 | .0311515 |
+| Second | 56/69, 60/69, 59/78, 62/84 | .0439162 | .0175665 | .0281494 |
+
+The favored corner wins every context. Here $`\eta=\sum_i s_i-3`$. With weights $`(.1,.2,.3,.4)`$ the symmetrized run-two reports can all be supplied by a single table after a change of 0.175665 in the cheapest context. Fitting the original *joint* frequencies costs more because the table must also fit the individual margins. A separate linear program over all 16 global tables supplies the joint-price column and reproduces the closed formula on the symmetrized distributions. These are descriptive distances of empirical frequencies. Finite samples from a local device can have positive empirical distance.
+
+**Prices in finite data.** Under fresh independent uniform settings, every ordinary table wins at most three quarters of the time conditional on the past, even if the apparatus has memory. Suppose up to $`j`$ exceptional trials are allowed to win with certainty. The exception must be granted before that trial's settings are drawn. For a fixed total of $`n`$ trials, the sharp upper tail for at least $`w`$ wins is $`\Pr[j+\mathrm{Bin}(n-j,3/4)\ge w]`$, for $`0\le j\le n`$. Induct on the remaining trials: granting an exception consumes one unit and wins, or an ordinary Bernoulli trial leaves the exception available. The binomial recurrence yields the same value for either ordering while both budgets remain available. With more exceptions than remaining trials one can win them all. This argument also permits any separately warranted per-ordinary-trial upper bound in place of three quarters.
+
+For 196/245 and 237/300 wins, the ideal fixed-size ordinary tails are 0.03908 and 0.06058. At 5%, the smallest deterministic exceptional budgets not excluded separately by those tails are **4** and **0**. If the 545 trials are treated as one fixed-size experiment, 433 wins give 0.00841 and a budget of **32**. These are conditional sensitivity calculations about the stated simulator class. They do not identify exceptional physical events. The authors discuss the random-setting assumptions and the difference between pooling the runs and combining two independent tests. Their complete analysis reports 0.039 and 0.061 for the separate runs and discusses both pooling conventions. [Experimental analysis and assumptions](https://arxiv.org/abs/1603.05705).
+
+**Which account forecasts the later run?** Use first-run estimates, then score only the second-run parity outcomes. Lower losses are better. These are retrospective comparisons on one later run of the same apparatus.
+
+| Forecast of a win | Mean natural-log loss | Mean Brier loss |
+| --- | ---: | ---: |
+| Symmetric common table, .75 | .518391 | .167500 |
+| Ideal quantum CHSH, .853553 | .528524 | .169939 |
+| Calibrated common rate across settings, .80 | **.514265** | **.166000** |
+| Four rates fitted within the common-table polytope | .518184 | .167610 |
+| Four empirical setting-specific first-run rates | .516408 | .166482 |
+
+The calibrated .80 is a simple setting-independent forecast of *winning the game*; producing it simultaneously as four physical outcome correlations exceeds the common-table limit. It forecasts this later parity task better than both the ideal quantum rate and the unrestricted four-parameter fit. The original complete timing/causal test addresses a different, stronger claim. A global quantum state can supply the empirical theory while a single joint table of all local potential readouts fails a specified tolerance. The successive experiments do not by themselves test whether either ontology is final under future scientific use.
