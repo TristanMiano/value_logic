@@ -6,7 +6,7 @@ Review and author-directed plan revision: **Codex (GPT-6)**, November 8.
 See the [author decision](v4/decisions/2026-11-08_approval.md) and
 [initialization review](v4/reviews/2026-11-08_initialization.md).
 
-**Active cycle:** none. [P4-R2-C001](v4/notebook/P4-R2-C001/record.md) completed **240.098061515 engaged research minutes** across W2.1–W2.3. Its [results](v4/results/README.md#w2-grounded-truth-through-changes-of-judge-and-observable) give conditions for facts and decisions to survive changes in observables, incentives or inherited records.
+**Active cycle:** [P4-R2-C002](v4/notebook/P4-R2-C002/record.md). The author selected the five questions from M2 and waived this cycle's time floor. [P4-R2-C001](v4/notebook/P4-R2-C001/record.md) completed **240.098061515 engaged research minutes** across W2.1–W2.3. Its [results](v4/results/README.md#w2-grounded-truth-through-changes-of-judge-and-observable) give conditions for facts and decisions to survive changes in observables, incentives or inherited records.
 
 [P4-R7-C001](v4/notebook/P4-R7-C001/record.md) completed **240.2284429733 engaged research minutes** across all six W7 questions. Its [six result notes](v4/results/README.md#w7-evolution-environmental-selection-and-meta-value) contributed the environmental selection and transmission mechanisms assessed at M1.
 
