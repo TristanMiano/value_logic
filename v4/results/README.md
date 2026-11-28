@@ -9,6 +9,11 @@ The [joint M1 assessment](../reviews/2026-11-27_M1.md) traces a factual task
 distinction from repeated judgment to paid decisions and transmission. It gives
 the milestone recommendation and the proposed handoff to W2.
 
+The [M2 assessment](../reviews/2026-11-28_M2.md) evaluates when successful
+judgment recovers a truth, which part a bounded judge can recognize, and
+which questions a further W2 recurrence could answer. It includes an exact
+worker-reassignment comparison and a historical case of a publicly funded test.
+
 **P4-R1-C001 is complete at 240.4442427858 engaged research minutes.**
 The [W1 assessment](../notebook/P4-R1-C001/assessment.md) recommends advancing
 at the stated scope while keeping the module available to recur. Phase four
