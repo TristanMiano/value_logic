@@ -21,7 +21,7 @@ def reported(campaign, numerator, denominator, digits, parentheses):
 
 
 # BACON, Nature (2021), Results; Aeppli et al., arXiv:2512.21428v2, Eq. (1);
-# Wuhan/Shanghai, arXiv:2610.34250v1, Table 1 and following ratio statement.
+# Hou et al., arXiv:2610.34250v1 and v2, main-text ratio statements.
 OLD = (
     reported("BACON21", "Al", "Yb", "2.162887127516663703", 13),
     reported("BACON21", "Yb", "Sr", "1.2075070393433378482", 82),
@@ -32,7 +32,8 @@ NEW = (
     reported("BACON26", "Yb", "Sr", "1.2075070393433377230", 37),
     reported("BACON26", "Al", "Sr", "2.6117014317814627101", 58),
 )
-REMOTE = reported("Wuhan/Shanghai", "Yb", "Sr", "1.2075070393433377160", 26)
+REMOTE_V1 = reported("Wuhan/Shanghai v1", "Yb", "Sr", "1.2075070393433377160", 26)
+REMOTE = reported("Wuhan/Shanghai v2", "Yb", "Sr", "1.2075070393433377168", 25)
 
 
 def network(rows, scale, varying=()):
@@ -120,7 +121,11 @@ def main():
         error = ps_per_day(r.value, REMOTE, F(2))
         print(f"{r.campaign}: common box at {float(scale):.7f}; "
               f"old setting vs remote two-width box {float(error):.5f} ps/day")
-    assert network(NEW + (REMOTE,), F(1)) is None
+    # The printed v2 boxes touch. The November revision is the same campaign,
+    # so do not count the October estimate as a second independent measurement.
+    assert network(NEW + (REMOTE_V1,), F(1)) is None
+    assert network(NEW + (REMOTE,), F(1)) is not None
+    assert abs(NEW[1].value - REMOTE.value) == NEW[1].width + REMOTE.width
     assert network(NEW + (REMOTE,), F(2)) is not None
     print(f"All seven reports: {float(minimum_scale(OLD + NEW + (REMOTE,))):.7f} widths")
 
