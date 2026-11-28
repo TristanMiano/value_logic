@@ -1,0 +1,26 @@
+# What a successor can recover from unpublished studies
+
+Philip Moniz, James Druckman and Jeremy Freese surveyed investigators who had applied to Time-sharing Experiments for the Social Sciences (TESS). Applicants included both accepted teams and declined teams who obtained data elsewhere. Their deposited project-level table offers a rare view of what a later investigator could see if results from unpublished projects were recoverable. Their article establishes selective publication and studies the stages at which it happens. The exercise here asks a different decision question about the *same finite archive*. [2025 article](https://doi.org/10.1073/pnas.2426937122) · [data and authors' analysis](https://doi.org/10.7910/DVN/MHE7QH) · [earlier TESS file-drawer study](https://doi.org/10.1126/science.1255484)
+
+A later office can buy a claim paying one unit if a uniformly drawn analyzed project in this roster has a self-reported statistically significant main result. The strict deposited indicator codes mixed findings as zero. The office knows the number of analyzed projects, can read published results for free, and can seek additional independently recoverable receipts. It treats every unresolved label as capable of going either way. Each receipt costs one audit unit in the cost comparison below. Commissioning *future* projects with these probabilities would require an additional transport assumption. The payoff here is tied to the investigators' reported outcome. Scientific validity is a different target.
+
+| Projects in the respondent file | Published positives / published | All positive / negative / missing | Sharp positive fraction after recovery |
+|---|---:|---:|---:|
+| TESS accepted and analyzed | 46 / 67 | 61 / 46 / 0 | 61/107 |
+| Declined, then collected and analyzed | 98 / 133 | 171 / 97 / 6 | [171,177]/274 |
+| Pooled | 144 / 200 | 232 / 143 / 6 | [232,238]/381 |
+
+The original survey has 544 responding applications out of 794. There are 413 distinct respondent identifiers and 28 people occur in both analyzed groups. The office's target here weights projects, including multiple projects by a person. Across *all* invitees the unanalyzed status and results of the 250 nonresponses could differ. Allowing all 250 to have analyzed yields sharp extremes of 232/631 and 488/631 among all analyzed applications, under the same response coding. Different cohorts and nonresponse make this a poor universal forecast of research success. [Reproduction program with deposited-variable coding and source checksum](../notebook/P4-R4-C001/file_drawer.py)
+
+**Which receipts pay?** The published fraction 0.72 suggests paying either 0.65 or 0.60. Initial roster bounds are [144,325]/381. After full available recovery the range is about 60.9–62.5%. The office should pass at 0.65 and buy at 0.60. In general, knowing $`s`$ positive and $`f`$ negative labels in $`N`$ opportunities gives the sharp interval $`[s/N,1-f/N]`$. Each extreme fills all unknown entries in the same direction. Thus 78 extra adverse receipts suffice for the pooled pass and 85 extra favorable receipts for the pooled purchase. Receipts can be sought deliberately. The denominator and distinct identifiers prevent an interested party's ordering from altering the guarantee.
+
+Which order reaches a decision cheaply? Learn the ordering of unpublished stages from the *accepted* group. At 0.65, seek negatives first among written but unsubmitted papers, then unwritten projects, then submitted but unpublished papers. At 0.60 seek positives first among submitted papers, then unwritten projects, then unsubmitted papers. Records with incomplete stage come last. Fix this search direction before looking at the other group. Retrospectively measure how long it takes to certify *either* action, including where the chosen search direction turns out to be unhelpful. Order uniformly within each stage. In a random block of $`n`$ records with $`h`$ hits, the mean position of hit $`k`$ is $`k(n+1)/(h+1)`$, by exchangeability of the gaps. A record with no recoverable label incurs its inspection cost.
+
+| Applied to | Price | Certified action | Uniform order, mean inspections | Stage order, mean inspections |
+|---|---:|---|---:|---:|
+| Declined but analyzed | 0.65 | Pass | 137.49 | 127.40 |
+| Declined but analyzed | 0.60 | Buy | 128.57 | 123.00 |
+| Accepted, also the training set | 0.65 | Pass | 26.81 | 20.57 |
+| Accepted, also the training set | 0.60 | Pass | 34.69 | 37.00 |
+
+In the transfer group there are 141 unpublished or incompletely documented projects. If learning stage for all of them costs the same per record, its break-even prices are about 0.0716 and 0.0395 of one direct inspection at the two claim prices. One can save direct audits by inspecting for particular evidence. The losing comparison at 0.60 shows why an office should price the stage information against a direction fixed *before* seeing the eventual decision. The study collected retrospective survey answers. Independent custody, inspection prices and the act of selling a claim are features of this proposed use, with no evidence that TESS ran this procedure. The comparison measures work to reach a guaranteed decision conditional on undertaking it. Whether any investigation pays for a single claim also depends on how much money is at stake.
