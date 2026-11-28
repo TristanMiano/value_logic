@@ -51,6 +51,27 @@ def controlled():
     assert reversal*p*reversal.T == p.T
     print("uncoupled oriented wheels", (p*p).trace()/n,(p*p.T).trace()/n)
 
+    # The third judge sees the pre-operation setting. Both candidate judges
+    # approve half the actual intake. Only a linked receipt identifies where.
+    identity = sp.eye(n)
+    intake_weights = sp.Matrix([Q(1,2),Q(1,3),Q(1,6)])
+    policies = [sp.Matrix([1,4,4])/5, sp.Matrix([4,1,1])/5]
+    values, receipts = [], []
+    for approval in policies:
+        assert intake_weights.dot(approval) == Q(1,2)
+        joint = sources[0]*diagonal(approval)*outputs[0].T
+        gate = joint*refs[0].inv()
+        observed = gate*step[0,0,"a"] + (identity-gate)*step[0,0,"b"]
+        physical_policy = diagonal(approval)*actions["a"] + (identity-diagonal(approval))*actions["b"]
+        value = physical_policy.trace()/n
+        assert observed.trace()/n == value
+        values.append(value)
+        receipts.append(list(joint)+list(refs[0]-joint))
+    assert values[0] < Q(43,100) < values[1]
+    gain = information(*values,*receipts)
+    print("linked approval values", *values, "uses to cover .001 at uniform prices",
+          ceil(Q(1,1000)/gain))
+
 
 def information(v1,v2,p,q):
     return (v1-v2)**2*sum((x-y)**2/(x+y) for x,y in zip(p,q) if x+y)/16

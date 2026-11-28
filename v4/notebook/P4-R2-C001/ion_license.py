@@ -7,7 +7,7 @@ import numpy as np
 from scipy.stats import beta
 
 from ion_words import design,load_runs
-from ion_quotient import PREP,PREP_B,TEST_A,TEST_B,at,join,local
+from ion_quotient import PREP,PREP_B,TEST_A,TEST_B,at,inferred_models,local
 
 
 def intervals(counts,words,tail):
@@ -61,7 +61,7 @@ def main(directory):
         used=set(design())
         _,a=local(counts,PREP,TEST_A,used)
         _,b=local(counts,PREP_B,TEST_B,used)
-        form=join(a["x"]["permutation"],b["y"]["permutation"],tuple(PREP.index(p) for p in PREP_B))
+        form=inferred_models(a,b)[0]
         # Short certification is a distinct pre-specified family on the six
         # dated training sets. The split-detection inference below uses the
         # larger family and excludes training probabilities entirely.

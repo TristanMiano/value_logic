@@ -11,7 +11,7 @@ from scipy.optimize import least_squares,linear_sum_assignment
 from scipy.stats import hypergeom
 
 from ion_words import BASE,design,load_runs,scoring,short_word
-from ion_quotient import PREP,PREP_B,TEST_A,TEST_B,at,join,local,readout_levels
+from ion_quotient import PREP,PREP_B,TEST_A,TEST_B,at,inferred_models,local,readout_levels
 
 DATA = {
     "2015_03_30-RB_0320_condensed.txt":"95ec756e5d4ead57ac6ba67b9302f11badc1dc72b956f0c4cbc585c3e47026c9",
@@ -40,7 +40,7 @@ def repertoire(counts):
     used=set(design())
     _,a=local(counts,PREP,TEST_A,used)
     _,b=local(counts,PREP_B,TEST_B,used)
-    rule=join(a["x"]["permutation"],b["y"]["permutation"],tuple(PREP.index(p) for p in PREP_B))
+    rule=inferred_models(a,b)[0]
     def sig(p):
         used.update(p+s for s in TEST_A)
         return [counts[p+s][0]/counts[p+s][1] for s in TEST_A]

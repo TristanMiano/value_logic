@@ -48,6 +48,16 @@ def join(ax, by, g):
     return {"x":np.asarray(ax),"y":np.array(g)[np.array(by)[from_a]]}
 
 
+def inferred_models(a,b):
+    ax=a["x"]["permutation"]
+    bx,by=(b[ch]["permutation"] for ch in ("x","y"))
+    gauges=transports(ax,bx,PREP_B.index(""))
+    models=[join(ax,by,g) for g in gauges]
+    if not models:
+        raise ValueError("the two learned charts lack a common reset/action alignment")
+    return models
+
+
 def equivalent(rule1, rule2, outputs):
     """Return the first separating word, or prove all-word output equality."""
     todo = [(0,0,"")]
@@ -87,13 +97,10 @@ def main(directory):
         orders = [("A",ra),("B",rb)]
         nearest_diff = [(tag,ch) for tag,r in orders for ch in r
                         if list(r[ch]["nearest"])!=list(r[ch]["permutation"])]
-        ax = ra["x"]["permutation"]
-        bx,by = (rb[ch]["permutation"] for ch in ("x","y"))
-        charts = list(transports(ax,bx,PREP_B.index("")))
-        observed_pairing = tuple(PREP.index(p) for p in PREP_B)
-        model = join(ax,by,observed_pairing)
+        charts = inferred_models(ra,rb)
+        model = charts[0]
         levels,rates = readout_levels(counts,PREP,model,used)
-        any_separator = [equivalent(model,join(ax,by,g),levels) for g in charts]
+        any_separator = [equivalent(model,other,levels) for other in charts]
         print(date,"fit circuits",len(used),"fit shots",sum(counts[w][1] for w in used),
               "nearest/permutation differences",nearest_diff,"compatible alignments",len(charts),
               "all-word separators",any_separator,"rates",rates.round(3))

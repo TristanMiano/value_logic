@@ -1,6 +1,6 @@
 """Four ordinary decisions recover a common threshold without a common judge."""
 from fractions import Fraction as F
-from itertools import product
+from itertools import combinations, permutations, product
 from math import ceil, log
 
 import numpy as np
@@ -50,6 +50,47 @@ def tests():
         print("d",float(d),"raw KL/d^4",kl/float(d**4))
 
 
+def shuffled_positions():
+    """Average over all assignments of four job roles to four recipients."""
+    offsets = [F(1,10), F(4,10), F(6,10), F(3,10)]
+    for slopes in ([F(1,5), F(1,2), F(1,3), F(1,4)],
+                   [F(1,5), F(-1,5), F(1,5), F(-1,5)]):
+        cross = sum(a*b for a,b in combinations(slopes,2))/6
+        for target in (F(1,4), F(1,2), F(3,4)):
+            rates = (1,0,target,F(1,2))
+            means = []
+            for assignments in permutations(range(4)):
+                p = [offsets[i]+slopes[i]*u for i,u in zip(assignments,rates)]
+                assert all(0 <= v <= 1 for v in p)
+                means.append((p[0]-p[1])*(p[2]-p[3]))
+            assert sum(means)/24 == cross*(target-F(1,2))
+        print("shuffled four-position slope product", cross)
+
+    # One target block and one control block share an unobserved orientation.
+    # Randomized zeroes reduce each block to a sign with the calculated mean.
+    margin = F(1,4)
+    for slopes in ((1,1,0,0), (1,-1,0,0)):
+        c = F(sum(a*b for a,b in combinations(slopes,2)),6)
+        assert abs(c) == F(1,6)
+    for persistence in (F(1),F(1,2),F(0)):
+        joint = {}
+        for world, control, target in product((-1,1), repeat=3):
+            prob = F(0)
+            for c,d in product((F(1,6), F(-1,6)),repeat=2):
+                conditional = persistence*int(c==d) + (1-persistence)/2
+                prob += conditional*(1+control*c)*(1+target*d*world*margin)/16
+            joint[world,control,target] = prob
+        assert sum(joint.values()) == 1
+        gain = F(0)
+        for control,target in product((-1,1),repeat=2):
+            plus,minus = [joint[w,control,target] for w in (1,-1)]
+            shift = margin*(plus-minus)/(plus+minus)
+            gain += (plus+minus)*shift**2/2
+        assert gain == persistence**2/F(663552)
+        print("eight jobs with orientation persistence",persistence,"gain",gain,
+              "break-even uses",ceil(F(8,100)/gain) if gain else "never")
+
+
 def license():
     # No standardized report probabilities are supplied to the judge. The
     # nonnegative product remains valid for arbitrary individual offsets and
@@ -80,4 +121,5 @@ def license():
 
 if __name__=="__main__":
     tests()
+    shuffled_positions()
     license()
