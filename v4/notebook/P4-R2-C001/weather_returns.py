@@ -47,7 +47,7 @@ def arrays(records):
 
 
 def table(a,b,n,m):
-    return np.bincount(n*m*0+m*a+b,minlength=n*m).reshape(n,m)/len(a)
+    return np.bincount(m*a+b,minlength=n*m).reshape(n,m)/len(a)
 
 
 def old_returns(data):

@@ -24,7 +24,7 @@ B = ("yyy", "xx", "", "xxx")
 TOKEN = re.compile(r"\((?:G[ixy])+\)\^[0-9]+|G[ixy]")
 
 
-def short_word(spec):
+def short_word(spec, max_length=24, alphabet="xy"):
     if spec == "{}":
         return ""
     chunks = TOKEN.findall(spec)
@@ -36,13 +36,13 @@ def short_word(spec):
         base = "".join(re.findall("G([ixy])",chunk))
         count = int(chunk.split("^")[1]) if "^" in chunk else 1
         total += len(base)*count
-        if total > 24 or "i" in base:
+        if total > max_length or any(ch not in alphabet for ch in base):
             return None
         parts.append(base*count)
     return "".join(parts)
 
 
-def load_runs(directory, fetch=False):
+def load_runs(directory, fetch=False, max_length=24, alphabet="xy"):
     if fetch:
         directory.mkdir(parents=True,exist_ok=True)
     runs = []
@@ -61,7 +61,7 @@ def load_runs(directory, fetch=False):
             if not row.strip() or row.startswith("#"):
                 continue
             circuit, success, total, *_ = row.split()
-            word = short_word(circuit)
+            word = short_word(circuit, max_length, alphabet)
             if word is None:
                 continue
             k,n = float(success),float(total)
