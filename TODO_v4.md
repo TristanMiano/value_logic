@@ -1,12 +1,12 @@
 # Value Logic Phase Four: Recursive Value
 
-**Status, November 28, 2026.** The author approved the charter and [accepted M1](v4/decisions/2026-11-27_M1_acceptance.md) at its finite, task-relative scope. The [M2 assessment](v4/reviews/2026-11-28_M2.md) recommends accepting grounded, task-relative truth at the demonstrated scope. The author then selected a W2 return on its [five frontier questions](v4/results/R2_questions_from_work.md), now complete. M2 awaits the author's decision. Phase four remains open.
+**Status, November 28, 2026.** The author approved the charter, [accepted M1](v4/decisions/2026-11-27_M1_acceptance.md) at its finite, task-relative scope, and [accepted M2](v4/decisions/2026-11-28_M2_acceptance.md) for grounded, task-relative truth at the scope of the [assessment](v4/reviews/2026-11-28_M2.md). The [five-question W2 return](v4/results/R2_questions_from_work.md) is complete. The author selected W3 on local supersession and changes of ontology. Phase four remains open.
 Original initialization: **Claude (Opus 5.5)**, November 7.
 Review and author-directed plan revision: **Codex (GPT-6)**, November 8.
 See the [author decision](v4/decisions/2026-11-08_approval.md) and
 [initialization review](v4/reviews/2026-11-08_initialization.md).
 
-**Active cycle:** none. [P4-R2-C002](v4/notebook/P4-R2-C002/record.md) completed the five questions selected from M2 in **23.5492781583 engaged research minutes** under the author's no-floor override. [P4-R2-C001](v4/notebook/P4-R2-C001/record.md) completed **240.098061515 engaged research minutes** across W2.1–W2.3. Its [results](v4/results/README.md#w2-grounded-truth-through-changes-of-judge-and-observable) give conditions for facts and decisions to survive changes in observables, incentives or inherited records.
+**Active cycle:** [P4-R3-C001](v4/notebook/P4-R3-C001/record.md), four hours on W3.1–W3.3. [P4-R2-C002](v4/notebook/P4-R2-C002/record.md) completed the five questions selected from M2 in **23.5492781583 engaged research minutes** under the author's no-floor override. [P4-R2-C001](v4/notebook/P4-R2-C001/record.md) completed **240.098061515 engaged research minutes** across W2.1–W2.3. Its [results](v4/results/README.md#w2-grounded-truth-through-changes-of-judge-and-observable) give conditions for facts and decisions to survive changes in observables, incentives or inherited records.
 
 [P4-R7-C001](v4/notebook/P4-R7-C001/record.md) completed **240.2284429733 engaged research minutes** across all six W7 questions. Its [six result notes](v4/results/README.md#w7-evolution-environmental-selection-and-meta-value) contributed the environmental selection and transmission mechanisms assessed at M1.
 
@@ -148,7 +148,7 @@ into an inadequate simulation merely to claim integration.
 | P4-R6 / W6 | Instrumental convergence and shared value-relevant structure | C1, C2, C3, C5, C7 | 4 research hours unless overridden | C001 and C002 complete; advance at stated scope, available to recur |
 | P4-R7 / W7 | Evolution, environmental selection and meta-value | C1, C3, C4, C5, C7 | 4 research hours | C001 complete; advance at stated scope, available to recur |
 | P4-R2 / W2 | Truth as a limit or fixed point of successful judgment | C3, C2, C5 | 4 research hours by default | C001 and the author-selected no-floor C002 complete. Advance at stated scope, available to recur. |
-| P4-R3 / W3 | Local supersession, licenses and ontology change | C4, C3 | 4 research hours | Not started |
+| P4-R3 / W3 | Local supersession, licenses and ontology change | C4, C3 | 4 research hours | C001 active |
 | P4-R4 / W4 | Reflection, cyclic self-trust and recursive value updates | C5, C2 | 4 research hours | Not started |
 | P4-R5 / W5 | Neural atlases and policy/value representation | C6, C7 | 4 research hours | Not started |
 | P4-R8 / integration | Connections among the theses in an actual construction | C1--C7 | 4 research hours | Not started |
@@ -452,7 +452,7 @@ modules merely because one cycle met its floor.
   truth interpretation. Connect their successful and limiting cases to W1's
   fixed points and W4's self-trust. A merely self-consistent population is not
   yet factual recovery; seek the mechanisms under which that link is valid.
-  [Assessed November 28](v4/reviews/2026-11-28_M2.md) by Codex (GPT-6), following the [W2 cycle](v4/notebook/P4-R2-C001/assessment.md). The milestone traces a paid same-worker comparison through reassignment, tests finite reliance, and assesses the three W2 questions. The author selected the [five-question follow-up](v4/results/R2_questions_from_work.md). Its completion supports moving to W3 when selected. Formal M2 acceptance remains the author's decision.
+  [Assessed November 28](v4/reviews/2026-11-28_M2.md) by Codex (GPT-6), following the [W2 cycle](v4/notebook/P4-R2-C001/assessment.md). The milestone traces a paid same-worker comparison through reassignment, tests finite reliance, and assesses the three W2 questions. After the [five-question follow-up](v4/results/R2_questions_from_work.md), the author [accepted M2 at its stated scope and selected W3](v4/decisions/2026-11-28_M2_acceptance.md).
 - **M3 — Ontologies, reflection and networks (C4--C7).** Assess W3--W5 and the
   necessary returns to W1/W6/W7. Compare fruitful integrations and mismatches,
   carrying repaired constructions forward. Every thesis receives an explicit
