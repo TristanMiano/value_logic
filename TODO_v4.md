@@ -1,6 +1,6 @@
 # Value Logic Phase Four: Recursive Value
 
-**Status, November 28, 2026.** The author approved the charter and [accepted M1](v4/decisions/2026-11-27_M1_acceptance.md) at its finite, task-relative scope. The [first W2 assessment](v4/notebook/P4-R2-C001/assessment.md) answers M1's opening question on factual continuity when the observable changes. It recommends the M2 assessment of grounded limits. Phase four remains open.
+**Status, November 28, 2026.** The author approved the charter and [accepted M1](v4/decisions/2026-11-27_M1_acceptance.md) at its finite, task-relative scope. The [M2 assessment](v4/reviews/2026-11-28_M2.md) recommends accepting grounded, task-relative truth at the demonstrated scope. It identifies the origin of new distinctions and their independent tests as the most valuable question for a possible W2 return. M2 awaits the author's decision. Phase four remains open.
 Original initialization: **Claude (Opus 5.5)**, November 7.
 Review and author-directed plan revision: **Codex (GPT-6)**, November 8.
 See the [author decision](v4/decisions/2026-11-08_approval.md) and
@@ -452,7 +452,7 @@ modules merely because one cycle met its floor.
   truth interpretation. Connect their successful and limiting cases to W1's
   fixed points and W4's self-trust. A merely self-consistent population is not
   yet factual recovery; seek the mechanisms under which that link is valid.
-  The [W2 assessment](v4/notebook/P4-R2-C001/assessment.md) recommends tracing one paid physical comparison through all four modules, including a change in who owns or assigns the specimens. M2 awaits assessment.
+  [Assessed November 28](v4/reviews/2026-11-28_M2.md) by Codex (GPT-6), following the [W2 cycle](v4/notebook/P4-R2-C001/assessment.md). The milestone traces a paid same-worker comparison through reassignment, tests finite reliance, and assesses the three W2 questions. Its recommendation and questions for a possible recurrence await the author's decision.
 - **M3 — Ontologies, reflection and networks (C4--C7).** Assess W3--W5 and the
   necessary returns to W1/W6/W7. Compare fruitful integrations and mismatches,
   carrying repaired constructions forward. Every thesis receives an explicit
