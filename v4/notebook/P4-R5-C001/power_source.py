@@ -11,6 +11,7 @@ import requests
 
 
 HOURS = (6, 12, 18)
+RECORDED_TICKS = "7af2b053d8b5e4ccfaffdc680de9b5c9f24fb246d1e13cb05620194b6b9260cd"
 
 
 def observed(cache):
@@ -46,6 +47,8 @@ def observed(cache):
     ticks = np.rint((np.clip(cash,-50,250)+50)/25).astype(int)
     canonical = "\n".join(f"{d} "+",".join(str(x) for x in row) for d,row in zip(calendar,ticks))
     digest = hashlib.sha256(canonical.encode()).hexdigest()
+    if digest != RECORDED_TICKS:
+        raise ValueError(f"Historical date/settlement series changed: expected {RECORDED_TICKS}, got {digest}")
     return calendar,ticks,dict(raw=sources,derived_sha256=digest,complete_days=len(calendar),
                                hours_utc=list(HOURS),outside_contract_range=int(((cash< -50)|(cash>250)).sum()))
 

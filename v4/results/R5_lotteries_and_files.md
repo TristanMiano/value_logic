@@ -43,3 +43,5 @@ For a discrete reliability profile the maximum in the displayed formula occurs a
 | 4 | .250000 | .156250 | .095805 | .062500 | 0 |
 
 Multiply by .225 for the largest physical case reliability offer. The three-file one-bit scheme sometimes transmits a named file and sometimes a masked majority-type grouping. All optimal values shown have certified interval width below $`10^{-6}`$ in normalized units. Encoding, the public seed and the small-block lookup tables are resources: the table prices only the communicated bits. [Optimizer and integer proof bounds](../notebook/P4-R5-C001/flagged_codes.py) · [Concrete partitions, mixtures and certificate intervals](../notebook/P4-R5-C001/flagged_codes.json) · [Asymptotic rate and optimal confidence distribution](R5_price_of_confidence.md)
+
+**Aim-balance self-review.** A deterministic partition can overstate what a bounded decision-maker must remember. We gave the receiver and then the sender opportunities to randomize, and checked the gains against continuous price and reliability menus. The results keep each guarantee attached to who sees the message and who chooses the next question.
