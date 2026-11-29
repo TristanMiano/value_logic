@@ -415,6 +415,8 @@ same useful distinctions as the judgment and licensing constructions.
   optional extensions; a failure of clean local neuron blocks does not exhaust
   the question.
 
+- **W5.3 Hidden values and costs.** Investigate when internal representations in a value network implement expected benefits, costs or other evaluations. Start from the affine readout and test whether a neuron, group or distributed direction has a stable role under changes of stakes, evidence and permissible hidden-state interventions. Compare a genuine economic decomposition with equally predictive factual features and alternative decompositions. Use mechanistic interpretability methods and retain the assumptions of the value network being tested.
+
 **Recur on:** the geometric/semantic bridge, meaningful distributed value,
 representation complexity and generalization of successful constructions.
 
