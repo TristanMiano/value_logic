@@ -1,0 +1,58 @@
+# Should the judge check the case or the instrument?
+
+A source can answer live cases consistently while its code for “yes” and “no” is unknown. Suppose the correct answer is a stable sign $`H`$, the source convention is a stable sign $`J`$, and both are independent and fair initially. A read on the live case estimates $`X=HJ`$; a read on a known reference estimates $`J`$. These two unknowns are independent under the prior. Conditional on them, all readings are independent and have specified accuracies $`s_X,s_J>1/2`$. A verified reference is valuable because the *same* convention operates on both cases.
+
+## The first purchase and the record to keep
+
+After a complete history, let $`m_X,m_J`$ be the two posterior signed means. The posterior mean of $`H`$ is their product, including when the next probe was chosen adaptively from the recorded history. Acting on the more likely answer succeeds with probability $`(1+|m_Xm_J|)/2`$. A further sign at accuracy $`s`$ changes its own expected absolute posterior mean to $`\max(|m|,2s-1)`$. This follows by summing the two unnormalized absolute posteriors $`|m+(2s-1)|/2`$ and $`|m-(2s-1)|/2`$.
+
+Neither first probe has immediate decision value by itself from the fair prior. One live and one reference probe at accuracy .75 together lift success from .500 to .625. A judge paying .06 per probe comes out ahead if it can order the pair. For several independent fair live cases sharing the same convention, a new reference has expected gross value $`(2s_J-1-|m_J|)_+\sum_i w_i|m_{X_i}|/2`$ across decisions of known stakes $`w_i`$. This says which work can share a calibration expense.
+
+Passing on just today's probability of a correct answer can destroy the ability to choose the next test. With two .75-accurate agreeing live readings and no reference, the next reference is worth .20 and another live reading is worth zero. Interchanging the two archives reverses that ordering. Both report the same current probability .50. More generally, at equal accuracy write $`i,j`$ for the signed numbers of positive minus negative readings on the two channels and $`\alpha=\tfrac12\log[s/(1-s)]`$. The two means are $`\tanh(\alpha i),\tanh(\alpha j)`$. Their ordered signed tallies are necessary and sufficient for reproducing all future exact probabilities under any permitted continuation. Sufficiency follows by addition. If two archives always give the same answer, follow with arbitrarily many positive reference readings to identify the original live tally, and interchange roles to recover the other one. After exactly $`N`$ freely allocated reads there are $`(N+1)^2`$ reachable pairs: $`i+j`$ and $`i-j`$ each range from $`-N`$ to $`N`$ in steps of two and all combinations are reachable. This gives a sharp worst-case fixed-length receipt size of $`\lceil 2\log_2(N+1)\rceil`$ bits when the date and rate are known. The receipt needs authenticated inputs or a known selection rule, as in the [custody analysis](R4_owned_receipts.md).
+
+## A budget of repeated checks
+
+**Proposition.** From the fair independent priors, with equal known accuracy $`1/2<s<1`$ and a fixed allowance of $`N`$ free reads, querying whichever of $`|i|,|j|`$ is smaller maximizes final decision accuracy at every horizon. Ties may be resolved either way. The optimal error obeys
+
+```math
+e_N=\Theta_s\!\left[\left(\frac{\cosh(\alpha/3)}{\cosh\alpha}\right)^N\right].
+```
+
+The best allocation fixed before the readings has exponent $`\tfrac12\log\cosh\alpha`$. For $`s=.75`$ the adaptive exponent is .12717 per read against .07192. With 32 reads this gives **98.893% versus 97.074%** correct. If a direct probe of $`H`$ were available at the same accuracy and cost, its exponent would be the larger $`\log\cosh\alpha`$. That requires a different observation.
+
+**Finite-horizon proof.** Under an auxiliary law each recorded sign is an independent fair coin, including after an adaptively chosen experiment. The density of the actual mixture relative to this law is $`\cosh(\alpha i)\cosh(\alpha j)/(\cosh\alpha)^N`$. This follows by averaging the sign likelihood over the four latent pairs. Multiply the posterior probability of error by this density. For $`r=|i+j|,\,u=|i-j|`$, the product is
+
+```math
+\frac{\min\{\cosh(\alpha r),\cosh(\alpha u)\}}{2(\cosh\alpha)^N}.
+```
+
+Under fair signs each of the two magnitudes moves to $`k_-=|k-1|`$ or $`k_+=k+1`$. Choosing the arm determines whether their moves go in the same or opposite rank order. At a zero the two moves of that coordinate coincide. The terminal numerator is supermodular: pairing the high values together and the low values together gives a sum at least as large as the two crossed pairings, since it is the minimum of two increasing functions of separate arguments. Thus the crossed pairing minimizes the conditional expected cost. On each current parity class both maps $`k\mapsto k_\pm`$ are nondecreasing, including at zero. The average of the two crossed future values of a supermodular function remains supermodular as a function of the current coordinates: each term composes each argument with a nondecreasing map. Backward induction proves the crossed policy optimal at all dates. A step on the smaller original absolute tally implements that crossing. Indeed $`(i+j)(i-j)=i^2-j^2`$ and a step on $`i`$ changes both signed sums in the same direction whereas a step on $`j`$ changes them in opposite directions.
+
+**Rate proof.** Drive the optimal reflected walks by opposite increments of one fair walk $`B`$ from zero. Their distances from $`B_N-\min_{k\le N}B_k`$ and $`\max_{k\le N}B_k-B_N`$ are at most one. For each coordinate this follows by coupling $`|k+\xi|`$ and $`\max(0,k+\xi)`$ with the same signed step: starting at zero their difference stays in $`\{0,1\}`$. Let $`D`$ be the smaller of the two latter distances. By reversing the increments, $`P(D\ge m)`$ is the chance a fair walk from zero visits both $`+m`$ and $`-m`$ by time $`N`$. A visit to $`+m`$ followed by a visit to $`-m`$ takes a first-passage time to $`m`$ plus an independent first-passage time over distance $`2m`$. By nearest-neighbor steps and the strong Markov property, that sum has the law of the first-passage time to $`3m`$. The opposite order has the same law. The probability of their union is between one and two times $`P(M_N\ge 3m)`$, where $`M_N=\max_{k\le N}B_k`$. Summing the tails gives $`E[\cosh(\alpha D)]=\Theta_s(E[e^{\alpha M_N/3}])`$, since rounding $`M_N/3`$ or moving a distance by one only changes a constant factor. Reflection of the fair walk at its first hit gives $`P(M_N\ge k)\le 2P(B_N\ge k)`$ for positive integer $`k`$, while $`M_N\ge B_N`$. Hence $`E[e^{zM_N}]=\Theta_z((\cosh z)^N)`$ for $`z>0`$. Substitute $`z=\alpha/3`$ in the density formula. For a fixed split the parity error is $`e_X+e_J-2e_Xe_J`$, within constant factors of the larger component error. A single sign's majority error after $`n`$ reads has exponent $`\log\cosh\alpha`$ by the binomial tail at one half. Equalizing the two exponents proves the fixed-split claim.
+
+The same rate constant, $`-\log[s^{2/3}(1-s)^{1/3}+s^{1/3}(1-s)^{2/3}]`$, appears in established feedback coding and in a three-hypothesis controlled-sensing construction. There is a genuine comparison. For any coordinate-query policy here, the posterior factors, and the error of recovering both latent signs lies between the parity error and $`3/2`$ times it. The ratio bound follows for component errors $`x,y\in[0,1/2]`$ from $`4xy\le x+y`$. The policy can therefore be used as a four-message code over a binary symmetric channel with noiseless feedback: the encoder sends the coordinate that the decoder's public rule asks for. The established four-message converse bounds this coordinate model's exponent. The reflection proof also supplies the attaining restricted policy, finite-horizon optimality, and constant-factor error bounds in this model. Priority for the precise restricted theorem remains open. Earlier noisy decision-tree results give complexity orders for many-input parity. [Burnashev, equations (4)–(10)](https://arxiv.org/abs/2210.06751) · [Nitinawarat, Atia and Veeravalli, section V and equation (26)](https://arxiv.org/pdf/1205.0858) · [Feige, Raghavan, Peleg and Upfal](https://doi.org/10.1137/S0097539791195877)
+
+| 32-read allowance | Static best, net value | Optimal adaptive, net value | Mean paid reads, adaptive |
+|---|---:|---:|---:|
+| Both .75, free | .97074 | .98893 | 26.14 |
+| Both .75, .02 per read | .61633 | .70810 | 11.12 |
+| Live .75, reference .65, free | .89379 | .92895 | 27.86 |
+| Live .75, reference .65, .02 per read | .53500 | .58279 | 6.87 |
+
+For free probes, stopping on a tie in expected value can use fewer than 32 without changing expected accuracy. With unequal quality the less-certain rule is already suboptimal at eight free reads (.69095 versus .69709). With paid probes a purely one-step buyer stops immediately at .5. The table uses finite-horizon optimization with the option of stopping. An independent integer Bellman calculation checked all histories through 16 reads at four exact rates against the reflected-walk oracle. [Posterior optimization](../notebook/P4-R4-C001/orient_a_checker.py) · [Exact independent oracles](../notebook/P4-R4-C001/parity_evidence.py)
+
+## A real test of checking the checker
+
+Do ten known-answer controls give an office a good basis for choosing one of five human readers on its next image? The CIFAR-10H release has 2,571 readers, 200 ordinary judgments and ten attention checks per person. The 25,710 controls cover 20 distinct high-recognizability stimuli. Of 2,571 readers, 2,219 answered all ten correctly. The 16 below the authors' 75% cutoff got 37.13% of their ordinary cases right; readers getting 8, 9 or 10 controls right averaged 90.40%, 93.70% and 95.50% respectively. This release includes those low scorers. [Peterson et al., section 4.2](https://cocosci.princeton.edu/papers/humanuncertainty.pdf) · [Authors' data dictionary](https://github.com/jcpeterson/cifar-10h/tree/389f22d9d300ec71a4c44735d46f550c94b957ab)
+
+| Rule for buying one of five | All available readers | Only readers passing 75% |
+|---|---:|---:|
+| Uniform choice | 94.872% | 95.235% |
+| Prefer a reader passing the authors' cutoff | 95.235% | 95.235% |
+| Rank by ten attention checks | 95.496% | 95.496% |
+| Rank by ten reference-labeled ordinary judgments | 95.690% | 95.691% |
+| Rank by ten ordinary comparisons with peer plurality | 95.683% | 95.684% |
+| Five controls plus five ordinary verified judgments | 95.595% | 95.595% |
+| Ten controls plus ten ordinary verified judgments | 95.830% | 95.831% |
+
+Each test image is held out from ordinary training and both folds cover the 10,000 images. Each shortlist is drawn uniformly without replacement from that image's actual readers and ties are broken uniformly. The ordinary training results average 16 paired ten-case samples per person. Peer scoring uses the other existing votes on the sampled cases. Standard deviations across the samples were .024–.026 percentage points for the ten-ordinary rankings. These are held-out image replays; the real controls were interleaved with the ordinary trials. Few people failed an easy control, yet eliminating or avoiding them paid. Among the remaining eligible readers, representative ordinary trials provided finer discrimination; combining both sources also added value. The experiment tests selection of one human classifier. Its ten-category judgments do not instantiate the symmetric two-sign model. [Comparison code and pinned source retrieval](../notebook/P4-R4-C001/check_the_checker.py) · [Full historical archives and their costs](R4_sparse_readers.md)
