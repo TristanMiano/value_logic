@@ -111,3 +111,44 @@ theorem paid_changes (truth : Judge) (jobs : List Job) (inc : Judge) (ps : List 
     · simpa only [run, pass, ↓reduceIte] using ih inc rest
 
 end W4Docket
+
+namespace W4ChangingGate
+
+/-- State can include the currently installed gate, the case file and a finite budget. -/
+structure Rules (State Cmd Reply : Type) where
+  observe : State → Cmd → Reply
+  step : State → Cmd → State
+
+def trace {S A O : Type} (law : Rules S A O) (s : S) : List A → List O
+  | [] => []
+  | act :: rest => law.observe s act :: trace law (law.step s act) rest
+
+def sameTrace {S T A O : Type} (lhs : Rules S A O) (rhs : Rules T A O) (s : S) (t : T) : Prop :=
+  ∀ actions, trace lhs s actions = trace rhs t actions
+
+/-- A portable certificate can relate different representations and different gates. -/
+theorem soundRelation {S T A O : Type} (lhs : Rules S A O) (rhs : Rules T A O)
+    (rel : S → T → Prop)
+    (closed : ∀ s t, rel s t → ∀ a,
+      lhs.observe s a = rhs.observe t a ∧ rel (lhs.step s a) (rhs.step t a))
+    (s : S) (t : T) (related : rel s t) : sameTrace lhs rhs s t := by
+  intro actions
+  induction actions generalizing s t with
+  | nil => rfl
+  | cons a rest ih =>
+    obtain ⟨hout, hnext⟩ := closed s t related a
+    simp only [trace]
+    rw [hout, ih _ _ hnext]
+
+/-- Trace equivalence itself supplies the largest such certificate. -/
+theorem traceClosed {S T A O : Type} (lhs : Rules S A O) (rhs : Rules T A O)
+    (s : S) (t : T) (eqv : sameTrace lhs rhs s t) (a : A) :
+    lhs.observe s a = rhs.observe t a ∧ sameTrace lhs rhs (lhs.step s a) (rhs.step t a) := by
+  constructor
+  · have one := eqv [a]
+    simpa [trace] using one
+  · intro rest
+    have h := eqv (a :: rest)
+    exact (List.cons.inj h).2
+
+end W4ChangingGate
