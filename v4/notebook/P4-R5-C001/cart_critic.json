@@ -1,0 +1,83 @@
+{
+  "revision": "a6507cb508c57b2a2fd0a841d4d99a7f8441fa56",
+  "weight_sha256": "4b56cb1c01ccf96719108ee0abfa505e985c985f2fc13ef0da61eba541fa3322",
+  "gym_version": "1.2.0",
+  "checks": {
+    "torch_pmf_error": {
+      "maximum_pmf_error": 3.5762786865234375e-07,
+      "numpy_action_matches": 1.0
+    },
+    "gym_error": 1.1642979869108672e-07
+  },
+  "standard_mean": 500.0,
+  "standard_sd": 0.0,
+  "standard_cap_rate": 1.0,
+  "other_discount_identity_errors": {
+    "1": 2.5579538487363607e-13,
+    "2": 1.2789769243681803e-13,
+    "5": 5.3290705182007514e-14,
+    "10": 3.552713678800501e-14,
+    "25": 1.3766765505351941e-14,
+    "50": 6.8833827526759706e-15
+  },
+  "measured": {
+    "all": {
+      "count": 3072,
+      "mean_length": 234.82584635416666,
+      "cap_rate": 0.220703125,
+      "mean_return": 33.40735465627477,
+      "native_mean_rmse": 50.89694909030268,
+      "native_sd_mean": 6.993282173164556,
+      "ideal_projected_sd_mean": 2.5342255916570453,
+      "negative_mass": 3.920581843758328e-08
+    },
+    "test": {
+      "count": 1536,
+      "mean_length": 233.03971354166666,
+      "cap_rate": 0.21940104166666666,
+      "mean_return": 33.06913708939195,
+      "native_mean_rmse": 51.758005284868744,
+      "native_sd_mean": 6.967225648172142,
+      "ideal_projected_sd_mean": 2.529523140677806,
+      "negative_mass": 4.4628633725702956e-08
+    }
+  },
+  "deterministic_paths": [
+    {
+      "steps": 5,
+      "return_value": 4.900995010000001,
+      "projected_sd": 2.1911340743904955,
+      "shortfall_at_own_mean": 0.9178091662009372
+    },
+    {
+      "steps": 20,
+      "return_value": 18.209306240276923,
+      "projected_sd": 4.052397441338507,
+      "shortfall_at_own_mean": 1.606767726343965
+    },
+    {
+      "steps": 50,
+      "return_value": 39.49939328624634,
+      "projected_sd": 5.43513252358755,
+      "shortfall_at_own_mean": 2.1733780711651445
+    },
+    {
+      "steps": 100,
+      "return_value": 63.396765872677065,
+      "projected_sd": 5.751640413274041,
+      "shortfall_at_own_mean": 2.3029494371322823
+    },
+    {
+      "steps": 200,
+      "return_value": 86.60203251420386,
+      "projected_sd": 4.433089098721936,
+      "shortfall_at_own_mean": 1.780695209256619
+    },
+    {
+      "steps": 500,
+      "return_value": 99.34295169575825,
+      "projected_sd": 1.1333221910960383,
+      "shortfall_at_own_mean": 0.4712773776015939
+    }
+  ]
+}
