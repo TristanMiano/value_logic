@@ -7,7 +7,7 @@ import urllib.request
 from pathlib import Path
 
 
-def read_source(name, url, sha256, *, byte_range=None):
+def read_source(name, url, sha256, *, byte_range=None, user_agent=None):
     cache = Path(tempfile.gettempdir()) / "value_logic_w3_c001"
     cache.mkdir(exist_ok=True)
     path = cache / name
@@ -20,6 +20,8 @@ def read_source(name, url, sha256, *, byte_range=None):
         if hashlib.sha256(data).hexdigest() == sha256:
             return data
     request = urllib.request.Request(url)
+    if user_agent:
+        request.add_header("User-Agent", user_agent)
     if byte_range:
         start, end, total = byte_range
         request.add_header("Range", f"bytes={start}-{end}")

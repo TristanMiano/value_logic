@@ -1,0 +1,36 @@
+# Two inherited files with identical odds can warrant different next tests
+
+The outgoing office can buy up to three case readings and three calibration readings, then choose which genuine signed results to file. The successor sees the filed results and the registered opportunities, but does not know what the outgoing office chose to suppress. It can buy its own fresh, independently registered tests. A file containing one positive on each channel and a file containing one positive case reading with **two** positive calibration readings give precisely the same possible present odds. Yet the extra calibration receipt makes one fresh case reading worth buying.
+
+## What the file certifies
+
+The stable model has independent fair latent signs $`X,J`$, with true answer $`H=XJ`$. Conditioned on the corresponding latent sign, every available reading has known accuracy $`s>1/2`$, independently of other readings. Pre-draw every available opportunity, including those never purchased. The outgoing office knows no other information about the latent signs and may decline to file. For a worst-case warrant we allow it to inspect the full offered inventory. If there are $`r`$ unfiled readings on a channel and the signed sum of the ones filed is $`k`$, its full-file posterior mean ranges between $`\tanh[\alpha(k-r)]`$ and $`\tanh[\alpha(k+r)]`$, with $`\alpha=\tfrac12\log[s/(1-s)]`$. Call the intervals of the two channels $`I_X,I_J`$.
+
+Conditional on a complete file, the latent signs remain independent. Conditional on receiving a *selectively issued* receipt, the possible joint posteriors are exactly the convex hull of the four product laws at the rectangle corners $`I_X\times I_J`$. A file may be released at any probability between zero and one. Scaling all release probabilities by the same small constant therefore realizes any desired mixture of the extreme complete files. Bilinearity places every other complete-file posterior in that hull. This extends the [scalar custody calculation](R4_owned_receipts.md) to an archive the successor will interrogate again. The sharp posterior interval for $`P(H=+)`$ is given by the minimum and maximum of $`(1+xj)/2`$ at the four corners.
+
+**One fresh decision.** Let $`x_0,j_0`$ be the members of the respective intervals closest to zero, $`\delta_X,\delta_J`$ the fresh probes' reliabilities $`2s-1`$, and $`c_X,c_J\ge0`$ their fees. Correct decisions earn one. With at most one extra test the greatest guaranteed expected net value is
+
+```math
+\max\left\{
+\frac{1+|x_0j_0|}{2},\
+\frac{1+\delta_X|j_0|}{2}-c_X,\
+\frac{1+\delta_J|x_0|}{2}-c_J
+\right\}.
+```
+
+For the first term use the two licensed signs when both exist, otherwise toss a fair coin. For the second, interpret a fresh live reading with the licensed reference sign; the expected accuracy depends only on the actual convention. The third acts symmetrically. A nonzero fee for a probe used with no licensed other sign cannot improve on guessing. For an upper bound choose the feasible independent law with means $`x_0,j_0`$. The [one-observation formula](R4_changing_the_checker.md) gives precisely the displayed maximum, including the option to ignore a new sign. If both intervals include zero, the receipt gives the same minimax value as a blank file for **any finite horizon** in this sign-symmetric stationary task. The fair independent law is feasible. Conversely one can ignore the file and independently flip the coordinate encodings at random, undoing their product when reporting. This symmetrizes a policy optimized for the fair prior, giving its Bayes value in every hidden state.
+
+| Positive readings filed out of three per channel, case / calibration | Compatible $`P(H=+)`$ | No fresh work | Up to one | Up to two | Up to four |
+|---|---:|---:|---:|---:|---:|
+| 1 / 1 | .26786–.93112 | .50000 | .50000 | .58500 | .60438 |
+| 1 / 2 | .26786–.93112 | .50000 | **.60500** | .60500 | .65406 |
+| 2 / 2 | .62500–.93112 | **.62500** | .62500 | .64438 | .68133 |
+| 2 / 3 | .73214–.93112 | .73214 | .73214 | .79170 | .81403 |
+
+All readings have accuracy .75 and cost .02 per new test. Values include the fees. For the middle pair the second calibration receipt guarantees at least .75 probability that the convention is positive. An independent live sign is then worth .625 gross. A second **case** receipt would instead make immediate reliance worth .625, eliminating the reason to pay for a single new sign. Thus a public probability interval can suffice for today's action and still be insufficient to price a probe that would change tomorrow's decision.
+
+For more than one optional read, nature chooses a distribution over the four full-file corners *before* the fresh outcomes. The executable constructs an optimal contingent plan against a proposed mixture and adds its conditional state payoffs to a finite minimax linear program. The dual supplies the randomized policy that reaches the tabulated guarantee. Treating nature as free to change its choice after every purchase would change the institution being modeled. [Game, policy oracle and numerical dual checks](../notebook/P4-R4-C001/select_a_pair.py)
+
+**Open structural question.** For the symmetric parity payoff, does the product law of the two least-certain compatible magnitudes always set the minimax value for arbitrary horizons? The one-probe proof and the blank-file theorem settle particular cases. The game gave the same answer in 120 further cost, range and horizon comparisons. In 12,288 seeded positive-interval menus through eight reads, the policy optimal at the proposed product prior achieved at least its prior value at each rectangle corner within numerical precision. The general proof would need a policy that remains good at every corner, even though nature can correlate the two hidden signs by selective filing. Stakes that favor one public verdict, hidden private signals and different filing authorities require their own comparison. [Adaptive policy stress test](../notebook/P4-R4-C001/search_a_pair.py)
+
+A change of downstream values gives a small exact boundary to that conjecture. Suppose the office directs two interventions, one at each latent sign. One matching intervention pays one; two matching interventions pay .75 because they duplicate service; no matches pay zero. Allow both full-file bias intervals to be [.5,.9], as could arise from a menu of differently reliable diagnostic opportunities. With no new readings, the product law at (.5,.5) gives optimal value $`51/64`$. The true filing-robust value is **$`203/256`$**, smaller by $`1/256`$. Nature can mix the low/low and high/high product laws with weights $`27/32,5/32`$. The office can aim both interventions positive with probability $`7/8`$ and split them in either direction with probability $`1/16`$ each. Against any compatible products or their mixtures the latter policy earns at least $`203/256`$; each pure deployment earns at most that against the stated filing law. The rational checker verifies both inequalities. This is a change of the goal from a parity decision to valuing substitute interventions. It illustrates why a successor needs the possible *joint* laws when authorized to revise what successful action means.

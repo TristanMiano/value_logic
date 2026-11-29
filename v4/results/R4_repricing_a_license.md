@@ -1,0 +1,28 @@
+# Can a successor retain a license when it changes the weight of the work?
+
+**C5 and C4.** A judge may replace its own practice, pass on only favorable verified files and still warrant a real improvement. The cases and their stakes have to be identifiable. In the bird docket a change certified after 44 gold labels remains warranted under *any* mix of the two observable panel-verdict classes, with the mixture inside each class held fixed. Arbitrary reallocation among individual cases tolerates only **one case-equivalent out of 108** at that time. These are different models of how a successor's values might change.
+
+## Executable permission to change the current judge
+
+For a fixed candidate and the incumbent, assign each registered case coefficient $`c_t=0`$ on agreement, −1 on a verified candidate win and +1 on every remaining disagreement. Then $`\sum p_tc_t`$ is the largest advantage the incumbent could still have at task weights $`p`$. It is attained by granting every unrevealed disagreement to the incumbent. If that bound plus a proposed fee is at most zero, the successor can install the candidate and pay the fee. After the choice the next proposer can use different files and can make its proposed judging rule a function of the rule currently installed.
+
+The [Lean proof](../notebook/P4-R4-C001/Docket.lean) defines this grant, constructs the adverse completion, and verifies an arbitrary finite succession of such changes. For truthful files about a common underlying docket and fixed nonnegative integer weights, total accepted fees plus the starting score are bounded by the **actual score of the final judge**. Multiplying rational weights by a common denominator gives the same result. The proof is uniform over proposing functions and the selection of which real labels each office files. The induction combines the specific grant on the current replacement with the same bound for the altered incumbent's future changes. This is a statement about executing the judging practice's own installation rule, with an explicit invariant and an allowed class of replacements. Supplying incorrect gold, charging a cost in a different currency or modifying the gate itself calls for another warrant. [Sharp docket certificate](R4_docket_certificates.md) · [Arithmetic reflection and the separate proof-backed license](R4_proof_trust.md)
+
+## Price the edit in the same physical cases
+
+Let the new weights be any distribution at total variation at most $`\rho`$ from the old $`p`$, still supported on the registered case set. To maximize the adverse advantage, move mass from the lowest coefficient to the highest available coefficient, then from the next-lowest, until the budget or movable mass runs out. Exchanging any move for one with a larger difference only increases the objective, and these moves attain the bound. If both −1 and +1 occur and the starting certified margin is $`m\ge0`$, the largest radius preserving a nonnegative improvement is $`m/2`$. Reaching zero uses only transfers from −1 to +1. If there is no +1 case, no redistribution can reverse the comparison. Against several rivals take the least warranted radius, provided the candidate already clears every comparison.
+
+A different edit adds an entirely new set of cases of mass $`\epsilon`$ while preserving old relative frequencies. If the candidate can lose one per new case, its guaranteed margin is $`(1-\epsilon)m-\epsilon`$. The break-even is $`m/(1+m)`$. A case-specific redistribution can both remove priority from proven wins and concentrate it on credible losses. Diluting the whole old docket uniformly removes priority from both. When only the frequencies of known task classes can change, compute the bound separately in each class and weight those bounds by the successor's new mix. One overall old success count can suffice for the original work while losing exactly the information needed for revaluation.
+
+| Verified labels | Comparison for the newly selected reader | Guaranteed lead on the original 108 | Maximum arbitrary redistribution preserving its license | Allowed new share of panel-positive photos, stable mix within each class |
+|---:|---|---:|---:|---|
+| 44 | Original panel majority | 2 | 1/108 | 0–100% |
+| 54 | Original panel majority | 10 | 5/108 | 0–100% |
+| 64 | Original panel majority | 12 | 1/18 | 0–100% |
+| 64 | Every other registered practice | 0 | 0 | 4/23 to 8/27 |
+| 108 | Original panel majority | 14 | 7/108 | 0–100% |
+| 108 | Every other registered practice | 2 | 1/108 | 0 to 24/43 |
+
+The observed panel called 32 of 108 photos positive, a share of 8/27. At receipt 64 this sat exactly at one end of the global eligibility range under class reweighting. Buying additional files could therefore clarify an important issue for a successor even though the reader had already been certified optimal at the old weights. At 54 files a .05 redistribution among individual cases could allow the original majority to regain .8 case-equivalents. At 64 files the same change still leaves a guaranteed lead of 1.2 case-equivalents. Alternatively, at receipt 44 the admissible share of entirely new work is 2/110 if those new cases may all oppose the change.
+
+The [checker](../notebook/P4-R4-C001/repricing_docket.py) uses the known receipt order and compares 60 finite transport envelopes with a separate linear program. The label in “panel-positive” is the already available panel verdict, so the incoming office can determine the new mix without purchasing new gold. Changing the world in a way that changes reference labels on old cases is a different intervention from changing which tasks the office values.
