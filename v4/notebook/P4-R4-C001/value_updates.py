@@ -1,5 +1,5 @@
 """Stable, delayed and unit-transported updates of an internal value weight."""
-from math import atanh, cosh, exp, log, pi, sin, sinh, tanh
+from math import exp, log, pi, sin, sinh, tanh
 from statistics import mean
 from random import Random
 import numpy as np

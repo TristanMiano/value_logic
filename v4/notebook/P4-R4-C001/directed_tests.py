@@ -34,6 +34,11 @@ def after(p, good, bad):
 
 def solve(who, prior, horizon, fee, agenda=None):
     """A fixed agenda still allows stopping; unrestricted schedules choose the next test."""
+    return best_plan(prior, horizon, lambda plan: plan.net(who, fee), agenda)
+
+
+def best_plan(prior, horizon, objective, agenda=None):
+    """Solve the common finite experiment menu for a linear payoff, optionally with a tie rule."""
     @cache
     def visit(p, left):
         alternatives = [Plan("pass",Q(0),Q(0),Q(0))]
@@ -49,7 +54,7 @@ def solve(who, prior, horizon, fee, agenda=None):
                 alternatives.append(Plan(name,positive*a.admission+negative*b.admission,
                                          positive*a.good_admission+negative*b.good_admission,
                                          1+positive*a.reads+negative*b.reads))
-        return max(alternatives,key=lambda z:z.net(who,fee))
+        return max(alternatives,key=objective)
     return visit(prior,horizon)
 
 

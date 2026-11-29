@@ -41,3 +41,24 @@ With the first contract the inspector's expected increment over the customer's r
 **A three-state limit.** Take three rows of $`D`$ equal to (1,0,1/2), (1/2,1,0), and (0,1/2,1). Every two-state projection can be aligned with $`qL=3/4`$ by the interval test. In the closed walk from state 1 to 3 to 2 to 1 the largest gain on each edge is 1. Thus the joint contract needs $`qL\ge1`$. Paying the rows themselves when $`q=L=1`$ attains it. Agreements negotiated for separate comparisons can prescribe incompatible relative state payments. The [checker](../notebook/P4-R4-C001/settlement_contract.py) constructs rational contracts and compares 192 small random matrices with independent linear programs, including unequal and zero audit rates.
 
 **Relationship to existing work.** Carroll studies robust incentives when experiments available to an expert are partly unknown, deriving a restricted-investment contract. Papireddygari and Waggoner study information acquisition contracts and scoring rules under private information. The key established insight is that rewarding the realized value of an appropriate choice can align information acquisition. For equal rates the centered span problem above is exactly a finite univariate-sum uniform approximation problem (twice the optimum uniform error gives the required span). Directed-cycle methods for that problem are established as well. This result applies these ideas to a judge's own action rent, action-specific scarcity of independent settlement, and which adverse decisions a successor needs preserved. It characterizes exact differences for every policy. It leaves cheaper implementation of one optimum, strategic entry and endogenous outcomes open. [Carroll](https://doi.org/10.1016/j.jet.2019.03.001) · [Papireddygari and Waggoner](https://doi.org/10.1145/3490486.3538261) · [von Golitschek, weighted graph and approximation problems](https://gdz.sub.uni-goettingen.de/download/pdf/PPN362160546_0039/PPN362160546_0039.pdf)
+
+## Paying for one registered workload
+
+When the successor only needs particular optimal policies, the budget can fall. In the binary renewal example let $`b+d1_G`$ be the inspector's effective net reward for approving relative to passing, before test fees. A state-independent transfer sets $`b`$. An outcome bonus of cap $`L`$ supports exactly the slopes $`|d|\le L(q_R+q_P)`$. For a policy let $`(A,G,N)`$ be its probabilities of renewal and good renewal and its expected number of tests. Customer payoff is $`G-.8A-fN`$ and inspector payoff is $`bA+dG-fN`$. To support a customer optimum, every competing policy must satisfy
+
+```math
+b(A_* - A)+d(G_* - G)\ge f(N_* - N).
+```
+
+The [checker](../notebook/P4-R4-C001/policy_price.py) minimizes $`|d|`$ under these inequalities. It adds violated comparisons from the inspector's exact adaptive planning problem and independently solves a linear program on all posterior decision states. It checks whether alternative customer optima have different feature vectors and chooses the most damaging privately optimal tie to measure the ambiguity. In this finite menu, all customer optima at each tested starting point share the same three features.
+
+| Workload, test fee .01 | Least capacity supporting a customer optimum | Largest customer loss at the reported boundary contract |
+|---|---:|---:|
+| Even prior, one test | 0 | .02000 |
+| Even prior, two tests | 161/450 ≈ .358 | .02475 |
+| Even prior, three tests | 396/439 ≈ .902 | .000375 |
+| Even prior, four tests | 3914/6925 ≈ .565 | .001575 |
+| Already qualified at 10/11, two tests | 1719/2195 ≈ .783 | 3/880 |
+| All 70 contexts reachable from even prior with three tests | 31/34 ≈ .912 | 1/650 |
+
+A longer horizon changes which policy must be induced at a *single* initial state. Requiring transfer to all its subproblems instead adds constraints. A successor concerned about unfavorable tie-breaking can mix any positive fraction of the full-alignment contract into a boundary contract. The target maximizes both component payoffs, while any customer-suboptimal policy strictly loses in the full-alignment component. Thus every privately optimal policy is now customer-optimal, at capacity arbitrarily close to the listed minimum. A 1% mixture removed all harmful ties in the checker. At capacity zero with a one-test cap, a sufficiently large flat renewal incentive also implements the one successful test strictly. This special case draws its power from the independently enforced eligibility gate. Changes in feasible tests, price or custody can move the boundary.

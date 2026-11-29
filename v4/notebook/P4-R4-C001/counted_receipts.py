@@ -1,7 +1,5 @@
 """Moment and finite-experiment checks for reinforced votes with partial provenance."""
 from fractions import Fraction as Q
-from math import log
-from collections import defaultdict
 import numpy as np
 
 
