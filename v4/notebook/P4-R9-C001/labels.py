@@ -18,8 +18,13 @@ def trained_decoder(examples):
     return counts, actions
 
 
+def correct_twelfths(count, actions):
+    # All four-way tie shares (one, half, third or quarter) are exact in these units.
+    return sum(count[k] for k in actions) * (12 // len(actions))
+
+
 def value(count, actions):
-    return sum(count[k] for k in actions) / len(actions)
+    return correct_twelfths(count, actions) / 12
 
 
 def change(counts, actions, swap):
@@ -28,9 +33,9 @@ def change(counts, actions, swap):
     for a, b in (swap, swap[::-1]):
         own = actions.get(a, range(4))
         other = actions.get(b, range(4))
-        delta += value(counts[a], other) - value(counts[a], own)
+        delta += correct_twelfths(counts[a], other) - correct_twelfths(counts[a], own)
         mass += counts[a].total()
-    return delta, mass
+    return delta / 12, mass
 
 
 def cohorts(responses, terms, row, offset):
