@@ -55,8 +55,10 @@ def paired(frame, days=14):
         prior = (take.Event == old).mean()
         row = dict(pair=tuple(sorted((source,dest))), dest=dest, payoff=p, env=dest_label,
                    physical=env, crossed=dest_label!=source_label, early_n=len(after),
-                   pre_n=len(before), old_majority=prior, local_side=new)
+                   pre_n=len(before), lifetime=len(bird), old_majority=prior, local_side=new)
         for key, window in (("early",after.iloc[:10]), ("late",after.iloc[40:50]),
+                            ("days7",after[after.exp_day_post_immigration.between(7,13)].iloc[:10]),
+                            ("days10",after[after.exp_day_post_immigration.between(10,13)].iloc[:10]),
                             ("all",after)):
             if key != "all" and len(window)!=10:
                 continue
@@ -65,6 +67,30 @@ def paired(frame, days=14):
             row[key+"_personal"] = (1-dest_share if prior > .5 else dest_share if prior < .5 else .5)
         rows.append(row)
     return pd.DataFrame(rows)
+
+
+def advice(migrants):
+    """Follow-up: hold out both endpoint aviaries when learning which tutor to use."""
+    subset=migrants[(migrants.pre_n>=10) & migrants.early.notna() & migrants.late.notna()]
+    for key in ("early","late","days7","days10"):
+        cohort=subset.dropna(subset=[key])
+        print("forecast",key,"n",len(cohort))
+        out=[]
+        for bird in cohort.itertuples():
+            # Two routes share aviary 14. Exclude all birds exposed to either test aviary.
+            training=cohort[cohort.pair.map(lambda p: not set(p).intersection(bird.pair))]
+            peers=training[training.payoff==bird.payoff]
+            rate=peers[key].mean() if len(peers) else training[key].mean()
+            pred=(1 if rate>.5 else 0 if rate<.5 else .5)
+            y=getattr(bird,key)
+            out.append((bird.payoff,1-y,y,pred*y+(1-pred)*(1-y),getattr(bird,key+"_personal")))
+        results=pd.DataFrame(out,columns=["payoff","source","dest","learned","personal"])
+        print(results.groupby("payoff").agg(n=("dest","size"),dest=("dest","mean"),
+                                              learned=("learned","mean")).round(4).to_string())
+        print(" all",results.drop(columns="payoff").mean().round(4).to_dict())
+    common=subset.dropna(subset=["days10"])
+    print("fixed late-calendar cohort",len(common))
+    print(common.groupby("payoff")[["early","late","days10"]].mean().round(4).to_string())
 
 
 def resident_table(frame, dests, days):
@@ -93,6 +119,8 @@ def describe(frame, days):
     for key,g in m.groupby(["payoff","env"]):
         print(key,len(g),round(g["all"].mean(),4),
               round((g["all"]*g.early_n).sum()/g.early_n.sum(),4))
+    print("Five lifetime solves, as in the authors' Fig. 3 script")
+    print(m[m.lifetime>=5].groupby(["payoff","env"])["all"].agg(["size","mean"]).round(4).to_string())
     print("Complete early/late windows, stratified by destination code")
     for key,g in early.groupby(["payoff","env"]):
         z = g.dropna(subset=["late"])
@@ -131,7 +159,8 @@ def main():
     parser.add_argument("rda",type=Path)
     args = parser.parse_args()
     frame = load(args.rda)
-    describe(frame,14)
+    primary=describe(frame,14)
+    advice(primary)
     describe(frame,100)
 
 
