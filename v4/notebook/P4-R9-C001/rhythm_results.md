@@ -1,0 +1,22 @@
+# A change in order can survive five rounds of reproduction
+
+Three intervals played in the orders 1:2:3 and 1:3:2 use the same durations and have the same total length. They remain different when the point at which one starts listening to a repeating cycle is ignored. A shared inventory of intervals need not settle which order a musician performs. Jacoby and colleagues studied iterated reproduction of three-interval rhythms across 39 groups in 15 countries. They report both common concentration around small-integer ratios and differences in the prominence of categories across groups. They also examine cyclic permutations. Our narrower comparison asks whether an outside listener should preserve a *particular incoming order* and what a local history adds on two different decisions. [Paper](https://doi.org/10.1038/s41562-023-01800-9) · [Archive](https://osf.io/6zd4v/)
+
+The main-tempo archive has 19,339 distinct recorded participant/trial chains. We found both the initial seed and the fifth iteration for 17,065, and positive finite intervals throughout those two triples for 17,062, from 921 participants. Cycles within an iteration repeat the same seed and mean response and are counted once. This conditions on the available completed records. Group membership can reflect training and recruitment as well as local musical practice.
+
+Assign the normalized durations to the nearest of the positive integer triples with entries at most three, identifying proportional duplicates. Of 4,276 endpoints classified in the 1:2:3 inventory, 2,127 also started in it. Of those, **95.16% retained their incoming cyclic order**. With centered-log-ratio distance the comparison was 95.33% of 2,250 such chains. Thus an abstract license to rearrange the same duration *amounts* loses something audible enough for trained and untrained participants collectively to transmit in this task. How much an individual values the orientation as a listening experience is separate.
+
+| Held-out forecast of cyclic order at 1:2:3 endpoints | Accuracy, equal weight to groups after people | Correct predictions per completed trial, paying only at these endpoints |
+| --- | ---: | ---: |
+| Fair draw | .5000 | .1244 |
+| Outside-group majority | .5639 | .1435 |
+| Same group's majority on other participants | .5313 | .1322 |
+| Preserve incoming order, any initial triple | .8696 | .2163 |
+| Outside-group rule conditional on seed inventory and order | .8758 | .2178 |
+| Locally fitted seed rule, pooled fallback on absent cells | .8705 | .2151 |
+
+The conditional scores cover 794 people with at least one qualifying endpoint in 39 groups. The pay-on-endpoint score includes everybody with a completed trial. The first-pass conclusion was that the seed was far more valuable than a generic local direction. Simply replacing the outside seed rule with the local one did worse on average. [Screening and holdout design](rhythm_design.md) · [Reproduction](rhythms.py)
+
+We then asked a constructive follow-up: **does a local archive do better on another musical decision, or when the limited local evidence is pooled?** On all completed trials, predict the *unordered inventory*, such as 1:1:2 versus 1:2:3. Use opposite-fold local observations with shrinkage toward the outside probabilities equivalent to 20 prior observations. Without the seed the local inventory forecast scored .2751 against .2333 outside. With the seed the local and outside forecasts scored .5029 and .4987, with multiclass Brier losses .6513 and .6627. On cyclic orientation given an eligible endpoint and the seed, shrinking the local estimates raised accuracy to .8784 versus .8758 outside, and reduced the two-category Brier loss from .1870 to .1838. A local model of every sparse cell with no pooling had obscured this smaller gain. The direction of group-level differences varies across the 39 groups; the results describe the archive rather than a universal local advantage. [Fixed shrinkage comparisons](rhythm_targets.py)
+
+Consequently, a bounded judge with equal observation costs should retain the actual input sequence for the order decision. A summary of common local ratios is more valuable when the incoming rhythm is unavailable or when the question concerns the distribution of future categories. The question asked of the record changes the pressure to preserve it. This is an empirical result about transmission through a specific task and five iterations, with explicit alternatives for representing the same stimuli.
