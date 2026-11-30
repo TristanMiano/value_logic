@@ -1,12 +1,12 @@
 # Value Logic Phase Four: Recursive Value
 
-**Status, November 29, 2026.** The author approved the charter, [accepted M1](v4/decisions/2026-11-27_M1_acceptance.md) at its finite, task-relative scope, and [accepted M2](v4/decisions/2026-11-28_M2_acceptance.md) for grounded, task-relative truth. The [five-question W2 return](v4/results/R2_questions_from_work.md) and the first [W3](v4/notebook/P4-R3-C001/assessment.md), [W4](v4/notebook/P4-R4-C001/assessment.md) and [W5](v4/notebook/P4-R5-C001/assessment.md) cycles are complete. The [joint M3 assessment](v4/reviews/2026-11-29_M3.md) recommends accepting their bounded results and selecting W9 next. The M3 decision is with the author. Phase four remains open.
+**Status, November 29, 2026.** The author approved the charter, [accepted M1](v4/decisions/2026-11-27_M1_acceptance.md) at its finite, task-relative scope, and [accepted M2](v4/decisions/2026-11-28_M2_acceptance.md) for grounded, task-relative truth. The [five-question W2 return](v4/results/R2_questions_from_work.md) and the first [W3](v4/notebook/P4-R3-C001/assessment.md), [W4](v4/notebook/P4-R4-C001/assessment.md) and [W5](v4/notebook/P4-R5-C001/assessment.md) cycles are complete. The author [accepted the joint M3 assessment and selected W9](v4/decisions/2026-11-29_M3_acceptance.md) at its stated scope. Phase four remains open.
 Original initialization: **Claude (Opus 5.5)**, November 7.
 Review and author-directed plan revision: **Codex (GPT-6)**, November 8.
 See the [author decision](v4/decisions/2026-11-08_approval.md) and
 [initialization review](v4/reviews/2026-11-08_initialization.md).
 
-**Active cycle:** none. [P4-R5-C001](v4/notebook/P4-R5-C001/record.md) completed W5.1–W5.3 in **240.12496039 engaged research minutes**. [P4-R4-C001](v4/notebook/P4-R4-C001/assessment.md) completed W4.1 and W4.2 in **240.20794037 engaged research minutes**. [P4-R3-C001](v4/notebook/P4-R3-C001/assessment.md) completed all three W3 questions in **240.1934016433 engaged research minutes**. [P4-R2-C002](v4/notebook/P4-R2-C002/record.md) completed the five questions selected from M2 in **23.5492781583 engaged research minutes** under the author's no-floor override. [P4-R2-C001](v4/notebook/P4-R2-C001/record.md) completed **240.098061515 engaged research minutes** across W2.1–W2.3. Its [results](v4/results/README.md#w2-grounded-truth-through-changes-of-judge-and-observable) give conditions for facts and decisions to survive changes in observables, incentives or inherited records.
+**Active cycle:** [P4-R9-C001](v4/notebook/P4-R9-C001/record.md), a four-hour exploration across W9.1–W9.4. [P4-R5-C001](v4/notebook/P4-R5-C001/record.md) completed W5.1–W5.3 in **240.12496039 engaged research minutes**. [P4-R4-C001](v4/notebook/P4-R4-C001/assessment.md) completed W4.1 and W4.2 in **240.20794037 engaged research minutes**. [P4-R3-C001](v4/notebook/P4-R3-C001/assessment.md) completed all three W3 questions in **240.1934016433 engaged research minutes**. [P4-R2-C002](v4/notebook/P4-R2-C002/record.md) completed the five questions selected from M2 in **23.5492781583 engaged research minutes** under the author's no-floor override. [P4-R2-C001](v4/notebook/P4-R2-C001/record.md) completed **240.098061515 engaged research minutes** across W2.1–W2.3. Its [results](v4/results/README.md#w2-grounded-truth-through-changes-of-judge-and-observable) give conditions for facts and decisions to survive changes in observables, incentives or inherited records.
 
 [P4-R7-C001](v4/notebook/P4-R7-C001/record.md) completed **240.2284429733 engaged research minutes** across all six W7 questions. Its [six result notes](v4/results/README.md#w7-evolution-environmental-selection-and-meta-value) contributed the environmental selection and transmission mechanisms assessed at M1.
 
@@ -151,7 +151,7 @@ into an inadequate simulation merely to claim integration.
 | P4-R3 / W3 | Local supersession, licenses and ontology change | C4, C3 | 4 research hours | C001 complete. Advance at stated scope, available to recur. |
 | P4-R4 / W4 | Reflection, cyclic self-trust and recursive value updates | C5, C2 | 4 research hours | C001 complete; advance at stated scope, available to recur |
 | P4-R5 / W5 | Neural atlases and policy/value representation | C6, C7 | 4 research hours | C001 complete. Advance at stated scope, available to recur. |
-| P4-R9 / W9 | Which values can remain ungrounded across changes in pressure? | C3, C5, C7 | 4 research hours | Not started |
+| P4-R9 / W9 | Which values can remain ungrounded across changes in pressure? | C3, C5, C7 | 4 research hours | C001 active across all four questions. |
 | P4-R8 / integration | Connections among the theses in an actual construction | C1--C7 | 4 research hours | Not started |
 
 The default first-pass order is the order above. Original W1--W5 identifiers
@@ -519,7 +519,7 @@ modules merely because one cycle met its floor.
   necessary returns to W1/W6/W7. Compare fruitful integrations and mismatches,
   carrying repaired constructions forward. Every thesis receives an explicit
   evidence-backed disposition; optional experiments do not make C7 optional.
-  [Assessed November 29](v4/reviews/2026-11-29_M3.md) by Codex (GPT-6) after verifying [PR #51](https://github.com/TristanMiano/value_logic/pull/51) on main. A successor can learn when to check what an earlier judge valued if the evidence still bears on the new task. The assessment prices that correspondence, tests independent reassignment, and recommends W9 for the author's decision.
+  [Assessed November 29](v4/reviews/2026-11-29_M3.md) by Codex (GPT-6) after verifying [PR #51](https://github.com/TristanMiano/value_logic/pull/51) on main. A successor can learn when to check what an earlier judge valued if the evidence still bears on the new task. The assessment prices that correspondence, tests independent reassignment, and led to the [author's acceptance and selection of W9](v4/decisions/2026-11-29_M3_acceptance.md).
 - **M4 — Integrated contribution and author decision.** Assess P4-R8, then
   assemble **R.1**, the essay-first report with formal appendices. Keep the
   author's aims and terminology clear and attribute model-written prose as
