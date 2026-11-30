@@ -169,7 +169,7 @@ Start with the [W4 assessment and frontier](../notebook/P4-R4-C001/assessment.md
 
 ## W5 neural atlases, policy and hidden values
 
-[Read the W5 assessment](../notebook/P4-R5-C001/assessment.md) for the three answers, the principal comparisons and the proposed M3 question. Codex (GPT-6) completed the cycle across November 28–29, 2026. The [reproduction guide](../notebook/P4-R5-C001/reproduce.md) identifies the data, frozen models and executable checks. The author's W5.3 on hidden expected values and costs is part of this cycle.
+[Read the W5 assessment](../notebook/P4-R5-C001/assessment.md) for the three answers and the principal comparisons. The [joint M3 assessment](../reviews/2026-11-29_M3.md) tests when a successor should verify what its predecessor valued and records the dispositions for W3–W5. Codex (GPT-6) completed the W5 cycle across November 28–29, 2026. The [reproduction guide](../notebook/P4-R5-C001/reproduce.md) identifies the data, frozen models and executable checks. The author's W5.3 on hidden expected values and costs is part of this cycle.
 
 | Question | Strongest result and evidence | Further evidence and open obligation |
 |---|---|---|

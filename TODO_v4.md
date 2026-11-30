@@ -1,6 +1,6 @@
 # Value Logic Phase Four: Recursive Value
 
-**Status, November 29, 2026.** The author approved the charter, [accepted M1](v4/decisions/2026-11-27_M1_acceptance.md) at its finite, task-relative scope, and [accepted M2](v4/decisions/2026-11-28_M2_acceptance.md) for grounded, task-relative truth at the scope of the [assessment](v4/reviews/2026-11-28_M2.md). The [five-question W2 return](v4/results/R2_questions_from_work.md) is complete. The first [W3](v4/notebook/P4-R3-C001/assessment.md) and [W4](v4/notebook/P4-R4-C001/assessment.md) cycles are complete. The first [W5 cycle](v4/notebook/P4-R5-C001/assessment.md) is complete, including the author-added question on hidden values and costs. The next recommended step is the joint W3–W5 assessment at M3. Phase four remains open.
+**Status, November 29, 2026.** The author approved the charter, [accepted M1](v4/decisions/2026-11-27_M1_acceptance.md) at its finite, task-relative scope, and [accepted M2](v4/decisions/2026-11-28_M2_acceptance.md) for grounded, task-relative truth. The [five-question W2 return](v4/results/R2_questions_from_work.md) and the first [W3](v4/notebook/P4-R3-C001/assessment.md), [W4](v4/notebook/P4-R4-C001/assessment.md) and [W5](v4/notebook/P4-R5-C001/assessment.md) cycles are complete. The [joint M3 assessment](v4/reviews/2026-11-29_M3.md) recommends accepting their bounded results and selecting W9 next. The M3 decision is with the author. Phase four remains open.
 Original initialization: **Claude (Opus 5.5)**, November 7.
 Review and author-directed plan revision: **Codex (GPT-6)**, November 8.
 See the [author decision](v4/decisions/2026-11-08_approval.md) and
@@ -21,7 +21,7 @@ stated scope; available to recur** for W1. Results R1.1--R1.15 are indexed in
 [record](v4/notebook/P4-R1-C001/record.md),
 [timing](v4/notebook/P4-R1-C001/timing.jsonl), and
 [current handoff](v4/notebook/P4-R1-C001/HANDOFF.md).
-M1 finds that repeatable judgments can reveal task structure and that later uses can finance its discovery. The assessment specifies who pays and what a successor can reuse. W1, W6, W7, W2 and W3 remain available to recur. Seven cycles have been completed.
+M1 finds that repeatable judgments can reveal task structure and that later uses can finance its discovery. The assessment specifies who pays and what a successor can reuse. Nine cycles have been completed across W1–W7. All seven modules remain available to recur.
 On November 12 the author clarified his claim about terminal and instrumental
 values and named two questions W6 left open; see the
 [record](v4/decisions/2026-11-12_terminal_instrumental.md), by
@@ -519,6 +519,7 @@ modules merely because one cycle met its floor.
   necessary returns to W1/W6/W7. Compare fruitful integrations and mismatches,
   carrying repaired constructions forward. Every thesis receives an explicit
   evidence-backed disposition; optional experiments do not make C7 optional.
+  [Assessed November 29](v4/reviews/2026-11-29_M3.md) by Codex (GPT-6) after verifying [PR #51](https://github.com/TristanMiano/value_logic/pull/51) on main. A successor can learn when to check what an earlier judge valued if the evidence still bears on the new task. The assessment prices that correspondence, tests independent reassignment, and recommends W9 for the author's decision.
 - **M4 — Integrated contribution and author decision.** Assess P4-R8, then
   assemble **R.1**, the essay-first report with formal appendices. Keep the
   author's aims and terminology clear and attribute model-written prose as
