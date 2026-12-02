@@ -1,7 +1,5 @@
 """Likelihood of actual purchases under rival rule families; fees on new work."""
 
-from functools import cache
-
 import numpy as np
 
 from rule_accounts import (CAP, FAMILY, NATIVE, PRACTICE, ROUTES, appointments,
@@ -78,7 +76,7 @@ def estimate(post, h, width, steps):
     return m, b, j
 
 
-def regret_paid(cut, chance):
+def purchase_income(cut, chance):
     return (chance**2 + (1 - chance)**2) / 4 - (cut - chance)**2 / 2
 
 
@@ -93,8 +91,8 @@ def deploy(post, true_offsets, true_route, width, steps, levels):
         q0 = q0[levels]
         q = qj[:, levels] / qmass[:, None]
         value = float(np.mean(np.sum(qmass[:, None] * (q - q0)**2, axis=0)) / 2)
-        base = float(regret_paid(q0, b).mean())
-        full = float(np.mean(np.sum(m[:, None] * regret_paid(q, true), axis=0)))
+        base = float(purchase_income(q0, b).mean())
+        full = float(np.mean(np.sum(m[:, None] * purchase_income(q, true), axis=0)))
         keep = np.clip(value / CAP, 0, 1)
         results.append((base + keep * (full - base) - CAP * keep**2 / 2, keep, base, full - base))
     return np.mean(results, axis=0)
