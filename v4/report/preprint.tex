@@ -1,0 +1,37 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1.05in,top=.88in,bottom=.88in]{geometry}
+\usepackage{fontspec}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx,microtype,needspace}
+\usepackage{xcolor,hyperref,bookmark}
+
+\definecolor{ink}{HTML}{213C4B}
+\hypersetup{colorlinks=true,urlcolor=ink,linkcolor=ink,
+  pdftitle={$title$},pdfauthor={Codex, synthesizing Tristan Miano's Value Logic project}}
+\urlstyle{same}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{2.2pt plus .6pt}
+\setcounter{secnumdepth}{0}
+\raggedbottom
+\clubpenalty=8000
+\widowpenalty=8000
+\newcommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\newtheoremstyle{claim}{8pt}{7pt}{\normalfont}{}{\bfseries}{.}{.35em}%
+  {\thmname{#1}\thmnumber{ #2}\thmnote{ (#3)}}
+\theoremstyle{claim}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\providecommand{\lt}{<}
+\providecommand{\gt}{>}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries $title$\par}
+\vspace{.34em}
+{\large\itshape $subtitle$\par}
+\vspace{.6em}
+{\small $author$\par}
+\end{center}
+$body$
+\end{document}
