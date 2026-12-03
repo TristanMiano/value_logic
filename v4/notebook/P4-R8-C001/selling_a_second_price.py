@@ -49,6 +49,15 @@ def main():
         print("named requests: range of costs / mean number of offers",
               float(min(v[0] for v in targeted)),float(max(v[0] for v in targeted)),
               float(sum((v[1] for v in targeted),F(0))/21))
+        if c==F(7,100):
+            j=PAIRS.index((0,1))
+            cost,reads,(h,rank)=targeted[j]
+            col=starts.index(h)
+            bids=hypotheses[:,col]>=rank-1
+            assert np.array_equal(bids,edges[:,j]) and reads==1
+            assert cost==F(11171,1209600)
+            print("named edge (0,1), old lit sockets, price rank, ranks in the three possible rings",
+                  [k for k in range(7) if h>>k&1],rank,(hypotheses[:,col]+1).tolist())
         first_loss=[]
         for h in range(len(starts)):
             for k in range(7):

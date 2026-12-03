@@ -17,7 +17,7 @@ python pell_work_menus.py
 python pell_buyer.py
 ```
 
-The first command prices all seven original judge societies. The next six go from an old physical game to a new wiring service and the cost of an identifying sale. The last three check whether more inherited confidence induces enough future testing and when a mathematical buyer should stop screening. For the geometry robustness experiment also run `python routing_without_a_legend.py`; for every acquisition-budget/fee pair run `python learning_the_wires.py`. Its trial count, and that of the error comparison, can be changed with `--trials`. A single BLAS thread is sufficient.
+The first command prices all seven original judge societies. The next six go from an old physical game to a new wiring service and the cost of an identifying sale. The last three check whether more inherited confidence induces enough future testing and when a mathematical buyer should stop screening. For the geometry robustness experiment also run `python routing_without_a_legend.py`; for the two-price access and stopping checks run `python two_fees_one_archive.py` and `python certifying_the_wires.py`; for every acquisition-budget/fee pair run `python learning_the_wires.py`. Its trial count, and that of the error comparison, can be changed with `--trials`. A single BLAS thread is sufficient.
 
 ## Primary data
 
@@ -29,6 +29,8 @@ python solar_panels.py --fetch
 python metrology_archive.py --fetch
 python metrology_clocks.py
 python clock_names.py
+python clock_judges_elsewhere.py
+python clock_spread.py
 python metrology_seconds.py
 python clock_witness.py
 python voyage_rates.py
@@ -48,7 +50,7 @@ In each group run `python NAME.py` on each indicated program. The companion pape
 | Can a workshop learn a new physical reference? | `reset_bench`, `reset_customers`, `stack_charts`, `passive_reference`, `one_more_lamp`. Use `reset_customers.py --all-coordinates` for the larger chart comparison. |
 | Which customers finance a useful pilot? | `funding_a_test`, `funding_certificate`, `bundling_pilots`, `private_receipts`, `subscribing_to_pilots`, `voluntary_inquiry` |
 | How long does its authority last, and can its publication cause success? | `lifetime_certificate`, `expiring_judgments`, `pricing_the_lifetime`, `one_more_judge`, `disclosure_and_noise`, `when_a_grade_changes_its_target` |
-| What facts survive edited equations, pooled proof or chosen work? | `pell_handoffs`, `positive_pell`, `pell_demonstrations`, `composite_exams`, `pell_work_menus`, `pell_buyer`. The exhaustive nonadaptive comparison uses `pell_work_menus.py --fixed-depth 12`; it takes longer than constructing and replaying the optimal adaptive tree. |
+| What facts survive edited equations, pooled proof or chosen work? | `pell_handoffs`, `positive_pell`, `pell_demonstrations`, `composite_exams`, `pell_work_menus`, `pell_buyer`, `pell_witness_budget`, `pell_short_dialogue`, `pell_metered_receipts`. The exhaustive nonadaptive comparison uses `pell_work_menus.py --fixed-depth 12`; it takes longer than constructing and replaying the optimal adaptive tree. |
 
 ## Learned workers and scarce verification
 
