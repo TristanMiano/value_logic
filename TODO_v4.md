@@ -1,6 +1,6 @@
 # Value Logic Phase Four: Recursive Value
 
-**Status, December 2, 2026.** The author approved the charter, [accepted M1](v4/decisions/2026-11-27_M1_acceptance.md) at its finite, task-relative scope, and [accepted M2](v4/decisions/2026-11-28_M2_acceptance.md) for grounded, task-relative truth. The [five-question W2 return](v4/results/R2_questions_from_work.md) and the first [W3](v4/notebook/P4-R3-C001/assessment.md), [W4](v4/notebook/P4-R4-C001/assessment.md) and [W5](v4/notebook/P4-R5-C001/assessment.md) cycles are complete. The author [accepted the joint M3 assessment and selected W9](v4/decisions/2026-11-29_M3_acceptance.md) at its stated scope. The first [W9 cycle](v4/notebook/P4-R9-C001/assessment.md) completed all four questions. The [second W9 cycle](v4/notebook/P4-R9-C002/assessment.md) completed the author's return on selecting games and definitions of success. The [first W8 integration recurrence](v4/notebook/P4-R8-C001/assessment.md) recommends advancing at its demonstrated scope. M4 is next. Phase four remains open.
+**Status, December 2, 2026.** The author approved the charter, [accepted M1](v4/decisions/2026-11-27_M1_acceptance.md) at its finite, task-relative scope, and [accepted M2](v4/decisions/2026-11-28_M2_acceptance.md) for grounded, task-relative truth. The [five-question W2 return](v4/results/R2_questions_from_work.md) and the first [W3](v4/notebook/P4-R3-C001/assessment.md), [W4](v4/notebook/P4-R4-C001/assessment.md) and [W5](v4/notebook/P4-R5-C001/assessment.md) cycles are complete. The author [accepted the joint M3 assessment and selected W9](v4/decisions/2026-11-29_M3_acceptance.md) at its stated scope. The first [W9 cycle](v4/notebook/P4-R9-C001/assessment.md) completed all four questions. The [second W9 cycle](v4/notebook/P4-R9-C002/assessment.md) completed the author's return on selecting games and definitions of success. Following the [first W8 integration recurrence](v4/notebook/P4-R8-C001/assessment.md), the [M4 assessment](v4/reviews/2026-12-02_M4.md) recommends proceeding to R.1 at the demonstrated scope. The author's M4 decision is pending. Phase four remains open.
 Original initialization: **Claude (Opus 5.5)**, November 7.
 Review and author-directed plan revision: **Codex (GPT-6)**, November 8.
 See the [author decision](v4/decisions/2026-11-08_approval.md) and
@@ -21,7 +21,7 @@ stated scope; available to recur** for W1. Results R1.1--R1.15 are indexed in
 [record](v4/notebook/P4-R1-C001/record.md),
 [timing](v4/notebook/P4-R1-C001/timing.jsonl), and
 [current handoff](v4/notebook/P4-R1-C001/HANDOFF.md).
-M1 finds that repeatable judgments can reveal task structure and that later uses can finance its discovery. The assessment specifies who pays and what a successor can reuse. Eleven cycles have been completed across W1–W7 and W9. All eight modules remain available to recur.
+M1 finds that repeatable judgments can reveal task structure and that later uses can finance its discovery. The assessment specifies who pays and what a successor can reuse. Twelve cycles have been completed across W1–W9. All nine modules remain available to recur.
 On November 12 the author clarified his claim about terminal and instrumental
 values and named two questions W6 left open; see the
 [record](v4/decisions/2026-11-12_terminal_instrumental.md), by
@@ -526,6 +526,7 @@ modules merely because one cycle met its floor.
   such. **R.2** is the final alignment/correctness review: each C1--C7 thesis is
   advanced, unchanged or refuted-with-repair, with reasons and remaining gaps.
   Give a reasoned recommendation; the author decides phase completion.
+  [Assessed December 2](v4/reviews/2026-12-02_M4.md) by Codex (GPT-6). A later customer can cover the cost of eliciting a transferable fact from earlier judgments. The assessment prices both uncertain and known changes to the physical connection and distinguishes a modeled purchase from observed institutional practice. R.1 is recommended next, followed by R.2.
 
 Routine report assembly and formatting have no separate time floor. New
 mathematics needed to connect the results belongs to an appropriate recurrence.
