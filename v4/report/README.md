@@ -1,0 +1,30 @@
+# Reading and building the phase-four paper
+
+[What a Useful Judgment Has to Know](../../paper_v4.md) · [PDF](../../paper_v4.pdf) · [Claim-by-claim evidence](evidence.md)
+
+Edit the root Markdown manuscript. Its protected inline math and fenced display equations render on GitHub. The generated [LaTeX manuscript](paper_v4.tex) uses the [single-column preprint template](preprint.tex) and the [vector figure](rings.pdf). The PDF resolves research and essay links to their repository locations so a downloaded copy can be used on its own. The two editions share the scientific prose, equations, captions and references.
+
+## Build
+
+From the checkout root, with Python 3, Pandoc 3.13 and Tectonic 0.17.0 on the executable path, run
+
+```sh
+python v4/report/build.py
+python v4/report/build.py --check
+```
+
+Use `--pandoc PATH` for a locally installed Pandoc executable, or `--tex-only` to regenerate the editable source. Tectonic obtains TeX packages on its first run. With the provided LaTeX and figure, `tectonic --outdir ../.. paper_v4.tex` from this directory also compiles the paper. The build checks for overflow, missing glyphs and unresolved references.
+
+## Check the research example
+
+The workshop replay uses Python 3.13 and NumPy 2.2.5. Figure regeneration also uses Matplotlib 3.10.3. Both figure formats are included.
+
+```sh
+python v4/report/workshop.py
+python v4/report/workshop.py --figure
+python v4/reviews/m4_delivery.py
+python v4/notebook/P4-R8-C001/excellence_limits.py
+python v4/notebook/P4-R8-C001/pell_short_dialogue.py
+```
+
+The first command checks all 4,410 combinations of practice and outside input at three complementary strike pairs, and enumerates the 2,520 marked wirings. For additional datasets, populations and pre-existing checkers, use the [evidence crosswalk](evidence.md) and the [W8 reproduction guide](../notebook/P4-R8-C001/reproduce.md). The [manuscript guidance](../../v3/report/guide/) and pinned extraction and synthesis prompts listed in the crosswalk describe how the evidence was assembled.

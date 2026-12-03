@@ -1,6 +1,7 @@
 """Build both publication sources from the canonical GitHub manuscript."""
 
 import argparse
+import os
 from pathlib import Path
 import re
 import shutil
@@ -9,7 +10,8 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
-BASE = "https://github.com/TristanMiano/value_logic/blob/main/"
+EVIDENCE_REVISION = "13e5e723eb7432795e0bd2069094c79b82ad4354"
+BASE = f"https://github.com/TristanMiano/value_logic/blob/{EVIDENCE_REVISION}/"
 MATH_FENCE = "`" * 3
 FORMAL = re.compile(r"^\*\*(Theorem|Proposition|Corollary) (\d+) \((.+?)\)\.\*\* (.+)$")
 
@@ -49,8 +51,8 @@ def prepare(source):
         elif paragraph.startswith("*Figure "):
             sections += [latex_block(r"\begin{quote}\small"), paragraph,
                          latex_block(r"\end{quote}")]
-        elif paragraph.startswith("## Appendix A.") or paragraph == "## Sources and attribution":
-            sections += [latex_block(r"\clearpage"), paragraph]
+        elif paragraph.startswith("## Appendix ") or paragraph == "## Sources and attribution":
+            sections += [latex_block(r"\Needspace{6\baselineskip}"), paragraph]
         elif paragraph in ("## Abstract",):
             sections.append(latex_block(r"\begin{abstract}"))
         elif paragraph.startswith("## 1. "):
@@ -58,13 +60,13 @@ def prepare(source):
         else:
             sections.append(paragraph)
     assert claim_count == 5
-    return (title, subtitle, author), "\n\n".join(sections)
+    return (title, subtitle, author.replace("*", "")), "\n\n".join(sections)
 
 
 def render(pandoc):
     metadata, body = prepare((ROOT / "paper_v4.md").read_text(encoding="utf-8"))
     args = [pandoc, "--from=markdown-implicit_figures-smart", "--to=latex",
-            "--standalone", "--wrap=none", "--template", str(HERE / "preprint.tex")]
+            "--standalone", "--wrap=none", "--shift-heading-level-by=-1", "--template", str(HERE / "preprint.tex")]
     for key, value in zip(("title", "subtitle", "author"), metadata):
         args.extend(["--metadata", f"{key}={value}"])
     return subprocess.run(args, input=body, encoding="utf-8", capture_output=True,
@@ -89,8 +91,10 @@ def main():
         return
     with tempfile.TemporaryDirectory(prefix="value-paper4-") as name:
         destination = Path(name)
+        env = os.environ.copy()
+        env.setdefault("SOURCE_DATE_EPOCH", "1796270462")  # Evidence revision's Unix timestamp.
         subprocess.run(["tectonic", "--outdir", str(destination), "--keep-logs",
-                        tex.name], cwd=HERE, check=True)
+                        tex.name], cwd=HERE, env=env, check=True)
         log = (destination / "paper_v4.log").read_text(encoding="utf-8", errors="replace")
         problems = [line for line in log.splitlines() if re.search(
             r"Overfull \\[hv]box|Missing character:|undefined references|Citation .+ undefined", line)]
