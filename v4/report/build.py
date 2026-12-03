@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
-EVIDENCE_REVISION = "13e5e723eb7432795e0bd2069094c79b82ad4354"
+EVIDENCE_REVISION = "693aeb99719306efeeeb2edfdd7482f00a2fc867"
 BASE = f"https://github.com/TristanMiano/value_logic/blob/{EVIDENCE_REVISION}/"
 MATH_FENCE = "`" * 3
 FORMAL = re.compile(r"^\*\*(Theorem|Proposition|Corollary) (\d+) \((.+?)\)\.\*\* (.+)$")
@@ -21,7 +21,7 @@ def latex_block(body):
 
 
 def prepare(source):
-    title, subtitle, author, body = source.strip().split("\n\n", 3)
+    title, subtitle, author, date, body = source.strip().split("\n\n", 4)
     assert title.startswith("# ") and subtitle.startswith("*") and subtitle.endswith("*")
     title, subtitle = title[2:], subtitle[1:-1]
     body = re.sub(r"\$\x60([^\n]*?)\x60\$", r"$\1$", body)
@@ -32,14 +32,20 @@ def prepare(source):
     claim_count = 0
     sections = []
     for paragraph in body.split("\n\n"):
+        if paragraph.startswith(("## ", "### ")) and paragraph.endswith("?"):
+            # Keep the end of a question together when a print heading wraps.
+            beginning, *last_words = paragraph.rsplit(" ", 3)
+            paragraph = beginning + " " + "\u00a0".join(last_words)
         match = FORMAL.fullmatch(paragraph)
         if match:
             kind, number, heading, statement = match.groups()
             claim_count += 1
             assert number == str(claim_count)
             env = kind.lower()
-            sections += [latex_block(r"\begin{" + env + "}[" + heading + "]"),
-                         statement, latex_block(r"\end{" + env + "}")]
+            opening = rf"\begin{{{env}}}[{heading}]"
+            closing = rf"\end{{{env}}}"
+            sections += [latex_block("\\begin{samepage}\n" + opening), statement,
+                         latex_block(closing + "\n\\end{samepage}")]
         elif paragraph.startswith(MATH_FENCE + "math\n"):
             assert paragraph.endswith("\n" + MATH_FENCE)
             formula = paragraph.split("\n", 1)[1].rsplit("\n", 1)[0]
@@ -60,17 +66,19 @@ def prepare(source):
         else:
             sections.append(paragraph)
     assert claim_count == 5
-    return (title, subtitle, author.replace("*", "")), "\n\n".join(sections)
+    return (title, subtitle, author, date), "\n\n".join(sections)
 
 
 def render(pandoc):
     metadata, body = prepare((ROOT / "paper_v4.md").read_text(encoding="utf-8"))
     args = [pandoc, "--from=markdown-implicit_figures-smart", "--to=latex",
             "--standalone", "--wrap=none", "--shift-heading-level-by=-1", "--template", str(HERE / "preprint.tex")]
-    for key, value in zip(("title", "subtitle", "author"), metadata):
+    for key, value in zip(("title", "subtitle", "author", "date"), metadata):
         args.extend(["--metadata", f"{key}={value}"])
-    return subprocess.run(args, input=body, encoding="utf-8", capture_output=True,
-                          check=True).stdout
+    result = subprocess.run(args, input=body, encoding="utf-8", capture_output=True,
+                            check=True)
+    # An empty paragraph would let TeX break between a lead-in and its display.
+    return result.stdout.replace("\n\n\\begin{equation*}", "\n\\begin{equation*}")
 
 
 def main():
@@ -92,7 +100,7 @@ def main():
     with tempfile.TemporaryDirectory(prefix="value-paper4-") as name:
         destination = Path(name)
         env = os.environ.copy()
-        env.setdefault("SOURCE_DATE_EPOCH", "1796270462")  # Evidence revision's Unix timestamp.
+        env.setdefault("SOURCE_DATE_EPOCH", "1796320913")  # Evidence revision's Unix timestamp.
         subprocess.run(["tectonic", "--outdir", str(destination), "--keep-logs",
                         tex.name], cwd=HERE, env=env, check=True)
         log = (destination / "paper_v4.log").read_text(encoding="utf-8", errors="replace")

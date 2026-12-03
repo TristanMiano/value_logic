@@ -3,11 +3,12 @@
 \usepackage{fontspec}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{graphicx,microtype,needspace}
+\usepackage[raggedright]{titlesec}
 \usepackage{xcolor,hyperref,bookmark}
 
 \definecolor{ink}{HTML}{213C4B}
 \hypersetup{colorlinks=true,urlcolor=ink,linkcolor=ink,
-  pdftitle={$title$},pdfauthor={Codex, synthesizing Tristan Miano's Value Logic project}}
+  pdftitle={$title$},pdfauthor={$author$}}
 \urlstyle{same}
 \setlength{\emergencystretch}{1.5em}
 \setlength{\parindent}{1.2em}
@@ -16,6 +17,7 @@
 \raggedbottom
 \clubpenalty=8000
 \widowpenalty=8000
+\displaywidowpenalty=10000
 \newcommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
 \newtheoremstyle{claim}{8pt}{7pt}{\normalfont}{}{\bfseries}{.}{.35em}%
   {\thmname{#1}\thmnumber{ #2}\thmnote{ (#3)}}
@@ -31,7 +33,9 @@
 \vspace{.34em}
 {\large\itshape $subtitle$\par}
 \vspace{.6em}
-{\small $author$\par}
+{$author$\par}
+\vspace{.2em}
+{\small $date$\par}
 \end{center}
 $body$
 \end{document}
