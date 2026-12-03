@@ -6,7 +6,7 @@ Value Logic investigates how a model, theory, representation or course of action
 
 The project develops mathematical semantics, inference rules, executable checkers and controlled applications. Four research reports present complementary approaches.
 
-- **[Judging Judgment](paper_v4.md)** ([PDF](paper_v4.pdf)) asks when evaluating another judgment reveals a fact, what knowledge can still be used after a theory changes, and which values can remain ungrounded across changes in pressure. [Evidence and independent review](v4/report/review.md)
+- **[Judging Judgment](paper_v4.md)** ([PDF](paper_v4.pdf)) asks when people with different practical interests can discover a common fact. Its answers connect repeated judgments of the same performer, the evidence a successor needs to keep, and the freedom to pursue different ends. [Research evidence](v4/report/evidence.md) · [Revision and review](v4/report/revision.md)
 - **[Useful Decisions under Unresolved Mathematics](paper_v3.md)** ([PDF](paper_v3.pdf)) synthesizes finite logical uncertainty, counterfactual reuse, fallible-model correction, and the value of further reasoning, with exact retained-range guarantees.
 - **[Loss Comparisons and Information Retention Under Revision](paper_v2.md)** develops a value-based calculus and studies how much information must survive changes in the costs of correlated procedures.
 - **[Scoped Reliance on Fallible Models Under Open-Ended Succession](paper.md)** develops an evidence-relative framework for deciding when a model is licensed for a particular use.

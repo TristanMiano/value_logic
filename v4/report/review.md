@@ -2,6 +2,8 @@
 
 [Paper](../../paper_v4.md) · [PDF](../../paper_v4.pdf) · [Evidence crosswalk](evidence.md) · [Build and reproduction](README.md)
 
+The [revision report and post-revision audit](revision.md) cover the current edition of *Judging Judgment*, including a fresh manuscript reading and checks of the new proofs. The reviews below apply to the editions they name.
+
 The December 2 assessment below records the first edition and uses its section numbers. The [December 3 review of the revised edition](#december-3-review-of-judging-judgment) records the author’s requested changes and the reviewers’ dispositions.
 
 ## Alignment and scope
