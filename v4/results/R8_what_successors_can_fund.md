@@ -9,9 +9,9 @@ A persistent but unknown environment $H$ generates the available paid pilot expe
 Write $p$ for current public belief. A fixed list $B$ of pilot jobs has transcripts $s$ with likelihood $L_s=\prod L_{e,o}$. The gain per user from commissioning this list and rejudging the future claim is
 
 ```math
-V_B(p)=\tfrac12\operatorname{Var}_p(\mathbb E_p[u\mid s])
+V_B(p)=\tfrac12\mathrm{Var}_p(\mathbb E_p[u\mid s])
       =\tfrac12\sum_{s:\mathbb E_pL_s>0}
-        \frac{\operatorname{Cov}_p(u,L_s)^2}{\mathbb E_p L_s}.
+        \frac{\mathrm{Cov}_p(u,L_s)^2}{\mathbb E_p L_s}.
 ```
 
 The variance is over the as-yet-unseen transcript. The identity follows by conditioning on each future cutoff and integrating its ticket income. It adds for a fixed positive-weight mix of customer purposes. The physical signal probabilities and the value of buying their results are different objects in this equation.

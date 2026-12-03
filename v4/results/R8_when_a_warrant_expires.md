@@ -1,6 +1,6 @@
 # When should a judge renew an inherited warrant?
 
-Nineteen simultaneous beneficiaries can pay for the workshop's first informative pilot. **One** beneficiary per date can instead justify recurring verification if the physical correspondence persists long enough and the institution receives the later proceeds. Faster change can remove this incentive even from a patient institution. In the same example, an older reading remains useful on the day a practice changes, but trusting it automatically delays recognition of the change. [One-batch market and receipt law](R8_funding_a_test.md)
+Nineteen simultaneous beneficiaries can pay for the workshop's first informative pilot. **One** beneficiary per date can instead justify recurring verification if the physical correspondence persists long enough and the institution receives the later proceeds. Faster change can remove this incentive even from a patient institution. The inherited reading still drives decisions immediately after an unobserved change and can delay its recognition. [One-batch market and receipt law](R8_funding_a_test.md)
 
 ## An exact lifetime threshold
 
