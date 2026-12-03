@@ -1,6 +1,6 @@
 # Reading and building the phase-four paper
 
-[Judging Judgment](../../paper_v4.md) · [PDF](../../paper_v4.pdf) · [Original questions and their answers](evidence.md#where-the-original-research-questions-are-answered) · [Claim-by-claim evidence](evidence.md) · [Independent mathematical and editorial review](review.md) · [Revision decisions and audit](revision.md)
+[Judging Judgment](../../paper_v4.md) · [PDF](../../paper_v4.pdf) · [Original questions and their answers](evidence.md#where-the-original-research-questions-are-answered) · [Claim-by-claim evidence](evidence.md) · [Independent mathematical and editorial review](review.md) · [First revision](revision.md) · [Second revision, taxonomy and audit](grounding_revision.md)
 
 Edit the root Markdown manuscript. Its protected inline math and fenced display equations render on GitHub. The generated [LaTeX manuscript](paper_v4.tex) uses the [single-column preprint template](preprint.tex) and the vector figures for [ordered soil tests](cuts.pdf) and [candidate wirings](rings.pdf). The PDF resolves research and essay links to a pinned revision containing the claim crosswalk so a downloaded copy can be used on its own. The two editions share the scientific prose, equations, captions and references.
 
@@ -29,3 +29,5 @@ python v4/notebook/P4-R8-C001/pell_short_dialogue.py
 ```
 
 The first command draws both orders of the four soil conditions in Figure 1. The workshop replay checks all 4,410 combinations of practice and outside input at three complementary strike pairs, and enumerates the 2,520 marked wirings. For additional datasets, populations and pre-existing checkers, use the [evidence crosswalk](evidence.md) and the [W8 reproduction guide](../notebook/P4-R8-C001/reproduce.md). The [manuscript guidance](../../v3/report/guide/) and pinned extraction and synthesis prompts listed in the crosswalk describe how the evidence was assembled.
+
+For the Section 8 table, run `python v4/notebook/P4-R9-C001/patterns.py` and `python v4/notebook/P4-R9-C001/pattern_edits.py`. They enumerate the designs and their allowed editing paths. The signed-team counts use `python v4/notebook/P4-R9-C002/orientations.py`.
