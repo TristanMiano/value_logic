@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
-EVIDENCE_REVISION = "056c15eb916ec9c0cbc8f96942a9ddb212f7485d"
+EVIDENCE_REVISION = "f78fe99fe9d961474cbbc0613701984f4d0456ce"
 BASE = f"https://github.com/TristanMiano/value_logic/blob/{EVIDENCE_REVISION}/"
 MATH_FENCE = "`" * 3
 FORMAL = re.compile(r"^\*\*(Theorem|Proposition|Corollary) (\d+) \((.+?)\)\.\*\* (.+)$")
@@ -101,7 +101,7 @@ def main():
     with tempfile.TemporaryDirectory(prefix="value-paper4-") as name:
         destination = Path(name)
         env = os.environ.copy()
-        env.setdefault("SOURCE_DATE_EPOCH", "1796329033")  # Evidence revision's Unix timestamp.
+        env.setdefault("SOURCE_DATE_EPOCH", "1796329296")  # Evidence revision's Unix timestamp.
         subprocess.run(["tectonic", "--outdir", str(destination), "--keep-logs",
                         tex.name], cwd=HERE, env=env, check=True)
         log = (destination / "paper_v4.log").read_text(encoding="utf-8", errors="replace")
