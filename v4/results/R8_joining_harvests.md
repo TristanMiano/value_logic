@@ -4,9 +4,9 @@ In the earlier German wheat replay a new customer valued the smaller of yield ra
 
 ## One feasible join must serve all cultivars
 
-Use the same 44 entries and 55 earlier environments. For cultivar $i$, yield environment $e$ and protein environment $f$ define $a_{ief}=\min(y_{ie},p_{if})$, using the measured fractional midranks. A feasible join is a common permutation $\sigma$ of the protein environments, restricted to agree on any retained keys. A cultivar's old return is $A_i(\sigma)=\sum_e a_{ie\sigma(e)}/55$. Its sharp lower and upper scores pair its ranks in opposite or the same sorted order inside each known group, respectively. Swapping two out-of-order partners gives the rearrangement inequality for the minimum. Every proposed permutation carries the entire cultivar panel with it.
+Use the same 44 entries and 55 earlier environments. For cultivar $`i`$, yield environment $`e`$ and protein environment $`f`$ define $`a_{ief}=\min(y_{ie},p_{if})`$, using the measured fractional midranks. A feasible join is a common permutation $`\sigma`$ of the protein environments, restricted to agree on any retained keys. A cultivar's old return is $`A_i(\sigma)=\sum_e a_{ie\sigma(e)}/55`$. Its sharp lower and upper scores pair its ranks in opposite or the same sorted order inside each known group, respectively. Swapping two out-of-order partners gives the rearrangement inequality for the minimum. Every proposed permutation carries the entire cultivar panel with it.
 
-The worst regret of recommending entry $i$ is $\max_j\max_\sigma(A_j(\sigma)-A_i(\sigma))$. Each inner maximum is a linear assignment of the *difference* of the two payoff matrices. Independently arranging the best competitor's score and the candidate's worst score can produce incompatible histories. For a mixed planting policy $w$, the lower return is the minimum assignment for $\sum_i w_i a_{ief}$. The assignment dual and the simplex constraint give a single linear program for the best mixed guarantee. The [checker](../notebook/P4-R8-C001/field_keys.py) compares the dual value with an actual adversarial assignment.
+The worst regret of recommending entry $`i`$ is $`\max_j\max_\sigma(A_j(\sigma)-A_i(\sigma))`$. Each inner maximum is a linear assignment of the *difference* of the two payoff matrices. Independently arranging the best competitor's score and the candidate's worst score can produce incompatible histories. For a mixed planting policy $`w`$, the lower return is the minimum assignment for $`\sum_i w_i a_{ief}`$. The assignment dual and the simplex constraint give a single linear program for the best mixed guarantee. The [checker](../notebook/P4-R8-C001/field_keys.py) compares the dual value with an actual adversarial assignment.
 
 | Retained environment keys | Tommi's sharp old return interval | Maximum old regret for choosing Tommi |
 | --- | ---: | ---: |
@@ -23,7 +23,7 @@ An active archivist offered only individual keys starts from the pure maximin re
 
 ## What happens if the customer needs both ranks to clear thresholds?
 
-Pay one when both ranks reach nominated thresholds. Without matching, the feasible count for one cultivar with $n_y,n_p$ qualifying observations in $N$ environments runs from $\max(0,n_y+n_p-N)$ to $\min(n_y,n_p)$. The [threshold replay](../notebook/P4-R8-C001/crop_contracts.py) evaluated all pairs from $.25,.50,.75$ after the initial result, using original roster order to resolve ties. Each cell below gives later successes out of 25 for the robust, independent-pairing and paired-old recommendations.
+Pay one when both ranks reach nominated thresholds. Without matching, the feasible count for one cultivar with $`n_y,n_p`$ qualifying observations in $`N`$ environments runs from $`\max(0,n_y+n_p-N)`$ to $`\min(n_y,n_p)`$. The [threshold replay](../notebook/P4-R8-C001/crop_contracts.py) evaluated all pairs from $`.25,.50,.75`$ after the initial result, using original roster order to resolve ties. Each cell below gives later successes out of 25 for the robust, independent-pairing and paired-old recommendations.
 
 | Yield threshold | Protein .25 | Protein .50 | Protein .75 |
 | ---: | ---: | ---: | ---: |
