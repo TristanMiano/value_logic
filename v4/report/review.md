@@ -2,7 +2,7 @@
 
 [Paper](../../paper_v4.md) · [PDF](../../paper_v4.pdf) · [Evidence crosswalk](evidence.md) · [Build and reproduction](README.md)
 
-The [revision report and post-revision audit](revision.md) cover the current edition of *Judging Judgment*, including a fresh manuscript reading and checks of the new proofs. The reviews below apply to the editions they name.
+The [follow-up revision and audit](grounding_revision.md) cover the current manuscript, including the independent reading of Section 8 and a reconstruction of the counts. The [first revision report](revision.md) records the earlier reorganization around complementary interests. The reviews below apply to the editions they name.
 
 The December 2 assessment below records the first edition and uses its section numbers. The [December 3 review of the revised edition](#december-3-review-of-judging-judgment) records the author’s requested changes and the reviewers’ dispositions.
 

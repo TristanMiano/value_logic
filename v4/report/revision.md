@@ -2,6 +2,8 @@
 
 [Revised paper](../../paper_v4.md) · [PDF](../../paper_v4.pdf) · [Claim and recurrence crosswalk](evidence.md) · [Previous edition](https://github.com/TristanMiano/value_logic/blob/dc0f453e7565799cf4e2c94ef3ab436488fd4739/paper_v4.md)
 
+This report documents the [edition assessed in the second reading](https://github.com/TristanMiano/value_logic/blob/0eb67b7d2c9a7289315290af44902550e3f913e9/paper_v4.md). The [follow-up revision and audit](grounding_revision.md) cover the later comparison and the author’s request for a taxonomy of goals.
+
 ## Editorial judgment
 
 The strongest criticism was justified. The earlier edition showed how the same informative receipts can coexist with opposing ends. It did not give the more constructive result that **people pursuing different ends can supply one another with reasons to discover a common physical fact**. The original study contains an exact condition, an instructive failure with the same payoffs, and a decision that repairs the failure. The paper now leads with that finding. The second organizing question is what a successor should retain in order to *investigate*, even if its best current verdict is already known. The paired files are the most useful counterexample to treating a present answer as an adequate archive.
