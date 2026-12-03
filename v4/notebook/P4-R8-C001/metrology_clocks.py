@@ -1,6 +1,7 @@
 """Replay dated weight judgments against future cross-laboratory clock-rate differences."""
 
 from collections import Counter, defaultdict
+from dataclasses import dataclass
 import hashlib
 
 import numpy as np
@@ -19,25 +20,49 @@ def extrapolation(times, target):
     return 1/len(times) + (target-np.mean(times))*centered / (centered @ centered)
 
 
+@dataclass
+class PublishedQuarter:
+    dates: np.ndarray
+    target_date: int
+    listed: int
+    keys: list
+    history: np.ndarray
+    weights: np.ndarray
+    targets: np.ndarray
+
+    @property
+    def observed(self):
+        return np.isfinite(self.targets) & (self.targets != 0)
+
+    @property
+    def labs(self):
+        return np.array([k[0] for k in self.keys])
+
+
+def quarter(origin):
+    dates, old = clock_file(name('rates',origin))
+    weight_dates, votes = clock_file(name('weights',origin))
+    target_dates, subsequent = clock_file(name('rates',origin+2))
+    assert np.array_equal(dates,weight_dates) and dates[-1] < target_dates[-2]
+    keys = sorted(k for k, series in old.items() if k in votes
+                  and np.isfinite(votes[k][-1]) and np.isfinite(series).all()
+                  and np.all(series != 0))
+    return PublishedQuarter(dates, target_dates[-1], len(old), keys,
+                            np.array([old[k] for k in keys]),
+                            np.array([votes[k][-1] for k in keys]),
+                            np.array([subsequent[k][-1] if k in subsequent else np.nan for k in keys]))
+
+
 def study():
     reports = defaultdict(list)
     hardware = defaultdict(list)
     records = Counter()
     fingerprint = hashlib.sha256()
     for origin in ORIGINS:
-        dates, old = clock_file(name('rates',origin))
-        weight_dates, votes = clock_file(name('weights',origin))
-        target_dates, subsequent = clock_file(name('rates',origin+2))
-        assert np.array_equal(dates,weight_dates) and dates[-1] < target_dates[-2]
-        all_keys = sorted(k for k, series in old.items() if k in votes
-                          and np.isfinite(votes[k][-1]) and np.isfinite(series).all()
-                          and np.all(series != 0))
-        y = np.array([old[k] for k in all_keys])
-        w = np.array([votes[k][-1] for k in all_keys])
-        labels = np.array([k[0] for k in all_keys])
-        target = np.array([subsequent[k][-1] if k in subsequent else np.nan for k in all_keys])
-        active = np.isfinite(target) & (target != 0)
-        records.update(dict(origins=1, offered=len(old), eligible=len(all_keys), observed=int(active.sum())))
+        q = quarter(origin)
+        dates, all_keys, y, w = q.dates, q.keys, q.history, q.weights
+        labels, target, active = q.labs, q.targets, q.observed
+        records.update(dict(origins=1, offered=q.listed, eligible=len(all_keys), observed=int(active.sum())))
         records['labs across origins'] += len(set(labels))
         for k, row, vote, future in zip(all_keys, y, w, target):
             fingerprint.update(f'{origin} {k} {row.tolist()} {vote} {future}\n'.encode())
@@ -53,7 +78,7 @@ def study():
                       'quiet quarter':simple, 'maximum weight':w == w.max()}
         for key,v in strategies.items():
             reports[key,'missing'].append(np.average(~active, weights=v))
-        for predictor, coeff in [('last',np.eye(6)[-1]),('linear',extrapolation(dates,target_dates[-1]))]:
+        for predictor, coeff in [('last',np.eye(6)[-1]),('linear',extrapolation(dates,q.target_date))]:
             error = target[active] - y[active] @ coeff
             loss = np.abs(error - lab_medians(error, labels[active]))
             # A common, arbitrarily changing rate across the records cancels exactly.
