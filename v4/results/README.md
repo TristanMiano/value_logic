@@ -197,3 +197,15 @@ The [W9 assessment](../notebook/P4-R9-C001/assessment.md) gives one answer per q
 ### Selecting games, success conditions and abstract ends
 
 The [second W9 assessment](../notebook/P4-R9-C002/assessment.md) and [extended taxonomy](R9_taxonomy.md#when-the-agents-can-choose-what-counts-as-success) connect five results. [Choosing what wins](R9_choosing_what_wins.md) distinguishes the player's objective, the employer's test and the institution's reason for funding it. [Chess across objectives](R9_chess_across_objectives.md) tests old and local ratings, an exposure-based purchase rule and use of a proved opening. [Games that teach](R9_games_that_teach.md) evaluates actual discoveries on different controls, boards and horizons. [Symmetry through selection](R9_selecting_an_orientation.md) counts exactly which public distinctions an adaptive hierarchy can make. [Preferences for properties](R9_preferences_for_properties.md) gives opposite reasons to buy a repeating or an aperiodic object. The [reproduction guide](../notebook/P4-R9-C002/reproduce.md) covers all ten programs.
+
+## W8 — The physical facts a judge has a reason to learn
+
+Start with the [first W8 assessment and worked example](../notebook/P4-R8-C001/assessment.md). The [frontier](../notebook/P4-R8-C001/questions.md#frontier-at-the-end-of-c001) and [reproduction guide](../notebook/P4-R8-C001/reproduce.md) cover the wider portfolio.
+
+| Question | Main result | Closely related evidence |
+| --- | --- | --- |
+| Can judging a judge produce a physical distinction another task needs? | [Wiring recovered from storage purchases](R8_the_ring_in_the_receipts.md) | [Learning buyers, expert buyers and who pays for an identifying offer](R8_what_a_learning_buyer_reveals.md) |
+| When do paid judges and the task partition sustain one another? | [The original W1 licensing recursion at positive prices](R8_buying_a_judges_license.md) | [Recurring excellence and surviving claims](R8_excellence_and_truth.md), [the use of a stronger inherited clue](R8_when_to_keep_a_stronger_judgment.md) |
+| Which facts will changing beneficiaries actually pay to learn? | [Limit of funded decisions](R8_what_successors_can_fund.md), [voluntary public evidence](R8_who_pays_for_public_evidence.md) | [Grades that change their targets](R8_does_the_grade_make_the_result.md), [expiring warrants](R8_when_a_warrant_expires.md) |
+| Can we see this in mathematical and measured work? | [Identifying fields through completed jobs](R8_identifying_by_completed_work.md), [judgments in time laboratories](R8_who_rates_the_clocks.md) | [Pricing individual clock names](R8_individual_clock_names.md), [later harvests](R8_field_excellence.md), [a navigator's re-rating](R8_the_voyage_rate.md) |
+| Can a learned successor use the old judgment? | [Fitting custody from paid work](R8_learning_custody.md) | [Verification prices inside learned critics](R8_which_hidden_price.md), [learning a missing reference](R8_discovering_a_reference.md) |
