@@ -16,6 +16,7 @@ from routing_from_reservations import PAIRS, ring_panel
 def audit():
     starts, prices, ranks, physical_edges, controls = ring_panel()
     light_values, dark_values = [], []
+    extreme_values = {strike: [] for strike in (F(1, 5), F(4, 5))}
     compared = 0
     for record in files("everyone wins"):
         light = middle_laws(record)
@@ -28,21 +29,32 @@ def audit():
             compared += 1
         light_values.append(option_values(light, F(1, 2), F(1, 25))[1])
         dark_values.append(option_values(dark, F(1, 2), F(1, 25))[1])
+        for strike, values in extreme_values.items():
+            values.append(option_values(light, strike, F(1, 25))[1])
     assert light_values == dark_values == [prices[k] for k in ranks[0]]
+    assert all(max(values) < F(67, 1000) for values in extreme_values.values())
     cutoff = sum(price < F(67, 1000) for price in prices)
     binary = ranks >= cutoff
     differences = np.count_nonzero(binary != binary[0], axis=1)
     assert len(starts) == 35 and compared == 4410 and binary[0].sum() == 17
     assert len(np.unique(binary, axis=0)) == 2520 and min(differences[differences > 0]) == 8
+    sold_starts = [board for board, sold in zip(starts, binary[0]) if sold]
+    degrees = [sum((board >> site) & 1 for board in sold_starts) for site in range(7)]
+    assert degrees == [5, 7, 7, 9, 9, 7, 7]
     high = ranks == len(prices) - 1
-    archives, sizes = np.unique(high, axis=0, return_counts=True)
+    archives, groups, sizes = np.unique(high, axis=0, return_inverse=True, return_counts=True)
     assert len(archives) == 840 and np.all(sizes == 3) and np.all(archives.sum(axis=1) == 8)
+    for group in range(len(archives)):
+        members = groups == group
+        assert len(set(controls[members])) == 1
+        assert np.all(physical_edges[members].sum(axis=0) == 1)
     matching = np.all(high == high[0], axis=1)
     rings = physical_edges[matching]
     assert np.all(controls[matching] == 0) and np.all(rings.sum(axis=0) == 1)
     print(f"{compared} conditional jobs, three complementary strike pairs, equal premiums")
     print("35 reservation decisions, 17 purchases, 2520 distinct moderate-fee archives")
-    print("840 high-fee archives of size 3, every pair has one conducting ring in the illustrated archive")
+    print("No purchases at the .067 fee for either extreme light strike")
+    print("840 high-fee archives of size 3, one shared control and each edge in one ring per archive")
     return rings
 
 
