@@ -1,8 +1,8 @@
 # Reading and building the phase-four paper
 
-[What a Useful Judgment Has to Know](../../paper_v4.md) · [PDF](../../paper_v4.pdf) · [Claim-by-claim evidence](evidence.md)
+[What a Useful Judgment Has to Know](../../paper_v4.md) · [PDF](../../paper_v4.pdf) · [Claim-by-claim evidence](evidence.md) · [Independent mathematical and editorial review](review.md)
 
-Edit the root Markdown manuscript. Its protected inline math and fenced display equations render on GitHub. The generated [LaTeX manuscript](paper_v4.tex) uses the [single-column preprint template](preprint.tex) and the [vector figure](rings.pdf). The PDF resolves research and essay links to their repository locations so a downloaded copy can be used on its own. The two editions share the scientific prose, equations, captions and references.
+Edit the root Markdown manuscript. Its protected inline math and fenced display equations render on GitHub. The generated [LaTeX manuscript](paper_v4.tex) uses the [single-column preprint template](preprint.tex) and the [vector figure](rings.pdf). The PDF resolves research and essay links to a pinned revision containing the claim crosswalk so a downloaded copy can be used on its own. The two editions share the scientific prose, equations, captions and references.
 
 ## Build
 
