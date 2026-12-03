@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
-EVIDENCE_REVISION = "693aeb99719306efeeeb2edfdd7482f00a2fc867"
+EVIDENCE_REVISION = "056c15eb916ec9c0cbc8f96942a9ddb212f7485d"
 BASE = f"https://github.com/TristanMiano/value_logic/blob/{EVIDENCE_REVISION}/"
 MATH_FENCE = "`" * 3
 FORMAL = re.compile(r"^\*\*(Theorem|Proposition|Corollary) (\d+) \((.+?)\)\.\*\* (.+)$")
@@ -51,9 +51,10 @@ def prepare(source):
             formula = paragraph.split("\n", 1)[1].rsplit("\n", 1)[0]
             sections.append(latex_block("\\begin{equation*}\n" + formula + "\n\\end{equation*}"))
         elif paragraph.startswith("!["):
-            assert paragraph.endswith("/rings.png)")
+            figure = re.search(r"/(cuts|rings)\.png\)$", paragraph)
+            assert figure, "Expected a manuscript figure with an editable vector edition"
             sections.append(latex_block(r"\Needspace{.27\textheight}" + "\n" +
-                                        r"\begin{center}\includegraphics[width=.88\linewidth]{rings.pdf}\end{center}"))
+                                        rf"\begin{{center}}\includegraphics[width=.88\linewidth]{{{figure[1]}.pdf}}\end{{center}}"))
         elif paragraph.startswith("*Figure "):
             sections += [latex_block(r"\begin{quote}\small"), paragraph,
                          latex_block(r"\end{quote}")]
@@ -65,7 +66,7 @@ def prepare(source):
             sections += [latex_block(r"\end{abstract}"), paragraph]
         else:
             sections.append(paragraph)
-    assert claim_count == 5
+    assert claim_count == 6
     return (title, subtitle, author, date), "\n\n".join(sections)
 
 
@@ -100,7 +101,7 @@ def main():
     with tempfile.TemporaryDirectory(prefix="value-paper4-") as name:
         destination = Path(name)
         env = os.environ.copy()
-        env.setdefault("SOURCE_DATE_EPOCH", "1796320913")  # Evidence revision's Unix timestamp.
+        env.setdefault("SOURCE_DATE_EPOCH", "1796329033")  # Evidence revision's Unix timestamp.
         subprocess.run(["tectonic", "--outdir", str(destination), "--keep-logs",
                         tex.name], cwd=HERE, env=env, check=True)
         log = (destination / "paper_v4.log").read_text(encoding="utf-8", errors="replace")
