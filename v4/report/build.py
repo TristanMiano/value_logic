@@ -10,7 +10,7 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
-EVIDENCE_REVISION = "9d5c7397a9792d42488ea7a954c3f418c03de4a6"
+EVIDENCE_REVISION = "dc82160c5762ff090bb9e85eedee1b0df6bbb1bd"
 BASE = f"https://github.com/TristanMiano/value_logic/blob/{EVIDENCE_REVISION}/"
 MATH_FENCE = "`" * 3
 FORMAL = re.compile(r"^\*\*(Theorem|Proposition|Corollary) (\d+) \((.+?)\)\.\*\* (.+)$")
@@ -55,6 +55,8 @@ def prepare(source):
             assert figure, "Expected a manuscript figure with an editable vector edition"
             sections.append(latex_block(r"\Needspace{.27\textheight}" + "\n" +
                                         rf"\begin{{center}}\includegraphics[width=.88\linewidth]{{{figure[1]}.pdf}}\end{{center}}"))
+        elif paragraph.startswith("**Table "):
+            sections += [latex_block(r"\Needspace{11\baselineskip}"), paragraph]
         elif paragraph.startswith("*Figure "):
             sections += [latex_block(r"\begin{quote}\small"), paragraph,
                          latex_block(r"\end{quote}")]
@@ -101,7 +103,7 @@ def main():
     with tempfile.TemporaryDirectory(prefix="value-paper4-") as name:
         destination = Path(name)
         env = os.environ.copy()
-        env.setdefault("SOURCE_DATE_EPOCH", "1796337485")  # Evidence revision's Unix timestamp.
+        env.setdefault("SOURCE_DATE_EPOCH", "1796502510")  # Evidence revision's Unix timestamp.
         subprocess.run(["tectonic", "--outdir", str(destination), "--keep-logs",
                         tex.name], cwd=HERE, env=env, check=True)
         log = (destination / "paper_v4.log").read_text(encoding="utf-8", errors="replace")
