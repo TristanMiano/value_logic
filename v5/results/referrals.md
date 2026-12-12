@@ -1,6 +1,6 @@
 # When one reason to consult another judge makes a whole world of facts compulsory
 
-**P5-C002 · Codex (GPT-6)** · C1–C5, C7 · [Proof](referral_proof.md) · [Price and examples](referral_price.md) · [Comparison](referral_prior.md)
+**P5-C002 · Codex (GPT-6)** · C1–C5, C7 · [Proof](referral_proof.md) · [Price and examples](referral_price.md) · [Comparison](referral_prior.md) · [Learning without a common theory](referral_learning.md)
 
 A bank and a supplier review the same applications for quite different reasons. Occasionally the bank sees the supplier's verdict before making its own choice of review, or vice versa. A good bank may have to know how the supplier's judgment bears on its own prospects. Why should it also have to know a persistent fact about **other** supplier decisions that never affects any bank result?
 
@@ -58,4 +58,4 @@ Even a vanishing fraction of early disclosures can suffice. The [price example](
 3. A pair of judgments with nonzero covariance can serve repeatedly as a measuring instrument. Compare its covariance to the covariance after multiplying the remote judgment by any other remote test on a distant case. Their ratio, suitably averaged, recovers the other test's persistent mean. The [proof](referral_proof.md) derives the needed conditional separation from stationarity. It requires no assumed rate of mixing.
 4. Every persistent accessible truth can be reconstructed from these joint means. Where the streams are conditionally independent, conditioning on a referral does nothing to the limiting local forecast. A rule can discard the unused distinctions there.
 
-This is one strong reading of [the founding question](../../posts/judgement_value_fact_recovery.txt). Different interests support checking different judgments. Even a narrow reason to let one judgment affect another can force a much larger common understanding. The ability to request judgments about other judgments across cases is doing essential work. The construction says neither that such markets necessarily form nor that every useful fact is cheap to extract. [Limits and alternatives](referral_prior.md)
+This is one strong reading of [the founding question](../../posts/judgement_value_fact_recovery.txt). Different interests support checking different judgments. Even a narrow reason to let one judgment affect another can force a much larger common understanding. The ability to request judgments about other judgments across cases is doing essential work. The construction says neither that such markets necessarily form nor that every useful fact is cheap to extract. [Limits and alternatives](referral_prior.md) · [Why pay to share a report?](broker.md) · [When will the two offices keep the same fact?](copying.md)
