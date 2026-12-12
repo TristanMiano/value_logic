@@ -2,7 +2,7 @@
 from quarters import (np, counted, MASKS, PAIRS, scores, prices, service, table, sys,
                       Path, combinations)
 from fractions import Fraction as F
-from itertools import groupby
+
 
 
 def exact(num, sums):

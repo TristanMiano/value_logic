@@ -86,3 +86,17 @@ For [the change in direction of selection](../../results/changing_stakes.md) run
 ## Attainability and the value of a trained rule · 104–106
 
 The [loss bound for a working theory](../../results/starting_ignorant.md), [price of teaching](../../results/price_of_model.md) and [decision-only reader](../../results/reading_choices.md) have analytic proofs. The finite comparison in [one bad name](../../results/one_bad_name.md) substitutes $`n=12,102,1002`$ with $`w=.8`$ into the stated closed forms. No random graph typicality is assumed for that stress test. See also [prior work on coded files](../../results/record_prior.md) and [the selection and inference comparisons](../../results/comparison_prior.md).
+
+
+## Forecast choices and changes in use · 107–108
+
+Use NumPy, Requests and the same RAR reader and cache conventions as in the earlier M4 study. From the repository root run each of the following, replacing `CACHE` with a directory outside Git. The download helper checks the pinned Git blob IDs before parsing each input. Only aggregate results are committed.
+
+```text
+python v5/notebook/P5-C002/quarters.py CACHE
+python v5/notebook/P5-C002/quarter_transfer.py CACHE
+python v5/notebook/P5-C002/move_prices.py CACHE
+python v5/notebook/P5-C002/local_quotes.py CACHE
+```
+
+[Quarterly design](quarter_plan.md) frozen at `8d0b615d` · [Results](../../results/quarter_rule.md) · [Transfer design](move_plan.md) frozen at `dd4aa554` after seeing the quarterly comparisons · [Results](../../results/moving_prices.md). The first program fits all deterministic one-bit partitions using between-group variances, checks the full integrated pair earnings separately and calculates paired differences. The second enumerates the main training breakpoints using fractions, and varies the original four forecasts across all panels of size four. The third tests the unchanged state maps and separately fitted prices across four other series frequencies. The fourth aggregates the same 240 gains over cells by a different computation and checks the SHA-256 of their signed little-endian 64-bit integers rounded at $`10^8`$. This check caught an extra division by 16 in the first diagnostic implementation. After correction the rounded outputs agree. No design prediction was changed. The final two comparisons in the [transfer discussion](../../results/moving_prices.md) on shifting all prices and on pair-of-series estimates are exploratory.
