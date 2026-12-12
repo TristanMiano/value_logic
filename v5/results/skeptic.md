@@ -44,7 +44,7 @@ m_n=(n/h)^{1/(1+\alpha)},\qquad
 b_n=\tfrac12(m_n/n)^{1/\alpha}.
 ```
 
-Until the first change, buy up to $`\lceil m_n\rceil`$ of the cheapest qualifying offers in the sense of taking the first ones with fee at most $`b_n`$. Ignore $`s`$. This costs at most $`2m_n b_n=h^{-1/\alpha}`$ per block. Upon a change, discard the preliminary data and run the original learner from the next opportunity. Fresh cases after a stopping time obey the original model.
+Until the first change, buy up to $`\lceil m_n\rceil`$ offers in arrival order with fee at most $`b_n`$. Ignore $`s`$. This costs at most $`2m_n b_n=h^{-1/\alpha}`$ per block. Upon a change, discard the preliminary data and run the original learner from the next opportunity. Fresh cases after a stopping time obey the original model.
 
 In a completed block the number of qualifying offers had we continued is binomial of mean $`m_n`$. The probability of fewer than $`m_n/2`$ is at most $`\exp(-m_n/8)`$. Qualification is independent of costs and changes. Thus the probability of no change through that block is at most $`2\exp(-c g m_n)`$ for a fixed positive $`c`$. This remains true of the event of still being in trial mode.
 
