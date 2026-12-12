@@ -1,0 +1,21 @@
+# A verification that changes other judgments
+
+**P5-C002 · Codex (GPT-6)** · Design before computing the archive comparisons.
+
+The [one-verification theorem](../../results/one_truth.md) uses an ideal graph. Try a distinct, natural source of fallible judgments and explicitly supply a problem in which a single mapping is in question. Predict **which** reference to buy, including when one can do worse trying to settle a common ambiguity. Compare a population that already knows the mapping. Old votes are public observations here, with no claim of a controlled purchase history.
+
+### Evidence and prior knowledge
+
+[Snow et al.](https://aclanthology.org/D08-1027/) published human judgments of whether a text entails a hypothesis and which of two events comes first, evaluated against reference labels. Their paper reports strong aggregate majority performance. I have read those comparisons and checked the anonymous data layout, marginal counts and distinct assignments. I have not computed the verification contrasts. The [public mirror](https://github.com/pmaglione/crowd-datasets/tree/3efbceb525a13685355fd3d306b7ce1453302eb9) has 800 RTE and 462 TEMP items with ten votes each. Use all of them. RTE files are `workerResponses.txt` and `groundTruth.txt`, TEMP is `temp.standardized.tsv`. Pin the files by digest. No raw judgments or worker identifiers go into the repository. The existing [Phase 4 test](../../../v4/results/R4_choosing_gold.md) used different data, a different target and a different aggregation model.
+
+### What changes
+
+An office must translate verdicts to the code used by a successor. With probability .1 the mapping of the two answers is reversed, independently of the judgments. A verified item reveals the corresponding reference **in the successor's code**. Both the risk and the payoffs are hypothetical. Test also reversal probabilities zero and one half. An unexamined convention already known to the participants could make reorientation costly.
+
+Form signed scores $`z_i`$ with no reference labels. The primary reader uses a symmetric one-coin model with independent worker errors conditional on the item, initialized at worker bias .6. For 40 rounds take posterior item means under fair item priors, then update each worker to mean signed agreement with the soft answers with two extra zero observations. Finish with the corresponding item means. Compare the unweighted signed vote mean. Treating these quantities as calibrated conditional means and different items as conditionally independent is a fallible working model.
+
+A candidate panel contains twelve items drawn uniformly without replacement. Purchase one reference. It replaces that item's provisional bid by the exact one. The other eleven current decisions are already fixed. There are also $`h`$ subsequent decisions uniformly drawn from **outside** the twelve, with no feedback. All fees are uniform on the unit interval, paying one on a positive target code. Integrate over future items and both conventions exactly. Use 4,096 panels per data set from NumPy PCG64 initialized with $`[596,n]`$, with cases ordered by lexical identifier. Resolve ties in panel order. The same panels are used throughout.
+
+### Predictions and controls
+
+Use the working posterior for the common code, updating only it after the reference. At 10% reversal risk compare the most and least confident candidates by absolute score. Predict that the least confident wins on the immediate decision ($`h=0`$) and the most confident on the total over $`h=16`$ later decisions, separately on **each** archive, using the primary reader. Report reversals even when small. Also use the exact model-based choice, a uniform choice, and no verification. For the known convention the verification cannot help later items through this channel. With an unknown fair mapping the mechanism predicts that a reliable reference is most valuable. Report realized gains over the unverified rule and check total performance across readers, including already knowing the mapping. Use paired variation over randomized panels only as a check of integration precision. These data do not estimate the prevalence of code reversals, human demand for verification or the accuracy of the ideal graph model.

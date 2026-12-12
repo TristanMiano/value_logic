@@ -59,7 +59,7 @@ Let $`V_i`$ be the probability of success for any new finite-window service on t
  \frac12 E\left[\big(E[V_0\mid\mathcal F_G]-E[V_0\mid\mathcal Y]\big)^2\right]
 ```
 
-in the limit inferior. No sublinear-information state can obtain more in the limit than the same expression with $`\mathcal T`$ replacing $`\mathcal F_G`$. Both bounds are sharp **simultaneously across new services** in the record-design problem. An actual history can disclose extra facts through coincidences among its requests. The lower bound alone need not measure all the evidence it creates.
+in the limit inferior. No sublinear-information state can obtain more in the limit than the same expression with $`\mathcal T`$ replacing $`\mathcal F_G`$. Both bounds are sharp **simultaneously across new services** in the record-design problem. An actual history can disclose extra facts through [coincidences among its requests](joint_orders.md). The lower bound alone need not measure all the evidence it creates.
 
 In particular a bounded factual quantity shifted to the requested position is recoverable in mean square from **every** such good designed record exactly when it belongs to $`\mathcal F_G`$. Two otherwise unrelated portfolios force in common the intersection of their generated collections. If both generate the whole of $`\mathcal T`$, their competent rules can recover every recurring fact, up to representation. If the world has no hidden zero-entropy part, the formula assigns zero additional benefit on this scale. These conclusions concern the specified average over positions. They need not protect an exceptional date.
 
