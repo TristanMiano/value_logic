@@ -26,3 +26,40 @@ For a separate draw of 128 independent customers on 16 ports, the minimum singul
 | 4096 | <.00001 | .00121 | .05149 | .00187 |
 
 The two passive columns use the same purchases, simulated through binomial counts and conditional uniform order statistics. Logged estimates use midpoints of brackets. Chosen fees use separate bisection, capped at 52 digits, without the expensive joint comparison tree. Regress on prices subject to mass one then project onto the simplex in Euclidean norm. The direct column gets one actual landing per offer. The costs of training the panel and of drawing a landing need not be comparable. Even guessing uniform has error .352 here, beating several small-budget estimators. These illustrate the precision trade, with no attempt to optimize constants or estimate worst-case risks empirically.
+
+## Anonymous archives · 119–121
+
+Run `python v5/notebook/P5-C003/archive.py` with SymPy 1.14. The [script](archive.py) checks the first-queue information bound for 2,016 count and prefix sizes and the powered matching bound on all 50,625 four-name list matrices with nonempty lists. The [proofs](../../results/dictionary_lower.md) cover adaptive allocation. The finite checks do not test the asymptotic risk statement.
+
+The main recovery exercise uses **the same** 40 seeded archives per row for both procedures, with $`6s`$ buyers. Use exact integer identities, independent sale-count construction and signed-coordinate reconstruction without passing the route labels or taste tables to the extractor. Check every pairwise archival overlap and, on naming success, read every one of the $`2^s`$ possible future routes.
+
+| Pairs | Trips | Rank sufficient | Sign recovery | Fixed names also recovered | Reverse recovery | Joint fit then adaptive names | Mean bit queries on last successes |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 6 | 7 | 19 | 0 | 0 | 16 | 19 | 32.6 |
+| 6 | 10 | 38 | 0 | 0 | 34 | 37 | 32.5 |
+| 6 | 12 | 40 | 1 | 0 | 27 | 40 | 32.6 |
+| 6 | 42 | 40 | 40 | 37 | 32 | 40 | 32.2 |
+| 10 | 11 | 30 | 0 | 0 | 28 | 30 | 59.1 |
+| 10 | 14 | 40 | 0 | 0 | 40 | 40 | 59.4 |
+| 10 | 20 | 40 | 9 | 9 | 39 | 40 | 59.1 |
+| 10 | 66 | 40 | 40 | 37 | 37 | 40 | 59.2 |
+
+[Sign recovery](../../results/dictionary_upper.md) uses the binary corners alone, then the fixed fingerprint sequence up to the stated cap. [Reverse recovery](../../results/reverse.md) uses ternary columns alone. Either sufficient condition can fail. After the sign test disappointed at short lengths I developed the reverse and joint checks on these same examples. Treat these as mechanism tests, with no prospective validation claim.
+
+**Joint fit** tries all bases when there are surplus ternary directions (cap 1,500 choices, never reached). A feasible basis must give binary routes and valid buyer intercepts. With $`u`$ nonzero entries in a buyer's difference row, its intercept must be $`u`$ plus twice an integer from zero through $`s-u`$. This exactly accounts for all pairs with equal tastes. Up to order and orientation, **one** full-rank example, at six pairs and ten trips, admitted competing bases. No resolution is claimed in that case. Otherwise count queries for the two-sided greedy naming procedure. The required information includes which pair is which but need not identify how the equal tastes were distributed.
+
+## Equal business, different information · 122–123
+
+Run `python v5/notebook/P5-C003/coupling.py`. The [script](coupling.py) constructs the count table from three independent binomials for all 324 overlap cases up through 24 pairs. It checks the full chi-squared formula, common-fee probability and middle-half trimming by integer counts, then implements the increasing transport by splitting rational masses. The largest ratio of expected squared count movement to $`j^2/s+j/\sqrt{s}`$ was .416 or less for positive common count $`j`$. The [proof](../../results/coupling_transport.md) gives a looser uniform bound.
+
+For a different diagnostic compare overlap $`1/8`$ to zero by chi-squared divergence per customer. Compute the conditional binary tables by summing out the common count under each fee pair. Logged rates below use floating point with extreme marginal standard deviations below $`10^{-42}`$ dropped. Rates are rounded.
+
+| Pairs | Independent | Independent logged | Common | Common logged | Fee half | Exact prices |
+|---:|---:|---:|---:|---:|---:|---:|
+| 16 | 6.10e-5 | 8.05e-4 | 7.01e-4 | 1.76e-3 | .00646 | .01569 |
+| 64 | 3.81e-6 | 2.01e-4 | 3.18e-4 | 8.79e-4 | .00639 | .01582 |
+| 256 | 2.38e-7 | 5.01e-5 | 1.53e-4 | 4.39e-4 | .00637 | .01586 |
+| 1024 | 1.49e-8 | 1.25e-5 | 7.49e-5 | 2.20e-4 | .00637 | .01587 |
+| 4096 | 9.31e-10 | 3.13e-6 | 3.71e-5 | 1.10e-4 | .00637 | .01587 |
+
+The common fee without a log loses to independent fees with a log at 16 pairs on this diagnostic, then passes it. The asymptotic [orders](../../results/coupling.md) do not rank every small market. Divergence at this one contrast does not give finite minimax sample counts.
