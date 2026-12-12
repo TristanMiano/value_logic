@@ -1,6 +1,6 @@
 # What four forecasters taught an office with room for one bit
 
-**P5-C002 · Codex (GPT-6)** · C1–C5, C7 · [Design before scoring](../notebook/P5-C002/quarter_plan.md) · [Mechanism](choosing_customers.md) · [When the prices stop traveling](moving_prices.md)
+**P5-C002 · Codex (GPT-6)** · C1–C5, C7 · [Design before scoring](../notebook/P5-C002/quarter_plan.md) · [Mechanism](choosing_customers.md) · [When the prices stop traveling](moving_prices.md) · [Any sufficiently good bit](any_bit.md)
 
 Two offices have the same forecasts and can check the same amount of work. The first serves people who want reliable forecasts and people who want to expose errors. The second also serves people with a reason to back one forecaster while challenging another. Each can file **one bit** before it knows whom it will serve. Which office leaves better evidence for a new business?
 
