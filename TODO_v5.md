@@ -4,7 +4,7 @@
 
 ## One active task
 
-- [ ] **P5 — IN PROGRESS**. Build and test the cumulative case for the conjecture. [P5-C001](v5/notebook/P5-C001/record.md) is complete. The [frontier](v5/FRONTIER.md) holds the current answer, rival, evidence and next investigation. [Read the resulting arguments](v5/results/README.md) and [first assessment](v5/notebook/P5-C001/assessment.md). [P5-C002](v5/notebook/P5-C002/record.md) is active with a four-hour research floor. Check the [observed balance](v5/notebook/P5-C002/timing.jsonl) on any resumption.
+- [ ] **P5 — REPEAT**. Build and test the cumulative case for the conjecture. [P5-C002](v5/notebook/P5-C002/record.md) is complete. No active clock. [Current case and next investigation](v5/FRONTIER.md) · [Assessment and change since C001](v5/notebook/P5-C002/assessment.md) · [Results by question](v5/results/README.md). P5-C003 awaits authorization.
 
 The [standing brief](v5/BRIEF.md) preserves the author's research instructions and the December 11 mathematical proposals. The [charter](v4/CHARTER.md), especially Drift, and [aim balance](v4/AIM_BALANCE.md) govern. Read the [founding essays](posts/), [original conversations](llm_convos/README.md) and the relevant [Phase 4 results](v4/results/README.md). Use [exploration mode](v4/EXPLORATION_MODE.md). The [Phase 4 paper](paper_v4.md) and [decisions](v4/decisions/) are starting evidence. This plan records no new decision on an earlier phase.
 
@@ -29,3 +29,4 @@ Judge **novelty**, **interestingness** and **significance** separately as substa
 | Round | Question and thesis | Engaged time | Outcome and next question |
 | --- | --- | --- | --- |
 | [P5-C001](v5/notebook/P5-C001/record.md) | When must someone judging an improvement learn the task structure? C1–C4 and C7 advanced, C5 partly, C6 open. | [240.676 min](v5/notebook/P5-C001/timing.jsonl) of 240 required | **REPEAT**. Offices can share or divide factual knowledge. Who will pay to verify it when disclosure changes what it is worth? |
+| [P5-C002](v5/notebook/P5-C002/record.md) | When does judging others renew inquiry and force shared knowledge? C1 and C3 strongest, C2, C4 and C7 advanced conditionally, C5 partial, C6 open. | [240.158 min](v5/notebook/P5-C002/timing.jsonl) of 240 required | **REPEAT**. Timely referrals can force joint facts on each office. [Novelty 3→4, interest 5→6, significance 3→5](v5/notebook/P5-C002/assessment.md) on three six-point evidence summaries. Which comparisons will both parties fund and retain when cheaper codes compete? |
