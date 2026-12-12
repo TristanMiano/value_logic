@@ -61,10 +61,13 @@ def audit_channel(rows, q, p, s, v, y, lam):
     return old, err, universal
 
 
-def solve(q,p,s,v,d):
+def solve(q,p,s,v,d,*, common=False, return_channel=False):
     """Maximize residual variance subject to the doubled old loss d."""
     n = len(q)
     exposure = p/q
+    if common:
+        np.testing.assert_allclose(exposure, np.broadcast_to(exposure[:,:1],exposure.shape),
+                                   atol=1e-15,rtol=1e-13)
     supply = np.r_[q,d]
     C = [cones.NonnegativeConeT(n+1)]
     rows = [[] for _ in supply]
@@ -90,13 +93,17 @@ def solve(q,p,s,v,d):
             x = var()
             rows[k].append((x,1))
             perspective(x,B,w)
+        if common:
+            rows[n].append((w,float(exposure[:,0] @ (s[:,i]-s[:,j])**2)))
+            continue
         for r,u in zip(exposure,s):
             if r[i]*r[j]>0 and u[i]!=u[j]:
                 h = var()
                 rows[n].append((h,1))
                 perspective(h,[(z,1/r[i]-1/r[j]),(w,1/r[j])],w,u[i]-u[j])
     if not info:
-        return 0.,0.,0.,np.zeros(n),0.
+        ans = 0.,0.,0.,np.zeros(n),0.
+        return (*ans,np.diag(q)) if return_channel else ans
     ii,jj,cc = zip(*[(i,j,c) for i,row in enumerate(rows) for j,c in row])
     A = sp.csc_matrix((cc,(ii,jj)),shape=(len(rows),len(obj)))
     rhs = np.r_[supply,np.zeros(len(rows)-len(supply))]
@@ -131,7 +138,8 @@ def solve(q,p,s,v,d):
     channel = np.vstack([channel,np.diag(np.maximum(0,q-channel.sum(0)))])
     old,lower,actual = audit_channel(channel,q,p,s,v,y,lam)
     assert -1e-9 <= old <= d+1e-9 and lower <= upper+1e-8
-    return lower,upper,actual,y,lam
+    ans = lower,upper,actual,y,lam
+    return (*ans,channel) if return_channel else ans
 
 
 def conceal(q,p,s,v):
