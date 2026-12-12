@@ -1,0 +1,25 @@
+# P5-C001 · What does a successor have to learn to judge the evidence?
+
+Tristan Miano authorized one four-hour recurrence on December 11, 2026. **Codex (GPT-6.3 Astra)**, starting from main `623ab57c`. [Phase 5 brief](../../BRIEF.md) with mathematical proposals attributed there to Codex (GPT-6). **Completed · REPEAT.** [Assessment and self-review](assessment.md) · [Results](../../results/README.md) · [Checkpoints](checkpoints.md) · [Reproduce](checks.md)
+
+**Observed time.** [Append-only record](timing.jsonl) from 04:50:57 to 09:34:24 UTC on December 12 (December 11–12 Pacific). The 240-minute floor was met with 14,440,583,691,400 ns of research, about **240 min 41 s**. Derivation 174.291 min, literature 25.802 min, computation and analysis 40.584 min. The integer total governs. The recorded clock excludes setup, interruptions, wait time, administrative work and subsequent publication. Exclusions include conservative deductions at context boundaries. No time carries forward.
+
+**Reader's starting point.** The [founding essay](../../../posts/judgement_value_fact_recovery.txt) asks why judging a performer forces discovery of which skills transfer. [R1.10](../../../v4/results/R1_selected_tasks.md) gives a reason to distinguish tasks under the old allocation. The most consequential advance would tell a new customer which distinctions competence forces the judge to carry into a changed allocation and what would justify paying to learn them. This advances C1 by testing recovery from judging judges, C2 by letting their decisions affect the next work, and C3 by looking for facts that survive a change of use.
+
+**Kernel and competing readings.** A common ordering of all ends, a shared predictable structure with divergent actions, and shared records with no individual obligation to learn are different readings. Pursue the middle one. It keeps the pressure to discover facts, admits opposed beneficiaries, and can be tested through a quantitative loss for every inadequate report. A narrower requirement that just one analyst recover something is a useful comparison.
+
+**Opening investigations.** Start with arbitrary mixtures of persistent workers under self-chosen and assigned jobs. Compare the information available from an exact law and a finite sample, then ask which buyers with differing purposes would pay for an assignment or a better judgment. Check both preservation and loss under changed access, compare direct prediction and active selection on the same budget, and seek a second setting where the explanation could succeed or fail. Explore broadly and develop promising successors as the [brief](../../BRIEF.md) directs. These are revisable questions.
+
+**Setup self-review.** I checked the charter, standing brief, TODO, continuation and frontier against the founding distinction between discovering recurrence and assigning worth. A fixed sequence of appendix proofs would give one model undue authority. The plan instead protects new mechanisms, informative limits and repairs, treats positive and adverse evidence symmetrically, and keeps earlier decisions with the author. Setup has no scientific credit.
+
+## What changed
+
+The first calculation priced ambiguity after changing who assigns work. Subsequent tests asked when advice buying, opposed goals and control over which labels survive produce information that direct evaluation lacks. The most useful shift was from measuring an archive to asking who **must** distinguish tasks, who **will pay** to discover them, and how either answer changes when the other party learns too.
+
+[Buyers and sellers](../../results/division.md) can be individually competent, use complementary facts, and recover the transfer pattern only together. [Two different standards of pricing expertise](../../results/pricing_routes.md) determine whether seller competence helps. In [the final contract](../../results/outcome_contract.md) outcome-linked compensation motivates a physical test. Public certification changes its value and can remove the incentive of the party who would have funded it.
+
+## Handoff
+
+**One task remains open. No active clock.** The first assessment is substantial on interestingness and uncertain on novelty and significance. The [frontier](../../FRONTIER.md) gives alternatives and tests for switching. If Tristan authorizes P5-C002, begin afresh from the reader's strongest claim. A leading question is who can sustain independently checked information when clients adapt to the findings. Compare with ordinary access to the same outcomes. Reopen other mechanisms when they would change the cumulative answer more. No paper is due yet.
+
+**Closing self-review.** The [charter assessment](assessment.md) records both conditional advances and remaining gaps. The main bias risk was equating strong commercial performance with independent accuracy. The distinction changes a network prediction, survives a paired test of recorded decisions, and motivated a new payment mechanism with a countervailing disclosure effect. I preserved both sides and the simpler direct alternatives. Proof and novelty judgments remain provisional.

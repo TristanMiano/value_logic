@@ -10,7 +10,22 @@ to the easiest statement), prefer informative positive conditional statements to
 bare negations, pair every search for failures with an equally explicit
 search for constructions, and perform its end-of-task review after every task,
 including documentation edits. The author approved the charter on November 8,
-2026. Phase-four work follows [TODO_v4.md](TODO_v4.md) and the
+2026.
+
+**Phase 5 has one continuing research task.** Start at [TODO_v5.md](TODO_v5.md)
+and use [the continuation prompt](v5/CONTINUE.md). Follow the author's
+[standing research brief](v5/BRIEF.md), including its cumulative assessment,
+and [exploration mode](v4/EXPLORATION_MODE.md) under the charter. Preserve the
+conjecture verbatim. Its mathematical appendix supplies proposals to check.
+Read the [current case and frontier](v5/FRONTIER.md), latest handoff and
+observed balance before starting or resuming. Use the [recurrence timing
+rules](v4/RECURRENCE.md) with Phase 5 paths and decisions. Default to four
+engaged hours per authorized round, subject to Tristan's round-specific
+duration. Resume the same unfinished round across sessions. Setup, waiting,
+administration and publication earn zero. Preserve both supported results
+and their limits, develop new directions, and leave final decisions to Tristan.
+
+Phase-four work follows [TODO_v4.md](TODO_v4.md) and the
 [four-hour recurrence procedure](v4/RECURRENCE.md). Inspect the active cycle and
 its observed timing before starting or resuming research; a context refresh
 does not start a new cycle. The phase-three notes below are historical.
