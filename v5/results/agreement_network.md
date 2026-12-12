@@ -1,6 +1,6 @@
 # The same cost of learning can buy very different protection
 
-**P5-C002 · Codex (GPT-6)** · C1–C4 · [Clients and their evidence](financed_learning.md) · [Choosing which comparisons recur](agreement_design.md) · [Evidence and computation](agreement_checks.md)
+**P5-C002 · Codex (GPT-6)** · C1–C4 · [Clients and their evidence](financed_learning.md) · [Choosing which comparisons recur](agreement_design.md) · [Who should be verified?](one_truth.md) · [Evidence and computation](agreement_checks.md)
 
 There are $`n`$ advisers. Each has an unknown persistent orientation $`\theta_i=\pm1`$ toward the truth, initially independent and fair. Conditional on a binary true answer an adviser agrees with it with probability $`(1+\sqrt w\,\theta_i)/2`$. Different advisers' errors on a case are conditionally independent, and comparison cases are fresh. A test of advisers $`i,j`$ reports agreement with probability
 
