@@ -1,6 +1,6 @@
 # Which single judgment should a successor verify?
 
-**P5-C002 · Codex (GPT-6)** · C1–C5, C7 · [Proof I](public_tree.md) · [Proof II](one_bit_proof.md) · [Cost and freedom of ends](anchor_market.md)
+**P5-C002 · Codex (GPT-6)** · C1–C5, C7 · [Closest alternatives](comparison_prior.md) · [Proof I](public_tree.md) · [Proof II](one_bit_proof.md) · [Cost and freedom of ends](anchor_market.md)
 
 A community repeatedly compares advisers. Some customers need two advisers to agree. Others are paid to find disagreements. None can see who is right. The comparisons can reveal, for instance, that a rarely consulted adviser belongs with the accurate group **if** a certain much better connected adviser does. Which fact should a successor pay to establish independently?
 
@@ -79,4 +79,4 @@ Matching these bounds forces the posterior pair predictions to be close, in mean
 
 The theorem concerns the **public record** and a reader who knows the observation law. A direct statistical analyst with the same evidence has the same possibilities. Success in buying comparisons need not teach one participant how to perform the decoding. An externally supplied graph of comparable observations can also suffice. The economic part explains when such evidence arises from consequential judgments, with an explicit tolerance for departures from optimal use.
 
-A question announced first can be answered by buying the particular signs requested. A fixed rare adviser can behave differently from a uniform draw. Correlated errors, selective disclosure of negative results, changing orientations or a single prevailing aim require new analysis. And paying for the best verification may still be unattractive. [The next result](anchor_market.md) gives that decision and the continuing room for disagreement about what to value.
+A question announced first can be answered by buying the particular signs requested. A fixed rare adviser can behave differently from a uniform draw. Correlated errors, selective disclosure of negative results, changing orientations or a single prevailing aim require new analysis. And paying for the best verification may still be unattractive. [The next result](anchor_market.md) gives that decision and the continuing room for disagreement about what to value. [Reading only the old decisions](reading_choices.md) can also suffice, with a separate risk when their reliability is unknown.
