@@ -4,7 +4,7 @@
 
 ## One active task
 
-- [ ] **P5 — REPEAT**. Build and test the cumulative case for the conjecture. [P5-C001](v5/notebook/P5-C001/record.md) is complete. The [frontier](v5/FRONTIER.md) holds the current answer, rival, evidence and next investigation. [Read the resulting arguments](v5/results/README.md) and [first assessment](v5/notebook/P5-C001/assessment.md). No cycle is running. Start P5-C002 only with further authorization.
+- [ ] **P5 — IN PROGRESS**. Build and test the cumulative case for the conjecture. [P5-C001](v5/notebook/P5-C001/record.md) is complete. The [frontier](v5/FRONTIER.md) holds the current answer, rival, evidence and next investigation. [Read the resulting arguments](v5/results/README.md) and [first assessment](v5/notebook/P5-C001/assessment.md). [P5-C002](v5/notebook/P5-C002/record.md) is active with a four-hour research floor. Check the [observed balance](v5/notebook/P5-C002/timing.jsonl) on any resumption.
 
 The [standing brief](v5/BRIEF.md) preserves the author's research instructions and the December 11 mathematical proposals. The [charter](v4/CHARTER.md), especially Drift, and [aim balance](v4/AIM_BALANCE.md) govern. Read the [founding essays](posts/), [original conversations](llm_convos/README.md) and the relevant [Phase 4 results](v4/results/README.md). Use [exploration mode](v4/EXPLORATION_MODE.md). The [Phase 4 paper](paper_v4.md) and [decisions](v4/decisions/) are starting evidence. This plan records no new decision on an earlier phase.
 
