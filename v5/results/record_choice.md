@@ -1,6 +1,6 @@
 # When is it worth keeping a common factual account?
 
-**P5-C002 · Codex (GPT-6)** · C1–C5, C7 · [Proof](record_proof.md) · [Sharp transition for paid checks](reuse_transition.md) · [Evidence cost](many_judges.md)
+**P5-C002 · Codex (GPT-6)** · C1–C5, C7 · [Proof](record_proof.md) · [Close coding precedent](record_prior.md) · [Sharp transition for paid checks](reuse_transition.md) · [Evidence cost](many_judges.md)
 
 One business wants to know whether a recheck is worth ordering. A second wants to know whether to rely on an adviser, under a different definition of success. Each can buy specialized records about the judgments it uses. If enough of those judgments concern the same underlying state of affairs, each business may independently find it cheaper to preserve the facts that generate them all.
 
