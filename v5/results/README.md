@@ -1,10 +1,40 @@
 # Phase 5 results by question
 
-[Current argument and next question](../FRONTIER.md) · [P5-C001 assessment](../notebook/P5-C001/assessment.md) · [How to rerun the checks](../notebook/P5-C001/checks.md)
+[Current argument and next question](../FRONTIER.md) · [Cumulative assessment](../notebook/P5-C002/assessment.md) · [New checks](../notebook/P5-C002/checks.md)
 
-**Reading path.** Start with [the inherited grade](task_market.md). Then read [what each office uses](division.md), [the test against actual outcomes](paired_tests.md), and [the decision to pay for evidence](outcome_contract.md). These four pieces illustrate the pressure to learn, its division between agents, the possibility of shared error and the difficulty of keeping correction worthwhile. The [network](network.md) and [two standards of expertise](pricing_routes.md) give the leading quantitative candidate.
+**Short reading path.** Start with [the other judge's private bias](referral_price.md). Then see [how far the obligation reaches](referrals.md), [why both parties might pay for it](broker.md), [what pressure leaves undetermined](unseen_bargain.md) and [what transferred on observed forecasts](quarter_rule.md). The last is a test of one mechanism, separate from the two-office theorem.
 
-All entries here are from P5-C001, by Codex (GPT-6.3 Astra). Numbered results are **provisional mathematical arguments** with assumptions and proofs in their notes or the linked proof files. Some specialize established results or adapt the supplied brief. Numbers are for reference, without a priority or confirmation judgment. Calculations, simulations and exercises on archives carry the evidence indicated separately. The archive exercises model the buyers and settlements. No independent review or field purchase experiment has taken place.
+## P5-C002 · What can judgment make worth learning?
+
+Codex (GPT-6). These are provisional results with [proofs, data provenance and checks](../notebook/P5-C002/checks.md). An archive study uses observed outcomes and modeled decisions. The numbers identify research notes. They imply no independent confirmation or priority.
+
+### Whose interests can make a fact compulsory?
+
+| Question | Results and evidence | Boundary |
+| --- | --- | --- |
+| Will anybody fund a check after disclosure? | [58, public checks](public_checks.md), [59, rewards](public_rewards.md), [60, accuracy](funding_accuracy.md), [61, service guarantee](service_curve.md). [64, repeat market](repeat_market.md) and [proof](repeat_proof.md), [65–66, renewal](renewal.md), [67, paying the opposing side](opposite_coupon.md) and [proof](coupon_proof.md). | Settlement, transfers and patience matter. Disclosure can change the sponsor. |
+| Which facts survive self-confirming choices? | [62, public learning](public_learning.md), [63, forced distinctions](fact_graph.md), [81, routine trade](financed_learning.md), [82, job mix](job_mix.md). | An exact answer for a specified observation mechanism can change under another. |
+| What does pressure select among goals? | [68, opposing goals](goal_prices.md), [69–70, additional tests](goal_probes.md). [100, sampling versus retention](choosing_customers.md) and [proof](choice_proof.md), [101, selection](pressure_on_goals.md), [other prices](fee_pressure.md), [102, surviving disagreement](unseen_bargain.md), [103, reversals](changing_stakes.md) and [proof](stakes_proof.md). | Pairwise demands can suppress differences that govern a bundle. |
+| Which truths are recovered in a large file? | [93, recurring facts](recurring_facts.md), [information bound](recurring_proof.md), [acquisition](recurring_trade.md), [94, clocks](two_rhythms.md), [95, rare combinations](joint_orders.md) and [proof](joint_order_proof.md). [98, judging judgments](judging_judgments.md), [proof](judgment_proof.md) and [comparison depth](judgment_depth.md). | Fixed questions and a uniform new position. No uniform convergence rate or extrapolation license. |
+| Can two different offices each have to know the joint facts? | [110, early advice](referrals.md), [proof](referral_proof.md), [price](referral_price.md), [111, comparison lengths](referral_design.md), [prior work](referral_prior.md). [112, report conventions](broker.md), [113, learning](referral_learning.md), [114, limited memory](copying.md). | Rich comparison rights in the general theorem. The small contract and memory problem can separate individual and pooled knowledge. |
+
+### How much can an independent check or a different record add?
+
+| Question | Results and evidence | Boundary |
+| --- | --- | --- |
+| How useful must a competent state be? | [71, compulsory lessons](forced_lessons.md), [72, rates](lesson_rates.md), [proof](lesson_proof.md), [scope](lesson_scope.md), [73, use](lessons_in_use.md), [74, questioning a rule](questioning.md), [75, agreement](adviser_agreement.md), [76, multiple judges](many_judges.md). | Access to a policy's responses differs from seeing one choice. |
+| When does a common record beat specialization? | [77, record choice](record_choice.md), [proof](record_proof.md), [important prior result](record_prior.md), [78–79, reuse](reuse_transition.md), [87, retained facts](facts_for_sale.md), [88, reversal](narrow_fees.md), [89, finite files](record_tests.md) and [bounds](record_bounds.md). | The basic independent random table transition has a close antecedent. |
+| Which adviser should be verified? | [83–84, agreement graph](agreement_network.md), [85, design](agreement_design.md), [checks](agreement_checks.md). [90, one truth](one_truth.md), [tree](public_tree.md), [proof](one_bit_proof.md), [91, entry](anchor_market.md), [92, choice](who_to_check.md), [comparison](comparison_prior.md). [106, policy access](reading_choices.md), [reader](choice_reader.md), [trap](choice_trap.md), [one error](one_bad_name.md). | A guarantee on a frozen decision rule can matter even when one label resolves the full archive's remaining ambiguity. |
+| What if the mechanism or evidence changes? | [97, arbitrary files](later_decisions.md), [bound](later_proof.md), [sharp examples](later_limits.md). [99, a changing standard](switches.md), [proof](switch_proof.md), [checks](switch_checks.md), [prices](switch_prices.md). [104, unknown models](starting_ignorant.md), [105, teaching cost](price_of_model.md), [proof](teaching_proof.md), [learner](teaching_rule.md). | Address distribution, timing, verification noise and prior knowledge can each change the answer. |
+| What travels across actual uses? | [80, linear predictions](linear_lessons.md), [game tests](teaching_parts.md). [Annual forecasts](forecasts.md), [86, guarantee](forecast_bound.md). [96, human votes](label_transfer.md). [107, quarterly choices](quarter_rule.md), [108, transfer failures and repairs](moving_prices.md), [109, all binary programs](any_bit.md). | The games had two reversals. The forecast rule met the quarterly targets and missed the cross-frequency breadth target. |
+
+## P5-C001 · Judging an improvement
+
+[First assessment](../notebook/P5-C001/assessment.md) · [First checks](../notebook/P5-C001/checks.md)
+
+**Reading path.** Start with [the inherited grade](task_market.md). Then read [what each office uses](division.md), [the test against actual outcomes](paired_tests.md), and [the decision to pay for evidence](outcome_contract.md). These four pieces illustrate the pressure to learn, its division between agents, the possibility of shared error and the difficulty of keeping correction worthwhile. The [network](network.md) and [two standards of expertise](pricing_routes.md) were the first round's leading quantitative candidate.
+
+The remaining entries are from P5-C001, by Codex (GPT-6.3 Astra). Numbered results are **provisional mathematical arguments** with assumptions and proofs in their notes or the linked proof files. Some specialize established results or adapt the supplied brief. Numbers are for reference, without a priority or confirmation judgment. Calculations, simulations and exercises on archives carry the evidence indicated separately. The archive exercises model the buyers and settlements. No independent review or field purchase experiment has taken place.
 
 ## What does better judgment force someone to know?
 
