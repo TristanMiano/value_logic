@@ -8,7 +8,7 @@ Two offices judge whether to replace an inherited plan. One sees the precise job
 
 ## What a comparison means
 
-A job $`x`$ has expected gross benefit $`V(x)\in[0,1]`$ from a review. A coarse description $`T(x)`$ yields $`U(x)=E[V\mid T](x)`$. The two buyers have the same practical stake and option to keep the original plan, differing in which description they receive. They face uniform independent-of-job fees on $`[0,1]`$. For a buyer with the appropriate conditional expectation $`v`$, an optimal rule buys below $`v`$ and earns $`v^2/2`$ net of fees in expectation. Thus the gain from refinement is
+A job $`x`$ has expected gross benefit $`V(x)\in[0,1]`$ from a review. A coarse description $`T(x)`$ yields $`U(x)=u(T(x))`$, where $`u`$ is the conditional mean of the benefit given that description. The two buyers have the same practical stake and option to keep the original plan, differing in which description they receive. They face uniform independent-of-job fees on $`[0,1]`$. For a buyer with the appropriate conditional expectation $`v`$, an optimal rule buys below $`v`$ and earns $`v^2/2`$ net of fees in expectation. Thus the gain from refinement is
 
 ```math
 G=\tfrac12 E[V^2-U^2]=\tfrac12 E[(V-U)^2].
