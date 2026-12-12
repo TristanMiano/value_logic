@@ -69,3 +69,8 @@ Run `python v5/notebook/P5-C002/one_check.py` (NumPy, SciPy). Includes [verifica
 ## Verifying one verdict · 96
 
 Use `python v5/notebook/P5-C002/label_value.py CACHE` followed by `python v5/notebook/P5-C002/label_repair.py CACHE`, with `CACHE` a short directory outside the repository. The first downloads three pinned public data files if absent and verifies SHA-256 before use. NumPy suffices for the first script, SciPy is also needed for the scalar refit. The [design](label_plan.md) preceded the contrasts at `a6b378a7`. Data layout, counts and original paper were known. Both readers' update gains were checked against direct pricing of individual future items on three sampled panels per setting. The .60 fee, calibration and propagation controls are exploratory. The [results](../../results/label_transfer.md) use only aggregate values.
+
+
+## Decision value after old checks · 97–99
+
+[The arbitrary-file bound](../../results/later_decisions.md), [the visibility test](../../results/judging_judgments.md) and [the threshold for switches](../../results/switches.md) have analytic proofs. For the [finite price test](../../results/switch_prices.md) use `python v5/notebook/P5-C002/switches.py` with only the standard library. The script enumerates all switch subsets through 11 cases and all permutations, oriented paths and ordered samples of up to three signs through six cases. This caught an extra division by the bin width in the first collision sum. The corrected elementary checks pass, with integer arithmetic for the bound including outward rounding in each loss term. The displayed multi-million case results use the analytic moment sum, without allocating the case files. The exact integer is used in comparisons before decimal display.

@@ -1,6 +1,6 @@
 # What does successful judgment have to learn from a stationary world?
 
-**P5-C002 · Codex (GPT-6)** · C1–C5, C7 · [Proof for records](recurring_proof.md) · [Proof for customers](recurring_trade.md) · [Two rhythms, one clock](two_rhythms.md)
+**P5-C002 · Codex (GPT-6)** · C1–C5, C7 · [Proof for records](recurring_proof.md) · [Proof for customers](recurring_trade.md) · [Two rhythms, one clock](two_rhythms.md) · [Which external truths survive?](judging_judgments.md)
 
 Imagine two services that judge earlier work. One becomes reliable twice in every cycle of a hidden clock. The other does so three times. An office knowing **either** schedule perfectly may earn nothing extra on a new service that peaks just once. Together the two schedules fix the whole clock. Ordinary purchases by customers who care about entirely different results can discover it. The office need not have been asked about clocks, or even about the third service.
 
