@@ -1,0 +1,34 @@
+# P5-C003 · Can old judgments choose a teacher without a catalog of facts?
+
+Codex (GPT-6). Fixed after the [eight settings](transfer_plan.md), before fitting the new teachers, inspecting predictor values or testing on the new exams. This tests an implication suggested by [T145](../../results/transfer_forecast.md). Here the old teachers' **goals** themselves are recorded human preferences. There is no conventional victory criterion, neighboring square or hand-designed set of useful properties. Everything except the payoffs, including every customer decision, is simulated.
+
+## Evidence and populations
+
+* [SUSHI3, Toshihiro Kamishima](https://www.kamishima.net/sushi/), *Nantonac Collaborative Filtering. Recommendation Based on Order Responses* (KDD 2003). Use the fixed ten-item order file of 5,000 respondents. Map best to 1 and worst to 0 with equally spaced values. This adds cardinal information as a modeling assumption. A different file of this survey was already investigated in [T130](../../results/sushi.md).
+* [Jester 1, first workbook](https://goldberg.berkeley.edu/jester-data/). Ken Goldberg, Theresa Roeder, Dhruv Gupta and Chris Perkins, *Eigentaste. A Constant Time Collaborative Filtering Algorithm*, Information Retrieval 4(2), 133–151, July 2001. Keep the 24,932 complete varying profiles on the ten dense items, mapped from [−10,10] to [0,1]. Treat these numbers as utilities too. No individual responses are distributed. Use source files for research subject to the source terms. [Loader with file names, checksums and inclusion rules](transfer/baskets.py).
+* For each source keep 64 teachers fixed. Make 32 groups from disjoint rows of the remaining shuffled records. Each has 24 old observers and 96 later customers. For a second exam take the other source's same group of later customers, **randomly permuting items independently for each**, to break any common domain vocabulary while changing the distribution of stakes. Reuse each group across tests. These are conditional comparisons with a fixed finite panel of candidates. The randomization unit is the whole group, never a teacher, action, individual or setting.
+
+## Two new choices
+
+A basket starts with ten items. An **offer** lets you take the displayed item now or remove it. A **veto** lets you remove any one item. One remaining item always ends the problem. Otherwise with probability $`h`$ you are immediately assigned a uniformly random survivor. With the remaining probability a uniform survivor becomes the next offer, or, in veto, a uniform survivor is removed before your next decision. You prefer a high final rating. Every even-size veto basket appears. The offer includes baskets of both parities. Exact solution gives action prices and expected play under every fitted policy.
+
+Training uses $`h=1/4`$. For each setting and group b use split 500+b from [the game compiler](transfer/solve.py), by entire basket. Of non-exam baskets mark a further 30% independently for calibration (seed [4829290,b]). The initial basket stays out of exam scoring. As in the previous study, train each candidate from optimal action prices on all remaining positions for 640 steps. Average the results of two opposite initial head orientations for the same labels. Fit the same per-action ridge readers from 128 shared positions among those available to the teachers. Repeat with the first 32. Each new customer supplies its own exact labels. Score full play starting uniformly on test positions, equally weighting customers. Check baskets, movement rules and returns by independent recursion. This is generalization from oracle examples within a game.
+
+## Select before the new customers arrive
+
+For each candidate within each group, use a reader for each of the 24 old judges. Compare six forecasts at $`h=1/4`$.
+
+1. Primary. Apply the [paired decision fraction](../../results/transfer_forecast.md) to contrasts of these judges' optimized **action prices**. Use all ordered distinct action pairs in each calibration position with equal weight per position. No rule or terminal goal is given to this selector. The original normal calculation applies to random linear combinations of the reported prices. Optimizing a new customer's continuation usually breaks that linear law.
+2. Do the same using only ranks within each position, equally spaced from 0 to 1, midranks for ties. Also try favorite-action indicators, splitting ties.
+3. Directly validate on the 24 old judges using negative first-move regret and negative price MSE.
+4. Give the selector the rules. Apply the same paired score to ten eventual item probabilities under uniformly random continuation. This is the original factual benchmark using a complete catalog.
+
+Later readers and customers cannot change the selection. Train the student on prices appropriate to its **current** hazard, testing both $`h=1/4`$ and $`3/4`$ without retraining the teacher or changing the selector. Thus the change of hazard tests the shelf life of a teacher, with fresh supervision for each later customer.
+
+## Predictions and alternatives
+
+Primary population equals the mean of both games, both sources and both recipient pools at the old hazard, 128 labels. Report the paired change in payoff for selecting by the old judges' prices versus the mean of the 64 candidates and the Spearman correlation with full-play quality across those candidates. Predict both positive. Also predict higher mean rank correlation for the prices than for the indicators. Estimate differences against the other forecasts without a sign prediction. Report joint-group means and 95% paired Student intervals across groups as descriptive uncertainty, and check the settings separately. Check the higher hazard and 32 examples. Count how much of the in-panel best possible selection gain was captured. Look for a disagreement between rank prediction and actual return.
+
+Compare move intercepts, raw inputs and untrained first features, and allow them to win the same contest. Also sell the customer **direct access** to all the old judges' prices for each possible action, even at deployment. Use a pooled ridge map across actions from that record alone to a new customer's prices. Repeat with the old judges' ranks and with eventual item probabilities. Compare full-information optimal and uniform play. A further rival uses the game form explicitly. In veto recover the item order by pooling price comparisons across training baskets. In offer, read each visible item's payoff off the accept price and plan at the known current hazard. Specify missing-data defaults in code. Summarize failure costs. A useful selector among neural teachers need not justify using one when a simpler solution is available.
+
+The new settings were chosen to make transfer and inversion analyzable. They cannot estimate rates over games or certify how actual people choose. Retain aggregate outcomes and code without identifying respondents.
