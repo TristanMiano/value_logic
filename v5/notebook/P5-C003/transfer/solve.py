@@ -22,8 +22,9 @@ def standard(z):
 
 
 class Game:
-    def __init__(self,name):
-        spec=build(name)
+    def __init__(self,name,spec=None):
+        if spec is None:
+            spec=build(name)
         self.name=name
         self.spec=spec
         self.na=spec.actions
