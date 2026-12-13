@@ -84,3 +84,16 @@ python "$p/teach_report.py"
 * [Run](teach.py) uses common block indices by design. To rerun a subset insert block numbers after the scratch path and e.g. `--games lines claims`. For the saved study keep the default 640 steps. [Report](teach_report.py) checks the complete grid, shared benchmarks, duplicated analytic results, maxima and positive gaps. Float32 training can vary across backends. Archive axes are listed by label. Following block and game, `reward` runs through learner, variant, orientation, opponent and exam family, with last axis gain over uniform, first decision regret, prediction MSE, full attainable gain. `baselines` substitutes direct features for learner through orientation. `skill` has old play, old contrast error and level error, the latter two squared. `fitted` scores using the trained features. `pre` holds change and state forecasts by variant.
 
 * For the exploratory selection and extra error comparisons use `python "$p/teach_extra.py"`. Selections compare orientation-averaged performances at the level of a teaching method. For [T204](../../results/disputed_cases.md) run `python "$p/dispute.py"`. The weighted tail agrees with the formula through 1,024 contexts. At 2,048 groups none of 500 draws at each tested spacing exceeded the exception budget. At 64 groups the highest tested spacing exceeded it 105 times out of 500. The order of the limits matters.
+
+## T205–210. Incidental evidence, observable choices and the price of looking alike
+
+Use the setup above and the [plan](inspection_plan.md). To read the [committed estimates](inspection.npz) use the middle command alone. Full runs write aggregates next to their programs.
+
+```powershell
+python "$p/inspection.py"
+python "$p/inspection_scores.py"
+python "$p/inspection_check.py"
+```
+
+* [Learners](inspection.py) use exact binomial decompositions in law at each volume. Only sufficient counts for the prescribed policies are generated. [Report](inspection_scores.py) checks the schedule, matched permissions and the identities of the mean formula prices. At branches with a shared policy weights average to the pooled vector and identification scores are exactly a half in expectation. The fair and same-district learners can request a side observation throughout after the switch. The no-extra policy retains its earlier evidence. The comparison lottery permutes requests for permission within 2,048-world blocks, so there is a one-in-2,048 chance of retaining the same index. The simulation uses finite precision and the local NumPy binomial sampler.
+* [Independent checks](inspection_check.py) compare 750 constrained solutions to scalar optimization, an information allocation with nondiagonal matrices to its derivative conditions, and the partial disclosure formula for 50 worlds to a linear program over 21 posterior values (agreement within $`10^{-9}`$). They check the one-count binomial shift and composition ratios in T207, compare one 24-job transition to explicit fees and outcomes in 30,000 replicates, and check means and variances at large sample sizes. They also produce a separate [earlier-volume follow-up](early_inspection.npz) with three windows of four doublings each, first beginning at $`2^{14}`$, on new seeds. Intervals here are conditional on this synthetic population.
