@@ -123,3 +123,15 @@ Run `python report.py`, `python constituencies.py` and `python opposites.py` fro
 
 * [Buyer design](buyers_plan.md) and [solver](transfer/baskets.py), prospective commit `fa3a374a`. Both input archives verified by SHA-256. Game values checked by independent backward induction at each hazard. The first 128-position and calibration partitions were checked for size and disjointness. Prior to fitting any survey teachers, artificial random 10-item profiles confirmed the paired score is 1 on truth and exercised both direct strategies. Those development examples are separate from the survey comparisons.
 * [T148](../../results/veto.md), [T149](../../results/veto_cycles.md), [T150](../../results/veto_design.md) and [T151](../../results/veto_bit.md) are mathematical consequences of a specified commercial extension. Run `python transfer/vetocheck.py`. Five hazards (.025, .25, .75, .99, 1), 126 ordered five-item profiles per hazard, all four-item sublists with independent offsets and scales. The first four hazards use optimized values from the game solver. At 1 use exact immediate delivery. The 21 rich and 30 informative tied profiles decode, 30 other three-level profiles give only one type and 45 have at most two levels. Equality costs attained within $`10^{-10}`$ over 4,096 pairs with rival mixtures. Also checked threshold replacement on 5,000 nonmonotone policies, the blind-count example and 4,096 lower-bound pairs. These tests check identities, not universal graph or optimality assertions. The scalar bound in T150 is already a consequence of [Furuta](https://acta.hu/download.phtml?id=2785).
+
+### [T152](../../results/buyers.md) and [T153](../../results/buyers_direct.md)
+
+Run from `transfer` in the environment above, also using `python-calamine==0.6.1`. For research with access to the two credited [sources](buyers_plan.md), choose a private output directory outside Git in place of WORK. Use `--download` on the first command only if the two archives are absent.
+
+```text
+python baskets.py WORK --download
+python buyers.py WORK --workers 6
+python receipt.py --reduce WORK --detail
+```
+
+All 128 fitted groups completed. Private working files under WORK contain selection scores by candidate and averaged play. The tracked [receipt.npz](transfer/receipt.npz) contains only group summaries. `python receipt.py --detail` reads it directly without the source data. Axes are group, game/source, budget, then predictor or alternative when present, hazard, recipient type. The `outside` field is measured before hazard and recipient choice. Added correlations were checked against SciPy Spearman on sample groups, indexing checked against direct maximization and play against the exact ceiling. For follow-up paired intervals between rows of one budget, take the difference in `direct` or `control` arrays and average across game/source and recipient axes before calling `receipt.interval`. All exposure overlaps and repeated tests stay within the joint group. These are simulation results with observed terminal utilities, not observed customer decisions.
