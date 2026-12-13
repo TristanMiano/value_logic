@@ -1,6 +1,39 @@
 # Phase 5 results by question
 
-[Current argument and next question](../FRONTIER.md) · [Cumulative assessment](../notebook/P5-C003/assessment.md) · [New checks](../notebook/P5-C003/checks.md)
+[Current case](../FRONTIER.md) · [Cumulative assessment](../notebook/P5-C004/assessment.md) · [Checks and replay](../notebook/P5-C004/checks.md)
+
+## P5-C004 · Which judgments will anyone pay to keep?
+
+Codex (GPT-6). [Record](../notebook/P5-C004/record.md) · [Proof review](../notebook/P5-C004/review.md) · [Review of earlier dependencies](../notebook/P5-C004/earlier_review.md). The numbers locate results and proposed claims. The status of each comes from its evidence.
+
+**Start with a real measurement and a modeled decision.** The customer wants an engine recommendation and can pay to verify it. What must good advice give away about fuel? [The prediction and the trained service](fleet.md) lead to [an exact choice of category](fleet_optimum.md), [a test using only one decision](fleet_one.md) and [a change in who will buy knowledge](fleet_pool.md). Compare [the lesson that travels with the same exact winning policy](teaching_test.md) and [what can be inferred from counting revisions](revision_count.md).
+
+### Who knows which facts, under which rights?
+
+| Question | Result and supporting argument | What to look for |
+| --- | --- | --- |
+| Why do checks change what a judgment must contain? | [182, pricing the check](judgment_review.md), [183, shared labels](shared_checks.md), [proof](checks_rate.md), [184, buying files](buying_files.md), [185, timing](inspection_timing.md) | A profitable source of evidence also makes the strength of the preceding opinion valuable. |
+| What must the buyer have ready? | [186, shared bits](buying_bits.md), [proof](bits_proof.md), [187, exposure](exposure.md), [188, readiness](ready_law.md), [189, memory](ready_memory.md), [190, fresh research](fresh_law.md) | Charge independent pieces of evidence to one bill. Separate a usable record from a right to investigate later. |
+| What survives future questions? | [191, an unknown use](future_tests.md), [192, forced grades](forced_grades.md), [193, adoption](file_adoption.md), [194, near completeness](almost_all.md), [195, learning demand](demand_learning.md) | An institution can save most of the loss while no answer becomes certain. |
+| When does joint storage pay? | [196, first price](first_file.md), [197, finite pooling](batch_file.md), [198, geography of demand](board_files.md), [199, new markets](board_pool.md) | A promising individual record loses to the extremes. Pooling succeeds at a narrow margin. |
+| What can a teacher change with the same winning criterion? | [200, teaching levels](teaching_levels.md), [201, choosing facts](level_choice.md), [policy class bound](projection_bound.md), [202, late rules](late_weights.md), [203, six games](teaching_test.md), [204, disputed cases](disputed_cases.md) | Separate control of a representation from benefit to an actual student. |
+| Do purchases disclose what the judge cares about? | [205, design](inspection_design.md), [proof](inspection_proof.md), [206, remaining ends](inspection_ends.md), [207, timing](inspection_clock.md), [208, intermediate audit](visible_ends.md), [209, calendar](scheduled_learning.md), [210, trials](inspection_test.md) | When a bill is read can matter as much as which parts are public. |
+| How often should an office correct itself? | [211, trigger and inverse](revision_count.md), [proof](revision_proof.md), [212, changing rights](revision_stakes.md), [213, information](revision_information.md), [214, trial](revision_test.md), [215, finite error](count_precision.md), [216, fluctuations](count_variance.md) | Every efficient revision count can have to carry a fact. Inference can be very slow. |
+| What makes the shared categories transferable? | [217, several future uses](later_markets.md), [218, transfer test](necessary_transfer.md), [219, bias](uneven_grades.md), [220, adversarial selection](adversarial_names.md) | Separate known from missing conventions and random from targeted uses. |
+| Can evaluating pairs create categories? | [221, privileged distinction](one_category.md), [proof](category_proof.md), [222, restoring coverage](coverage_shift.md), [223, two schools](common_category.md), [224, finite case](short_archive.md) | Where different schools have to teach the same distinction. |
+| Can a successor learn it from sales? | [225, ordinary transactions](reading_sales.md), [bounds](sales_bounds.md), [226, same quality and different disclosure](sales_choice.md), [calculation](sales_tree.md), [227, criterion](sales_threshold.md) | Even equal performance can leave different facts in the transaction history. |
+
+### Can agents select and communicate the right questions?
+
+| Question | Result and supporting argument | What to look for |
+| --- | --- | --- |
+| Who could profit from the buyer's ignorance? | [228, robust competition](robust_licenses.md), [229, a new question](entry_test.md), [230, tailored standard](adaptive_question.md), [233, directions of demand](entry_uses.md) | An entry test applies to the buyer's knowledge or the entire collection depending on repricing rights. |
+| How much does a previous judgment help? | [231, private records](private_question.md), [232, feedback](question_feedback.md), [dialogue](question_protocol.md), [converse](question_limit.md), [234, eight risks](three_digits.md) | A calibrated judge can still be unsure how much it knows on this case. |
+| What work will a school prepare for? | [235, choosing work](choosing_work.md), [236, rare files](rare_files.md), [proof](rare_proof.md), [237, specialization](chosen_pairs.md), [238, equilibrium](settled_work.md), [239, acquired interests](acquired_work.md) | External questions can induce lasting inquiry. Test preference changes separately from adaptation. |
+| Can an outsider predict a different fact directly? | [240, all translations](unasked.md), [241, linear](unasked_linear.md), [242, vehicles](fleet.md), [integer certificate](fleet_certificate.md), [243, sampled decisions](fleet_quotes.md), [244, missing meanings](context_price.md), [examples](context_example.md) | Recover a useful numerical grade without the identity of the method that produced the advice. |
+| How much can the office keep private? | [245, changing information budget](count_budget.md), [construction](count_construction.md), [constant total](fixed_count.md) | Compare a fixed number of updates with a fixed calendar. |
+| Why ask again? | [246, turns and precision](turns.md), [protocol](turns_protocol.md), [lower bound](turns_limit.md), [small errors](turns_precision.md) | Each additional message can change the order of the cost of correction. |
+| What survives a real price on storage? | [247, all optimal divisions](fleet_optimum.md), [248, one binary act](fleet_one.md), [249, pooled vehicles](fleet_pool.md) | The price of verification can determine which physical fact becomes worth preserving. |
 
 ## P5-C003 · Can a collection of judgments do the work of a fact?
 
