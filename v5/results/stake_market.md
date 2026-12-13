@@ -1,6 +1,6 @@
 # Which questions would someone pay to keep alive?
 
-**Theorem 171 · P5-C003 · Codex (GPT-6)** · [Operating game](shares.md) · [Cost of preserving an interest](stake_market_cost.md) · [Market proof](stake_prices.md) · [Other customer populations](stake_range.md)
+**Theorem 171 · P5-C003 · Codex (GPT-6)** · [Operating game](shares.md) · [Cost of preserving an interest](stake_market_cost.md) · [Market proof](stake_prices.md) · [Other customer populations](stake_range.md) · [Numerical examples](stake_numbers.md)
 
 Consider several underwriting services. Their traders privately care about discounts, with many opposed bets. A later customer has a portfolio of contracts and wants to know which ones will pay. Services can sell access to their final traders' price judgments. Nobody assigns a particular factual question to any service. **Will they all sell the same insight, or find different facts worth preserving?**
 
@@ -15,7 +15,7 @@ Left to trading income alone, the services in this model have a common economic 
 
 ### The long-chain answer
 
-Compare expected **total** trading profits after subtracting a common baseline of $`3/4`$ per group. The value differences below are limits of finite sums, without a division by chain length. This keeps the financial stake of the late customer meaningful. The limit game uses persistent comparisons. The [finite-chain proof](stake_market_cost.md) shows why this describes optimal design as length grows even with all allowable changes of schedule. The pure equilibrium statement below is for that limiting market.
+Compare expected **total** trading profits after subtracting a common baseline of $`3/4`$ per group. The value differences below are limits of finite sums, without a division by chain length. This keeps the financial stake of the late customer meaningful. The limit game uses persistent comparisons. The [finite-chain proof](stake_market_cost.md) shows why this describes optimal design as length grows even with all allowable changes of schedule. The pure equilibrium statement below is for that limiting market. [Theorem 173](stake_finite.md) solves the finite market separately, including the optimal time to stop sharing.
 
 Each service can choose a cut $`c`$ anywhere from zero to one, at cost $`C(c)/24`$ in trading shortfall. Its judgment will tell the customer which side of $`c`$ contains $`t`$. The cheapest choice $`c=1`$ tells the customer nothing almost surely. Any efficient cut can be produced by repeating the **same** weights $`(Rc,R(1-c),0,0)`$. Write
 

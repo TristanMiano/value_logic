@@ -55,4 +55,4 @@ Thus even allowing arbitrary changing schedules at each length, minimum total sc
  (C(0)+3M)\,16K/(21k)
 ```
 
-of the limiting minimum, from below. The feasible repeated full design for the limiting optimizer already costs no more than that limiting value. Compactness and uniqueness of the sorted limiting optimizer imply convergence of sorted cuts for finite total-cost minimizers. There is **no** interchange here with $`m,M`$ growing or with fixed nonzero deployment errors. Nor does the bound assert exact efficiency of all short-chain market equilibria.
+of the limiting minimum, from below. The feasible repeated full design for the limiting optimizer already costs no more than that limiting value. Compactness and uniqueness of the sorted limiting optimizer imply convergence of sorted cuts for finite total-cost minimizers. There is **no** interchange here with $`m,M`$ growing or with fixed nonzero deployment errors. [The finite market theorem](stake_finite.md) separately proves exact efficiency at finite lengths.
