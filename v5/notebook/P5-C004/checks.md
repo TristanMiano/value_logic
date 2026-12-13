@@ -164,3 +164,21 @@ The first method in `fleet.py` prints guarantees by market and profit floor, in 
 ## Context and transfer · 244
 
 `python v5/notebook/P5-C004/dictionaries.py` checks the [sharp examples](../../results/context_example.md) by enumerating the permutation covariance and posterior means for two through seven labels, and the shifted dictionaries for powers of two up to 64 labels. All passed. The [general minimax identity](../../results/context_price.md) is analytic. I revisited the conditioning, product, entropy and orientation arguments of T191–192, T217–218 and T221, and the capacity and replacement arguments of T225–227 before extending T218. In particular a positive signal from a negligible key and the use of Hamming reconstruction have strong precedents. The [comparison](../../results/context_price.md#what-existing-results-already-explain) distinguishes the inverse optimality result.
+
+## Revision counts and further dialogue · 245–246
+
+These are analytic extensions. See the [review](review.md), [proof of exact privacy of the count](../../results/fixed_count.md) and [message removal at high precision](../../results/turns_precision.md). The numerical trials for T214 and T232 above do not test those extensions. In particular no finite implementation of private continuous simulation for T245 is claimed.
+
+## Selection on measured vehicles · 247–249
+
+```powershell
+python "$p/fleet_class.py"
+python "$p/fleet_one.py"
+python "$p/fleet_pool.py"
+```
+
+As for the earlier study these accept the pinned UCI archive as an optional positional argument. These follow-ups use later labels for proof design, with no claim of a fresh prediction. Leave assertions enabled. Rerunning on the same archive, I obtained the following checks.
+
+* [Optimality](fleet_class.py) recomputes all ranks from exact decimals and bounds every competing binary division by .6706 gross. Checks on 238 corners using denominators through 128 sufficed. The two deeper bounds are .258369 and .228391 net rounded up. A direct median-start fit on later cars groups 60 against 118 at .269622 net. The [certified optimum](../../results/fleet_optimum.md) groups 56 against 122 at .270855 net.
+* [One action](fleet_one.py) bounds the full-band and middle-band price multipliers by 5.259 and 1.866 respectively. The first draft of the full-band bound used an incorrect estimate 5.042. The rational assertion caught it. The maximum value needed is about 5.258804. The actual middle-band savings with the common forecast are .131062 and .138385. I also recomputed the posterior squared errors directly by multiplying each row's mass by the two possible action probabilities. These give the same calibrated results as [the covariance calculation](../../results/fleet_one.md).
+* [Sharing records](fleet_pool.py) checks the pair break-even price, moment witness, signed matrix bounds and the shifted table. It certifies the [change in whether knowledge is worth buying](../../results/fleet_pool.md). The large-block existence and the necessity for each profitable procedure also rely on [T196](../../results/first_file.md). The witness tests an explicit vector found after numerical exploration, with a lower bound on price by rational truncation. There is no global maximization claim.
