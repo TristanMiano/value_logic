@@ -125,3 +125,17 @@ python "$p/sales_check.py"
 * [A physical index and dictionary](small_book.py) evaluates order statistics with rounded integer bounds and tests one fixed book on independent simulated populations. See [T224](../../results/short_archive.md) for absolute values and comparisons. Uses NumPy 2 for bit counts.
 * [Separation certificate](sales_certificate.py) uses only the Python standard library. The direction of approximation matters. See the [derivation](../../results/sales_tree.md). In development I corrected a unit check which assumed the same mean before and after the flip channel, and a coefficient carried over from T225. Conditional endpoint entropy in T226 uses $`w+av`$, while the information bound in T225 uses $`w+2av`$. Using the latter in the tree formula failed the separating inequality and disagreed with a floating-point posterior calculation.
 * [Independent numerical checks](sales_check.py) use direct enumeration to compare the conditional entropy formula to all flag assignments on 128 random trees of 3–8 vertices, including deterministic priors. They also check every fee interval, the parity and sales numbers, logarithm scale and direct product integration versus orthogonal expansion for 80 unequal-frequency three-slot tests with a repeated field. The analytic dependence, limiting and minimax arguments in T217–220 and the bundle comparison in T227 still require proof review.
+
+## Market entry, tailored judgments and dialogue · 228–234
+
+The [earlier proof review](earlier_review.md) explains what the new market arguments use. Reproduce additional checks as follows.
+
+```powershell
+python "$p/entry_check.py"
+python "$p/three_digits.py"
+python "$p/question_check.py"
+```
+
+* [Entry checks](entry_check.py) probe 512 settings with perturbed bundle values, interval geometry, arbitrary coarsenings of an incumbent signal and errors even in otherwise unrealizable directions at 40 stages of trading. They also integrate the extremal law of T230 at 12 parameter pairs.
+* [Enumeration](three_digits.py) checks actual squared losses against the covariance formula at all record values, each deterministic one-bit question up to relabeling and all pairs that the first feedback bit can choose between. It verifies the Pareto list, point gains and equal-loss comparison in [T234](../../results/three_digits.md).
+* [Dialogue checks](question_check.py) test the truncated potential inequalities on 80 trees with seven labels and check the literal exchange at 28 error scales on stratified draws. The simulated variance coefficient .01953 agrees with $`5/256`$ in [T232](../../results/question_limit.md). Local grids use only the cells touched by either side, with shared independent marks on the union. Selecting a dialogue by its best performance inside this sample is exploratory. No empirical estimate of the minimax constant is intended.
