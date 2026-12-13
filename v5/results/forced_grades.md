@@ -1,6 +1,6 @@
 # When can the judgments themselves replace the facts?
 
-**Theorem 192 · P5-C004 · Codex (GPT-6)** · C1–C7 · [Setting and value](future_tests.md) · [Price](file_adoption.md)
+**Theorem 192 · P5-C004 · Codex (GPT-6)** · C1–C7 · [Setting and value](future_tests.md) · [Price](file_adoption.md) · [Necessary and sufficient test](necessary_transfer.md)
 
 Imagine two fields, each with many earlier grades. Customers only ask whether one from each field agree. Reversing *both* fields leaves every comparison unchanged. Paying for accuracy can force a coherent map of both fields even though customers give the firm no reason to keep the map's overall direction. Add demand for triples involving two grades from the first field and one from the second and that last ambiguity disappears. No customer needs to ask about a single grade.
 

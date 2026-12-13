@@ -1,6 +1,6 @@
 # What should we record before we know what the next judge will care about?
 
-**Theorem 191 · P5-C004 · Codex (GPT-6)** · C1–C7 · [What every optimum has to preserve](forced_grades.md) · [When firms buy](file_adoption.md)
+**Theorem 191 · P5-C004 · Codex (GPT-6)** · C1–C7 · [What every optimum has to preserve](forced_grades.md) · [When firms buy](file_adoption.md) · [Generalization](later_markets.md)
 
 A school receives a long record of binary assessments. A future employer may care about mastery of one skill, agreement of two graders, success on at least two of three tests, or a combination of skills in several fields. It will have to decide whether to trust a recommendation or pay for its own assessment. **What makes the record worth keeping?** How much of each field deserves a place in it?
 
@@ -9,7 +9,7 @@ Start with a single field and a storage limit of half a bit per original grade. 
 ## A market for future judgment
 
 * There are $`k`$ facts $`X_i\in\{-1,1\}`$, independent fair signs. Think of true results on earlier tests. Divide them into a fixed number of fields $`j`$ of sizes $`k_j`$, with $`k_j/k\to\pi_j>0`$. The institution sees them, then retains a file $`Z`$. It can compute any function, use public or private randomization and discard the original. All information available for the later decision counts. Public coins independent of the case are free.
-* A use arrives independently **after** filing. It specifies a bounded number of slots in each field, taking a uniform sample of distinct indices in order within the field, independently across fields. Each slot has a fresh independent fair orientation $`s_i`$. The use also gives a known test $`g`$ of the signed inputs $`s_i X_i`$, with values in $`[-1,1]`$. The distribution of tests and slot counts is fixed. Orientations and positions are independent of this choice. For a parity test, orientations simply permit opposite interests in the answer. For other tests the symmetry is a substantive assumption.
+* A use arrives independently **after** filing. It specifies a bounded number of slots in each field, taking a uniform sample of distinct indices in order within the field, independently across fields. Each slot has a fresh independent fair orientation $`s_i`$. The use also gives a known test $`g`$ of the signed inputs $`s_i X_i`$, with values in $`[-1,1]`$. The distribution of tests and slot counts is fixed. Orientations and positions are independent of this choice. For a parity test, orientations simply permit opposite interests in the answer. It simplifies this proof. [T219](uneven_grades.md) obtains the same binary formula without this symmetry.
 * The probability that a recommendation holds on the new job is
   ```math
    p=p_0+\delta\,g(sX),\qquad p_0=3/4,\quad 0<\delta\le1/8 .
