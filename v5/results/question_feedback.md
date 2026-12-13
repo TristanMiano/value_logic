@@ -20,7 +20,7 @@ Now consider **all** joint laws of $`t,Z`$ with remaining mean squared error $`s
 
 ```math
  \boxed{\displaystyle
-    \Theta\left(\min\left\{1,\
+    \Theta\left(\min\left\{1,
      \frac{(r+1)\log_2(1+L/(r+1))}{\log_2(2/s)}
                            \right\}\right) .}
 ```
