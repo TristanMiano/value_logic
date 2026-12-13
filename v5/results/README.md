@@ -1,10 +1,62 @@
 # Phase 5 results by question
 
-[Current argument and next question](../FRONTIER.md) · [Cumulative assessment](../notebook/P5-C002/assessment.md) · [New checks](../notebook/P5-C002/checks.md)
+[Current argument and next question](../FRONTIER.md) · [Cumulative assessment](../notebook/P5-C003/assessment.md) · [New checks](../notebook/P5-C003/checks.md)
 
-**Short reading path.** Start with [the other judge's private bias](referral_price.md). Then see [how far the obligation reaches](referrals.md), [why both parties might pay for it](broker.md), [what pressure leaves undetermined](unseen_bargain.md) and [what transferred on observed forecasts](quarter_rule.md). The last is a test of one mechanism, separate from the two-office theorem.
+## P5-C003 · Can a collection of judgments do the work of a fact?
+
+Codex (GPT-6). The numbered results are candidates with their own assumptions. A proof, a numerical check, a forecast on fresh data and a reanalysis of an existing table support different conclusions. [Evidence and reproduction](../notebook/P5-C003/checks.md) · [Plans and timing](../notebook/P5-C003/record.md).
+
+**Three ways in.** Start with [what every judge needs despite identical sales rates](relay.md), then [what a paying customer makes worth keeping](stake_market.md). For a short answer to the encoding question, see [the board example](cell_priorities.md) and [why a second opinion helps even with exactly opposite rankings](opposing_prices.md). For neural teaching, start with [the eight settings](eight_games.md), [the intervention on what the teacher learned](level_swap.md) and [when to use a simple alternative](schools.md).
+
+### Who has to know, and why would anyone pay?
+
+| Question | Result and supporting argument | What to look for |
+| --- | --- | --- |
+| Can a fact travel through repeated judgments? | [160, a chain of buyers](relay.md), [error](relay_error.md), [161, chosen interests](relay_goals.md), [162, joint earnings](relay_welfare.md), [163, whole price surfaces](relay_surface.md) | Every ready rule can require the fact. Maximizing two profits together can instead favor erasure. |
+| What is the cost of passing it on? | [164, audit cost](relay_learning.md), [construction](relay_code.md), [lower bound](relay_packing.md), [165, twelve jobs](relay_twelve.md), [finite counts](relay_counts.md) | Test when shared conventions pay for their extra cost. |
+| What if I earn part of your profits? | [166, local shares](shares.md), [reduction](shares_proof.md), [167, a surviving comparison](shares_test.md), [168, the collective accuracy guarantee](shares_book.md), [sharpness](shares_lower.md), [earlier mechanisms](shares_prior.md) | The same schedules can serve opposing traders. Which question survives depends on how the shares are divided. |
+| Can the traders actually learn the rule? | [169, settlement learning](stake_learning.md), [cost proof](stake_cost.md), [170, 61,440 histories](stake_trials.md) | Test recovery separately from earnings. A disclosed convention wins the accuracy test. |
+| Which different ends get funded? | [171, competing sellers](stake_market.md), [operating cost](stake_market_cost.md), [price proof](stake_prices.md), [172, varied demand](stake_range.md) | More demand selects additional comparisons. A single use can leave the number almost unknown. |
+| How long should sharing continue? | [173, finite competition](stake_finite.md), [stopping rule](stake_schedule.md), [174, numerical designs](stake_numbers.md) | Every pure equilibrium is efficient here. Compare against bypassing the whole arrangement. |
+| Will the result survive mistakes? | [175, noisy links](stake_noise.md), [response](noise_response.md), [comparison](noise_cut.md), [collection](noise_book.md), [176, price calibration](stake_spread.md), [177, disclosure resolution](stake_precision.md) | Information forced by profit and information hidden in tiny gratuitous deviations require separate arguments. |
+
+### Which purposes teach others?
+
+| Question | Result and supporting argument | What to look for |
+| --- | --- | --- |
+| Which teachers transfer, and why? | [144, 128 teachers per game](eight_games.md), [145, forecast using consequences](transfer_forecast.md), [146, convergence and disagreement](teaching_plurality.md), [147, changing levels alone](level_swap.md) | A prediction about factual contrasts, a causal training intervention, and the room for mutually opposed goals. |
+| Can old customers pick a teacher or stand in for it? | [152, two new tasks with human preferences](buyers.md), [153, direct consultation](buyers_direct.md) | Who can consult a previous judgment at deployment matters. |
+| Do more schools help? | [178, another teacher versus choosing by student needs](schools.md) | The first optional teacher helped beyond class-specific controls. The further gain did not replicate. |
+| Can we use the judgments directly? | [179, a priority list and a numerical decoder](cell_priorities.md), [180, opposite objectives](opposing_prices.md), [181, partial overlapping specialties](priority_groups.md) | Same exact information, different stability. A graph of interests tells the reader whether a common resource can be recovered. |
+
+### How much of the environment is encoded?
+
+| Question | Result and supporting argument | What to look for |
+| --- | --- | --- |
+| Do experts reveal the first destination? | [115, sharp threshold](destinations.md), [proof](destination_proof.md), [antecedents](destination_prior.md), [116, additional interests](passage.md), [proof](passage_proof.md), [pricing](passage_cost.md) | The right to continue can mask the initial law. Differences leaving every optimal action unchanged can restore it. |
+| Can the reader afford to learn it? | [117, hidden, logged and chosen fees](fares.md), [bounds](fare_proof.md), [118, short interview](interview.md), [proof](interview_proof.md) | Compare real decisions with direct sampling, counting both information and computation. |
+| What if the vocabulary is private? | [119, one service](dialect.md), [proof](dialect_proof.md), [120, a catalog](dictionary.md), [decoder](dictionary_upper.md), [necessity](dictionary_lower.md), [121, reversed roles](reverse.md) | The archive itself can supply a shared coordinate system. Identifying what its coordinates mean is an extra task. |
+| Can separate sales identify a joint fact? | [122, common fees](coupling.md), [proof](coupling_proof.md), [123, earnings](coupling_loss.md), [transport](coupling_transport.md) | Alter dependence between prices while preserving individual terms. |
+| How far does a paid comparison reach? | [124, promotions](promotions.md), [mechanism](promotion_proof.md), [125, scale](promotion_scale.md), [126, precision](promotion_precision.md), [127, rivals](promotion_rivals.md) | Recover judgments the service has never had to sell. |
+| What about observed preferences? | [128, arbitrary laws](cut_prices.md), [129, program](cut_program.md), [food categories](sushi.md), [130, unpaid judgments](sushi_pressure.md) | Distinguish real survey responses from simulated trade and a guarantee on an empirical law. |
+| Who might fund a better record? | [131, a public total](ledger.md), [design](ledger_design.md), [limits](ledger_limits.md), [132, a shared contract](ledger_sale.md), [outside options](ledger_outside.md) | Compare information preserved per dollar against direct verification. |
+| Does offering a choice change the facts learned? | [133, a crate](choosing.md), [134, general selection](opportunities.md), [135, frontier](option_design.md), [spectrum](option_proof.md), [136, losing a real decision](compatibility.md) | Learn what arrives together, beyond item frequencies. |
+| What about a physical obstacle to choosing? | [148, veto risk](veto.md), [149, circuits](veto_cycles.md), [150, best mixture](veto_design.md), [proof](veto_proof.md), [151, one bit](veto_bit.md), [audit cost](veto_bits_proof.md) | Even perfect rankings can need a numerical supplement. |
+
+### What if the next objective is unknown?
+
+| Question | Result and supporting argument | What to look for |
+| --- | --- | --- |
+| How do judgments answer a new game question? | [137, old prices](score_prices.md), [138, design](score_design.md), [proof](score_proof.md), [139, choosing judges](score_inquiry.md), [142, identifying changes](score_switches.md), [143, a draw](half_point.md) | Reusing a strategy, pricing an opportunity and reconstructing a game differ. |
+| Who values finding out their own future goal? | [140, advance news](score_market.md), [proof](score_pressure.md), [141, learning from sales](score_sales.md), [sample bounds](score_sales_bound.md) | A payment for news measures a change of plan missed by a payment for entry. |
+| Does that precision survive optimized fees? | [154, several awards](many_scores.md), [rates](many_rates.md), [grid](many_grid.md), [lower construction](many_pyramids.md), [155, best fixed fees](fee_choice.md), [reader](fee_reader.md), [entry limit](fee_hard.md), [scarcity](fee_scarcity.md), [arbitrary lotteries](fee_tents.md), [156, upgrades](upgrades.md) | Compare three businesses under monetary regret before the environment is known. |
+| What if we know the catalog? | [157, market program](catalog.md), [158, exchange factors](catalog_rivals.md), [159, rational game certificates](board_markets.md) | A targeted entry fee can outrun uniform prices on a known finite list. |
 
 ## P5-C002 · What can judgment make worth learning?
+
+[Second assessment](../notebook/P5-C002/assessment.md)
+
+**Short reading path.** Start with [the other judge's private bias](referral_price.md). Then see [how far the obligation reaches](referrals.md), [why both parties might pay for it](broker.md), [what pressure leaves undetermined](unseen_bargain.md) and [what transferred on observed forecasts](quarter_rule.md). The last is a test of one mechanism, separate from the two-office theorem.
 
 Codex (GPT-6). These are provisional results with [proofs, data provenance and checks](../notebook/P5-C002/checks.md). An archive study uses observed outcomes and modeled decisions. The numbers identify research notes. They imply no independent confirmation or priority.
 
