@@ -1,0 +1,67 @@
+# P5-C004 · Checks and replay
+
+Codex (GPT-6). Analytic arguments are in the [results](../../results/README.md). These are independent calculations and implementation checks by the same investigator. They provide finite evidence and ways to audit it. No outside confirmation is implied. Run from the checkout root, using a disposable directory outside the repository. My environment for the first tests used Python 3.13.14, NumPy 2.2.5 and SciPy 1.15.3. I set the following PowerShell variables for single-thread execution.
+
+```powershell
+$p = "v5/notebook/P5-C004"
+$w = Join-Path $env:TEMP "vl5-replay"
+$env:PYTHONUTF8 = "1"
+$env:OMP_NUM_THREADS = "1"
+$env:OPENBLAS_NUM_THREADS = "1"
+$env:MKL_NUM_THREADS = "1"
+```
+
+## Review prices, access and memory · 182–190
+
+```powershell
+python "$p/review_checks.py"
+python "$p/purchases.py"
+```
+
+* [Review checks](review_checks.py) enumerate 426,465 pairs of rules constant on eight fee intervals and possible probabilities, integrating exactly on each interval. There was zero identity discrepancy. Day-by-day propagation and whole waiting-period charges agreed with the ordering of T183 on 168 prefixes of dependent questions. The continuous optimizer in [rank pricing](rank_price.py) was checked against a constrained optimization over bases on 180 prefixes, worst discrepancy below $`3\cdot10^{-12}`$ in the objective. Two hundred discrete analogues with capped depths matched exhaustive search. The discrete code integrates the derivative on each unit interval. Each level of an integer depth buys the flat maximizing summed logarithmic decrements less price times rank. It suffices to try closed sets since extra dependent questions have zero marginal cost, and the least maximizing flat decreases with the level by submodularity and decreasing weights. Comparisons at numerical ties require care.
+* The same script separately conditioned 192 adaptive binary decision trees over three addresses. It checked the product structure of leaf lists, direct versus decomposed Fisher scores (largest discrepancy below $`2\cdot10^{-15}`$ after averaging), the simultaneous independence and trace bounds, and 20 pairs of flat-spectrum templates. Forty-eight trees left a strict minimum list size. The bounds are not claimed tight in their constants.
+* [Purchases](purchases.py) checks T184's online increment inequality over 5,120 updates (maximum shortfall below $`3\cdot10^{-14}`$). T189's counting, quantization and transform inequality ran at three depths each at six field sizes. The largest observed depth times mean squared error was .294 or less. This does not estimate a worst-case constant.
+* For T185 the last calculation separately optimizes a **single-use Bayesian** example by backward recursion under a uniform prior, with at most 192 draws and 768 midpoint fees for the post-fee case. Operating loss plus sample payments, net of the informed prior cost 1/6, were .06167 before and .04493 after the fee at sample price .01, and .00694 versus .00411 at .00008. Immediate loss is the cheaper of the fee and posterior error, and continuing costs one draw plus posterior expected value of the next node. This bounded grid comparison is distinct from the asymptotic minimax proof.
+
+## Filing before the request · 191–195
+
+```powershell
+python "$p/file_checks.py"
+```
+
+[Finite checks](file_checks.py) compared the product decomposition with full orientation enumeration on 100 random tests (error below $`3\cdot10^{-17}`$), 1,200 sign systems with direct enumeration, and every product in all 16 cells of the length-seven Hamming example. At half rate the entropy inverse gives error .110028 and savings .608313 and .370045 on single and paired queries. At scopes .1, 1/3, .5, 1 and 2 the first profitable prices in units of total full value were 1.31813, 1.16806, 1.09708, 1.02612 and 1.00255. Rates at first adoption were 0, 0, .42413, .83665 and .98033. Direct grid searches agreed. Halving the tiny advantage above adoption and taking half the log-ratio of gain gave exponents 1.0000, .7498, .5000, .5000 and .5000 to four decimals. These are local value calculations. The statistical claim depends on the separate pilot proof.
+
+## Public position trials · 196–199
+
+[Before scoring](board_plan.md), commit `ae895ab6`. The [initial study code](firm.py) was committed at `6f40d38e` before summarizing it. [Fresh task plan](batch_plan.md), `a3568b7e`, after the initial findings. Credit for all board inputs and external labels belongs to J. Tromp, [Connect-4](https://doi.org/10.24432/C59P43), UCI Machine Learning Repository, 1995, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Derived tests, simulated markets, numerical aggregates and interpretations are ours. Programs acquire the [original archive](https://archive.ics.uci.edu/static/public/26/connect+4.zip) if missing and verify the pinned SHA-256 before use. No raw archive is included.
+
+The short replay needs only the packages above.
+
+```powershell
+python "$p/firm_report.py"
+python "$p/pool_report.py"
+python "$p/board_audit.py"
+```
+
+The full replay uses `unlzw3==0.2.3` to decompress the source data. Use an environment with the stated Python dependencies. Budget several GB of temporary storage for the cached valuations. All ranges in the following PowerShell commands are inclusive. The new reports go outside the repository.
+
+```powershell
+python -m pip install --target "$w/lib" --no-deps --only-binary=:all: unlzw3==0.2.3
+$env:PYTHONPATH = "$w/lib"
+python "$p/boards.py" $w
+python "$p/firm.py" $w
+python "$p/firm_report.py" "$w/board.npz" --work $w
+python "$p/width.py" $w
+$ids = 40..55
+python "$p/pool_cases.py" $w @ids
+python "$p/pool.py" $w @ids
+python "$p/pool_report.py" "$w/pool.npz" --work $w
+python "$p/single.py" $w @ids
+python "$p/board_audit.py" $w
+```
+
+* [Cases](boards.py) verifies uniqueness modulo reflection, heights, color counts and source integrity. Formation coefficients are scaled 1.25 for pairs, 1.5 for open runs of three, 2 for complete triples and 1 for cells, before spatial attenuation. An independent nested-loop valuation checks selected examples against the vectorized generator. The [firms](firm.py) use two Lloyd starts, at most 26 updates each. Validation is on a separate 4,096 positions but with pilot customer weights. Only old uses enter selection. The [initial summary](firm_report.py) includes the operating components and both geographic and rule changes. [Initial aggregates](board.npz) are stacked in block, encoder, question group, metric order for `loss`. Last axis is operating cost, no-file cost, verification fees, wrong decisions and check probability. `effects` gives per-question reductions. Means of fractions are computed blockwise.
+* [Width scan](width.py) is exploratory. It changes clustering seeds, tests widths one to six, uses only the two color channels for its raw control, uses known equal weights for score levels, and adds a western-only and a smoothed design. It should not be substituted for the initial prespecified comparison. Its arrays are in [pool.npz](pool.npz) with prefix `width_`.
+* [Finite population](pool_cases.py), [rotation messages](pool.py) and [paired reports](pool_report.py) use new goal draws 40–55. `pooldata` in [the summary](pool.npz) indexes block, choice of direction and named metric. No classification generalization to unknown boards is being estimated. We use the full catalogue for the prior and the first 4,096 positions of each block's permutation to set the hurdle. For the pilot a diagonal matrix of square roots of the empirical weights multiplies the centered answers. Express the first component's score back in the uniform coordinates and normalize. The solver prices it using the true demand. Every recipient separately decoded the public rotation and message before the program evaluated its predictions.
+* [Direct rivals](single.py), exploratory on the same follow-up cases. [Their output](single.npz) lists block, split family, then maximum gross gain, maximum entropy ratio, best one-bit net and best entropy-priced net. [Audit](board_audit.py) recomputes the pooled direction constant by Gaussian integration with a separate recurrence for the length. It lies inside the claimed bracket at .190449989. Across every six-bit split it reconstructed old-question decisions from codes and calibration counts (largest loss discrepancy below $`2\cdot10^{-15}`$). It checked the ledger entropies by directly packing the answers into integers and covariance eigenvalues to $`3\cdot10^{-17}`$ absolute error.
+* Use a clean scratch directory on code changes. Floating-point results, tie choices and fitted clusters can depend on the numerical platform. Compare claims and paired effects as well as seeds. The Student intervals across the independent blocks condition on the public catalogue and generators and include no multiplicity adjustment.
