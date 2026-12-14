@@ -4,7 +4,7 @@
 
 ## One active task
 
-- [ ] **P5 — READY FOR SYNTHESIS recommended at bounded scope.** [P5-C005](v5/notebook/P5-C005/record.md) is complete. Tristan selected one further recurrence before writing. The [C004 recommendation](v5/notebook/P5-C004/assessment.md) stands. [New assessment and outside comparison](v5/notebook/P5-C005/assessment.md) · [Current case](v5/FRONTIER.md) · [Results](v5/results/README.md). Writing is deferred. Await Tristan's next decision.
+- [ ] **P5 — Synthesis complete. Phase completion recommended at the stated scope, awaiting Tristan's decision.** On December 14, 2026, after merging [PR #65](https://github.com/TristanMiano/value_logic/pull/65) into main, Tristan accepted the [C005 recommendation](v5/notebook/P5-C005/assessment.md) to proceed with synthesis. The [paper](paper_v5.md) · [PDF](paper_v5.pdf) · [sources and replay](v5/report/README.md) · [manuscript assessment](v5/report/assessment.md) · [current case](v5/FRONTIER.md) · [results](v5/results/README.md). No recurrence is active.
 
 The [standing brief](v5/BRIEF.md) preserves the author's research instructions and the December 11 mathematical proposals. The [charter](v4/CHARTER.md), especially Drift, and [aim balance](v4/AIM_BALANCE.md) govern. Read the [founding essays](posts/), [original conversations](llm_convos/README.md) and the relevant [Phase 4 results](v4/results/README.md). Use [exploration mode](v4/EXPLORATION_MODE.md). The [Phase 4 paper](paper_v4.md) and [decisions](v4/decisions/) are starting evidence. This plan records no new decision on an earlier phase.
 
