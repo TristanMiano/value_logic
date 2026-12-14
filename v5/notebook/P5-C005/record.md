@@ -41,3 +41,6 @@ At 178.83 credited minutes a [finite dimension](../../results/how_many_prices.md
 
 
 At 188.31 credited minutes [T325](../../results/arrival_groups.md) turns one pressure threshold into a quantitative reader on independent arrivals, using a [volume identity with close precedents](../../results/centered_requests.md). [T326–327](../../results/eight_receipts.md) locate actual two-visit recovery in the four-clue market between 0.697% and 0.755% of variance at two thirds of available earnings. Dropping prices requires eight actions to match the pressure of two. Continue with freedom of ends and critical review of the strongest connections and rivals across the portfolio.
+
+
+At 197.94 credited minutes, [T328–329](../../results/freedom_and_facts.md) combine a sharp per-office prediction guarantee with the maximum disagreement of the offices' desired actions at full information. [T330](../../results/counting_ends.md) counts every binary end compatible with the same optimal rule in that institution. [T331–332](../../results/raising_prices.md) identify a disclosure effect from raising fees and [T333](../../results/fee_test.md) give its cost criterion. Continue with cumulative scientific challenges to proofs, attributions, comparisons, effects and the broad conjecture.

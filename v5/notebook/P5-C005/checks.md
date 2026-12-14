@@ -129,3 +129,13 @@ python v5/notebook/P5-C005/receipt_moments.py
 Passed. First tests the [T325 marginal identity](../../results/centered_requests.md) on exact finite laws of dimensions one through four, including ties for which discarding the boundary fails. It checks two generic directions on each fixture. Second reads [integer witnesses](receipt_bounds.json) and verifies [T326](../../results/eight_receipts.md) with the standard library, including 773, 87,032, 100 and 100 branch nodes for the four conditional minima. The exact forecast gain bound divided by binary variance exceeds 0.00697300 and the upper example gives less than 0.007545. Third checks T327 including polynomial inequalities and directed bounds for non-grid prices. First and third use SymPy.
 
 Optional candidate generation uses NumPy, SciPy and Clarabel 0.11.1 (`python v5/notebook/P5-C005/receipt_fit.py`). Its last output line gives the JSON proposal. Checked that regenerating reproduced the stored integers here. Other software may change them. The generator maximizes a lower envelope over trial plans with second-order cone constraints bounding score squares. For the upper example it takes multipliers on the trial constraints as proposed mixture masses and adds a little slack. Local optimization proved unreliable for validating the envelope. The exact verifier discards all solver assertions about optimality.
+
+
+## A public fact and freedom over private ends
+
+```powershell
+python v5/notebook/P5-C005/end_classes.py
+python v5/notebook/P5-C005/fee_faces.py
+```
+
+Passed. Both use the rational clipping routine of [source_switch.py](source_switch.py), requiring NumPy for that import. The first verified [the inverse criterion](../../results/freedom_and_facts.md) on all 33,792 assignments in 12 fixtures with eight or twelve cases. A first comparison of diameter omitted one grade in the checking formula. After correcting the two-grade count, it verified the maximizers in the homogeneous examples. [The larger counts](../../results/counting_ends.md) use exact integers, displaying base-two logarithms to avoid underflow. The second tested the [fee intervention](../../results/raising_prices.md) on the worked example, then compared [the tree criterion](../../results/fee_test.md) with the projection test for 176 fee and probability configurations.
