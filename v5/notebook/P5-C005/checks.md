@@ -73,3 +73,14 @@ python v5/notebook/P5-C005/information_shape.py
 ```
 
 Both passed. [Exact results and scale](../../results/test_review.md) include all determinant and grid counts. The first program certifies finite test designs by expansion of polynomial determinants in the unknown prior. It tests identification on data with merged atoms and compares the gross purchasing gains of other evidence sources. The inverse draws on the whole price law. The second integrates finite posterior laws, independently checks cubic moment expressions, and checks the exact inequality as well as equality along a binary family. It does not verify the continuous argument by itself.
+
+## Endogenous learning, optimal timing and disclosure
+
+```powershell
+python v5/notebook/P5-C005/marker.py
+python v5/notebook/P5-C005/marker_check.py
+python v5/notebook/P5-C005/marker_finite.py
+python v5/notebook/P5-C005/crossings.py
+```
+
+Requires NumPy and SciPy, plus Numba for the two long iterations. Tested with Numba 0.61.2. No random draws. [First plan](marker_plan.md), [timing follow-up](cross_plan.md) and [actuals, residual and truncation checks](../../results/review_crossover.md). Lifetime and direct earnings checks passed, as did the original decision runs and all 14 follow-up rows including the already known case. An initial lifetime comparison required a wider grid as detailed in the result. A display correction counts all post-action releases including those after the numerical stopping boundary. The unrestricted policy always sees those markers regardless of whether the grid computation has reached the boundary.
