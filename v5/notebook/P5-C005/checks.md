@@ -166,3 +166,14 @@ python v5/notebook/P5-C005/visits.py
 ```
 
 Both passed. Rational chord, corner, entropy and endpoint enclosures for [T350](../../results/balanced_schools.md) and [T351](../../results/school_reader.md), importing the previous interval checker. The initial helper required log arguments at most six. Used a factor of two to put the largest reciprocal inside its domain. Exact enumeration of the limiting ordinary decisions in [T352](../../results/school_visit.md) at all twelve fee cells, checking the band identity for one through seven encounters. Neither code tests convergence at finite file sizes.
+
+## Goal counts, actual rosters and the redesigned direct competitor
+
+```powershell
+python v5/notebook/P5-C005/school_goals.py
+python v5/notebook/P5-C005/rosters.py
+```
+
+Both passed on replay. The [goal calculation](../../results/school_goals.md) enumerates every permutation profile for 2, 4 and 6 contexts, checks the two disagreement diameters and encloses the compromise for incompatible primary grades between .83576 and .9035. The [finite certificate](../../results/balanced_rosters.md) checks the entropy allowance, exact hypergeometric probability and sufficient saving, the lower bounds on both finite performance standards, and the gap between primary and secondary grades. It verifies an existence argument without generating the giant public book. The [direct comparison](../../results/no_verifier.md) uses the same log enclosures to check constants in the successive population and low-rate limits. The scripts import the school geometry checks. Analytic arguments, including all limit passages, require mathematical review.
+
+The [proof audit](review.md) also made the common-null case of [T302](../../results/funded_facts.md) explicit. The base loss must have curvature in that very direction. No numerical change.
