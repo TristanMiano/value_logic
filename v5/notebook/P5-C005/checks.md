@@ -98,3 +98,12 @@ python v5/notebook/P5-C005/vote_transfer.py $cache
 ```
 
 All passed. The first certifies the polynomial bounds of [T306](../../results/disputed_opinion.md). Second runs both versions of the population after excluding attention checks. There is a typo in the raw column header relative to the public description. We check its spelling explicitly. We also check for one reference per item, no duplicate subject on one item, and exact agreement with all the released counts after the attention-score cutoff. Pilot votes are a partial Fisher–Yates shuffle starting at PCG64 seed 5005. The third program checks the ordered tuple calculations by enumeration on small panels, verifies the integrated payoff against a separate tangent calculation at 2,000 parameter pairs (maximum discrepancy $`2.23\times10^{-16}`$ or smaller) and tests seeds 5005–5516. Last computes binomial sums across independent visits to the measured population. No prices or downstream acts are claimed as actual observations.
+
+## Transfer through paid and anonymous review
+
+```powershell
+python v5/notebook/P5-C005/source_switch.py
+python v5/notebook/P5-C005/vote_depth.py
+```
+
+Passed. The first script tested [T311–314](../../results/switching_sources.md) against exact integration of optimal events and costs. A first attempted perturbation still had equal subset masses. The script checks distinctness explicitly for the reported example. The second uses [rational beta moments](../../results/deeper_review.md) of the posterior discrepancy after each binary review count. It checks zero regret before the proposed first break, the analytic factorial lower bound and the limiting cap, and enumerates short counterexamples. See [priority review](../../results/depth_review.md).
