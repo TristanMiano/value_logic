@@ -84,3 +84,17 @@ python v5/notebook/P5-C005/crossings.py
 ```
 
 Requires NumPy and SciPy, plus Numba for the two long iterations. Tested with Numba 0.61.2. No random draws. [First plan](marker_plan.md), [timing follow-up](cross_plan.md) and [actuals, residual and truncation checks](../../results/review_crossover.md). Lifetime and direct earnings checks passed, as did the original decision runs and all 14 follow-up rows including the already known case. An initial lifetime comparison required a wider grid as detailed in the result. A display correction counts all post-action releases including those after the numerical stopping boundary. The unrestricted policy always sees those markers regardless of whether the grid computation has reached the boundary.
+
+## Second opinions and behavioral transfer
+
+[Plan frozen before judgments](votes_plan.md) and [outcomes](../../results/crowd_transfer.md). Supply a short cache path outside the repository. The programs fetch the two pinned numerical response files from [the authors' release](https://github.com/jcpeterson/cifar-10h/tree/389f22d9d300ec71a4c44735d46f550c94b957ab/data) when absent and verify SHA-256 in [vote_data.py](vote_data.py). No images or identifying records in this repository. Use NumPy, SciPy and SymPy.
+
+```powershell
+$cache = Join-Path $env:TEMP "vl5votes"
+python v5/notebook/P5-C005/vote_bound.py
+python v5/notebook/P5-C005/votes.py $cache
+python v5/notebook/P5-C005/votes_checks.py $cache
+python v5/notebook/P5-C005/vote_transfer.py $cache
+```
+
+All passed. The first certifies the polynomial bounds of [T306](../../results/disputed_opinion.md). Second runs both versions of the population after excluding attention checks. There is a typo in the raw column header relative to the public description. We check its spelling explicitly. We also check for one reference per item, no duplicate subject on one item, and exact agreement with all the released counts after the attention-score cutoff. Pilot votes are a partial Fisher–Yates shuffle starting at PCG64 seed 5005. The third program checks the ordered tuple calculations by enumeration on small panels, verifies the integrated payoff against a separate tangent calculation at 2,000 parameter pairs (maximum discrepancy $`2.23\times10^{-16}`$ or smaller) and tests seeds 5005–5516. Last computes binomial sums across independent visits to the measured population. No prices or downstream acts are claimed as actual observations.

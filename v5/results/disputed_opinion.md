@@ -72,3 +72,34 @@ l=\frac32\frac{LU(L+U)}{L^2+LU+U^2}.
 Its fraction is $`(l/L)^2(3-2l/L)`$. Indeed this choice lies in the interval and equalizes the two endpoint fractions. The guarantee extends between endpoints by concavity of the excess above any positive claimed fraction. Conversely mix the two endpoint laws with weights giving mean $`l`$. Any proposed larger fraction would exceed the optimized payoff of this mean law, since the displayed rule is optimal there and the value of a fixed policy is affine. This also defeats hidden randomization. For binary answers use the single value $`L`$. For a singleton interval the formula gives one.
 
 This is a small instance of the distinction between recovering the complete meaning of a judgment and recovering enough of it for a later decision. $`q`$ with a modest restriction on the prevalence of shared errors can buy most of the second client's achievable gain. What the reference check adds is a calibrated default and a shorter interval for how much to act on a dissent.
+
+## T306. The best uniform guarantee and the cost of getting the frequency wrong
+
+**What could a better rule using the same information guarantee?** The sharp uniform fraction under T304, with at least three possible names and only $`q`$ observed, lies between .7763289754 and .7763289758. The original fixed rule was frozen before this calculation.
+
+Write $`b=aq`$. At $`q=1/6`$ the three vertices in units $`(e/q,k)`$ are $`(1/2,A),(3/4,B),(3/4,C_*)`$ where $`(A,B,C_*)=(.5,.45,.75)`$. Write $`D=27/25`$. With $`K=400/147`$, set
+
+```math
+a=5/8+(425/3969)l^2,\qquad
+l^2(3B-2l)-D(a-3/4)^2=K l^2 B^3
+```
+
+using the root in $`(.53,.54)`$, about .534136. Substitution in (1) equalizes the three fractions at $`K l^2`$. The point $`(a,l)`$ is strictly inside the vertex triangle (even the displayed bracket suffices). Mix the vertex populations with those barycentric weights. Since $`q`$ is fixed, the proposed policy optimizes the mixture and earns exactly the claimed fraction at all three vertices. Any uniform improvement would beat that optimum. The same worst-corner argument as in T304 extends the lower guarantee to every smaller $`q`$. The [rational checker](../notebook/P5-C005/vote_bound.py) isolates the root and verifies the equality polynomials.
+
+**How much precision does transfer need?** Keep the originally proposed $`b=.65p`$, $`l=.53`$, now computing the whole policy with a possibly inaccurate dispute frequency $`p`$. If the premise of T304 holds at the **true** $`q`$, the following are rigorous lower guarantees as a function of $`|p/q-1|`$.
+
+| Relative error at most | 2.3% | 5% | 8% | 12% | 13.5% | 20% |
+|---|---:|---:|---:|---:|---:|---:|
+| Fraction secured | .75 | .70 | .64 | .54 | .50 | .32 |
+
+**Certificate.** For $`v=p(1-p)`$ and $`d=q(1-q)`$ the true gain is
+
+```math
+-\frac{(e-b)^2}2+\frac23 v
+\left[3l^2\{dk+(q-p)(e-b)\}
+-l^3\{2v+(1-2p)(q-p)\}\right].
+```
+
+Take the tangent of the optimized payoff in **affine joint-law coordinates** $`(q,e,P(M=1,Z=1))`$, using $`dk=P(M=1,Z=1)-qe`$. The fixed policy attains that tangent. It is still enough to check the three truth vertices. Subtract the proposed fraction times $`C k^3`$ and multiply by $`3(1-q)/(2q^2)`$. Write $`p=qz`$. Each resulting polynomial in $`q,z`$ is checked directly over $`[0,1/6]\times[1-\delta,1+\delta]`$. On rescaling each axis to $`[0,1]`$, convert a monomial $`x^i`$ to Bernstein coefficients $`\binom{j}{i}/\binom{n}{i}`$ for $`j=0,\ldots,n`$ at the polynomial's degree $`n`$ in that axis. All coefficients are strictly positive by [exact rational arithmetic](../notebook/P5-C005/vote_bound.py). Since the product basis is nonnegative and sums to one, this covers the continuous rectangle.
+
+A [stream of actions](anonymous_acts.md) can supply such an estimate without showing the judgments. [The data check](crowd_transfer.md) also tries unchanged policy transfer.
