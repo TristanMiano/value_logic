@@ -148,3 +148,12 @@ python v5/notebook/P5-C005/tag_audit.py
 ```
 
 Set `$bikeZip` to the local UCI Bike Sharing ZIP described above. Both passed. [The matched ceilings](../../results/reading_ceiling.md) use standard library arithmetic on stored rational proposals, checks of feasibility and two inequalities per comparison. The largest gap was below $`3\cdot10^{-10}`$ of variance. The additional fixed-reader attack closes the low-floor gap within $`4\cdot10^{-9}`$. Optional `--fit` regenerates proposals with NumPy and SciPy. Near-empty cells made a direct root search unreliable. The search uses an additional optimization step for the casual evening share with five bins. No optimizer convergence is needed by the checker. The label tests and scope are in [T344](../../results/tag_small.md). Rational checks on the finite designs, floating printout for the hundred-question entropy formula. [T334](../../results/billing_bit.md) is analytic.
+
+## Access rights and the cost of checking the transfer itself
+
+```powershell
+python v5/notebook/P5-C005/fee_audit.py
+python v5/notebook/P5-C005/reference_cost.py $cache
+```
+
+Both passed. [Fee comparison](../../results/fee_recorder.md). Enumerated all cost cells for 600 rational markets with disjoint fee bands and checked the exact four squared gains including the private-signal and known-regime controls. Finite upper budgets are integer counts. Entropy rates displayed numerically. [Reference audit](../../results/reference_audit.md). The second command uses the judgment cache described above. Verified population ranges by counting all ordered pairs with rational weights. Exact inequalities for both plans, binomial tails by integer sums, log bounds from the odd atanh series with a geometric remainder. Policy checks use vertex laws and the T306 payoff formula. These are mathematical power and cost claims, without a newly collected sample. Reran `vote_transfer.py`, `marker_finite.py` and `end_classes.py` with the final display changes. All passed, including wider grids for the finite comparison.

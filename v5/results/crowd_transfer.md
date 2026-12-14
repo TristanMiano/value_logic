@@ -50,6 +50,8 @@ Direct calibration credits both orientations. Estimate both-wrong probability am
 
 The panel beat the fixed rule on 52.7% of redraws. Its mean advantage was about $`.00000079`$ case stakes per later decision. At one stake per extra vote the 25,000 extra judgments would take roughly **32 billion** future decisions to repay. Conversely a dedicated two-vote pilot at one stake per vote, without any reuse, needs roughly 18 million later decisions just to cover its 10,000 stakes out of the full measured increment. These illustrative break-evens scale linearly with vote cost. If the first customer has already paid for the data, only the incremental collection and transfer costs belong to the second. There is no evidence of those actual prices here.
 
+[Later analysis of reference costs](reference_audit.md) compares checking the shared-error premise with checking that the decision actually keeps three quarters of the available increment. It uses this measured region to design a new test, without using it as an independent replicate.
+
 ### Stress tests
 
 * After **two other opinions agreed** the held-out pair disputed 6.84% of the time and $`e/q=.593`$. The rule trained on that subset retained 99.58%. After an earlier dispute the corresponding values were **25.83%**, .709 and 89.25%. The forecast boundary failure is in frequency. Selection used a disjoint earlier pair, preserving exchangeability. It costs two extra reports if unavailable.
