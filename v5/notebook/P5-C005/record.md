@@ -38,3 +38,6 @@ At 165.28 credited minutes the [prior comparison](../../results/votes_review.md)
 
 
 At 178.83 credited minutes a [finite dimension](../../results/how_many_prices.md) and [sharp family](../../results/another_receipt.md) govern how many observed decisions impose the same pressure as a judge's entire private plan. [T322–323](../../results/partial_access.md) distinguish the case where the judge knows the fact from cases where it only has clues. [T324](../../results/two_prices.md) shows that a second fee and act already detect any discrepancy in the ceilings, with a quantitative bound. [Prior comparison](../../results/receipts_review.md). Continue with gain under actual arrivals, freedom of ends, broader consequences and proof audit across results.
+
+
+At 188.31 credited minutes [T325](../../results/arrival_groups.md) turns one pressure threshold into a quantitative reader on independent arrivals, using a [volume identity with close precedents](../../results/centered_requests.md). [T326–327](../../results/eight_receipts.md) locate actual two-visit recovery in the four-clue market between 0.697% and 0.755% of variance at two thirds of available earnings. Dropping prices requires eight actions to match the pressure of two. Continue with freedom of ends and critical review of the strongest connections and rivals across the portfolio.

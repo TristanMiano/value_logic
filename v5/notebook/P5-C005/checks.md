@@ -116,3 +116,16 @@ python v5/notebook/P5-C005/receipts.py
 ```
 
 Passed with NumPy and SciPy. [T319–320](../../results/how_many_prices.md) use independent request draws on a frozen plan. The finite check enumerates all 64 response patterns and imposes moment equalities through degree $`k`$ directly. All 32 program pairs agreed to within $`10^{-7}`$ at the predicted observation count versus all six requests. Eight use three target labels. The [four clues](../../results/partial_access.md) also reproduce $`1/54,1/36,1/36`$ at one, two and six. Separate exact rational integration found 24 strictly different one and full thresholds in 100 small two-by-two fixtures. This is a test of cases, not an estimate of prevalence. The hinge identity and bound passed 11,400 rational tests after avoiding conversion to float at zero. The [strict examples](../../results/another_receipt.md) were checked by enumeration and exact arithmetic at sizes 2–10. The [quantitative two-receipt proof](../../results/two_prices.md) is analytic.
+
+
+## Ordinary arrivals and unpriced repeats
+
+```powershell
+python v5/notebook/P5-C005/receipt_volume.py
+python v5/notebook/P5-C005/receipt_bounds.py
+python v5/notebook/P5-C005/receipt_moments.py
+```
+
+Passed. First tests the [T325 marginal identity](../../results/centered_requests.md) on exact finite laws of dimensions one through four, including ties for which discarding the boundary fails. It checks two generic directions on each fixture. Second reads [integer witnesses](receipt_bounds.json) and verifies [T326](../../results/eight_receipts.md) with the standard library, including 773, 87,032, 100 and 100 branch nodes for the four conditional minima. The exact forecast gain bound divided by binary variance exceeds 0.00697300 and the upper example gives less than 0.007545. Third checks T327 including polynomial inequalities and directed bounds for non-grid prices. First and third use SymPy.
+
+Optional candidate generation uses NumPy, SciPy and Clarabel 0.11.1 (`python v5/notebook/P5-C005/receipt_fit.py`). Its last output line gives the JSON proposal. Checked that regenerating reproduced the stored integers here. Other software may change them. The generator maximizes a lower envelope over trial plans with second-order cone constraints bounding score squares. For the upper example it takes multipliers on the trial constraints as proposed mixture masses and adds a little slack. Local optimization proved unreliable for validating the envelope. The exact verifier discards all solver assertions about optimality.
