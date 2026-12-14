@@ -4,7 +4,7 @@
 
 ## One active task
 
-- [ ] **P5 — READY FOR SYNTHESIS recommended at bounded scope.** [P5-C004](v5/notebook/P5-C004/record.md) is complete. [Cumulative assessment and change since C003](v5/notebook/P5-C004/assessment.md) · [Current case and proposed argument](v5/FRONTIER.md) · [Results by question](v5/results/README.md) · [Stopped clock](v5/notebook/P5-C004/timing.jsonl). Await Tristan's decision on assembly of the one paper. Phase 5 remains open.
+- [ ] **P5 — IN PROGRESS**. [P5-C005](v5/notebook/P5-C005/record.md) is active with a 240-minute engaged research minimum. Check the [observed balance](v5/notebook/P5-C005/timing.jsonl) before resuming. Tristan selected a further round before writing. The [C004 recommendation](v5/notebook/P5-C004/assessment.md) remains on record. [Current case](v5/FRONTIER.md) · [Results](v5/results/README.md).
 
 The [standing brief](v5/BRIEF.md) preserves the author's research instructions and the December 11 mathematical proposals. The [charter](v4/CHARTER.md), especially Drift, and [aim balance](v4/AIM_BALANCE.md) govern. Read the [founding essays](posts/), [original conversations](llm_convos/README.md) and the relevant [Phase 4 results](v4/results/README.md). Use [exploration mode](v4/EXPLORATION_MODE.md). The [Phase 4 paper](paper_v4.md) and [decisions](v4/decisions/) are starting evidence. This plan records no new decision on an earlier phase.
 
