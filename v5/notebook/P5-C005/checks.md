@@ -107,3 +107,12 @@ python v5/notebook/P5-C005/vote_depth.py
 ```
 
 Passed. The first script tested [T311–314](../../results/switching_sources.md) against exact integration of optimal events and costs. A first attempted perturbation still had equal subset masses. The script checks distinctness explicitly for the reported example. The second uses [rational beta moments](../../results/deeper_review.md) of the posterior discrepancy after each binary review count. It checks zero regret before the proposed first break, the analytic factorial lower bound and the limiting cap, and enumerates short counterexamples. See [priority review](../../results/depth_review.md).
+
+
+## Observing the same private plan repeatedly
+
+```powershell
+python v5/notebook/P5-C005/receipts.py
+```
+
+Passed with NumPy and SciPy. [T319–320](../../results/how_many_prices.md) use independent request draws on a frozen plan. The finite check enumerates all 64 response patterns and imposes moment equalities through degree $`k`$ directly. All 32 program pairs agreed to within $`10^{-7}`$ at the predicted observation count versus all six requests. Eight use three target labels. The [four clues](../../results/partial_access.md) also reproduce $`1/54,1/36,1/36`$ at one, two and six. Separate exact rational integration found 24 strictly different one and full thresholds in 100 small two-by-two fixtures. This is a test of cases, not an estimate of prevalence. The hinge identity and bound passed 11,400 rational tests after avoiding conversion to float at zero. The [strict examples](../../results/another_receipt.md) were checked by enumeration and exact arithmetic at sizes 2–10. The [quantitative two-receipt proof](../../results/two_prices.md) is analytic.
