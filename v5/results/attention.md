@@ -50,7 +50,7 @@ For the first step expand the relative entropy, using $`I=E\,{\rm KL}(q\Vert{\rm
  P_\lambda=\max_J \{F_\beta(J)-L_\lambda(r(J))\}.
 ```
 
-Include $`L_\infty(r)=k(0,r)=-\tfrac12\log(1-r^2)`$. All maxima may be taken in the feasible box. Then
+Include $`L_\infty(r)=k(0,r)=-\tfrac12\log(1-r^2)`$. All maxima may be taken in the feasible box. Indeed for fixed $`u`$, $`\log Z-k(u,r)`$ is the average of the two conditional log partition functions given $`Y`$ with probabilities $`(1\pm u)/2`$, minus $`k(u,0)`$. Each partial derivative is between $`-1`$ and $`1`$. The quadratic penalty therefore makes clipping to $`|J_e|\le\beta_e`$ weakly beneficial. Then
 
 ```math
  B^*(\delta)=\max\left\{0,\sup_{\lambda>0}

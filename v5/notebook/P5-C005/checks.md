@@ -139,3 +139,12 @@ python v5/notebook/P5-C005/fee_faces.py
 ```
 
 Passed. Both use the rational clipping routine of [source_switch.py](source_switch.py), requiring NumPy for that import. The first verified [the inverse criterion](../../results/freedom_and_facts.md) on all 33,792 assignments in 12 fixtures with eight or twelve cases. A first comparison of diameter omitted one grade in the checking formula. After correcting the two-grade count, it verified the maximizers in the homogeneous examples. [The larger counts](../../results/counting_ends.md) use exact integers, displaying base-two logarithms to avoid underflow. The second tested the [fee intervention](../../results/raising_prices.md) on the worked example, then compared [the tree criterion](../../results/fee_test.md) with the projection test for 176 fee and probability configurations.
+
+## Matched 2012 ceilings and label designs
+
+```powershell
+python v5/notebook/P5-C005/bike_oracle.py $bikeZip
+python v5/notebook/P5-C005/tag_audit.py
+```
+
+Set `$bikeZip` to the local UCI Bike Sharing ZIP described above. Both passed. [The matched ceilings](../../results/reading_ceiling.md) use standard library arithmetic on stored rational proposals, checks of feasibility and two inequalities per comparison. The largest gap was below $`3\cdot10^{-10}`$ of variance. The additional fixed-reader attack closes the low-floor gap within $`4\cdot10^{-9}`$. Optional `--fit` regenerates proposals with NumPy and SciPy. Near-empty cells made a direct root search unreliable. The search uses an additional optimization step for the casual evening share with five bins. No optimizer convergence is needed by the checker. The label tests and scope are in [T344](../../results/tag_small.md). Rational checks on the finite designs, floating printout for the hundred-question entropy formula. [T334](../../results/billing_bit.md) is analytic.
