@@ -157,3 +157,12 @@ python v5/notebook/P5-C005/reference_cost.py $cache
 ```
 
 Both passed. [Fee comparison](../../results/fee_recorder.md). Enumerated all cost cells for 600 rational markets with disjoint fee bands and checked the exact four squared gains including the private-signal and known-regime controls. Finite upper budgets are integer counts. Entropy rates displayed numerically. [Reference audit](../../results/reference_audit.md). The second command uses the judgment cache described above. Verified population ranges by counting all ordered pairs with rational weights. Exact inequalities for both plans, binomial tails by integer sums, log bounds from the odd atanh series with a geometric remainder. Policy checks use vertex laws and the T306 payoff formula. These are mathematical power and cost claims, without a newly collected sample. Reran `vote_transfer.py`, `marker_finite.py` and `end_classes.py` with the final display changes. All passed, including wider grids for the finite comparison.
+
+## What two good matching services force each school to retain
+
+```powershell
+python v5/notebook/P5-C005/schools_check.py
+python v5/notebook/P5-C005/visits.py
+```
+
+Both passed. Rational chord, corner, entropy and endpoint enclosures for [T350](../../results/balanced_schools.md) and [T351](../../results/school_reader.md), importing the previous interval checker. The initial helper required log arguments at most six. Used a factor of two to put the largest reciprocal inside its domain. Exact enumeration of the limiting ordinary decisions in [T352](../../results/school_visit.md) at all twelve fee cells, checking the band identity for one through seven encounters. Neither code tests convergence at finite file sizes.
