@@ -52,3 +52,15 @@ The first three process 2011 only. [Predictions](bike_plan.md), [tables](bike_ru
 ## Archive interpretation
 
 Run `python v5/notebook/P5-C005/interpreting.py` for the finite grouping comparison and rational power-series bounds on the price example. Six small maxima reproduced and the rate difference lies strictly inside (.00497271, .00497273). This supports [T276](../../results/interpretation_value.md) and [T279](../../results/cost_of_conventions.md). The [proof audit](../../results/archive_review.md) covers the asymptotic results and their predecessors separately.
+
+## Naming by matching
+
+```powershell
+python v5/notebook/P5-C005/category_bounds.py
+python v5/notebook/P5-C005/one_relation.py
+python v5/notebook/P5-C005/known_fee.py
+python v5/notebook/P5-C005/direct_fee.py
+python v5/notebook/P5-C005/larger_cap.py
+```
+
+All passed. First script proves the positive ternary margin by eight rational subintervals. Second and third enclose the two tight-cap saddles within $`10^{-10}`$ by rational upper and lower bounds. Fourth checks the recorded-fee formulas by separate numerical integration of each type, including three other parameter choices. Fifth encloses the larger-cap one-observation value to $`2\cdot10^{-10}`$. For candidate values I used constrained optimization of conditional-mean gains over hidden label fractions and action probabilities in each cell and solved the stationary equations including the tangent in the fee proof. The enclosures test feasibility and the bounds directly and do not rely on successful optimization. Scope and assumptions in [the review](../../results/categories_review.md).
