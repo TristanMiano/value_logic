@@ -30,3 +30,21 @@ python v5/notebook/P5-C005/one_fuel.py
 ```
 
 Passed using NumPy and SciPy. [Specialization](../../results/specialization.md) and [visit counts](../../results/probe_scale.md) have analytic proofs. The grid and binomial examples are floating computations. The grid checks profit, not the leakage of all near-optimal procedures. The observed payoff diagnostic was below .000003 at all 16 mixtures. The last command accepts the same optional UCI ZIP as `outside.py`, which I supplied. It imports C004's pinned data and mesh helpers. It checked 173 projection corners at each of two shifts, all relevant deeper-file prices below −.005 and the [exact one-bit minimax brackets](../../results/fuel_limit.md) at three profit floors.
+
+## Measured shift patterns, modeled purchases
+
+Environment for the numerical work here was Python 3.13.14, NumPy 2.2.5, SciPy 1.15.3, scikit-learn 1.6.1. The following commands accept the same optional local UCI Bike Sharing ZIP and otherwise use the public URL. I supplied a local ZIP. The [loader](bike_data.py) checks SHA-256 of the hourly member, validates day and total fields and applies the [specified exclusions](bike_design.md). H. Fanaee-T, [Bike Sharing, UCI](https://doi.org/10.24432/C5W894), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). New calendar contrasts, intraday selections, policy experiments and predictions.
+
+```powershell
+python v5/notebook/P5-C005/bike_data.py
+python v5/notebook/P5-C005/bike_market.py
+python v5/notebook/P5-C005/bike_freeze.py
+python v5/notebook/P5-C005/bike_test.py
+python v5/notebook/P5-C005/bike_proof.py
+python v5/notebook/P5-C005/bike_cal.py
+python v5/notebook/P5-C005/bike_beyond.py
+```
+
+The first three process 2011 only. [Predictions](bike_plan.md), [tables](bike_rules.json) and scoring functions frozen in [4cab13dd](https://github.com/TristanMiano/value_logic/commit/4cab13dd250fd1828ba5c04ce303787b6b65e432) before running the last four on the 2012 observations. All run with assertions enabled. The uncommitted period before the freeze included reading public descriptions and interpreting the 2011 outcomes. This is a within-project historical holdout.
+
+[Main results](../../results/shifts.md) and [controls](../../results/shift_controls.md). All 36 earlier readings reproduced. The rational checker uses a separate formula, data reader and frozen tables shared. I corrected an outward bound transcribed from a rounded number (.02973999… was initially tested at .02974, now .02973). It certifies all 18 full-history guarantees, six short-history fee-fifth workday guarantees, eight upper opponents and the one-third workday comparison. The subsequent exact calculation checks [the beyond-calendar reversal](bike_beyond.py). Other numerical rows use floating calculations. Printout labeled `nan` for a .005 floor means infeasible. Forecast comparisons condition on the measured years. Simulation in [the calibration check](bike_cal.py) integrates out later visits and varies only the earlier visits.
