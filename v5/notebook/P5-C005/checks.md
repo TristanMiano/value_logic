@@ -64,3 +64,12 @@ python v5/notebook/P5-C005/larger_cap.py
 ```
 
 All passed. First script proves the positive ternary margin by eight rational subintervals. Second and third enclose the two tight-cap saddles within $`10^{-10}`$ by rational upper and lower bounds. Fourth checks the recorded-fee formulas by separate numerical integration of each type, including three other parameter choices. Fifth encloses the larger-cap one-observation value to $`2\cdot10^{-10}`$. For candidate values I used constrained optimization of conditional-mean gains over hidden label fractions and action probabilities in each cell and solved the stationary equations including the tangent in the fee proof. The enclosures test feasibility and the bounds directly and do not rely on successful optimization. Scope and assumptions in [the review](../../results/categories_review.md).
+
+## Inferring purposes and population together
+
+```powershell
+python v5/notebook/P5-C005/single_offer.py
+python v5/notebook/P5-C005/information_shape.py
+```
+
+Both passed. [Exact results and scale](../../results/test_review.md) include all determinant and grid counts. The first program certifies finite test designs by expansion of polynomial determinants in the unknown prior. It tests identification on data with merged atoms and compares the gross purchasing gains of other evidence sources. The inverse draws on the whole price law. The second integrates finite posterior laws, independently checks cubic moment expressions, and checks the exact inequality as well as equality along a binary family. It does not verify the continuous argument by itself.
