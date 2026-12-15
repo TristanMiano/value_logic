@@ -1,8 +1,10 @@
 # Start or resume Phase 6
 
-[Last completed round](notebook/P6-C001/record.md) · [Assessment](notebook/P6-C001/assessment.md) · [Handoff](notebook/P6-C001/handoff.md) · [Live status](../TODO_v6.md)
+[Last completed round](notebook/P6-C002/record.md) · [Assessment](notebook/P6-C002/assessment.md) · [Handoff](notebook/P6-C002/handoff.md) · [Live status](../TODO_v6.md)
 
-Copy one instruction, adjusting the duration or ID as appropriate.
+**P6-C002 stopped with zero outstanding.** The current recommendation is READY FOR SYNTHESIS under the [bounded claim](notebook/P6-C002/assessment.md). Await Tristan's decision. If synthesis is requested, use the [argument and reproduction map](notebook/P6-C002/handoff.md) without starting a research clock. If another recurrence is requested the next unused ID is P6-C003. No Phase 7 activation.
+
+For further research, copy one instruction, adjusting the duration or ID as appropriate.
 
 - “Run one Phase 6 recurrence with a one-hour engaged research minimum.”
 - “Run one Phase 6 recurrence with a two-hour engaged research minimum.”
