@@ -2,6 +2,51 @@
 
 [One task](../TODO_v6.md) · [Instructions](BRIEF.md) · [Evidence](results/README.md) · [Start or resume](CONTINUE.md) · [Phase 7, deferred](../v7/PLAN.md)
 
+## After P6-C002 · READY FOR SYNTHESIS at a bounded scope
+
+[Decision](notebook/P6-C002/assessment.md) · [Proof review](notebook/P6-C002/review.md) · [Handoff and reproduction](notebook/P6-C002/handoff.md) · [Research record](notebook/P6-C002/record.md). The four-hour floor is met. No further round, manuscript or Phase 7 work has been started.
+
+**A judgment can learn its meaning from the jobs that consume it.** A buyer bidding only on the usefulness of an inspection can be forced to retain which reply is good news. [The calculation itself](results/return.md) can return a judgment usable in a further calculation. [Changing the next customer's convention](results/resale.md) while keeping every training price unchanged took a new learned bid from earning 1.316¢ to losing .881¢. Changing it back at deployment restored 1.317¢. This is native reuse in a designed market. [Choosing informative prices instead](results/tariffs.md) gives a customer another effective way to move the information.
+
+**A customer who adds no new price information can still make facts more important.** If the dealer must act, a second customer with the opposite goal can improve the sharp worst-case factual guarantee by a factor equal to the number of distinctions. The [coefficient](results/stakes.md) and [ordinary-scale result](results/scale_use.md) describe different regimes. At fixed substantial prediction error the advantage shrinks. Even one customer suffices to require all the facts for perfect performance with any positive action share.
+
+### Frontier ledger
+
+| ID | Rung | Candidate and status | Discriminating question |
+|---|---|---|---|
+| A | Framing | **Promising.** The uses a judgment must survive give it operational meaning. | Does selection of these uses emerge from paid experience? |
+| A1 | Structural | **Promising.** [Minimal width and opportunities](results/return.md) can make a returned state serve as a primitive. | Can a small set of attainable jobs replace a uniform continuum with known error? |
+| A2 | Instance | **Promising.** [Same-learner intersections](results/together.md) span actions and new logical depth. | Do the joint frequencies replicate on new reports and a predeclared depth threshold? |
+| A3 | Structural | **Live.** Wider states support a behavioral language through [substitution under tests](results/audit.md). | Do affordable probes certify the most important downstream uses when causes overlap? |
+| B | Framing | **Promising.** Responsibility and the task partition jointly select which facts are worth learning. | Will learning from actual consequences realize the optimal pressure? |
+| B1 | Structural | **Promising.** [A redundant customer](results/stakes.md) can change the penalty for forgetting a sign. | What becomes of the sharp coefficient with correlated signs and endogenous task selection? |
+| B2 | Instance | **Promising.** [Half the book](results/scale_use.md) can keep counts alone, with an opposing customer partly closing the incentive gap. | Can we compute the best finite-error frontier for all posterior laws at a fixed average accuracy? |
+| C | Framing | **Live.** The learner may create its own informative comparisons. | Does it discover early questions and exploit the answers without a supplied planner? |
+| C1 | Structural | **Promising.** [Teachers can switch places](results/choosing.md) with confidence, cost or another opportunity to ask. | Can a buyer infer the switch from selected rather than exhaustive settlement records? |
+| C2 | Instance | **Promising.** A [one-coordinate student](results/stops.md) can support buying lessons at depth six from one-step examples. | Can it learn the stopping procedure as well as the conditional judgments? |
+| D | Framing | **Live.** Reliability may be represented by activation regions or distributed across a sequence. | Does the learned change follow the boundary of valid use when demand moves? |
+| D1 | Structural | **Wounded.** Accessible hidden information alone is evidence of what training taught. | Compare [initialized and trained states](results/precision.md) at the same precision and acquisition cost. |
+| D2 | Instance | **Promising.** [Protection against concentrated faults](results/reader_test.md) produced response changes at the predicted locations. | Does the role move with errors at equal clean choices and generalize across content? |
+
+### Lessons from failures and successors
+
+| Tested candidate and lesson | Sibling repair | Broader successor |
+|---|---|---|
+| **Dead at instance.** Perfect price-only competence in a general wide state guarantees reuse. A [route marker](results/return.md) can erase everything on the second use. | Ask the [two position questions](results/sides.md) and exercise both roles in training. | Compare distributions by the value of a [whole future decision](results/audit.md). |
+| **Wounded.** Two tests determine a pure relabeling repair in trained dealers. In the [fresh test](results/positions.md) the proposed repair harmed many flagged fits. | Test partial association and [opposite standards](results/renewal.md). | [Renew a file selectively](results/renew.md) when a diagnosis is too uncertain to act on directly. |
+| **Dead at instance.** Keeping a hidden judgment until later dominates every early price message. [Four changed questions](results/tariffs.md) recovered the gain. | Compare the fixed panels through an optimal noisy reader. | Learn a menu and charge for its measurements and computation. |
+| **Wounded.** Extra capacity or a useful probe is adequate evidence of better inquiry. [Initial features](results/precision.md) already transfer and [wide estimates](results/stops.md) can induce costly overbuying. | Reissue through the learner's own bid and hold a fixed reference price. | Treat precision and eligibility to perform future tasks as part of the economic experiment. |
+| **Wounded.** The worst factor predicts a typical large difference. Its sharp witness may be exponentially rare. | Compare half-book erasure and the sign error remaining at a specified tolerance. | [Optimize under an information budget](results/scale_use.md) instead of optimizing a ratio at vanishing loss. |
+
+### Candidate decision questions
+
+1. **C · New learning test.** Will an agent buy more informative combinations before learning the goal when it must also act? Withhold buyers and assignments. Compare net gain, equal-cost reallocation, matched direct supervision, ordinary calibration and receipt-only acquisition.
+2. **A1 · Mathematical check.** Can a nonprimitive output escape the forced component under the exact hypotheses of [Result 210](results/opposite_error.md)? Independently reconstruct the degree argument, the two sectors of XOR and the threshold agreement on every rank. A genuine escape changes the proposed paper.
+3. **B2 · Quantitative extension.** Is retaining only counts on lower-payoff records optimal at specified ordinary error? Solve the finite posterior allocation problem for small sizes first. Seek both an optimality certificate and a strict improvement.
+4. **D · Alternative empirical route.** Do economic boundaries predict held-out changes in use when the action on ordinary inputs is fixed? Intervene on naturally generated matched evidence, with initialized and full-output controls. Prefer this route if the paid-choice mechanism would already be supplied by the experimental design.
+
+**Aim-balance self-review.** I kept the active claim at the level of paid use of judgments and its logical consequences. The ledger separates sharp existence results, specific failed forecasts, comparative cost and autonomous discovery. The recommendation recognizes positive transfer and the inexpensive alternatives. It leaves the choice of synthesis or further work with Tristan.
+
 ## After P6-C001 · REPEAT when authorized
 
 **A collection of judgments can specify a belief through the answers a state would give on further work.** A direct agent can be paid only to guess whether a fault occurred. A second agent decides only whether to check that guess. To combine reports, both may need to know *which* fault the evidence favors. That is already enough for a shared operation, with room for [different ends](results/ends.md).

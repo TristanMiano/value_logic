@@ -2,7 +2,7 @@
 
 ## One continuing task
 
-- [ ] **P6 · Study the judgments a practical learner uses to make further judgments.** REPEAT · [P6-C001 complete](v6/notebook/P6-C001/assessment.md) · [P6-C002 next](v6/notebook/P6-C001/handoff.md), unstarted pending authorization. No open clock.
+- [ ] **P6 · Study the judgments a practical learner uses to make further judgments.** [READY FOR SYNTHESIS](v6/notebook/P6-C002/assessment.md) at the stated bounded scope. P6-C002 stopped with zero outstanding. Await Tristan's decision. [Handoff](v6/notebook/P6-C002/handoff.md).
 
 [Standing brief](v6/BRIEF.md) · [Start or resume](v6/CONTINUE.md) · [Current case](v6/FRONTIER.md) · [Evidence index](v6/results/README.md) · [Deferred Phase 7](v7/PLAN.md)
 
@@ -17,3 +17,4 @@ The questions are starting points within one task. Use the [clock rules](v4/RECU
 | Round | Question and thesis | Verified research | Finding and next decision |
 | --- | --- | --- | --- |
 | [P6-C001](v6/notebook/P6-C001/record.md) | Can one job force an update, and will a learner use it? C6 with C1–C3, C7. | [246.779 min](v6/notebook/P6-C001/timing.jsonl) of 240, stopped | One binary job can determine Bayesian composition. Which job teaches better reverses with the evidence. [REPEAT](v6/notebook/P6-C001/assessment.md) to test whether a learner will choose its own comparisons. |
+| [P6-C002](v6/notebook/P6-C002/record.md) | When does using a judgment teach an agent to preserve it? C6 with C1–C3, C5 and C7. | [240.212 min](v6/notebook/P6-C002/timing.jsonl) credited of 240 after [deductions](v6/notebook/P6-C002/record.md), stopped | Price-only training taught reuse. Opposing customers can strengthen pressure on facts even at redundant prices. [READY FOR SYNTHESIS](v6/notebook/P6-C002/assessment.md). Will learners choose the informative tests themselves? |
