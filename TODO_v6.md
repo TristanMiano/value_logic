@@ -1,0 +1,19 @@
+# Value Logic Phase 6 · Are judgments made of judgments?
+
+## One continuing task
+
+- [ ] **P6 · Study the judgments a practical learner uses to make further judgments.** REPEAT · [P6-C001 complete](v6/notebook/P6-C001/assessment.md) · [P6-C002 next](v6/notebook/P6-C001/handoff.md), unstarted pending authorization. No open clock.
+
+[Standing brief](v6/BRIEF.md) · [Start or resume](v6/CONTINUE.md) · [Current case](v6/FRONTIER.md) · [Evidence index](v6/results/README.md) · [Deferred Phase 7](v7/PLAN.md)
+
+> Neural networks trained to make successful practical judgments develop internal representations that can themselves function as collections of judgments. The composition of these representations gives rise to increasingly general evaluative operations, of which probabilistic and classical logical inference are special cases.
+
+The [charter](v4/CHARTER.md), especially Drift, [aim balance](v4/AIM_BALANCE.md) and [exploration mode](v4/EXPLORATION_MODE.md) govern. Seek the strongest faithful positive mechanism and identify the assumptions and alternatives that control its reach. C6 is central. Ask how judging earlier assessments changes the facts an agent needs (C1–C3), how the agent uses and combines them, and how much freedom of choice survives (C7). Preserve [Phase 5's conjecture](v6/BRIEF.md) as a second lens. The [Phase 5 manuscript assessment](v5/report/assessment.md) leaves its formal completion to Tristan.
+
+The questions are starting points within one task. Use the [clock rules](v4/RECURRENCE.md) for each authorized round, normally a four-hour research minimum. Preserve unfinished balances. End a completed round with the [cumulative decision](v6/BRIEF.md#end-every-completed-recurrence-with-a-decision) and one row below. Tristan decides on synthesis, phase closure and any later activation of Phase 7.
+
+## Recurrences
+
+| Round | Question and thesis | Verified research | Finding and next decision |
+| --- | --- | --- | --- |
+| [P6-C001](v6/notebook/P6-C001/record.md) | Can one job force an update, and will a learner use it? C6 with C1–C3, C7. | [246.779 min](v6/notebook/P6-C001/timing.jsonl) of 240, stopped | One binary job can determine Bayesian composition. Which job teaches better reverses with the evidence. [REPEAT](v6/notebook/P6-C001/assessment.md) to test whether a learner will choose its own comparisons. |

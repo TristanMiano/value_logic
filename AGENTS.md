@@ -12,7 +12,16 @@ search for constructions, and perform its end-of-task review after every task,
 including documentation edits. The author approved the charter on November 8,
 2026.
 
-**Phase 5 has one continuing research task.** Start at [TODO_v5.md](TODO_v5.md)
+**For current work start at [TODO_v6.md](TODO_v6.md).** Phase 6 asks
+whether judgments are made of judgments. Follow its [standing brief](v6/BRIEF.md),
+[continuation](v6/CONTINUE.md), [frontier](v6/FRONTIER.md) and
+[exploration mode](v4/EXPLORATION_MODE.md). Inspect the active record, handoff
+and observed balance first. Resume the same unfinished cycle. Use the
+[recurrence procedure](v4/RECURRENCE.md) with Phase 6 paths and the authorized
+duration, four engaged hours by default. Preserve both conjectures. The
+[Phase 7 program](v7/PLAN.md) is deferred until Tristan activates it.
+
+**For Phase 5 work**, start at [TODO_v5.md](TODO_v5.md)
 and use [the continuation prompt](v5/CONTINUE.md). Follow the author's
 [standing research brief](v5/BRIEF.md), including its cumulative assessment,
 and [exploration mode](v4/EXPLORATION_MODE.md) under the charter. Preserve the
