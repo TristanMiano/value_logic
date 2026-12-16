@@ -88,8 +88,8 @@ def value(model,x,mask=None):
     return model(torch.from_numpy(x),torch.from_numpy(mask)).numpy().clip(0.,1.)
 
 
-def train(seed,pairs,d,kind,h,rich,steps,batch=48,full=False):
-    u=world(pairs,d,seed)
+def train(seed,pairs,d,kind,h,rich,steps,batch=48,full=False,users=None):
+    u=world(pairs,d,seed) if users is None else users
     b=len(u)
     rng=np.random.default_rng([201222,seed,h,d])
     model=(Max if kind=='max' else Sets)(rng,b,d,h)
