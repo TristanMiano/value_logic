@@ -50,10 +50,10 @@ def choose(bid):
     return np.where(bid.max(-1)>FEE,bid.argmax(-1),2)
 
 
-def records(work,rates,pairs,volume,hidden,seed,label):
+def records(work,rates,pairs,volume,hidden,seed,label,horizon=TEST,transfer=None):
     size=len(rates)*pairs*2
     rows=np.arange(size)
-    sign,n,y=world(rates,pairs,TRAIN+COMPARE+TEST,volume,seed)
+    sign,n,y=world(rates,pairs,TRAIN+COMPARE+horizon,volume,seed)
     who,fav,n0,s0=priors(size//2,48.)
     mu=PRI[who]
     schools=[Student(np.random.default_rng([seed,6]),s0/n0,hidden,'full',obj)
@@ -67,6 +67,9 @@ def records(work,rates,pairs,volume,hidden,seed,label):
     fixed=np.zeros_like(total)
     anchor=np.zeros((2,size))
     for t in range(TRAIN+COMPARE):
+        if t==TRAIN:
+            first=schools[0].x.copy()
+            assert np.array_equal(first,schools[1].x)
         live=PAY[sign[t].repeat(2),who]
         h1,v=schools[0].read(schools[0].x)
         h2,w=schools[1].read(schools[1].x)
@@ -107,25 +110,33 @@ def records(work,rates,pairs,volume,hidden,seed,label):
     # separate future histories. The client selects before these are simulated.
     fees=np.array([0.,0.,COST,COST])[:,None]
     best=(earned*4/COMPARE-fees).argmax(0)
-    record=[]
-    inputs=[schools[j//2].x.copy() for j in range(4)]
-    for t in range(TRAIN+COMPARE,TRAIN+COMPARE+TEST):
-        actual=PAY[sign[t].repeat(2),who]
-        data=[]
-        for j in range(4):
-            h,v=schools[j//2].read(inputs[j])
-            b=evidence(v,v)[1][j%2]
-            take=choose(b)
-            net,realized,num,yes=evaluate(v,b,take,actual,mu,n[t],y[t])
-            inputs[j]=features(num,yes,take,'full')
-            data.append([net,realized,take])
-        record.append(data)
+    def deploy(initial,start):
+        record=[]
+        inputs=[initial.copy() for j in range(4)]
+        for t in range(start,TRAIN+COMPARE+horizon):
+            actual=PAY[sign[t].repeat(2),who]
+            data=[]
+            for j in range(4):
+                h,v=schools[j//2].read(inputs[j])
+                b=evidence(v,v)[1][j%2]
+                take=choose(b)
+                net,realized,num,yes=evaluate(v,b,take,actual,mu,n[t],y[t])
+                inputs[j]=features(num,yes,take,'full')
+                data.append([net,realized,take])
+            record.append(data)
+        return np.asarray(record,dtype=np.float32)
+
+    record=deploy(schools[0].x,TRAIN+COMPARE)
+    # Exploratory counterfactual. Commit immediately for both windows.
+    direct=deploy(first,TRAIN)
+    if transfer is not None:
+        transfer(work,schools,sign,n,y,who,mu,best,hidden)
     np.savez(work/f'retainer_{label}_{hidden}.npz',rates=rates,
              size=pairs,volume=volume,hidden=hidden,seed=seed,
              learn=periods[0]/TRAIN,judge=periods[1]/COMPARE,
              panel=total*4/COMPARE,observed=earned*4/COMPARE,fixed=fixed/COMPARE,
              bids=total_bid/COMPARE,disagree=erased/COMPARE,
-             best=best,anchor=anchor/COMPARE,log=np.asarray(record,dtype=np.float32))
+             best=best,anchor=anchor/COMPARE,log=record,direct=direct)
 
 
 if __name__=='__main__':

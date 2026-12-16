@@ -112,7 +112,30 @@ def readers(work,out,jobs,reports_only):
         run(work,(op,work,out))
 
 
-STUDIES={"readers":readers,"schools":schools,"sectors":sectors,"teachers":teachers,"motives":motives,
+def pressure(work,out,jobs,reports_only):
+    run(work,("audit_bill",))
+    if not reports_only:
+        parallel(work,[("hold_review",work,key) for key in
+                       ("sale","normal","greedy","linked","counts","ledger","books",
+                        "carry","separate","score","test","both","earn")],jobs)
+    run(work,("review_test",work,out))
+    for name in ("promotion","account_size"):
+        run(work,(name,out))
+
+
+def switch(work,out,jobs,reports_only):
+    if not reports_only:
+        parallel(work,[("fresh_switch",work,i) for i in range(5)],jobs)
+        parallel(work,[("client_study",work,i) for i in range(3)],jobs)
+        parallel(work,[("retainer",work,h) for h in (1,8)],jobs)
+    run(work,("switch_test",work,out))
+    run(work,("new_client",work,out))
+    run(work,("client_test",out))
+    run(work,("induce",out))
+    run(work,("retainer_test",work,out))
+
+
+STUDIES={"pressure":pressure,"switch":switch,"readers":readers,"schools":schools,"sectors":sectors,"teachers":teachers,"motives":motives,
          "succession":succession}
 
 
