@@ -1,0 +1,15 @@
+# A last test without the artificial tickets
+
+P6-C003 · Codex (GPT-6). New question after the [archival comparison](../../results/reask.md), before pricing a third opinion. Same [CIFAR-10H pools and restrictions](../../results/referees.md). Previously studied disputes and saved flexible pair judges. Simulated policies. All distinct-answer pairs, conditional uniform pair per eligible image, then uniform image. Keep a given seed's final peer-trained pair verdict as the default in all conditions. Exact ties go to first. The buyer can pay a fee and sample a third report, then switch to the other proposed answer only if this new voter favors it. Settle by a distinct fourth voter or the image reference. Integrate purchases and settlements exactly over remaining voters.
+
+Use I for learning when to pay, II for the new measurement. Normally learn only from peer gains. Fit a single threshold on the final judgment gap, buying when confidence in the chosen side is low. Optimize net gain on I among never, always and a one-cent grid from −2 to 2. Earlier checkpoints at 0, 100 and 400 forecast the same default, using their signed gap for the final winner against the loser. Compare a full peer forecaster on the same two reports, thresholding its implied gap or the probability of the alternative. Also use the product of predicted alternative probability and its advantage. This last rule neglects dependence.
+
+Stronger rivals fit expected peer gains with boosted trees on 65,536 equally item-weighted draws with replacement from I, with both reports ordered by the final decision. Input the old hidden files, full forecast and probabilities of both answers, original features or features plus the gap and predicted probabilities. These compare practical inputs under plausible readers, with different capacities and sampling. Privileged rivals train on reference outcomes in I, use the actual expected peer gain for individual items in II, or know the reference and vote frequencies in II. Only the last gives the reference ceiling for this prescribed switch rule.
+
+Primary 12¢. Other fees 6,18,24¢ for sensitivity. Fourteen comparisons, Student intervals at .05/14 and 5,000 percentile resamples on eligible II images (1,390), first averaging over the 12 fitted judges. Also show variation over judge fits. Conditional on people, prior data and rules, with dependence possible across images. Forecast gap over never, always, initial, step 100 and the two predictive thresholds for reference settlement. Within 1¢ in either direction of the raw, hidden, full forecast, augmented raw and reference-trained threshold. For peer settlement predict improvement over never, always and naive product.
+
+`python opinion.py` checks likelihoods by explicit enumeration and the selector by direct optimization. `python opinion.py DIR i` i=0–3 then `python opinion.py DIR`. Scikit-learn 1.6.1. No new raw observations. Human data remain outside Git.
+
+```text
+00fcf46efd17a3d9514db9ce093d9a9b53055da11e8f5b8a46aecb9baeac4b01  opinion.py
+```
