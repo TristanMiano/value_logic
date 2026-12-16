@@ -16,7 +16,7 @@ G_{H,\sigma}-G_{L,\sigma}&=.004-.018\sigma z.
 \end{aligned}
 ```
 
-For example, under L the yes probability for success is .20 plus the band sign times .18z, and the no probability is .63 minus that sign times .09z. Give these replies weights one and two thirds respectively. The failure buyer takes the complements. H uses .80 and .33 with opposite shifts.
+For example, under L the yes probability for success is .20 plus the band sign times .18z, and the no probability is .63 minus that sign times .09z. Weight yes by one third and no by two thirds. The failure buyer takes the complements. H uses .80 and .33 with opposite shifts.
 
 With a common prior, **both** favor H for immediate use if and only if $`|z|\le 2/9`$, allowing ties. Outside, the two favor different questions. Even there H maximizes the equally weighted sum if the two must share one. The cost of the common standard per buyer and job is
 
