@@ -1,8 +1,22 @@
 # Phase 7 · Open questions
 
-[Conjecture and questions](../TODO_v7.md) · [Evidence](results/README.md) · [P7-C002 assessment and signed reviews](notebook/P7-C002/assessment.md) · [Next experiment and alternative](notebook/P7-C002/handoff.md)
+[Conjecture and questions](../TODO_v7.md) · [Evidence](results/README.md) · [P7-C003 assessment and signed reviews](notebook/P7-C003/assessment.md) · [Next experiment and alternative](notebook/P7-C003/handoff.md)
 
-**After P7-C002, REPEAT recommended.** Opponents in a learning market can pay to investigate the same distinction. A separate exact model makes their first investigation profitable only together. Can they discover and sustain that arrangement themselves? [P7-C003](notebook/P7-C003/record.md) prioritizes the independent route D below.
+**After P7-C003, REPEAT recommended.** An agent may buy protection for a new interest even with good access to the evidence against its earlier use. The hardest new question is who gets to place that order. No further recurrence is active.
+
+| Open question | Lesson and status | Discriminating test |
+|---|---|---|
+| Who authorizes a priority? | [Founders buy careers](results/careers.md) that predictably depart from their original goals. [Incumbents pay for the departure](results/retirement.md) when given the vote. The causal connection is partial. | Give agents competing constitutions, development tests and a cheap power to amend. Measure who voluntarily cedes control when benefit or belief changes. |
+| Who funds a check on a shared rule? | [Two rival teachers](results/shared_judge.md) rarely appoint each other. [A single accuracy rule](results/two_exams.md) can win both votes. Joint demand can appear across tasks with no separate majority. | Link the C002 financing problem to competing interests. Test voluntary formation, dissent, free riding and withdrawal in a new domain. |
+| Is this a belief? | A [selective repair](results/succession_bids.md) undid apparent concern for survival. [Stable beliefs](results/wager.md) enable a controlled alternative and [minimum error bounds](results/belief_price.md) challenge cash-only explanations. | Let the operative decision maker reveal and revise conditional beliefs through multiple settlements while controlling the authority of its other outputs. |
+| Does knowledge remain an end? | [Acquired curiosity](results/curiosity.md) can buy less information. [Coupling choices](results/invoice.md) can separately increase pressure for accuracy in the original work. | Cross genuine discovery, tolerance for uncertainty and the right to decline news. Predict which unsuccessful probes buyers will preserve. |
+| Do discarded priorities return? | [Residual demand](results/return.md) can restore a goal after deletion. [Different kinds of record](results/tournament.md) and [small differences in influence](results/redirect.md) change which interest grows. | Remove names, remaining supporters and common representations separately. Look for independent re-creation on new tasks and quantify the role of chance. |
+| When does capacity change the direction? | [More expressive review](results/rigidity.md) can be too early. [Buying it repeatedly](results/rent.md) can protect an old end. [More hidden units](results/dialects.md) can preserve a partisan preference as well as truth. | Match competence and resources, vary planning and representation separately, and predict the value of a limited intervention under voluntary use. |
+| Does the motive itself matter? | [Prices reverse](results/grants.md) even as generosity increases. The interpretation of a price at identical behavior depends on the available counterfactuals. | Vary only unrealized opportunities, then hold even intended free behavior fixed. Seek a positive and a vanishing case under equal external payoffs. |
+
+## Earlier ledger · P7-C002
+
+[Assessment](notebook/P7-C002/assessment.md) · [Handoff](notebook/P7-C002/handoff.md). The independent route D motivated P7-C003. The joint funding question is still open.
 
 | Lead | Movement and lesson | Next discriminating observation |
 |---|---|---|

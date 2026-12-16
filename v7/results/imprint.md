@@ -24,7 +24,7 @@ At each age the agent chooses which short-horizon rule to use next. With probabi
 **Proposition 1.** Allow retention and two kinds of amendments. One adds a common score u to both rules. The other adds v only to commissioned work, at a writing charge c per assessed use of this amendment. No additional maintenance charge applies. Assume that both optimum increments are representable, the price support covers the resulting score differences and the incumbent rates the amendment. The best common increment is $`u=\alpha b F`$. The best conditional increment is $`v=bF`$. Specialize precisely when
 
 ```math
-c<\tfrac12\alpha(1-\alpha)b^2\operatorname{Var}(F),
+c<\tfrac12\alpha(1-\alpha)b^2\mathrm{Var}(F),
 ```
 
 breaking ties toward a common rule. To see this, by the lemma the respective mean squared discrepancies are $`(1-\alpha)\|u\|^2+\alpha\|u-bF\|^2`$ and $`\alpha\|v-bF\|^2`$. Complete the square, halve the loss and include the charge. The choice to keep the incumbent attains at most the common optimum. Free editing of **both** scores would also eliminate a reason to generalize to private work.

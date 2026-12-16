@@ -15,12 +15,12 @@ A single hidden layer of 2, 8 or 32 tanh units learns to predict receipts by bat
 For a nonconstant prediction with positive uncapped population slope, z is the orthogonal projection of centered T onto f. By [the choice lemma](imprint.md), paying to specialize is optimal below the following fee. The second quantity is the value of retaining a universal amendment if chosen.
 
 ```math
-c_* = .0008\,\rho^2\operatorname{Var}(T),\qquad
-B = .0032\,\rho^2\operatorname{Var}(T),\qquad
-\rho=\operatorname{corr}(f,T).
+c_* = .0008\,\rho^2\mathrm{Var}(T),\qquad
+B = .0032\,\rho^2\mathrm{Var}(T),\qquad
+\rho=\mathrm{corr}(f,T).
 ```
 
-The projection identity gives $`\langle z,T\rangle=\|z\|^2=\rho^2\operatorname{Var}(T)`$. Above the quality at which specialization pays, private retention instead drops to zero. The population check recomputes choices with true calibration and verifies these identities wherever the slope is interior.
+The projection identity gives $`\langle z,T\rangle=\|z\|^2=\rho^2\mathrm{Var}(T)`$. Above the quality at which specialization pays, private retention instead drops to zero. The population check recomputes choices with true calibration and verifies these identities wherever the slope is interior.
 
 Equal predictive skill need not give equal private behavior. Define skill as one minus centered squared prediction error divided by target variance. Take T = .5 + t, with t and an independent u each equally likely ±.2. Forecasts .5 + .6t and $`.5+.84t+\sqrt{.84\cdot .16}\,u`$ both have skill .84. Their squared correlations are 1 and .84. At fee multiple .88, the first specializes and the second adopts a private concern. Even equally skilled estimators can disagree about adopting an end.
 

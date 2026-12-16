@@ -10,7 +10,7 @@ Let $`d_i`$ be the true private proceeds on lesson i. Draw i and j independently
 
 Measure errors on the **difference** of receipts between the two offers. Assume transferable money and unchanged beliefs about the physical consequences of i and j across alternative appointees. Three ways to relax the forecasting standard give different minimum root mean squared errors.
 
-1. **One forecast per lesson.** Let $`e_i`$ be the error on i. Write w for the difference in the marginal distributions of which lesson is chosen under the two rules. The apparent improvement is $`w^\top e`$, and the squared error is $`2\operatorname{Var}(e_i)`$. The minimum is
+1. **One forecast per lesson.** Let $`e_i`$ be the error on i. Write w for the difference in the marginal distributions of which lesson is chosen under the two rules. The apparent improvement is $`w^\top e`$, and the squared error is $`2\mathrm{Var}(e_i)`$. The minimum is
    $`B/\sqrt{K\|w\|_2^2/2}`$.
 2. **One difference per offer.** Let $`U=\mathbb E[Z\mid i,j]`$. The forecast error may now depend on both lessons, even if relative values around a cycle no longer add to zero. The minimum is $`B/\sqrt{\mathbb E[U^2]}`$.
 3. **One difference per realized price.** Allow an error on the underlying receipts to depend even on the independent price paid. The minimum is $`B/\sqrt{\mathbb E[Z^2]}`$.

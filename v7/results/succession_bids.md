@@ -11,7 +11,7 @@ Train 96 new pairs of bidders under the earlier law. One quarter of future jobs 
 Given the rest of the offer, replace the old clipped bid s by its mean over the true conditional distribution of S variants. For identity comparisons use both orientations. For other pairs use all four combinations. Write d for the actual account difference. Subtract the two squared losses at uniform prices. The conditional gain from this revision is
 
 ```math
-\tfrac14\big(\operatorname{Var}(s)-2\operatorname{Cov}(s,d)\big).
+\tfrac14\big(\mathrm{Var}(s)-2\mathrm{Cov}(s,d)\big).
 ```
 
 When S cannot affect d this is always nonnegative. The gain in money is exactly the price an evaluator using its own current s as truth would pay to **prevent** the correction. On this latter standard the incumbent loses the variance term when its bids are averaged away. This conflict can be established even if the bids came entirely from predicting account proceeds. It illustrates why the choice of judge matters so much. Where S becomes relevant again, its covariance with the actual difference can reverse the prescription.
