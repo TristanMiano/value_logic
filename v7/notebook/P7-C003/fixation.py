@@ -1,4 +1,6 @@
-"""Exact rank comparisons and finite archive propagation. Codex (GPT-6)."""
+"""Rare rank comparisons and finite archive propagation. Historical center
+uses an additive surrogate for spreading. See fixation_rank for the corrected
+centered-rank law. Codex (GPT-6)."""
 from fractions import Fraction as F
 from pathlib import Path
 import sys
@@ -48,6 +50,10 @@ def probability(i,n,base):
     pop=x*b
     if base=='center':
         edge=4.*linear(b,h,r,0.)
+    elif base=='centered_rank':
+        wi=.5*(r*b+(1.-r)*pop)
+        wj=.5*(r*h+(1.-r)*pop)
+        edge=.5*(wi-wj)+(.5+2*wi*wj)*(h*h-b*b)/4
     elif base=='linear':
         edge=linear(b,h,r,0.)
     else:
@@ -74,10 +80,10 @@ def trials(work):
     out=[]
     n=256
     index=np.arange(n+1)
-    for k,label in enumerate(['raw','center','linear','shock']):
+    for k,label in enumerate(['raw','center','linear','shock','centered_rank']):
         p=np.array([probability(i,n,label) for i in index])
         for i in [1,32,128,200]:
-            yes=direct(i,n,.5 if label=='center' else 0.,label=='linear',
+            yes=direct(i,n,.5 if label.startswith('center') else 0.,label=='linear',
                        label=='shock',9141569+k*10+i)
             score=(yes-p[i])/np.sqrt(p[i]*(1-p[i])/750000)
             assert abs(score)<5.
@@ -95,8 +101,10 @@ def trials(work):
             x[active]=rng.binomial(n,p[x[active]])
         out.append(dict(type=label,neutral=1./n,fix=win,duration=life,
             wins=int((x==n).sum()),experiments=len(x),unresolved=((x>0)&(x<n)).sum()))
-    table(work,'count_checks',rows)
-    table(work,'fixation',out)
+    table(work,'count_checks',rows[:-4])
+    table(work,'fixation',out[:-1])
+    table(work,'count_rank',rows[-4:])
+    table(work,'fixation_rank',out[-1:])
 
 
 if __name__=='__main__':

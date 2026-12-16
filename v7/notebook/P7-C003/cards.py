@@ -1,4 +1,5 @@
-"""Endpoint choices or pair judgments, simulated by exact seat probabilities.
+"""Endpoint choices or pair judgments. Historical additive control and literal
+contests. The additive surrogate is not equivalent to rank. See tie_correction.md.
 P7-C003 · Codex (GPT-6)."""
 from pathlib import Path
 import numpy as np
@@ -70,8 +71,24 @@ def literal(y,r,p,school):
 
 
 @njit
-def evolve(x,y,r,p,direct,physical,school):
-    weights=reduce_pool(y,r,p)
+def rank_weights(y,r,p):
+    # Twice the expected margin against a random opponent is the relative
+    # change in the probability of occupying a seat.
+    n=len(y)
+    out=np.ones(n)
+    for j in range(4):
+        f=p if j==3 else (1.-p)/3.
+        avg=y[:,j].mean()
+        u=.25*(1.-y[:,j]**2)
+        w=.5*(r[j]*y[:,j]+(1.-r[j])*avg)
+        correction=np.mean(u*w)
+        out+=f*(w-.5*avg+u-u.mean()+4.*w*(.5*avg*u-correction))
+    return out*.5
+
+
+@njit
+def evolve(x,y,r,p,direct,physical,school,adjusted=False):
+    weights=rank_weights(y,r,p) if adjusted else reduce_pool(y,r,p)
     z=np.empty_like(x)
     edge=1. if direct else .5
     for i in range(len(y)):
@@ -104,7 +121,7 @@ def score(y,r,p):
 
 
 @njit(parallel=True)
-def simulate(n,rounds,p,r,direct,physical,seed):
+def simulate(n,rounds,p,r,direct,physical,seed,adjusted=False):
     result=np.empty((rounds,len(DAYS)+1,len(FIELDS)))
     for k in prange(rounds):
         np.random.seed(seed+k)
@@ -114,7 +131,7 @@ def simulate(n,rounds,p,r,direct,physical,seed):
         acc=np.zeros(len(FIELDS))
         ptr=0
         for j in range(1,4097):
-            x=evolve(x,y,r,p,direct,physical,school)
+            x=evolve(x,y,r,p,direct,physical,school,adjusted)
             decode(x,y,direct)
             if j==DAYS[ptr]:
                 result[k,ptr]=score(y,r,p)

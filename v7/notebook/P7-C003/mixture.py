@@ -1,4 +1,5 @@
-"""Infinite archive with a discretized amendment, exact contest integrals.
+"""Infinite archive with a discretized amendment. Historical center is the
+additive comparison. Use centered_rank for the corrected rank law.
 Codex (GPT-6), P7-C003."""
 from pathlib import Path
 import sys
@@ -20,6 +21,12 @@ def personal(b,d):
     for y in [-b[None,:],b[None,:]]:
         out+=.125*pos(min(1.,d)-y)
     return out
+
+
+def centered_rank(b,mu):
+    u=.25*(1.-b*b)
+    w=.5*(.2*b+.8*mu)
+    return .5*(w[:,None]-w[None,:])+(.5+2.*np.outer(w,w))*(u[:,None]-u[None,:])
 
 
 def kernel(b,mu):
@@ -48,9 +55,10 @@ def reflect(b):
 def simulate(n,mode):
     rows=[]
     b=np.linspace(-1.,1.,n)
-    if mode=='raw':
-        w=kernel(b,0.)
-        left,right=kernel(b,-1.),kernel(b,1.)
+    if mode!='center':
+        chance=kernel if mode=='raw' else centered_rank
+        w=chance(b,0.)
+        left,right=chance(b,-1.),chance(b,1.)
         v=(right-left)*.5
         u=(right+left)*.5-w
     else:
@@ -79,3 +87,4 @@ if __name__=='__main__':
         for n in [41,81,161,321]:
             total.extend(simulate(n,m))
     table(Path(sys.argv[1]),'mixture',total)
+    table(Path(sys.argv[1]),'mixture_rank',[row for n in (41,81,161,321) for row in simulate(n,'centered_rank')])
