@@ -1,6 +1,6 @@
 # P7-C001 · What do opponents choose to pay for?
 
-**Codex (GPT-6)** · Authorized by Tristan Miano on December 15, 2026 after [PR 69](https://github.com/TristanMiano/value_logic/pull/69) was merged at cc7e23cd0. First Phase 7 recurrence. No starting credit. **IN PROGRESS** · [Clock](timing.jsonl) · [Questions](../../../TODO_v7.md) · [Standing brief](../../EXPERIMENTS.md).
+**Codex (GPT-6)** · Authorized by Tristan Miano on December 15, 2026 after [PR 69](https://github.com/TristanMiano/value_logic/pull/69) was merged at cc7e23cd0. First Phase 7 recurrence. No starting credit. **COMPLETE · REPEAT recommended** · [Clock](timing.jsonl) · [Questions](../../../TODO_v7.md) · [Standing brief](../../EXPERIMENTS.md).
 
 **Decision.** Should the next investigation center on what opposing ends teach in common, or on the division of control over learned judgments? [Earlier evidence](../../PLAN.md) measures usefulness to an experimenter and does not identify voluntary demand. A shared lesson that retains demand when the source changes would favor the former. Changes of willingness to pay as identical advice becomes binding, predicted by what each buyer can do with it, would favor the latter. Both can occur. Mere passive similarity or arbitrary selection of a menu item would motivate a different study of access, memory or adoption.
 
@@ -11,3 +11,25 @@
 **Clock.** Minimum 240 engaged minutes. Forecast roughly 190 empirical, 25 mathematical and 25 literature minutes plus uncredited setup, waiting and reporting as needed. No future round authorized. Check the last runtime, observed balance, latest studies and open questions on resumption. Windows last boot 2026-12-14T01:22:42.500Z at setup.
 
 **Setup self-review.** I reviewed the charter, founding interpretation, previous plan, supplied experimental proposal and live instructions. The main risk was to turn an ambitious inquiry into a list of simulations or to declare the paper ready from one useful experiment. The TODO keeps the eight substantive questions, the full idea bank and independent publication and research decisions. It invites strong conditional results in either direction and requires testing the apparent mechanism and its boundaries. Phase 6 completion remains Tristan's decision. Setup earns zero credit.
+
+## Observed completion
+
+[Clock](timing.jsonl) · [Evidence by question](../../results/README.md) · [Reproduction](reproduce.md) · [Publication assessment](assessment.md) · [Handoff](handoff.md)
+
+The clock began 2026-12-16 01:40:11 UTC and stopped at 06:10:25 UTC. Both observations were on December 15 Pacific time. One start and one stop. Elapsed 270.232 minutes. Credited **240.08467849 minutes**, 14,405,080,709,400 ns, outstanding zero. Empirical 190.478 minutes (79.34%), definitions and proofs 32.329, literature 17.278. The difference includes 25 explicit deductions totaling 1,485 seconds, excluded intervals and overhead. No credit for setup or closing. Long replays ran alongside other research. No research credit was added for computation itself.
+
+All 159 observations used the same runtime string. The Windows clock helper records the boot ID as unknown, so I also checked the OS boot timestamp against the opening record. It matched. The monotonic readings increased throughout. The largest observation interval was 497.165 seconds and the maximum absolute discrepancy with the whole-second UTC differences was below .90 seconds. The observations and conservative allowances are an activity record, not independent attestation.
+
+## Decisions that changed
+
+| Opening view | Discriminating result | Revised direction |
+|---|---|---|
+| Common near-best rewards suggest shared teaching value. | [Paid lessons](../../results/contracts.md) gain demand with experience. Opponents sometimes reject even slight common authority. | Keep both hypotheses. The recurring distinction is the service that can be put to local use. Test it against the strongest affordable substitute. |
+| Better teachers should be more useful to everyone. | [Scheduling](../../results/dispatch.md) reverses the sign as later control changes. [Closer substitutes](../../results/preservation.md) can remove demand for retaining the opponent. | Forecast from what the representation preserves, including tie information. Failed [checking predictions](../../results/checking.md) rule out quoting a universal effect size. |
+| Persistent purchases can signal endorsement. | [Backup histories](../../results/memory.md) change durable direct ratings. [Teacher deletion](../../results/erasure.md) separates ongoing use from the price of correction. | Require a private renewal under intervention and understanding. Preserve the genuine shared demand for remedies. |
+| More agreement at one charge suggests closer interests. | [Same future opportunities](../../results/example.md) give more action disagreement and smaller price-averaged distance. A stricter payoff margin removes much apparent conflict. | Track decisions, prices and realized opportunity losses together. |
+| Decisions alone can reveal which practice is preferable. | [Common prices](../../results/common_prices.md) permit sharp bounds, [paired questions](../../results/probes.md) identify two needed quantities and [controlled prices](../../results/quotes.md) are cheaper still. | The unresolved comparison is voluntary demand for inquiry under realistic rights to test and revise. |
+
+The evidence snapshot is 2648ea25e. Detailed scope, confidence procedures and failed margins are in the linked results. Each question retains obligations in the [frontier](../../FRONTIER.md). **No further round is authorized.**
+
+**Aim-balance self-review.** I checked the original question, setup changes, scientific records, scope of the conclusions and continuity instructions. The strongest positive interpretation concerns independently useful common judgments. I paired the search for agreement with tests for conflicting actions and informative specialization, and the history failures with constructive tests of correction, evidence collection and alternatives. I corrected an overbroad reading of renewal and added the price and materiality checks. Many agents learn only a restricted response to a prescribed goal. The next tests must leave room for new evidence to produce stronger alignment, stable differences or abandonment of the proposed service.

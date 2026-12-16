@@ -1,5 +1,7 @@
 # Start or resume Phase 7
 
+**No active clock.** [P7-C001](notebook/P7-C001/record.md) completed 240.08467849 engaged minutes. [Clock](notebook/P7-C001/timing.jsonl) · [Assessment](notebook/P7-C001/assessment.md) · [Handoff](notebook/P7-C001/handoff.md). REPEAT recommended. P7-C002 is available only after authorization. Preserve the first scoped evidence at 2648ea25e. The next priority is voluntary purchase of evidence for revising a judgment. Keep the alternative test of acquired ends in view.
+
 Use [the TODO](../TODO_v7.md) for the active pointer. Read the [charter including Drift](../v4/CHARTER.md), [aim balance](../v4/AIM_BALANCE.md), [exploration mode](../v4/EXPLORATION_MODE.md), [founding essays](../posts/), [conversations](../llm_convos/README.md), [starting evidence](PLAN.md), [experimental brief](EXPERIMENTS.md), [claims](results/README.md), [frontier](FRONTIER.md), latest record, observations, assessment and handoff. Use the actual checkout. Preserve prior results and unrelated work. Research by Codex must identify the model actually doing it.
 
 The experimental brief is the December 15, 2026 author-supplied proposal `Phase_7_experiments.md` (source SHA-256 `17cbdc730c1373318c282844edc2d6c113ad8b7be2be3ec07e449802ef2f2ebf`), with portable inline math delimiters. The charter and the author's later directions govern. Treat benchmarks as predictions until tested on agents. The issue is what agents do when given a genuine chance to learn otherwise.
