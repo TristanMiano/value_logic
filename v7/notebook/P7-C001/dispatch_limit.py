@@ -53,6 +53,6 @@ if __name__=="__main__":
     import csv
     rows=[r for k in (0,2) for r in ideal(k)]
     with (Path(sys.argv[1])/"ideal.csv").open("w",newline="") as out:
-        w=csv.DictWriter(out,fieldnames=tuple(rows[0]))
+        w=csv.DictWriter(out,fieldnames=tuple(rows[0]),lineterminator="\n")
         w.writeheader()
         w.writerows(rows)

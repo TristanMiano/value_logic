@@ -117,7 +117,7 @@ class Pairs:
 def save(path,rows):
     import csv
     with path.open("w",newline="") as f:
-        w=csv.DictWriter(f,fieldnames=tuple(rows[0]))
+        w=csv.DictWriter(f,fieldnames=tuple(rows[0]),lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
 
