@@ -65,7 +65,7 @@ def inverse(model,X):
 
 def ordered(weights):
     def apply(z):
-        return (np.sort(z,axis=-1)@weights[:,None,:,None])[...,0]
+        return np.einsum('...d,kd->k...',np.sort(z,axis=-1),weights)
     return apply
 
 
