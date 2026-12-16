@@ -28,6 +28,14 @@ def game_runs(work):
             yield "choice","run",work,name,width,101,24
         yield "guard","run",work,name,32,101,24
         yield "why","run",work,name,101,24
+        for i in (0,1):
+            yield "renew",work,name,64,i,1,8,2
+        for n in (64,512):
+            for i in range(5):
+                yield "renew",work,name,n,i,101,64,4
+        for n,i in ((512,0),(64,1),(64,2),(64,4)):
+            yield "persist","run",work,name,n,i
+            yield "matched","run",work,name,n,i
     for name in ("gravity","connect"):
         yield "guard","run",work,name,32,501,48
         yield "why","run",work,name,501,48
@@ -47,6 +55,12 @@ def reports(work,out):
     yield "guard","confirm",work,out
     yield "score_guard",work,out
     yield "why","report",work,out
+    yield "paths",work,out
+    yield "withdraw",work,out
+    yield "reserve",work,out
+    yield "persist","report",work,out
+    yield "matched","report",work,out
+    yield "audit_paid",work
 
 
 def run(*jobs):
