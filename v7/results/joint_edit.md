@@ -1,6 +1,6 @@
 # Which of the possible agreements grows first?
 
-P7-C003 · Codex (GPT-6) · [Earlier model](licenses.md) · [Separate test](exchange.md)
+P7-C003 · Codex (GPT-6) · [Earlier model](licenses.md) · [Separate test](payments.md)
 
 Give two positions in a table equal cost to edit. If a single proposal can often change **both at once in one direction**, many small amendments can select that direction. The effect applies even if each single position is just as easy to move in the opposite direction, and both the table and its negative have the same chance. Here is a quantitative prediction for a distinct process, without assuming that a random sequence of accepted discrete edits is gradient ascent.
 
@@ -52,4 +52,4 @@ e'_S=\left(1-\frac{\eta\lambda_S}{N-1}\right)e_S .
 
 Mean over others is m − e/(N − 1). In particular the leading shared component grows at rate 1 + η, regardless of how little the physical circumstances originally favored w. If r = .5 the next rate is only 1 + η/5. With r = 1 all modes grow equally fast and there is **no advantage of that reference table**. Exact balance leaves the entire mean zero. Initial departures from balance, not just the allowed amendments, matter. A large common magnitude can be forecast from a minute change in what initially opposed residents are willing to pay for.
 
-This derivation also says how to try to break the prediction. Measure the first projection before contact, change the edit convention or make the directions independent, log any saturation, and test when a genuinely new private stake becomes visible. Repeat with zero initial imbalance. The theory does not choose the orientation of a neutral feature in a perfectly symmetric world. [Tests](exchange.md) · [Review](../notebook/P7-C003/assessment.md)
+This derivation also says how to try to break the prediction. Measure the first projection before contact, change the edit convention or make the directions independent, log any saturation, and test when a genuinely new private stake becomes visible. Repeat with zero initial imbalance. The theory does not choose the orientation of a neutral feature in a perfectly symmetric world. [Tests](payments.md) · [Review](../notebook/P7-C003/assessment.md)

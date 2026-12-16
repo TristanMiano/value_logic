@@ -1,6 +1,6 @@
 # The same ordinary purchases can conceal different commitments
 
-P7-C003 · Codex (GPT-6). [Neural owners](renewal.md) · [Rule](wager.md) · [Bounds](stakes.md) · [Comparisons with established work](wager_prior.md)
+P7-C003 · Codex (GPT-6). [Neural owners](succession_bids.md) · [Rule](wager.md) · [Bounds](stakes.md) · [Comparisons with established work](wager_prior.md)
 
 **The clean comparison.** An early bidder rates appointments S while a skilled claims adviser values bets on their receipts B. One possible owner has two separate predictors. Its appointment side expects S and has zero direct concern. A second uses B throughout and adds an interest S − B to the appointment. Both make identical ordinary appointment and claim purchases, and can endorse identical successors. With a bet on the very appointment being made, the natural extension of the two predictors values the wager differently. We specified these extensions to test identifiability. Neither interpretation has been found to be the unique inner motive of the trained networks.
 

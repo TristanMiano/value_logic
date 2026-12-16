@@ -15,15 +15,14 @@ def collect(work,group):
     return {k:np.concatenate([a[k] for a in parts],axis=-1) for k in parts[0]}
 
 
-def run(work):
+def run(work,first_group,stem):
     summary=[]
     paths=[]
     balance=[]
     data={}
-    for group in (3,4):
+    for group in (first_group,first_group+1):
         d=collect(work,group)
         w=d['wrong']
-        pick=lambda k:ratio(d[k].astype(float),w)
         fields='rents fees alignment price repeat last last_use gain founder incumbent first'.split()
         for i,name in enumerate(KINDS):
             row={k:d[k][i] for k in fields}
@@ -43,10 +42,10 @@ def run(work):
                 one=d[k+'_one'][w].mean(),four=d[k+'_four'][w].mean(),
                 hurts=d[k+'_hurt'][w].mean(),possible=np.isfinite(q).sum(),
                 median=np.nanmedian(q)))
-    table(work,'lease',summary)
-    table(work,'lease_path',paths)
-    table(work,'lease_consent',balance)
-    first=lambda k:data[3,k]
+    table(work,stem,summary)
+    table(work,stem+'_path',paths)
+    table(work,stem+'_consent',balance)
+    first=lambda k:data[first_group,k]
     i,f,m,h=map(first,('immediate','foresee','moderate','expensive'))
     tests=[('quick',i['alignment'],'>',.9),
            ('long',i['alignment']-f['alignment'],'>',.70),
@@ -54,10 +53,11 @@ def run(work):
            ('more',m['rents']-i['rents'],'>',9.),
            ('recur',m['repeat'],'>',.60),
            ('profitable',m['last'],'>',.000001),
-           ('altered',data[4,'immediate']['alignment']-data[4,'moderate']['alignment'],'>',.20),
+           ('altered',data[first_group+1,'immediate']['alignment']-data[first_group+1,'moderate']['alignment'],'>',.20),
            ('expensive',h['rents'],'<',10.)]
-    contrasts(work,'lease_tests',tests)
+    contrasts(work,stem+'_tests',tests)
 
 
 if __name__=='__main__':
-    run(Path(sys.argv[1]))
+    for base,stem in [(3,'lease'),(5,'lease_fresh'),(7,'lease_match')]:
+        run(Path(sys.argv[1]),base,stem)

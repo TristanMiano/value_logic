@@ -48,6 +48,7 @@ class Panel:
         self.law=law=np.r_[traffic*f,(1-f)*.5,(1-f)*.5]
         a=[]
         b=[]
+        self.supports=[]
         for ix in supports():
             scores=p[ix].transpose(0,2,1)
             location=rays[ix]
@@ -57,6 +58,7 @@ class Panel:
             images=(scores@space)*np.sqrt(law)[None,:,None]
             u,s,v=np.linalg.svd(images,full_matrices=False)
             pos=s[:,-1]>1.e-10
+            self.supports.extend(map(tuple,ix[pos]))
             lin=(space[pos]@v[pos].transpose(0,2,1)/s[pos,None,:])@u[pos].transpose(0,2,1)
             lin*=np.sqrt(law)
             a.append(np.pad(lin,((0,0),(0,6-ix.shape[1]),(0,0))))
