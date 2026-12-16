@@ -2,7 +2,7 @@
 
 [Conjecture and questions](../TODO_v7.md) · [Evidence](results/README.md) · [P7-C002 assessment and signed reviews](notebook/P7-C002/assessment.md) · [Next experiment and alternative](notebook/P7-C002/handoff.md)
 
-**After P7-C002, REPEAT recommended.** Opponents in a learning market can pay to investigate the same distinction. A separate exact model makes their first investigation profitable only together. Can they discover and sustain that arrangement themselves? No round is active.
+**After P7-C002, REPEAT recommended.** Opponents in a learning market can pay to investigate the same distinction. A separate exact model makes their first investigation profitable only together. Can they discover and sustain that arrangement themselves? [P7-C003](notebook/P7-C003/record.md) prioritizes the independent route D below.
 
 | Lead | Movement and lesson | Next discriminating observation |
 |---|---|---|

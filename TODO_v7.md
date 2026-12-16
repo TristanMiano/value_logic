@@ -4,7 +4,7 @@ Every task closes with signed reviews of [aim balance §6](v4/AIM_BALANCE.md#6-e
 
 **When agents with different beginnings and purposes develop independently, do their judgments about what is worth caring about become more alike? What do they come to value, why, and how does the answer change with the world and the capacities of the agent?**
 
-- [ ] **P7 · The empirical convergence of values.** One continuing investigation toward one integrated paper. **P7-C002 COMPLETE · REPEAT recommended, awaiting authorization** · [Assessment](v7/notebook/P7-C002/assessment.md) · [Handoff](v7/notebook/P7-C002/handoff.md) · [Observed time](v7/notebook/P7-C002/timing.jsonl) · [Continuation procedure](v7/CONTINUE.md) · [Frontier](v7/FRONTIER.md) · [Claims and evidence](v7/results/README.md)
+- [ ] **P7 · The empirical convergence of values.** One continuing investigation toward one integrated paper. **P7-C003 IN PROGRESS** · [Current inquiry into ends](v7/notebook/P7-C003/record.md) · [Observed time](v7/notebook/P7-C003/timing.jsonl) · [Continuation procedure](v7/CONTINUE.md) · [Frontier](v7/FRONTIER.md) · [Claims and evidence](v7/results/README.md)
 
 [Charter](v4/CHARTER.md) · [Aim balance](v4/AIM_BALANCE.md) · [Exploration](v4/EXPLORATION_MODE.md) · [Original plan](v7/PLAN.md) · [Full experimental brief](v7/EXPERIMENTS.md) · [Phase 6 handoff](v6/report/assessment.md)
 

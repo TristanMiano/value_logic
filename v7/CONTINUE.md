@@ -1,6 +1,6 @@
 # Start or resume Phase 7
 
-**No active round. P7-C002 complete.** [Record](notebook/P7-C002/record.md) · [Observed time](notebook/P7-C002/timing.jsonl) · [Assessment](notebook/P7-C002/assessment.md) · [Handoff](notebook/P7-C002/handoff.md). Zero balance. REPEAT recommended. Open P7-C003 only with Tristan's authorization. Preserve the first scoped evidence at 2648ea25e and the second round's science through 5e25eca18.
+**P7-C003 active.** [Record](notebook/P7-C003/record.md) · [Observed time](notebook/P7-C003/timing.jsonl). Resume the verified balance. Tristan prioritizes actual changes of ends and their convergence, the independent route in the [previous handoff](notebook/P7-C002/handoff.md). [P7-C002 assessment](notebook/P7-C002/assessment.md). Preserve the first scoped evidence at 2648ea25e and the second round's science through 5e25eca18.
 
 Use [the TODO](../TODO_v7.md) for the active pointer. Read the [charter including Drift](../v4/CHARTER.md), [aim balance](../v4/AIM_BALANCE.md), [exploration mode](../v4/EXPLORATION_MODE.md), [founding essays](../posts/), [conversations](../llm_convos/README.md), [starting evidence](PLAN.md), [experimental brief](EXPERIMENTS.md), [claims](results/README.md), [frontier](FRONTIER.md), latest record, observations, assessment and handoff. Use the actual checkout. Preserve prior results and unrelated work. Research by Codex must identify the model actually doing it.
 
