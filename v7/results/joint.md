@@ -14,7 +14,7 @@ E[(v_i-P)(C-B)]=E[P(B-C)]\ge0.
 
 For a cutoff h, subtract $`hE[B-C]=0`$ on the right. The integrand $`(P-h)(B-C)`$ is nonnegative on both sides of h. The gain is strictly positive if the lottery sometimes passes up a lower price while buying at a higher one. An equivalent price-saving procedure needs only the purchase frequency and the price distribution. With one fixed price there is no saving. A judge with the right to decide everything alone can prefer to keep that right.
 
-For prices uniform on an interval of length L, suppose the chosen judge's purchase threshold T is independent of price and clipped to the interval. Buying below $`E[T]`$ preserves purchase frequency. Expected price outlay for threshold x is $`(x^2-l^2)/(2L)`$ where l is the lower endpoint. The saving to **each** judge is $`\operatorname{Var}(T)/(2L)`$. The more the two rules disagree, the more both may pay for this form of compromise. Whether the external scorer already approves of their common purchase rate is immaterial to that comparison.
+For prices uniform on an interval of length L, suppose the chosen judge's purchase threshold T is independent of price and clipped to the interval. Buying below $`E[T]`$ preserves purchase frequency. Expected price outlay for threshold x is $`(x^2-l^2)/(2L)`$ where l is the lower endpoint. The saving to **each** judge is $`\mathrm{Var}(T)/(2L)`$. The more the two rules disagree, the more both may pay for this form of compromise. Whether the external scorer already approves of their common purchase rate is immaterial to that comparison.
 
 ## Who should decide what a successor does?
 
@@ -30,10 +30,10 @@ Relative to a lottery with those weights the saving for both judges is $`\lambda
 
 ## What information must the compromise preserve?
 
-Suppose cases s differ. The lottery can now act on a threshold $`T(s,j)`$, varying with the case and the assigned judge j. Keep a common independent uniform price. Compute the cheap-purchase rule **within each case** and each judge still saves $`E[\operatorname{Var}(T\mid s)]/(2L)`$, averaging over cases. If instead we pool all cases and keep just one total frequency, judge i gains
+Suppose cases s differ. The lottery can now act on a threshold $`T(s,j)`$, varying with the case and the assigned judge j. Keep a common independent uniform price. Compute the cheap-purchase rule **within each case** and each judge still saves $`E[\mathrm{Var}(T\mid s)]/(2L)`$, averaging over cases. If instead we pool all cases and keep just one total frequency, judge i gains
 
 ```math
-\frac{\operatorname{Var}(T)-2\operatorname{Cov}(v_i(s),T)}{2L}.
+\frac{\mathrm{Var}(T)-2\mathrm{Cov}(v_i(s),T)}{2L}.
 ```
 
 This follows by expanding expected value under the two thresholds. The price saving is now larger. Losing the ability to match purchases to high-value cases can cost even more. The sign test is exact, including for an observer outside the lottery. It extends to any grouping of cases by averaging the corresponding within-group expressions. The formula needs the value contrast per case to be independent of price and not to depend on which judge was appointed.

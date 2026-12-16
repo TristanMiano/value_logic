@@ -10,7 +10,7 @@ The necessary and sufficient feasibility condition is $`K+L\ge n`$. Put A alone 
 
 ## Sharp range of a common judgment
 
-Let the dispatcher report $`S=\operatorname{sign}(K_1-K_2)`$, with an independent fair coin on equality. Use no public signal. Write $`h(k)=P(K<k)-P(K>k)`$. Local B's signed gain over a coin from following A is
+Let the dispatcher report $`S=\mathrm{sign}(K_1-K_2)`$, with an independent fair coin on equality. Use no public signal. Write $`h(k)=P(K<k)-P(K>k)`$. Local B's signed gain over a coin from following A is
 
 ```math
 W=\frac{E[S(L_1-L_2)]}{n}=\frac{2}{n}E[h(K)L].

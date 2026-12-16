@@ -125,8 +125,18 @@ def procedure(work):
 
 
 def procedure_tables(work,out):
-    for s in ("office7","office_pulse","cap_test"):
+    for s in ("office7","office_pulse","cap_test","example7"):
         yield s,work,out
+
+
+def information(work):
+    yield "erase7",work,"count",32,7601,7665
+
+
+def information_tables(work,out):
+    for s in ("price7","detect7","finite7","probes7","ranking7","quote7","quote_error"):
+        yield s,work,out
+    yield "audit_rank",
 
 
 def reports(work,out):
@@ -170,6 +180,7 @@ def reports(work,out):
     yield from teaching_tables(work,out)
     yield from course_tables(work,out)
     yield from procedure_tables(work,out)
+    yield from information_tables(work,out)
 
 
 def run(*jobs):
@@ -195,5 +206,6 @@ if __name__=="__main__":
     if args.external:
         run(("prior",args.external,work/"pvi"),("agreement",work/"pvi",args.external,dest/"prior.csv"))
     if not args.reports_only:
-        run(*game_runs(work),*scheduling(work,dest),*backups(work),*records(work),*teaching(work),*courses(work),*procedure(work))
+        run(*game_runs(work),*scheduling(work,dest),*backups(work),*records(work),*teaching(work),*courses(work),*procedure(work),
+            *information(work))
     run(*reports(work,dest))

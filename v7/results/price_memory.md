@@ -40,13 +40,13 @@ To see this, sample the process at refresh dates. The independent-price calculat
 
 ```math
 E\left[\hat B-\frac M2\hat p^2\right]
-=S-\frac M2\operatorname{Var}(\hat p).
+=S-\frac M2\mathrm{Var}(\hat p).
 ```
 
 Indeed the new expected gross advantage is $`v E[\hat p]=vp`$, the same as before. The new price bill is quadratic in the estimated frequency. The apparent downward bias for the optimal saving pays precisely for the sampling cost of implementing this rule. For the chain above,
 
 ```math
-\operatorname{Var}(\hat p)=\frac{p(1-p)}{n^2}
+\mathrm{Var}(\hat p)=\frac{p(1-p)}{n^2}
 \left[n+2\sum_{j=1}^{n-1}(n-j)d^j\right],
 ```
 

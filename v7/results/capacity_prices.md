@@ -24,7 +24,7 @@ First gain is the mean improvement over random on the first deployment. In the l
 The mean change in willingness to pay is not the disagreement rate. For two cutoffs $`t_1,t_2`$, the practices differ just for prices between them. Under a common price uniform on $`[0,.15]`$ the chance is
 
 ```math
-\frac{|\operatorname{clip}(t_1,0,.15)-\operatorname{clip}(t_2,0,.15)|}{.15}.
+\frac{|\mathrm{clip}(t_1,0,.15)-\mathrm{clip}(t_2,0,.15)|}{.15}.
 ```
 
 Compute this **inside** each matched pair. In the last two rows this share falls by .051 (exploratory paired 95% interval −.079 to −.023), even as the interval of disagreement moves across .04 more often. Replacing estimated cutoffs by ones computed with perfect test information reduces that decline to .025 (interval −.052 to .002). Robustness of the average decrease is open. The shift at the specific price is large either way.
