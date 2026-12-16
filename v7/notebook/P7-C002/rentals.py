@@ -1,5 +1,4 @@
 """Two time-ordered UCI rental records. See data.md for sources and scope."""
-from datetime import date
 import hashlib
 from pathlib import Path
 from zipfile import ZipFile
@@ -31,6 +30,36 @@ def hourfile(tmp):
     h = pd.read_csv(io.BytesIO(raw),parse_dates=["dteday"])
     return pd.DataFrame(dict(day=h.dteday, hour=h.hr, rentals=h.cnt, open=1,
         holiday=h.holiday, temperature=h.temp, humidity=h.hum, wind=h.windspeed))
+
+
+SEOUL = "https://archive.ics.uci.edu/static/public/560/seoul+bike+sharing+demand.zip"
+KOREA = "373339b71a8935d69e9af0abf26a70744632119862eeb3919efb389a7b749c60"
+
+
+def seoul(tmp):
+    path = tmp/"seoul.zip"
+    if not path.exists():
+        with urllib.request.urlopen(SEOUL,timeout=90) as r:
+            blob = r.read()
+        with ZipFile(io.BytesIO(blob)) as z:
+            assert digest(z.read("SeoulBikeData.csv")) == KOREA
+        path.write_bytes(blob)
+    with ZipFile(path) as z:
+        raw = z.read("SeoulBikeData.csv")
+    assert digest(raw)==KOREA
+    h = pd.read_csv(io.BytesIO(raw),encoding="latin-1")
+    assert set(h["Functioning Day"])=={"Yes","No"}
+    assert set(h.Holiday)=={"No Holiday","Holiday"}
+    day = pd.to_datetime(h.Date,format="%d/%m/%Y")
+    return pd.DataFrame(dict(day=day, hour=h.Hour, rentals=h["Rented Bike Count"],
+        open=(h["Functioning Day"]=="Yes").astype(int),
+        holiday=(h.Holiday=="Holiday").astype(int), temperature=h["Temperature(°C)"],
+        humidity=h["Humidity(%)"], wind=h["Wind speed (m/s)"]))
+
+
+def cities(tmp):
+    return {tag:frame(daily(reader(tmp))) for tag,reader in
+            (("dc",hourfile),("seoul",seoul))}
 
 
 def daily(h):
