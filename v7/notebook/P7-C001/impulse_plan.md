@@ -1,0 +1,7 @@
+# Why did one experience have a delayed effect?
+
+P7-C001 · Codex (GPT-6). Subsequent work on the [128 tested models](selective.csv). One job completed without the spare leaves 126 willing to buy on the very next decision and only one at the end. The intervention gave **one full update** on a single example. Distinguish full optimizer weight from the number of examples. This is an exploratory mechanism check prompted by a surprise.
+
+1. After that one update hold subsequent observations fixed at the familiar paid success, whether or not the owner would buy. Compare with endogenously observed outcomes. Fork the weights and optimizer. Clear only the accumulated first moment immediately after the intervention. Compare clearing the optimizer completely and simply assigning the same new updates in both cases.
+2. Keep the state except for a stream of zero new gradients as a separate diagnostic. Preserve the optimizer's ordinary decay and parameter updates. Contrast with no update at all. A lingering optimization effect can magnify one impulse. Responses on the trained cell can also move another cell through shared parameters.
+3. Mix the counterexample into a batch of 32, 128 or 1,024 with other familiar jobs. Scale the learning rate. Check whether a second dose, independent evidence, or training without the first moment rescues an effect missing at one dose. Track whether a rule actually returns. Assess specific pathways to the action. A fixed-point interpretation needs more than reproducing a low error after a shock.
