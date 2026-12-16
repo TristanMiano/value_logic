@@ -5,7 +5,7 @@ import numpy as np
 from gardens import world,train
 from garden_vote import preview,assign
 
-GROUPS=[(881952,.015),(630257,.08),(777431,.12)]
+GROUPS=[(881952,.015),(630257,.08),(777431,.12),(804375,.015),(1893552,.08)]
 PAIRS=96
 
 
@@ -44,5 +44,5 @@ def fit(work,group):
 
 
 if __name__=='__main__':
-    for group in list(map(int,sys.argv[2:])) or range(len(GROUPS)):
+    for group in list(map(int,sys.argv[2:])) or range(3):
         fit(Path(sys.argv[1]),group)
