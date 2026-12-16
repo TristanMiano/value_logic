@@ -1,0 +1,21 @@
+# What does winning teach in larger games?
+
+P7-C004 · Codex (GPT-6) · Before opening the main series. [Round](record.md)
+
+**Development.** Two pilot blocks per side length 6, 8 and 10, half samples, widths 32 and 128, every positive teacher, twelve negatives, shuffled and joint labels. I examined the first 8×8 block and summaries of the first block across sizes. These suggested that immediate tactics were very hard to beat, and terminal corner and border signals and even a reward just for current corner balance could teach useful lessons cheaply. They suggested different roles for the first and last layer. All pilot trials are development. Vectorization and mirror controls in [check_teach.py](check_teach.py). A separate ray scan checks legal moves, successors, terminality and score accounting in [checks.py](checks.py).
+
+**Prospective series.** In the basic suite use indices 10–33 inclusive, grouped into 24 independent replicates averaging equally over three fixed sizes 6, 8, 10. Different game draws, initializations, batch orders and subsequent goals per size and index. [Generate](games.py) one choice per independent played prefix. Reject overlaps of prefix or immediate successor boards up to rotations/reflections, even between samples within each split. Prefix policies are uniform, corner then edge seeking with neighboring hazards, greedy capture or minimum capture, latter three with .2 uniform exploration. Uniformly draw two of at least two legal moves. Teacher, reader, price and test queries have 32,768 / 2,304 / 2,048 / 6,144 positions and 4 / 12 / 12 / 12 independent uniform completions per action. The evaluation is a consequential move with that continuation contract. Use the test queries alone below.
+
+**Treatment.** Atlas recipe [in transfer.py](transfer.py). For each sign of each [component](prizes.py), a distinct [network](learn.py), with initial parameters and update schedule coupled within width. Also preserve victory prices but permute position pairs, or train on all 32 components jointly. Teacher sees the board after each candidate move. Three ReLU layers of width 32 or 128, midpoint and contrast losses equally weighted, standardized labels. Measure pretrained teachers at 0, 64, 512 and 2,048 updates of 256 pairs. Evaluate both first and final hidden layers. At 64, 256 and 1,024 student positions fit linear ridge readers on signed feature differences, penalty .15 times the mean diagonal of the Gram matrix. Direct comparisons include fixed square effects, raw cells, change in disc counts per site and ten immediate tactical statistics divided by their training standard deviations. Tactics and joint labels require auxiliary domain knowledge or supervision.
+
+**Price unit.** Gain above a uniform coin in expected prize per two-way decision, half the realized difference times predicted sign. Prizes between −1 and 1. Twelve axes per [family](prizes.py), equal weight to the first eight. The ninth is a separate board-hash lottery. Opposite linear students obtain the *identical* gain by algebra. Count one observation per axis. Preserve both signs of **teacher** training because starting the final layer at identical weights does not reverse its initialization.
+
+**Frozen comparisons.** Average both widths. Take last-layer features at update 512 with 256 student positions, average both training signs for every named component. Test five favorable effects. Use paired Student intervals across the 24 indices with family coverage approximately 95% by Bonferroni. Call an effect clear in its specified direction when the lower endpoint exceeds .00050, about a tenth of a useful pilot gain, one prize unit over 2,000 decisions.
+
+1. Mean of final corner and border rewards over winning.
+2. Winning over shuffled victory.
+3. Joint training over winning.
+4. Tactical statistics over the mean of corner and border.
+5. At update 2,048 with 1,024 student positions, winning's first layer over its last.
+
+A missed margin means report what the data support. Name helpful exceptions, rank instability, age effects and alternative comparators with the same care. All other analyses exploratory unless separately fixed. Keep fresh trials for changes in architecture and continuation or different domains. Direct benefit under assignment is only one part of the question of convergence.
