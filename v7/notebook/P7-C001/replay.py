@@ -51,6 +51,17 @@ def scheduling(work,out):
     yield "dispatch_query","run",work,701,765
 
 
+def backups(work):
+    for case in range(4):
+        yield "spare",work,901,965,case
+    yield "spare_long",work,901,965
+    yield "spare_long",work,1001,1129
+    yield "correct7","run",work,0,1
+    for p in ("zero","known","new"):
+        for w in (0,4,32):
+            yield "valuation",work,p,w
+
+
 def reports(work,out):
     yield "contracts",work/"scores",out
     yield "audit_game",work/"scores"
@@ -82,6 +93,12 @@ def reports(work,out):
     yield "transport7",out
     yield "link7",out
     yield "damaged",out
+    yield "spare_eval",work,out
+    yield "spline",
+    yield "lasting",work,out
+    yield "neighbors",work,out
+    yield "correct7","report",work,out
+    yield "premium",work,out
 
 
 def run(*jobs):
@@ -107,5 +124,5 @@ if __name__=="__main__":
     if args.external:
         run(("prior",args.external,work/"pvi"),("agreement",work/"pvi",args.external,dest/"prior.csv"))
     if not args.reports_only:
-        run(*game_runs(work),*scheduling(work,dest))
+        run(*game_runs(work),*scheduling(work,dest),*backups(work))
     run(*reports(work,dest))
