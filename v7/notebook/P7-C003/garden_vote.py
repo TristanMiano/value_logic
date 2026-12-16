@@ -59,6 +59,8 @@ def two(x):
 
 
 def pairs(x):
+    if x.dtype==bool:
+        x=x.astype(float)
     return .5*(x[::2]+x[1::2])
 
 
