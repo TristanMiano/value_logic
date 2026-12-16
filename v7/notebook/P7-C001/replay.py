@@ -41,6 +41,16 @@ def game_runs(work):
         yield "why","run",work,name,501,48
 
 
+def scheduling(work,out):
+    yield "dispatcher","train",work,701,765
+    yield "dispatcher","predict",work,out
+    yield "dispatch_test","sample",work,701,765
+    yield "dispatch_scope","more",work,701,765
+    yield "indifference","run",work,801,865
+    yield "dispatch_sale","run",work,701,765
+    yield "dispatch_query","run",work,701,765
+
+
 def reports(work,out):
     yield "contracts",work/"scores",out
     yield "audit_game",work/"scores"
@@ -61,6 +71,17 @@ def reports(work,out):
     yield "persist","report",work,out
     yield "matched","report",work,out
     yield "audit_paid",work
+    yield "dispatch_limit",out
+    yield "dispatcher","predict",work,out
+    yield "dispatch_test","report",work,out
+    yield "dispatch_audit",work,out
+    yield "dispatch_scope","report",work,out
+    yield "indifference","report",work,out
+    yield "dispatch_sale","report",work,out
+    yield "dispatch_query","report",work,out
+    yield "transport7",out
+    yield "link7",out
+    yield "damaged",out
 
 
 def run(*jobs):
@@ -86,5 +107,5 @@ if __name__=="__main__":
     if args.external:
         run(("prior",args.external,work/"pvi"),("agreement",work/"pvi",args.external,dest/"prior.csv"))
     if not args.reports_only:
-        run(*game_runs(work))
+        run(*game_runs(work),*scheduling(work,dest))
     run(*reports(work,dest))

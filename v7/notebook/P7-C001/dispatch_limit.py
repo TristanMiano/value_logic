@@ -11,13 +11,13 @@ K=2
 def pmf(n):
     law={(0,0):1}
     for i in range(n):
-        after=defaultdict(float)
+        after=defaultdict(int)
         for c,f in law:
             for (a,h),(b,l) in itertools.product(((-1,0),(0,1),(0,1),(1,0)),repeat=2):
-                after[c+a-b,f+h-l]+=law[c,f]/16
+                after[c+a-b,f+h-l]+=law[c,f]
         law=after
-    assert sum(law.values())==1
-    return law
+    assert sum(law.values())==16**n
+    return {k:v/16**n for k,v in law.items()}
 
 
 def ideal(public=K,n=N):
@@ -27,7 +27,7 @@ def ideal(public=K,n=N):
         for buyer in (1,-1):
             for judge in ("mid","priority"):
                 decoder=defaultdict(float)
-                force=veto=reference=center=flex=0.
+                force=reference=center=flex=0.
                 for (u,v),p in visible.items():
                     obs=buyer*u+(1 if buyer==1 else t)*v
                     reference+=p*abs(obs)/(2*n)
