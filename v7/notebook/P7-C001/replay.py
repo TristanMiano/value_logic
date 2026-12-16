@@ -82,6 +82,8 @@ def record_tables(work,out):
     for table in ("impulse","interfere"):
         yield table,"report",work,out
     yield "barrier",out
+    yield "joint7",work,out
+    yield "receipts7",work,out
     for table in ("predict7","response7","memory_test","carry_test","sponsor7","record_cost"):
         yield table,work,out
 
