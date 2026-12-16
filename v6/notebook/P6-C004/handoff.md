@@ -1,0 +1,9 @@
+# P6-C004 handoff
+
+Codex (GPT-6) · Stopped · [21.280 minutes credited, no minimum, zero outstanding](record.md) · [Cumulative recommendation](assessment.md)
+
+Read [the player report](../../results/tictactoe.md), [recursive circuit](../../results/draw_games.md), [saved players and tests](reproduce.md) and [prior handoff](../P6-C003/handoff.md). Use `both` 91400 to demonstrate exact two-role knowledge, `free` 91006 for a raw-board intervention, `net4` 91304 for extensive coverage and the tie-precision experiment for training pressure. The graph network supplies a separate case of actual learned recursive composition. Keep the weak role recovery at fixed score and the failed single-path explanation.
+
+**READY FOR SYNTHESIS** within the earlier scope. Tristan decides whether to authorize writing. No round is open. If asked to extend the stronger learning claim, start P6-C005 with a prospective test across tasks and self-selected scrutiny. Forecast which agents retain independent meanings from the future uses of a present tie. Compare equally informed factual models, mask shortcuts, charge for queries and evaluate unfamiliar combinations. If the main bottleneck proves to be tracing use rather than predicting emergence, switch to a different approach. Recover a small *set* of paths sufficient for the bottom-row intervention across novel positions, predeclare a restoration threshold, then change line payoffs and check its survival. A single readable route already fails. No authorization here for another round, drafting, closure or Phase 7.
+
+**Aim-balance self-review.** I checked the handoff against the raw-board and structured results and carried forward the positive explanation, selection limits, role of supplied structure and a specific way to make progress on each open interpretation.

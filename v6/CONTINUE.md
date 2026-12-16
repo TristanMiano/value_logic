@@ -1,8 +1,8 @@
 # Start or resume Phase 6
 
-[Last completed round](notebook/P6-C002/record.md) · [Assessment](notebook/P6-C002/assessment.md) · [Handoff](notebook/P6-C002/handoff.md) · [Live status](../TODO_v6.md)
+[Last completed round](notebook/P6-C004/record.md) · [Assessment](notebook/P6-C004/assessment.md) · [Handoff](notebook/P6-C004/handoff.md) · [Live status](../TODO_v6.md)
 
-**P6-C002 stopped with zero outstanding.** The current recommendation is READY FOR SYNTHESIS under the [bounded claim](notebook/P6-C002/assessment.md). Await Tristan's decision. If synthesis is requested, use the [argument and reproduction map](notebook/P6-C002/handoff.md) without starting a research clock. If another recurrence is requested the next unused ID is P6-C003. No Phase 7 activation.
+**P6-C004 is stopped.** [21.280 credited minutes](notebook/P6-C004/record.md) after deductions, no minimum by explicit request, zero outstanding. [READY FOR SYNTHESIS](notebook/P6-C004/assessment.md) at the previous bounded scope. Keep both original conjectures and the [stronger formulation](notebook/P6-C003/record.md). See [the individual player results](results/tictactoe.md) and the separate [recursive mechanism](results/draw_games.md). Await explicit direction. No open recurrence, drafting authorization or Phase 7 activation. The next new recurrence, if authorized, is P6-C005.
 
 For further research, copy one instruction, adjusting the duration or ID as appropriate.
 
