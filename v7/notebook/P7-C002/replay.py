@@ -1,0 +1,106 @@
+"""Replay P7-C002 with a new short work directory. See reproduce.md."""
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+import argparse
+import os
+import subprocess
+import sys
+
+HERE=Path(__file__).resolve().parent
+
+
+def run(work,item):
+    name,*args=item
+    log=name.split("/")[-1]+"_"+"_".join(str(t) for t in args if not isinstance(t,Path))
+    env=dict(os.environ,PYTHONUTF8="1",PYTHONDONTWRITEBYTECODE="1",MKL_NUM_THREADS="1",
+             OMP_NUM_THREADS="1",OPENBLAS_NUM_THREADS="1")
+    cmd=[sys.executable,str(HERE/(name+".py"))]+list(map(str,args))
+    print(log,flush=True)
+    path=work/"logs"/(log+".txt")
+    with path.open("w",encoding="utf-8") as dst:
+        result=subprocess.run(cmd,env=env,stdout=dst,stderr=subprocess.STDOUT,
+                            creationflags=getattr(subprocess,"CREATE_NO_WINDOW",0))
+    if result.returncode:
+        raise RuntimeError(str(path)+"\n"+path.read_text(encoding="utf-8")[-1200:])
+
+
+def parallel(work,items,jobs):
+    with ThreadPoolExecutor(max_workers=jobs) as pool:
+        for _ in pool.map(lambda item:run(work,item),items):
+            pass
+
+
+def training(work):
+    for width in (8,32,96):
+        yield "../P7-C001/erase7",work,"count",width,7101,7197
+    for a,b in ((12001,12449),(12501,13525)):
+        for k in range(a,b,96):
+            yield "../P7-C001/erase7",work,"count",32,k,min(k+96,b)
+
+
+def schools(work,out,jobs,reports_only):
+    if not reports_only:
+        parallel(work,training(work),jobs)
+        for label in ("development","buyers"):
+            run(work,("school",work,label))
+    for test in ("audit_batch","reach_audit","common_bit","order_lottery","interval_audit"):
+        run(work,(test,))
+    for report in ("assess_buy","law_check","interpret","reach","reach_fresh",
+                   "promote","reconsider"):
+        run(work,(report,work,out))
+
+
+def sectors(work,out,jobs,reports_only):
+    for report in ("subscriptions","menu_audit"):
+        run(work,(report,out))
+    run(work,("rentals",work))
+    if not reports_only:
+        parallel(work,[("forecasters",work,w,1,24) for w in (4,32,128)],jobs)
+        for test in ("news","bulletin"):
+            run(work,(test,work))
+    for report in ("city_test","drift","sectors","audience_audit","other_questions","rotation"):
+        run(work,(report,work,out))
+
+
+def teachers(work,out,jobs,reports_only):
+    if not reports_only:
+        sites=("road","power","dc","seoul")
+        parallel(work,[("fit_tuition",work,key,16,4,64) for key in sites],jobs)
+        parallel(work,[("school_rivals",work,key) for key in sites],jobs)
+    for report in ("tuition_results","rights","rivals_test"):
+        run(work,(report,work,out))
+
+
+STUDIES={"schools":schools,"sectors":sectors,"teachers":teachers}
+
+
+def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument("work",type=Path)
+    parser.add_argument("--jobs",type=int,default=1)
+    parser.add_argument("--only",choices=STUDIES)
+    parser.add_argument("--reports-only",action="store_true")
+    args=parser.parse_args()
+    work=args.work.resolve()
+    if work.is_relative_to(HERE):
+        raise ValueError("Choose a separate temporary directory.")
+    out=work/"tables"
+    out.mkdir(parents=True,exist_ok=True)
+    (work/"logs").mkdir(exist_ok=True)
+    for name,study in STUDIES.items():
+        if args.only and name!=args.only:
+            continue
+        study(work,out,args.jobs,args.reports_only)
+    expected={p.name for p in HERE.glob("*.csv")}
+    found={p.name for p in out.glob("*.csv")}
+    changed=[n for n in sorted(expected&found)
+             if (HERE/n).read_bytes().replace(b"\r\n",b"\n")!=(out/n).read_bytes().replace(b"\r\n",b"\n")]
+    missing=sorted(expected-found) if not args.only else []
+    print(len(found&expected),"compared. Missing",missing,"changed",changed,
+          "extra",sorted(found-expected))
+    if missing or changed or found-expected:
+        raise SystemExit(1)
+
+
+if __name__=="__main__":
+    main()
