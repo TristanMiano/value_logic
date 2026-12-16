@@ -1,8 +1,27 @@
 # Phase 7 · Open questions
 
-[Conjecture and questions](../TODO_v7.md) · [Evidence](results/README.md) · [P7-C001 assessment](notebook/P7-C001/assessment.md) · [Next experiment and alternative](notebook/P7-C001/handoff.md)
+[Conjecture and questions](../TODO_v7.md) · [Evidence](results/README.md) · [P7-C002 assessment and signed reviews](notebook/P7-C002/assessment.md) · [Next experiment and alternative](notebook/P7-C002/handoff.md)
 
-**After P7-C001, REPEAT recommended.** The priority is to let judges choose and pay for the evidence needed to assess another judgment. The best rival is a cheaper direct solution or one precise query. A materially different route is to follow a learned priority after its use disappears. [P7-C002](notebook/P7-C002/record.md) is taking up these questions.
+**After P7-C002, REPEAT recommended.** Opponents in a learning market can pay to investigate the same distinction. A separate exact model makes their first investigation profitable only together. Can they discover and sustain that arrangement themselves? No round is active.
+
+| Lead | Movement and lesson | Next discriminating observation |
+|---|---|---|
+| A · Common cultivation | [Opponents bought questions](results/demand.md), switched to a cheaper clue and returned. [New teachers](results/reach.md) cleared the full set of margins in only three of eight markets. Repricing control helped retrospectively. | Let buyers design tests and renegotiate authority in a new family. Compare posted offers, direct observation and evidence that implementing a decision would destroy. |
+| B · Who is the teacher? | [Recentering the same scores](results/tuition.md) reversed both students' rankings. [Customers between two interests](results/edges.md) could lose even as both endpoints gained. | Cross reader and reward on unfamiliar tasks. Can learners select their own transformation? Predict which intervening interests will refuse. |
+| C · Capacity | [Width effects differed between sites](results/choose_size.md) and some changed under date omissions. [Matching competence](results/writers.md) weakened a width effect in another task. | Match skill and total cost, then vary resources for representation and for verification separately. Test actual choice against free assignment. |
+| D · A learned end | [Acquired concern](results/reporters.md) survived an outcome guarantee. A [cheap instruction](results/allocation.md) displaced retention of an earlier rule. | Offer a private, informed change of criterion holding consequences and behavior fixed. Price devaluation, replacement and reacquisition. |
+| E · Several destinations | [Long-lived differences](results/motive_horizon.md) can end almost surely. A [temporary fee](results/entry.md) changes the evidence later available. | Restart learners from the same internal state with altered opportunities to explore. Distinguish restoration from slow exit and selection of different people. |
+| F · Shared facts | In [changing markets](results/switch_test.md) disagreement can signal accurate learning. A [new customer](results/client.md) benefited by reversing another role's price. A public record displaced that advantage. | Let an outsider discover the role conversion. Change what is public, when it arrives and whether prices are strategically reported. |
+| G · Selection | [Purchase and reproduction](results/succession.md) favored different rules. [Planning](results/preserve.md) could preserve future opportunities to teach. | Offer competing, self-financed inheritance rules. Test whether successor, current buyer and population preserve the same capability. |
+| H · Testing evaluators | [Matched scores](results/own_scores.md) can miss a useful correction. [Selected goals](results/chosen_tests.md) detect it and make shared investigation profitable in one exact example. | Replace exact comparisons with noisy, costly ones. Measure discovery and payment with a right to decline or free ride. |
+| I · A common language | [Ordered reports](results/price_boundary.md) preserve all users' gains under a sharp price condition. A [common optimal report](results/universal_review.md) requires more. | Tighten the many-symbol fraction for other price laws. Vary public randomness and the time at which the price is observed. |
+| J · Choosing how to learn | [Personal trials](results/retention.md) beat copying an opponent but barely beat immediate commitment at the longer horizon. [Changing dynamics](results/exchange.md) left a residual after translating the record. [Sharing](results/sharing.md) concentrated some gains in a minority. | Predict who benefits before the trial. Give access, storage and conversion separate prices and test individualized pooling against the simple average. |
+
+## Earlier ledger · P7-C001
+
+[Assessment](notebook/P7-C001/assessment.md) · [Handoff](notebook/P7-C001/handoff.md)
+
+**After P7-C001, REPEAT recommended.** The priority was to let judges choose and pay for the evidence needed to assess another judgment. The best rival was a cheaper direct solution or one precise query. A materially different route was to follow a learned priority after its use disappears. [P7-C002](notebook/P7-C002/record.md) took up these questions.
 
 | Lead | Change in the first round | Next discriminating observation |
 |---|---|---|
@@ -17,3 +36,5 @@
 | G · Who selects the selector? | Sponsor, incumbent and successor can pay to change the same decision in different ways. | Cross freely chosen sponsorship with population replacement. Test whether endorsed and inherited goals coincide after removing survival advantages. |
 
 **Aim-balance self-review.** Keep competing explanations for both success and failure. Earlier paired roles and judgment-based inference remain live even if the most effective procedure is inexpensive. A strong answer in controlled cases leaves the generality, ownership and evolutionary questions open.
+
+**Signed self-review of the update · Codex (GPT-6) · December 16, 2026 Pacific.** **AIM_BALANCE §6** keeps the positive evidence for shared inquiry alongside competing cheaper routes and individual agency. **EXPLORATION_MODE §9** restores unresolved alternatives after each result, particularly private reevaluation and the question of who finances evidence. This ledger carries forward the [reviewed limits and stopping reason](notebook/P7-C002/assessment.md).

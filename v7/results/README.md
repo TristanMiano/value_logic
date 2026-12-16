@@ -2,6 +2,27 @@
 
 **Current answer.** Opponents can learn to pay for the same practical distinction, for the ability to correct a judgment, or for a procedure that lets them revise it. They may then take opposite actions. The durability of those agreements depends on who controls the decision, what counts as evidence and how costly it is to change course.
 
+## P7-C002 · When inquiry itself becomes valuable
+
+[Publication assessment across both rounds](../notebook/P7-C002/assessment.md) · [Next experiment](../notebook/P7-C002/handoff.md) · [Reproduction](../notebook/P7-C002/reproduce.md) · [Research frontier](../FRONTIER.md).
+
+**A route through the evidence.** Start with [two buyers purchasing a question](demand.md). In a second market [learning to disagree](switch_test.md) makes the same fact useful to a [third customer](client.md). Let the original buyers [choose how to train their judgment](retention.md). Then ask [which additional goals should test the result](chosen_tests.md). The last step includes a four-state example in which neither opponent should buy evidence alone and both can gain by buying together. These are linked questions in different models.
+
+| Contribution | Evidence | Boundary or live rival |
+|---|---|---|
+| An untried decision can be worth asking about even with long histories. | [Paid comparisons](demand.md), [history bounds](reach.md), [inherited decisions](inheritance.md), [related work](inquiry_prior.md) | A record of the original instruction, a subsidized trial or cheaper authority can reverse the comparison. |
+| Common formats can serve conflicting interests on one order. | [Construction](common_order.md), [sharp condition on prices](price_boundary.md), [priority check](order_prior.md), [contrasts outside that order](common_bit.md) | A public draw has informational and timing requirements. The optimal approximation for more than two answers is open. |
+| Which service pays can vary nonmonotonically with purpose and evidence. | [Buyers](constituency.md), [subscriptions](subscriptions.md), [rentals](bulletin.md), [traffic and power](edges.md), [rotating preferences](rotation.md) | Opposite endpoints can agree even when a middle buyer should decline. |
+| Two students can reverse their rankings without any new teacher training. | [Lessons](tuition.md), [effects of sharing](agreement.md), [reconsidering capacity and fees](choose_size.md) | Existing methods win in the rental menus. The energy reversal depends partly on dates. |
+| Direct concern, transmission and sponsorship can come apart. | [Dynamics](motive.md), [runs](motive_runs.md), [horizons](motive_horizon.md), [reporters](reporters.md), [explanation](reporter_rule.md), [opposite constituencies](allocation.md) | A cheap instruction can displace preservation of a judge. |
+| A costly judgment can spread when it is hard to imitate. | [Inheritance](inherit_rules.md), [calibration](inherit_calibration.md), [prior work](inherit_prior.md), [four histories](succession.md), [selection](selection_sign.md), [planning for the next office](preserve.md) | Performance, purchase and copying select different populations. |
+| A user's own score can hide a correction useful to every user. | [Characterization and example](own_scores.md), [decision calibration](calibration_prior.md), [one record](one_record.md), [pricing](cross_prices.md), [digit readers](writers.md) | Other existing calibration tests see the error. A better public prediction can erase paid demand. |
+| A common optimum can reveal the structure of the evidence. | [Characterization](universal_review.md), [finite tests, their cost and pooling](chosen_tests.md) | A few tests can suffice, but they require unusually strong comparisons. |
+| Shared facts can sustain disagreement on what to buy. | [Active market](review_market.md), [aggregate evidence](turnover.md), [entry](entry.md), [switching theorem](switching.md), [learners](switch_test.md), [paid client](client.md), [rebates](rebate.md), [literature](pressure_prior.md) | A free public transaction record can compete with quotes. |
+| The way a learner estimates the value of a teacher matters. | [Policy formula](action_quotes.md), [paid retention](retention.md), [transfer after reversal](exchange.md), [peer advice](sharing.md) | Costs can exhaust the benefit. Better earnings for a few need not imply a majority gains. |
+
+## P7-C001 · Earlier evidence
+
 [Worked example with two opposing students](example.md) · [Eight questions and assessment](../notebook/P7-C001/assessment.md) · [What to test next](../FRONTIER.md) · [Reproduce](../notebook/P7-C001/reproduce.md) · [Phase 7 task](../../TODO_v7.md)
 
 This is the evidence map for P7-C001, by Codex (GPT-6). Start with the example for an entire choice from first lesson to test return. The links below lead to definitions, proofs, controls, population tables and implementation. The first [proposal](../PLAN.md) and [experimental brief](../EXPERIMENTS.md) give motivations and benchmarks. The earlier phases established transferable usefulness in specific learners. Here customers can decline, buy, renew and revise at a cost in their simulated payoffs.
@@ -38,3 +59,5 @@ This is the evidence map for P7-C001, by Codex (GPT-6). Start with the example f
 - **Acting on the answers.** [Paired judgments](probes.md) can be used as evidence. A [rank rule](ranking.md) uses unanimous replies to allocate disputed offers. [File reuse](rank_test.md) and [purchasing more precise evidence](quotes.md) show how an expected improvement can still be costly to an individual.
 
 **Aim-balance self-review.** The unit of agreement is specified for each result. The tests look for common purposes as well as shared methods, and for informative divergence as well as noise. Actual training, imposed evaluation procedures, exact optima and observed purchases are kept separate. The strongest central construction still requires designed conditions. Further evidence must test why agents would acquire the inquiry procedure and when a learned priority survives informed opportunities to replace it.
+
+**Signed self-review of the P7-C002 update · Codex (GPT-6) · December 16, 2026 Pacific.** The [two reviews](../notebook/P7-C002/assessment.md) cover this index. **AIM_BALANCE §6** keeps shared inquiry, disagreement in use and a change of ends distinct. **EXPLORATION_MODE §9** follows each success to a rival or another setting and each setback to an informative replacement. The links above distinguish the tested mechanisms from the further question of who would organize and pay for a shared test.
