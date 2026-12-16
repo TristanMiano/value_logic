@@ -2,7 +2,8 @@
 
 November 8, 2026. **Codex (GPT-6)**, implementing the
 [author's direction](decisions/2026-11-08_approval.md).
-Governed by the [charter](CHARTER.md) and [aim-balance policy](AIM_BALANCE.md).
+Governed by the [charter](CHARTER.md) and two equally binding policies,
+[aim balance](AIM_BALANCE.md) and [exploration](EXPLORATION_MODE.md).
 This is a small execution contract for [TODO_v4.md](../TODO_v4.md), not a new
 scientific contribution or a reopening of phase three.
 
@@ -28,7 +29,7 @@ renaming it. This plan-revision task receives zero recurrence credit.
 ## Start or resume
 
 Use the actual checkout and preserve unrelated work. Read the charter's Drift
-section, the aim-balance policy, the selected module and any unfinished record.
+section, both policies, the selected module and any unfinished record.
 Before substantive work, make one compact record in `notebook/` containing:
 
 - Module/cycle ID, actual contributor/model, authorization and running example.
@@ -83,7 +84,10 @@ reduce the minimum; an author amendment can.
 At a cycle boundary, start with charter alignment, then assess correctness and
 the explicit contribution. State the strongest supported faithful reading,
 the conditions separating successful and failing cases, and what remains open.
-Complete the aim-balance end-of-task self-review and closing de-biasing paragraph.
+Complete and sign off [aim balance §6](AIM_BALANCE.md#6-end-of-task-review)
+and [exploration §9](EXPLORATION_MODE.md#9-end-of-task-review) with named,
+dated findings. Include the closing self-review paragraph and pass both
+requirements into the handoff.
 Use one of these module dispositions:
 
 - **Continue:** important questions remain and the next constructive or limiting

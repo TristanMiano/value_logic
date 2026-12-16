@@ -250,6 +250,11 @@ mechanisms as explicitly as for impossibility results.
 
 ## 6. End-of-task review
 
+Under Tristan Miano's December 15, 2026 direction, this review and
+[exploration §9](EXPLORATION_MODE.md#9-end-of-task-review) are equally
+binding across phases. Complete and explicitly sign off both with reviewer,
+date, scope and separate findings before closing the task.
+
 **After every task, review the work for aim inversion and missing
 counterpart instructions before reporting it complete.** This includes short
 edits, literature tasks, audits, reports and revisions of this document.

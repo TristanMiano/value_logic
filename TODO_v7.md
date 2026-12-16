@@ -1,5 +1,7 @@
 # Phase 7 · Do values converge? If so, to what?
 
+Every task closes with signed reviews of [aim balance §6](v4/AIM_BALANCE.md#6-end-of-task-review) and [exploration §9](v4/EXPLORATION_MODE.md#9-end-of-task-review).
+
 **When agents with different beginnings and purposes develop independently, do their judgments about what is worth caring about become more alike? What do they come to value, why, and how does the answer change with the world and the capacities of the agent?**
 
 - [ ] **P7 · The empirical convergence of values.** One continuing investigation toward one integrated paper. **P7-C001 complete** · **REPEAT recommended**. Await authorization for another recurrence. [Last record](v7/notebook/P7-C001/record.md) · [Observed time](v7/notebook/P7-C001/timing.jsonl) · [Start or resume](v7/CONTINUE.md) · [Frontier](v7/FRONTIER.md) · [Claims and evidence](v7/results/README.md)

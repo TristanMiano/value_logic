@@ -2,15 +2,24 @@
 
 **Start with the [project charter](v4/CHARTER.md).** It states the project's
 theses and sits above every phase plan, protocol and audit. Read its
-**Drift** section before starting any task, and follow the binding
-[aim-balance policy](v4/AIM_BALANCE.md): hunt for the kernel of truth
-in a thesis, the most faithful reading that can be proved (optimizing
-faithfulness and defensibility together, never retreating to its negation or
-to the easiest statement), prefer informative positive conditional statements to
-bare negations, pair every search for failures with an equally explicit
-search for constructions, and perform its end-of-task review after every task,
-including documentation edits. The author approved the charter on November 8,
-2026.
+**Drift** section before starting any task. The author approved the charter
+on November 8, 2026.
+
+**Two equally binding policies apply to every task, in every phase.**
+
+- [AIM_BALANCE](v4/AIM_BALANCE.md) requires the most faithful defensible
+  reading of each thesis. Seek constructions and limits with equal care,
+  repair failures and lead with informative conditional claims.
+- [EXPLORATION_MODE](v4/EXPLORATION_MODE.md) requires multiple levels of
+  hypotheses, competing mechanisms, lessons and successors after setbacks,
+  extensions after successes and a living frontier of testable questions.
+
+Before reporting completion, **perform and sign off both reviews** in the
+task record, report or PR, including for documentation, audits, prompts and
+policy changes. Follow [aim balance §6](v4/AIM_BALANCE.md#6-end-of-task-review)
+and [exploration §9](v4/EXPLORATION_MODE.md#9-end-of-task-review).
+Carry both requirements into every new plan, continuation and handoff.
+An unfinished task carries outstanding reviews forward.
 
 **For current work start at [TODO_v7.md](TODO_v7.md).** Follow the
 [experimental proposal](v7/EXPERIMENTS.md), [continuation instructions](v7/CONTINUE.md)

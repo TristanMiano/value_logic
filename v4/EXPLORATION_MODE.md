@@ -7,7 +7,16 @@
 
 # Research mode: EXPLORATION
 
-**PHASE: EXPLORATION**  (other value: CONSOLIDATION. See the last section.)
+**PHASE: EXPLORATION**  (other value: CONSOLIDATION. See Switching to CONSOLIDATION.)
+
+**Binding companion to the [charter](CHARTER.md), equal in force to
+[AIM_BALANCE](AIM_BALANCE.md).** Tristan Miano required this on December 15,
+2026 (Pacific time). Codex (GPT-6) added the review below. Both policies
+apply across phases, including to planning, handoffs, code, literature,
+audits, documentation, synthesis and revisions of the policies themselves.
+Explicit author instructions govern. Preserve the assigned mode and scope.
+In every mode complete [§9](#9-end-of-task-review) and
+[aim balance §6](AIM_BALANCE.md#6-end-of-task-review).
 
 This project is in its imaginative phase. Right now we need far more hypothesis
 generation than hypothesis rejection. We will be uncertain for a while, and that's
@@ -187,3 +196,42 @@ question with a verification procedure, and try to answer them rigorously.
 Falsification is now the main tool. Even then, report every result at the rung
 it was tested, and send any surprising failure back into the exploration ledger
 so it isn't simply discarded.
+
+## 9. End-of-task review
+
+**Before closing any task**, reread the changed work and surrounding
+instructions. Trace the exploration that produced it or the inquiry it
+affects. Check the following against the actual evidence.
+
+1. **Scope and alternatives.** What intuition was at stake? Which framing,
+   mechanisms and instances did you distinguish? Where did a genuinely
+   different approach get a chance? Which choices could have predetermined
+   the answer?
+2. **Movement.** What new question came from a success or surprise, and
+   which extension and rival did you try? For each rejected or seriously
+   damaged candidate locate its counterexample, tested level, lesson,
+   sibling and more general successor in the ledger. Check for conclusions
+   that outran the level tested in either direction.
+3. **Frontier.** Which statuses changed and why? Give the live alternatives
+   a next discriminating question and a way to check it. Explain the stopping
+   reason under rule 7 and the applicable task or recurrence instructions.
+   Carry forward unresolved obligations. In consolidation check the original
+   decision questions and return unexpected results to the ledger.
+4. **Corrections.** Where did the first framing narrow the search, miss an
+   opening or overstate an outcome? Correct defects now. Identify remaining
+   risks and the most valuable next check.
+
+Apply the review in proportion to the task. For a small edit, trace the
+affected instructions or claims, explain which possibilities and limits it
+preserves and check what a future reader would do. Name any inapplicable
+research steps and why. No invented experiments or new recurrence required.
+
+**Sign off both reviews explicitly.** Record the reviewer (actual model or
+person), date, scope, and distinct **AIM_BALANCE** and **EXPLORATION_MODE**
+findings in the task record, report or PR. Link evidence, lessons, corrections
+and remaining questions. A joint closing paragraph with both labels can
+suffice. Reports may point to a shared ledger. Identify self-review honestly.
+A checkbox alone is insufficient. A missing review, missing signoff or
+unrepaired framing defect leaves the task incomplete. An interrupted task
+passes these duties to its continuation. These reviews confer no independent
+endorsement or author approval.

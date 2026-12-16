@@ -1,5 +1,7 @@
 # Value Logic Phase 6 · Are judgments made of judgments?
 
+Every task closes with signed reviews of [aim balance §6](v4/AIM_BALANCE.md#6-end-of-task-review) and [exploration §9](v4/EXPLORATION_MODE.md#9-end-of-task-review).
+
 ## One continuing task
 
 - [ ] **P6 · Study the judgments a practical learner uses to make further judgments.** Synthesis authorized and delivered for Tristan's review. [Paper](paper_v6.md) · [PDF](paper_v6.pdf) · [Evidence](v6/report/evidence.md) · [Manuscript assessment](v6/report/assessment.md) · [Rebuild](v6/report/README.md). Recommendation to accept at the stated scope. All four rounds stopped. Phase completion awaits Tristan's decision.

@@ -41,7 +41,8 @@ On November 9 the author chose a
 > be expressed as a derived structure? How do instrumental convergence and
 > evolution supply, alter or limit the environmental pressures in that process?
 
-The [charter](v4/CHARTER.md) and [aim-balance policy](v4/AIM_BALANCE.md) govern.
+The [charter](v4/CHARTER.md), [aim balance](v4/AIM_BALANCE.md) and
+[exploration](v4/EXPLORATION_MODE.md) govern.
 Read the charter's Drift section before work. Preserve its seven theses as
 research ambitions, and search jointly for faithful and defensible precise
 readings. Named theorem targets below are questions and conjectures, not
@@ -80,7 +81,8 @@ The full execution rules are in [RECURRENCE.md](v4/RECURRENCE.md).
   receive consequential extension and boundary checks; failed constructions
   receive equally serious repair and alternative-reading attempts.
 - End with alignment before correctness review, the strongest faithful statement
-  supported and its remaining gap, plus the aim-balance self-review. A local
+  supported and its remaining gap. Sign off both end-of-task reviews in
+  [the recurrence procedure](v4/RECURRENCE.md#assess-recur-and-hand-off). A local
   success does not settle the broad thesis; a local failure does not settle it
   negatively. Give both their actual scope and next informative investigation.
 
