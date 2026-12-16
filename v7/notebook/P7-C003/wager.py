@@ -51,7 +51,7 @@ def clip(src,dst,m,a,b,c):
 
 
 @njit
-def region(indices,bench,fees,n,tol):
+def region(indices,bench,fees,n,tol,credit=None):
     maxpoints=n*len(indices)+8
     s=np.empty((maxpoints,2))
     z=np.empty_like(s)
@@ -70,7 +70,8 @@ def region(indices,bench,fees,n,tol):
                 continue
             x=k*2./(n-1)-1.
             u,v,w=coefficients(x,y,c)
-            m=clip(s,z,m,a-u,b-v,d-w+tol+1.e-12)
+            bonus=0. if credit is None else credit[j]
+            m=clip(s,z,m,a-u,b-v,d-w+(b-v)*bonus+tol+1.e-12)
             if m==0:
                 return 2.,-2.,3.,-3.
             s,z=z,s
