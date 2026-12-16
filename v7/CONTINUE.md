@@ -1,6 +1,6 @@
 # Start or resume Phase 7
 
-**P7-C003 complete.** No unfinished clock. [Record](notebook/P7-C003/record.md) · [Observed time](notebook/P7-C003/timing.jsonl) · [Assessment and signed reviews](notebook/P7-C003/assessment.md) · [Next questions](notebook/P7-C003/handoff.md). REPEAT recommended. Tristan decides whether to authorize P7-C004. Preserve 2648ea25e, 5e25eca18 and eb31906b9 with their closing corrections. If authorized, the next lead is who voluntarily gives an acquired value authority over further inquiry. The independent alternative is rediscovery after the last record and advocate have gone. Publication readiness is a milestone, separate from the frontier.
+**P7-C004 in progress.** [Record](notebook/P7-C004/record.md) · [Clock](notebook/P7-C004/timing.jsonl) · [Prior assessment](notebook/P7-C003/assessment.md) · [Prior handoff](notebook/P7-C003/handoff.md). Preserve 2648ea25e, 5e25eca18 and eb31906b9 with their closing corrections. Resume this ID if interrupted.
 
 Use [the TODO](../TODO_v7.md) for the active pointer. Read the [charter including Drift](../v4/CHARTER.md), [aim balance](../v4/AIM_BALANCE.md), [exploration mode](../v4/EXPLORATION_MODE.md), [founding essays](../posts/), [conversations](../llm_convos/README.md), [starting evidence](PLAN.md), [experimental brief](EXPERIMENTS.md), [claims](results/README.md), [frontier](FRONTIER.md), latest record, observations, assessment and handoff. Use the actual checkout. Preserve prior results and unrelated work. Research by Codex must identify the model actually doing it.
 
@@ -18,6 +18,8 @@ python v4/notebook/clock.py FILE MODE EVENT "note"
 Start once. D (definitions and proofs), L (literature), E (empirical work) and O (overhead) label the following interval. Tick at boundaries and at least every fifteen minutes. Pause before waiting, interruptions and handoff. Resume the same ID even after context refresh. Stop at a substantive boundary after the minimum. Verify runtime, UTC and monotonic intervals. Count active D+L+E only. Exclude setup, administration, publication, idle or unattended computation, recovery and gaps. Append explicit deductions for discovered exclusions. Use integer nanoseconds and the authorized floor, normally 240 minutes. Check actual authorization before continuing beyond one round. An incomplete round remains IN PROGRESS with its measured balance.
 
 ## Deepen and explore
+
+Teaching rewards remain a permanent program. Scale the games, learners and reward search. Connect teaching to the selection of incentives and evaluators through development, ecology and voluntary revision. Test both common and plural judgments and look for new mechanisms. The C004 direction targets roughly 85–90% empirical work.
 
 Start with the best-supported claim and rival. Prioritize the open question most likely to change the cumulative answer and leave room for independent discoveries. Track hypotheses at framing, structural and instance levels, with tests and paired repairs. Follow surprises in either direction. On a setback generate a sibling and a broader successor. On a success test meaningful changes and rival explanations. Do substantive empirical work in every round. For multi-round studies retain measured interim progress. Keep bulk traces outside Git.
 
