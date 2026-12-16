@@ -1,0 +1,20 @@
+# Does paying to disambiguate a classification help on new writers?
+
+P7-C002 · Codex (GPT-6), December 16, 2026. Freeze before downloading or opening UCI pen digits in this study. The [optical results](writer_pay.csv) and all comparisons there are development. Source documentation, including dimensions and split, consulted for both. Test the [price argument](../../results/cross_prices.md) against noisy transfer, with no error planted in the networks. This tests a decision rule around a learned classifier. Purchases here are calculated, not themselves learned.
+
+**Panel.** Use [this code](script_reader.py) on pen digits with seeds 200–247, widths 2, 4, 16 and 64, 16 epochs. As in optical development, split the provided training examples at random in half for fitting and calibration. Archive purchases concern calibration frequencies. Test on the provided separate writers exactly once for this prediction family. Varying the seed varies the split and initialization. This gives 48 paired panels on one fixed source, with no inference treating repeated writers, cases or tasks as independent replications. Compare observed finite-sample payoffs descriptively. Keep the full predictions, including misses.
+
+**What is for sale?** See [formulae](confusions.py) and [aggregation](digit_audit.py). Public release includes all own prices and output counts. Smooth every cell by .1 before computing the maximum entropy completion. Charge to replace it in whole or in part by the directed archive on the same label space. Agents can instead use a hard label or the free completion. Integrate independent uniform posting prices and average over every balanced binary goal. Compare rule β = 1, β = .5, or a linear blend turned down according to sampling noise of cycle directions under the public completion. Use either an individual risk estimate or the population mean components. The seller computes this noisy recommendation from its archive at no charge, prior to purchase. The learner receives the directed correction only on purchase. Compare a rule which can calculate participation entirely from the public release (archive accuracy below 90%, buy and blend halfway). Fees 5, 20 and 80 per million decisions. Main contrasts at 20. Exact complements have identical price incentives by construction, so also use every ordered pair sharing just one wanted digit (correlation −.6 over uniform digits).
+
+**Eight directional predictions, fixed now.** All comparisons use the pen test set and averages over the indicated seeds and goals. “Small” pools widths 2 and 4 equally, “wide” pools 16 and 64 equally. Values in millionths of payoff per decision. Measured rates refer to all offered markets, including refusals.
+
+1. Mean accuracy at least 20 percentage points higher wide than small.
+2. The free completion beats the raw decision by at least 1,000 on small and earns at least five times the average incremental payoff for fully replacing it by the paid table before fees.
+3. Full use before fees improves on the completion by at least 10 on small, but at most 5 on wide.
+4. On wide, the full archive's mean replay gain is positive but its held-out gain is nonpositive.
+5. Blending with the pooled estimate beats always using the full table before fees by at least 2 on small.
+6. The individual policy at fee 20 earns at least 5 net over refusal on small. The small-minus-wide purchase rate is at least 25 points.
+7. Small buyers with opposed but noncomplementary goals both subscribe in at least 25% of offers using individual estimates. The rate of both actually gaining net is at least 10 points below that subscription rate.
+8. A public accuracy gate with a half blend comes within 10 of the pooled rule or beats it on small. It weakly beats universal full use net on wide.
+
+A public substitute close to the expensive scheme counts in its own right. The price sweep, continuous effect estimates, exact optima using the future for diagnostics and later investigations of misses are exploratory. Neither source is a sample of people buying corrections.
