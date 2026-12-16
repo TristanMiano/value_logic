@@ -1,0 +1,65 @@
+"""One CPU runner for P7-C001. Use a clean work directory for an independent replay."""
+import argparse
+import os
+from pathlib import Path
+import subprocess
+import sys
+
+HOME=Path(__file__).resolve().parent
+GAMES=("lines","count")
+
+
+def game_runs(work):
+    for name in GAMES:
+        for world in ("control","chance"):
+            yield "lessons",work/"scores",name,world,32,1,8
+            yield "menus",work/"menus",name,world,32,1,8
+            yield "menus",work/"menus",name,world,32,101,32
+        yield "lessons",work/"scores",name,"control",32,101,64
+        yield "resupply",work/"alt",name,101,64
+        yield "preserve",work/"preserve",name,32,1,8
+        yield "preserve",work/"preserve",name,32,101,32
+        yield "anchor","run",work/"anchor",name,101,32
+        for width in (8,32,96):
+            for first,n in ((1,4),(101,24)):
+                yield "trace",work/"trace",name,width,"original",first,n
+                yield "implicit",work/"trace",work/"marker",name,width,first,n
+            yield "trace",work/"trace",name,width,"parts",101,24
+
+
+def reports(work,out):
+    yield "contracts",work/"scores",out
+    yield "audit_game",work/"scores"
+    yield "supply",work,out
+    yield "offer",work/"menus",out
+    yield "audit_menus",work/"menus"
+    yield "fund",work/"preserve",out
+    yield "anchor","summary",work/"anchor",out
+    yield "diagnose",work,out
+
+
+def run(*jobs):
+    for name,*args in jobs:
+        cmd=[sys.executable,str(HOME/(name+".py")),*map(str,args)]
+        print(" ".join(cmd),flush=True)
+        subprocess.run(cmd,check=True)
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("work",type=Path)
+    p.add_argument("--out",type=Path)
+    p.add_argument("--external",type=Path)
+    p.add_argument("--reports-only",action="store_true")
+    args=p.parse_args()
+    for k in ("OMP_NUM_THREADS","OPENBLAS_NUM_THREADS","MKL_NUM_THREADS"):
+        os.environ[k]="1"
+    os.environ["PYTHONDONTWRITEBYTECODE"]="1"
+    work=args.work
+    dest=args.out or work/"tables"
+    dest.mkdir(parents=True,exist_ok=True)
+    if args.external:
+        run(("prior",args.external,work/"pvi"),("agreement",work/"pvi",args.external,dest/"prior.csv"))
+    if not args.reports_only:
+        run(*game_runs(work))
+    run(*reports(work,dest))
