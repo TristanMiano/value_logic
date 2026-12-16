@@ -1,6 +1,6 @@
 # Start or resume Phase 7
 
-**No active clock.** [P7-C001](notebook/P7-C001/record.md) completed 240.08467849 engaged minutes. [Clock](notebook/P7-C001/timing.jsonl) · [Assessment](notebook/P7-C001/assessment.md) · [Handoff](notebook/P7-C001/handoff.md). REPEAT recommended. P7-C002 is available only after authorization. Preserve the first scoped evidence at 2648ea25e. The next priority is voluntary purchase of evidence for revising a judgment. Keep the alternative test of acquired ends in view.
+**Active P7-C002** · [Record](notebook/P7-C002/record.md) · [Observed time](notebook/P7-C002/timing.jsonl). Resume the verified balance. [P7-C001 handoff](notebook/P7-C001/handoff.md) and [assessment](notebook/P7-C001/assessment.md). Preserve the first scoped evidence at 2648ea25e.
 
 Use [the TODO](../TODO_v7.md) for the active pointer. Read the [charter including Drift](../v4/CHARTER.md), [aim balance](../v4/AIM_BALANCE.md), [exploration mode](../v4/EXPLORATION_MODE.md), [founding essays](../posts/), [conversations](../llm_convos/README.md), [starting evidence](PLAN.md), [experimental brief](EXPERIMENTS.md), [claims](results/README.md), [frontier](FRONTIER.md), latest record, observations, assessment and handoff. Use the actual checkout. Preserve prior results and unrelated work. Research by Codex must identify the model actually doing it.
 

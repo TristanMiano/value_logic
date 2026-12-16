@@ -2,7 +2,7 @@
 
 [Conjecture and questions](../TODO_v7.md) · [Evidence](results/README.md) · [P7-C001 assessment](notebook/P7-C001/assessment.md) · [Next experiment and alternative](notebook/P7-C001/handoff.md)
 
-**After P7-C001, REPEAT recommended.** The priority is to let judges choose and pay for the evidence needed to assess another judgment. The best rival is a cheaper direct solution or one precise query. A materially different route is to follow a learned priority after its use disappears. No next round is active.
+**After P7-C001, REPEAT recommended.** The priority is to let judges choose and pay for the evidence needed to assess another judgment. The best rival is a cheaper direct solution or one precise query. A materially different route is to follow a learned priority after its use disappears. [P7-C002](notebook/P7-C002/record.md) is taking up these questions.
 
 | Lead | Change in the first round | Next discriminating observation |
 |---|---|---|
