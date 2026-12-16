@@ -88,6 +88,22 @@ def record_tables(work,out):
         yield table,work,out
 
 
+def teaching(work):
+    for name in GAMES:
+        yield "purpose7",work,name,32,101,165
+        yield "threat7",work,name,32,101,125,400
+    for w,steps,stop in ((32,400,5749),(8,400,5725),(96,400,5725),(32,1600,5725)):
+        yield "threat7",work,"count",w,5701,stop,steps
+    for name in ("claims","bids","draw","delivery"):
+        yield "purpose7",work,name,32,6101,6149
+
+
+def teaching_tables(work,out):
+    for table in ("purpose_test","license7","threat_test","twins7","hold7",
+                  "travel7","pair_license","mutual7"):
+        yield table,work,out
+
+
 def reports(work,out):
     yield "contracts",work/"scores",out
     yield "audit_game",work/"scores"
@@ -126,6 +142,7 @@ def reports(work,out):
     yield "correct7","report",work,out
     yield "premium",work,out
     yield from record_tables(work,out)
+    yield from teaching_tables(work,out)
 
 
 def run(*jobs):
@@ -151,5 +168,5 @@ if __name__=="__main__":
     if args.external:
         run(("prior",args.external,work/"pvi"),("agreement",work/"pvi",args.external,dest/"prior.csv"))
     if not args.reports_only:
-        run(*game_runs(work),*scheduling(work,dest),*backups(work),*records(work))
+        run(*game_runs(work),*scheduling(work,dest),*backups(work),*records(work),*teaching(work))
     run(*reports(work,dest))
