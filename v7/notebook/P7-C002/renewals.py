@@ -73,8 +73,8 @@ def summaries(info,fee=.04):
                 value=average(estate,"net"),static=average(static,"net"),
                 universal=reference-fee,hindsight=average(estate,"hindsight"),
                 renewing=average(estate[1:],"early_overlap"),first_retained=estate[-1]["renewed"],
-                mid=average(estate,"mid"),center=average(estate,"center"),
-                quiet=average(estate,"quiet"),both=average(estate,"both"),
+                mid_rate=average(estate,"mid"),center_rate=average(estate,"center"),
+                quiet_rate=average(estate,"quiet"),both=average(estate,"both"),
                 pair_only=average(estate,"pair_only"),mid_net=average(estate,"mid_net"),
                 center_net=average(estate,"center_net"),quiet_net=average(estate,"quiet_net"))
 
@@ -87,4 +87,4 @@ if __name__=="__main__":
             result=summaries(info)
             print(tag,name,{k:round(float(x),4) for k,x in result.items()
                             if k in ("first","last","mean_take","mean_profit","value","static",
-                                     "mid","quiet","center","both","mid_net","quiet_net")})
+                                     "mid_rate","quiet_rate","center_rate","both","mid_net","quiet_net")})
