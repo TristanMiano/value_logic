@@ -67,6 +67,8 @@ def records(work,rates,pairs,volume,hidden,seed,label,horizon=TEST,transfer=None
     fixed=np.zeros_like(total)
     anchor=np.zeros((2,size))
     for t in range(TRAIN+COMPARE):
+        if t==TRAIN+COMPARE//2:
+            half=earned.copy()*8/COMPARE
         if t==TRAIN:
             first=schools[0].x.copy()
             assert np.array_equal(first,schools[1].x)
@@ -134,7 +136,7 @@ def records(work,rates,pairs,volume,hidden,seed,label,horizon=TEST,transfer=None
     np.savez(work/f'retainer_{label}_{hidden}.npz',rates=rates,
              size=pairs,volume=volume,hidden=hidden,seed=seed,
              learn=periods[0]/TRAIN,judge=periods[1]/COMPARE,
-             panel=total*4/COMPARE,observed=earned*4/COMPARE,fixed=fixed/COMPARE,
+             half=half,panel=total*4/COMPARE,observed=earned*4/COMPARE,fixed=fixed/COMPARE,
              bids=total_bid/COMPARE,disagree=erased/COMPARE,
              best=best,anchor=anchor/COMPARE,log=record,direct=direct)
 

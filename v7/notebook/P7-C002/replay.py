@@ -129,10 +129,11 @@ def switch(work,out,jobs,reports_only):
         parallel(work,[("client_study",work,i) for i in range(3)],jobs)
         parallel(work,[(s,work,h) for s in ("retainer","licenses") for h in (1,8)],jobs)
     run(work,("switch_test",work,out))
+    run(work,("separation",work,out))
     run(work,("new_client",work,out))
     run(work,("client_test",out))
     run(work,("induce",out))
-    for name in ("retainer_test","personal","license_test"):
+    for name in ("retainer_test","personal","license_test","license_price","chain","exchange"):
         run(work,(name,work,out))
 
 

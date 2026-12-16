@@ -13,6 +13,10 @@ RATES=[.12,.88]
 
 def transfer(work,schools,sign,n,y,who,mu,best,hidden):
     start=TRAIN+COMPARE
+    # Post-test mechanism audit. Save just the selected conditional predictor.
+    params=[np.where((best>=2).reshape((len(best),)+(1,)*(a.ndim-1)),b,a)
+            for a,b in zip(schools[0].params,schools[1].params)]
+    np.savez(work/f'state_{hidden}.npz',*params,first=sign[start].repeat(2),choice=best)
     rows=np.arange(len(who))
     flip=[2,3,0,1,4,7,8,5,6,9]
     assert list(np.array(flip)[flip])==list(range(10))
