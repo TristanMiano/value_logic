@@ -59,6 +59,8 @@ If the means coincide or there is spare capacity, all d directions give the boun
 
 **Converse for a nearly shared distinction.** Suppose Y' is the projection of X onto a fixed line and $`\sup_u\|u^\top(X-Y')\|_{L^2}\le\eta`$. Choose the common optimal scalar code for Y'. For any report, the root mean squared residual of the original objective differs from that for the projected one by at most η, since subtracting a conditional expectation is an orthogonal projection. Thus the chosen code has root error at most $`2\eta`$ above the best original one. Both original root errors are at most one half, bounding every regret by η.
 
+**From a continuum to an audit.** The [purpose selection theorem](chosen_tests.md) turns this argument into a test. With known message means, n−1 appropriately chosen regret comparisons suffice for exact certification and can be necessary. No fixed finite list covers all instances in dimension three or greater. The test has a version for uncertain means.
+
 ## What pressure makes a single axis enough?
 
 **Proposition.** Among independent prices with continuous strictly positive density on [0,1], the uniform law is the only one under which every three-state problem on a line with a two-symbol budget admits a common optimum for all linear purposes.
@@ -74,6 +76,14 @@ Merging the extremes costs strictly more than merging either adjacent pair by st
 If all these problems admit a common optimum, adjacent intervals of equal length have equal D everywhere. Partition [0,1] into equal intervals. For every interval, D divided by one quarter of its squared length approaches the density at its midpoint uniformly as the mesh shrinks, by continuity and the second-difference formula. All midpoint limits must agree, hence the density is constant. The preceding theorem gives sufficiency. $`\square`$
 
 **Example.** Take price density $`2p`$ (zero at one endpoint, strictly convex F nonetheless) and returns 0, one half, 1. Then $`F(v)=v^3/3`$. Merging the low pair costs 1/96 in expected value, merging the high pair costs 3/96. Reversing the purpose reverses the preferred split. Under uniform prices both cost 1/48. Thus a change of pressure alone can break a common optimum. This example concerns which **code** a user would pay to install. The existence of a shared ranking of the states survives.
+
+### Removing the density assumption
+
+The exact condition for the preceding three-state property is **constant density on the open interval with optional atoms at 0 and 1**, allowing zero interior mass. No initial regularity is needed. By convexity D weakly increases as either endpoint moves away from the other. Indeed each one-sided slope of the outer term dominates the corresponding midpoint slope for a rightward extension, and the left endpoint gives the reversed comparison. Thus if adjacent gaps differ, the smaller one is uniquely cheapest even with atoms. A constant report cannot tie that cheapest split because it cannot beat the worse adjacent split.
+
+Hence the adjacent-equality identity holds for every a,b whenever the common-optimum premise holds. Average this identity over small translations, as in the [price-law proof](price_boundary.md#three-states-detect-every-violation). Each smoothed F has the same equal adjacent differences on interior subintervals, so the equal-mesh limit just proved forces constant second derivative there. Passing to the limit gives a quadratic F. Its right derivative is the price distribution function inside. Conversely the added linear part from endpoint prices cancels. With no interior mass all codes tie. Otherwise the original common-optimum theorem applies unchanged.
+
+**Three different questions.** With a positive but uneven density in the interior, [observing an optimal policy](action_quotes.md) can identify its information value exactly even though one-axis beliefs no longer guarantee an optimal common code. Replacing a particular rival for **all ordered profiles** also requires interior uniformity for its universal guarantee. Even when that replacement is possible, different profiles may require different optimal cuts. The common optimum requires the stronger geometry of the posterior when information is scarce.
 
 ## Closest comparisons and a second interpretation
 

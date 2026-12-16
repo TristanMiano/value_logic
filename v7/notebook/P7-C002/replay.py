@@ -43,7 +43,7 @@ def schools(work,out,jobs,reports_only):
         parallel(work,training(work),jobs)
         for label in ("development","buyers"):
             run(work,("school",work,label))
-    for test in ("audit_batch","reach_audit","common_bit","order_lottery","interval_audit"):
+    for test in ("audit_batch","reach_audit","common_bit","order_lottery","interval_audit","price_boundary"):
         run(work,(test,))
     for report in ("assess_buy","law_check","interpret","reach","reach_fresh",
                    "promote","reconsider"):
@@ -67,7 +67,7 @@ def teachers(work,out,jobs,reports_only):
         sites=("road","power","dc","seoul")
         parallel(work,[("fit_tuition",work,key,16,4,64) for key in sites],jobs)
         parallel(work,[("school_rivals",work,key) for key in sites],jobs)
-    for report in ("tuition_results","rights","rivals_test"):
+    for report in ("tuition_results","rights","rivals_test","surcharge","choose_size"):
         run(work,(report,work,out))
 
 
@@ -96,6 +96,8 @@ def succession(work,out,jobs,reports_only):
 
 
 def readers(work,out,jobs,reports_only):
+    for check in ('audit_goals','audit_cost'):
+        run(work,(check,))
     run(work,("compass",out))
     if not reports_only:
         from script_reader import samples
@@ -123,6 +125,13 @@ def pressure(work,out,jobs,reports_only):
         run(work,(name,out))
 
 
+def sharing(work,out,jobs,reports_only):
+    if not reports_only:
+        parallel(work,[("share",work,h) for h in (1,8)],jobs)
+    for name in ("share_test","who_gains"):
+        run(work,(name,work,out))
+
+
 def switch(work,out,jobs,reports_only):
     if not reports_only:
         parallel(work,[("fresh_switch",work,i) for i in range(5)],jobs)
@@ -137,7 +146,7 @@ def switch(work,out,jobs,reports_only):
         run(work,(name,work,out))
 
 
-STUDIES={"pressure":pressure,"switch":switch,"readers":readers,"schools":schools,"sectors":sectors,"teachers":teachers,"motives":motives,
+STUDIES={"sharing":sharing,"pressure":pressure,"switch":switch,"readers":readers,"schools":schools,"sectors":sectors,"teachers":teachers,"motives":motives,
          "succession":succession}
 
 
