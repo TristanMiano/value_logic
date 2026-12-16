@@ -1,6 +1,6 @@
 # Phase 7 · The Empirical Convergence of Values
 
-**Deferred and unstarted. No active task, clock or approval to begin.** Tristan Miano's proposed research program, recorded December 14, 2026. Revisit after [Phase 6](../TODO_v6.md) and await Tristan's explicit direction.
+**Active by Tristan's direction on December 15, 2026.** Start at [TODO_v7.md](../TODO_v7.md) and the [experimental proposal](EXPERIMENTS.md). The original December 14 proposal and Phase 6 leads below are preserved as written. Their deferrals describe the earlier state.
 
 ## Tristan's original motivation
 

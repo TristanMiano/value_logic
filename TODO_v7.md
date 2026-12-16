@@ -1,0 +1,42 @@
+# Phase 7 · Do values converge? If so, to what?
+
+**When agents with different beginnings and purposes develop independently, do their judgments about what is worth caring about become more alike? What do they come to value, why, and how does the answer change with the world and the capacities of the agent?**
+
+- [ ] **P7 · The empirical convergence of values.** One continuing investigation toward one integrated paper. **P7-C001 in progress**, authorized December 15, 2026. [Active record](v7/notebook/P7-C001/record.md) · [Observed time](v7/notebook/P7-C001/timing.jsonl) · [Start or resume](v7/CONTINUE.md) · [Frontier](v7/FRONTIER.md) · [Claims and evidence](v7/results/README.md)
+
+[Charter](v4/CHARTER.md) · [Aim balance](v4/AIM_BALANCE.md) · [Exploration](v4/EXPLORATION_MODE.md) · [Original plan](v7/PLAN.md) · [Full experimental brief](v7/EXPERIMENTS.md) · [Phase 6 handoff](v6/report/assessment.md)
+
+> Diverse agents can converge on which values are worth cultivating even where they continue to disagree over final outcomes. Which agreements survive depends on what the world makes useful, which distinctions the agent can afford to draw, and who gets to act on the judgment.
+
+This is a conjecture. Seek common priorities, reproducible plural destinations, agreement about how to handle disagreement, and conditions for drift, cycles and separation. Test the strongest encouraging interpretation against real rivals and give an apparent limit an equally serious chance of repair. C1–C3 and C5 are central. What do judges have to learn to judge judgments well, and what should they keep valuing? Use C4, C6 and C7 to study changes of world, learned representations and freedom behind shared behavior.
+
+## Questions that stay open across rounds
+
+| Question | What deeper answers require |
+|---|---|
+| 1. Do values converge at all? | Track the same initially different agents. Compare within-agent movement and between-agent distance with noise, changing beliefs, selection and replacement. |
+| 2. What do they converge to? | Identify recurring ends, tradeoffs, lessons, procedures, roles or distributions. Test what remains free when menus change. |
+| 3. How strongly? | Measure time paths, willingness to sacrifice, net gains, near-best sets, costly disagreements, minority effects and recovery after disturbances. |
+| 4. What do destinations mean? | Break the correlation between competing explanations. Predict held-out choices and selective effects of changing the proposed mechanism. |
+| 5. Why multiple basins? | Intervene on early history, restore common conditions, rerun from checkpoints, disturb and reverse. Compare genuine return and persistent switching with slow learning and arbitrary labels. |
+| 6. When does a means become an end? | Separate today’s costly direct concern, persistence, endorsement, transmission and recovery. Remove the benefit, offer a substitute, test understanding and price renewal in private. |
+| 7. What depends on the world? | Change physics, information, institutions, reversibility and delay. Compare new populations and transfers, including a forecast before entering a new family. |
+| 8. What depends on neural capacity? | Cross capacity with world throughout. Isolate accessible distinctions from experience, compute, planning and skill. Seek opposite effects of the same increase and shared principles behind different actions. |
+
+## Where to investigate
+
+**Keep [teaching](v7/EXPERIMENTS.md#keep-the-teaching-program-ambitious) ambitious.** Separate rewards, lessons, action policies, representation transfer and experience. Let independent students buy, refuse, renew, blend, invent or change teachers with a real budget. Compare assigned benefits, direct learning, the strongest affordable alternatives and choices before and after a goal becomes known. Revisit [opposed objectives](v5/results/teaching_plurality.md), [equivalent formulations](v5/results/teaching_test.md) and [changing teacher rankings](v6/results/crossing.md).
+
+Use the same panel where feasible for [advice, criticism and authority](v7/EXPERIMENTS.md#an-experiment-on-advice-and-authority) and preserving dissent. The [other approaches](v7/EXPERIMENTS.md#ten-approaches-beyond-teaching) also include substitutes for computation, credible commitment, choosing a future self, choosing a chooser, governing a community, standards that change optimization, inheritance and the value of a motive itself. Contrast chains of endorsement with imitation, replacement and reproduction. Work from controlled behavior toward independent systems and consequential human choices. Preserve the boundaries on external work and consent. New discoveries may reorder or expand these directions.
+
+## Decisions and depth
+
+Every authorized round normally has **240 engaged research minutes**. Spend a majority on empirical research. Use the [procedure](v7/CONTINUE.md) and the [full proposal](v7/EXPERIMENTS.md#how-each-recurrence-adds-evidence). Each new round must say what will deepen, how its observations might change the strongest answer, and which independent alternative or surprising lead to explore. Each closes with measured progress, remaining questions and a separate publication assessment and research frontier. Preserve the earlier evidence and decisions.
+
+**Default to continued investigation while important answers are thin.** Recommend synthesis conservatively, when every standing question has a strong, intelligible answer at a stated scope and their connections support one paper. A well-tested conditional answer or a characterized boundary with a serious constructive test can be strong. A compelling example, high numerical scores or elapsed time alone cannot decide. Distinguish an early defensible paper claim from readiness to synthesize the whole phase, and both from exhaustion of the research. Only Tristan can authorize another round, synthesis, closure or redirection.
+
+## Recurrences
+
+| Round | Question | Time and decision |
+|---|---|---|
+| [P7-C001](v7/notebook/P7-C001/record.md) | Will opponents pay for the same judgment when they retain control? What survives transfer, authority and experience? | In progress · 240 engaged minutes authorized |
