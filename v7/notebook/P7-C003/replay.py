@@ -39,6 +39,7 @@ GROUPS={
     'career':['career','career_stats'],
     'code':['dialects','dialect_stats','margin_train','margin_stats'],
     'delegates':['rival_train','rival_stats','compact','common_scale'],
+    'venues20':['port_train','port_stats','two_venues','pivotal','port_check'],
     'district':['habitat_fit '+' '.join(map(str,range(9))),'habitat','districts','angle_check',
                 'lease '+' '.join(map(str,range(24))),'lease_stats','lease_exact','isolation','insulate 3 4 5 6','insulate',
                 'guard 3 4 5 6','guard'],
@@ -95,6 +96,15 @@ def batch(work,name,env):
     return True
 
 
+def bands(work):
+    if not all((work/'tables'/(name+'_tests.csv')).exists() for name in
+             'report bundle retire career dialect margin rival port'.split()):
+        return False
+    from pair_bands import run
+    run(work)
+    return True
+
+
 def main():
     p=argparse.ArgumentParser()
     p.add_argument('scratch',type=Path)
@@ -115,7 +125,10 @@ def main():
              PYTHONDONTWRITEBYTECODE='1',PYTHONUTF8='1')
     with ThreadPoolExecutor(max_workers=args.jobs) as executor:
         ok=list(executor.map(lambda name:batch(w,name,env),args.groups or GROUPS))
-    return all(ok) and (bool(args.groups) or check(w))
+    if not all(ok):
+        return False
+    complete=bands(w)
+    return bool(args.groups) or (complete and check(w))
 
 
 if __name__=='__main__':
