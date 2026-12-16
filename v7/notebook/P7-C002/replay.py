@@ -71,7 +71,20 @@ def teachers(work,out,jobs,reports_only):
         run(work,(report,work,out))
 
 
-STUDIES={"schools":schools,"sectors":sectors,"teachers":teachers}
+def motives(work,out,jobs,reports_only):
+    if not reports_only:
+        parallel(work,[("reporter_fit",work,key)
+                       for key in ("surgery","external","ordinary","readout")],jobs)
+        parallel(work,[("allocation",work,person,*widths) for widths in ((16,4),(64,))
+                       for person in range(2)],jobs)
+    run(work,("reporter_verify",))
+    for report in ("sign_costs","motive_check","motive_test","reporter_cert"):
+        run(work,(report,out))
+    for report in ("reporter_market","allocation_market"):
+        run(work,(report,work,out))
+
+
+STUDIES={"schools":schools,"sectors":sectors,"teachers":teachers,"motives":motives}
 
 
 def main():
