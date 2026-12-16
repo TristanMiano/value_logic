@@ -38,6 +38,7 @@ GROUPS={
     'closure':['retire found','retire close','retire_stats'],
     'career':['career','career_stats'],
     'code':['dialects','dialect_stats','margin_train','margin_stats'],
+    'delegates':['rival_train','rival_stats','compact','common_scale'],
     'district':['habitat_fit '+' '.join(map(str,range(9))),'habitat','districts','angle_check',
                 'lease '+' '.join(map(str,range(24))),'lease_stats','lease_exact','isolation','insulate 3 4 5 6','insulate',
                 'guard 3 4 5 6','guard'],
