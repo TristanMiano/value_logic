@@ -84,7 +84,19 @@ def motives(work,out,jobs,reports_only):
         run(work,(report,work,out))
 
 
-STUDIES={"schools":schools,"sectors":sectors,"teachers":teachers,"motives":motives}
+def succession(work,out,jobs,reports_only):
+    run(work,("rentals",work))
+    if not reports_only:
+        parallel(work,[("succession_fit",work,key) for key in ("road","power","dc","seoul")],jobs)
+    for report in ("preserve","preserve_adjust"):
+        run(work,(report,out))
+    for report in ("succession","succession_check","policy_cost","succession_use","sensitivity"):
+        run(work,(report,work,out))
+    run(work,("defer_check",out))
+
+
+STUDIES={"schools":schools,"sectors":sectors,"teachers":teachers,"motives":motives,
+         "succession":succession}
 
 
 def main():

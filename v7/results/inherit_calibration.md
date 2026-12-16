@@ -18,7 +18,7 @@ Both are calibrated. The fine observation includes the coarse observation. Under
 Contrast two *procedures* for judging the next purchase. Decisions in both cases occur before the signals and fee are revealed.
 
 * **Use one's own scores.** Estimate the action frequency conditional on one's own information. Score each purchase using the local estimate of success. For example, the coarse assessor predicts the cost and frequency of X's purchases correctly but gives the resulting deliveries the score Y. It omits the correlation of the act with success within a Y class. Each assessor now estimates a loss K on handing control to the other, as in the earlier model.
-* **Credit informed action.** Evaluate the success of the other rule conditional on what it does. For the coarse evaluator, a purchase selected by X has expected gross service $`E[X^2\mid Y]`$ per opportunity, compared with $`Y^2`$ using the coarse score. The omitted difference is $`\operatorname{Var}(X\mid Y)`$. The evaluator can learn this correction from randomized use of each controller, with outcomes and prices logged. It need not have access to X when buying on its own.
+* **Credit informed action.** Evaluate the success of the other rule conditional on what it does. For the coarse evaluator, a purchase selected by X has expected gross service $`E[X^2\mid Y]`$ per opportunity, compared with $`Y^2`$ using the coarse score. The omitted difference is $`\mathrm{Var}(X\mid Y)`$. The evaluator can learn this correction from randomized use of each controller, with outcomes and prices logged. It need not have access to X when buying on its own.
 
 The first procedure is a specified limitation when both want accurate decisions. It can also represent a genuine difference of values if the sponsors want implementation of their own standards. It would be inconsistent to assume full knowledge and use of the shared outcome law while treating a coarse forecast as sufficient to price an informed action.
 
@@ -44,7 +44,7 @@ This reversal can happen repeatedly. Take the [arbitrary-sign construction](inhe
 
 ```math
 \Pr(X=x\mid Y=y)=\Pr(X=x)
-  \left(1+\frac{(x-.50)(y-.50)}{\operatorname{Var}(X)}\right).
+  \left(1+\frac{(x-.50)(y-.50)}{\mathrm{Var}(X)}\right).
 ```
 
 The positive variance of X is bounded below by that of its centers. Choose Y close enough to .50 that the bracket is positive. Summing and taking means verifies normalization, preservation of the X marginal and $`E[X\mid Y]=Y`$. The same ordered list of losses is available, with K bounded away from zero. The fine schedule could use Y as well when assigning instructions, but the nearest threshold to X already minimizes squared error pointwise. This gives **any prescribed finite sequence of strict advantages at successive capacities** starting at M, even with the stated information order.
