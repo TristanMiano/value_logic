@@ -95,7 +95,24 @@ def succession(work,out,jobs,reports_only):
     run(work,("defer_check",out))
 
 
-STUDIES={"schools":schools,"sectors":sectors,"teachers":teachers,"motives":motives,
+def readers(work,out,jobs,reports_only):
+    run(work,("compass",out))
+    if not reports_only:
+        from script_reader import samples
+        for name in ('opt','pen'):
+            samples(work,name)
+        parallel(work,[('script_reader',work,name,w,16,start,end)
+                 for name,start,end in [('opt',100,124),('pen',200,248)]
+                 for w in (2,4,16,64)],jobs)
+        parallel(work,[('reader_controls',work,name,k,k+24)
+                 for name in ('opt','pen') for k in (300,324)],jobs)
+    run(work,('digit_audit',work,out))
+    run(work,('writer_test',out))
+    for op in ('reader_controls','matched_laws'):
+        run(work,(op,work,out))
+
+
+STUDIES={"readers":readers,"schools":schools,"sectors":sectors,"teachers":teachers,"motives":motives,
          "succession":succession}
 
 

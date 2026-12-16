@@ -9,6 +9,8 @@ from zipfile import ZipFile
 import numpy as np
 
 HASH = {
+    'pen': ('e2b9eb9f0d0467e2b64a4816a3420edf2b8043447576f4b84337aba44a9f97d3',
+            '8bd03229c5c5291fefe43e45465dd948d2645bf23328b9d993e0b777666b2015'),
     'opt': ('e1b683cc211604fe8fd8c4417e6a69f31380e0c61d4af22e93cc21e9257ffedd',
             '6ebb3d2fee246a4e99363262ddf8a00a3c41bee6014c373ed9d9216ba7f651b8'),
 }
@@ -36,7 +38,7 @@ def samples(work, source):
     return arrays
 
 
-def reader(x, y, width, epochs, rng):
+def reader(x, y, width, epochs, rng, observer=None):
     # Single-hidden-layer tanh, cross entropy, Adam. No holdout tuning.
     dim=x.shape[1]
     params=[rng.normal(size=(dim,width))/np.sqrt(dim),np.zeros(width),
@@ -63,6 +65,8 @@ def reader(x, y, width, epochs, rng):
                 v *= .999
                 v += .001*grad**2
                 w -= .01*(m/(1-.9**it))/(np.sqrt(v/(1-.999**it))+1.e-8)
+            if observer is not None:
+                observer(it,params)
     def score(test):
         a,b,c,d=params
         return np.tanh(test@a+b)@c+d
