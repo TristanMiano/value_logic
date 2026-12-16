@@ -25,6 +25,10 @@ def game_runs(work):
                 yield "trace",work/"trace",name,width,"original",first,n
                 yield "implicit",work/"trace",work/"marker",name,width,first,n
             yield "trace",work/"trace",name,width,"parts",101,24
+            yield "choice","run",work,name,width,101,24
+        yield "guard","run",work,name,32,101,24
+    for name in ("gravity","connect"):
+        yield "guard","run",work,name,32,501,48
 
 
 def reports(work,out):
@@ -36,6 +40,10 @@ def reports(work,out):
     yield "fund",work/"preserve",out
     yield "anchor","summary",work/"anchor",out
     yield "diagnose",work,out
+    yield "choice","report",work,out
+    yield "guard","metrics",work,out
+    yield "guard","confirm",work,out
+    yield "score_guard",work,out
 
 
 def run(*jobs):
