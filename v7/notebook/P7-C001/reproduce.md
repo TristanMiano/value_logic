@@ -1,0 +1,26 @@
+# Reproduce P7-C001
+
+Codex (GPT-6). From the checkout root, Python 3.13.14 on Windows, NumPy 2.2.5, SciPy 1.15.3, Numba 0.61.2 and PyTorch 2.8.0+cpu. Set PYTHONUTF8=1. Use a **fresh** short scratch path for WORK, outside the repository. The scripts can resume per-seed files, so reusing a directory with different settings can yield stale data. The CPU training uses a single thread per process. The recorded runs partitioned job ranges into several independent processes on the same host. The first replay command runs those ranges serially.
+
+```sh
+python v7/notebook/P7-C001/replay.py WORK
+python v7/notebook/P7-C001/replay.py WORK --reports-only
+```
+
+[Runner](replay.py). Default output is WORK/tables. Compare the shared filenames to this folder. The reports-only command can be run on the same cache to regenerate the tables and run checks. Intermediate neural snapshots and population-level arrays stay in scratch space. Allow several GB. Exact neural outcomes can depend on the build and hardware. Compare differences numerically before assuming an error. Earlier fixed experiments remain pinned by their design commits.
+
+For the optional reanalysis of pre-existing data, add `--external LOCAL_REPO` pointing to a local [policy_value_isomorph snapshot](https://github.com/TristanMiano/policy_value_isomorph/tree/29507dd72a325b0ebb82159333ceaf1acc6f4efe). Only the extension summary and archives are read. That repository is unnecessary for the new studies. To reproduce just this table separately run
+
+```sh
+python v7/notebook/P7-C001/prior.py LOCAL_REPO WORK/pvi
+python v7/notebook/P7-C001/agreement.py WORK/pvi LOCAL_REPO WORK/prior.csv
+```
+
+## Study boundaries
+
+- [First contract study](contracts_plan.md). Eight starts per pilot cell. Main comparison on 64 new draws per game for the two control cells. [Direct checks](audit_game.py).
+- [Replacement](supply_plan.md) reuses the main draws. [Public signals](menu_plan.md) use eight pilots per game and continuation, then 32 starts each. [Direct checks](audit_menus.py).
+- [Preservation](preserve_plan.md) uses eight pilots and 32 earlier draws per game. [Primary accuracy](anchor_plan.md) uses the same 32 draws.
+- [Implicit risk](implicit_plan.md) starts with four trace pilots then 24 earlier draws per game and width. [Personal control](choice_plan.md) and [selective checks](checking_plan.md) reuse them. [Held-out checking](forecast.md) uses all 48 new draws per game only in gravity and connection. [Attribution](why.py) is subsequent analysis of the four games, including an independent calculation of the conditional payoff decomposition. The marker “NA” denotes an undefined conditional statistic, never an imputed zero.
+
+Exact games, solver and ridge baselines come from the [Phase 5 transfer study](../../../v5/notebook/P5-C003/transfer/). Seeds index training populations and their associated draws of positions within a fixed game. Conditions within a seed are paired unless the individual experiment specifies otherwise. Never treat the many arms, offers, receipts or settings inside a draw as independent replication across worlds.

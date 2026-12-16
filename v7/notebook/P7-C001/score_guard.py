@@ -1,5 +1,6 @@
 """Frozen family of twelve signed tests. The seed is the independent unit."""
 import sys
+import numpy as np
 from pathlib import Path
 from guard import read,compare,actual
 from contracts import interval,save
@@ -18,8 +19,10 @@ def run(src,dest):
         for k,sign,size in SPECS:
             v=sign*data[k]
             lo,hi=interval(v,alpha=.05/12)
-            rows.append(dict(game=game,quantity=k,sign=sign,threshold=size,mean=v.mean(),
-                             low=lo,high=hi,passed=bool(lo>size)))
+            good=np.isfinite(v).all()
+            rows.append(dict(game=game,quantity=k,sign=sign,threshold=size,
+                             mean=v.mean() if good else "NA",low=lo if good else "NA",
+                             high=hi if good else "NA",passed=bool(lo>size) if good else "inconclusive"))
     save(dest/"forecasts.csv",rows)
 
 

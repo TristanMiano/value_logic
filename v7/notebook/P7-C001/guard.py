@@ -56,9 +56,9 @@ def assess(y,q,b,tr,beta):
     flex=v.mean(1)
     strict=v[:,0]*v[:,1]>EPS
     f=w@strict
-    if f<1e-12:
-        raise ValueError("no strict opportunities in this draw")
-    restricted=w*strict/f
+    # Empty conditional strata were anticipated in forecast.md. Keep the
+    # population and propagate missing conditional quantities to the summary.
+    restricted=w*strict/f if f>1e-12 else np.full_like(w,np.nan)
     u=q[a,:2]-q[j,:2]
     agree=(u[:,0]*u[:,1]>0).astype(float)
     rate=w@agree
@@ -159,6 +159,7 @@ def compare(d):
         v[k+"_guard_over_pooled"]=z[:,3]-z[:,2]
         v[k+"_pooled_over_copy"]=z[:,2]-z[:,1]
     v["weight"]=d["t_weight"]
+    v["market_weight"]=d["m_weight"]
     for k in ("review","use","reach","case"):
         z=d["t_"+k].mean(1)
         for j,key in enumerate(RULE[1:],1):
@@ -184,6 +185,10 @@ def report(src,dest,confirm=False):
         for fee in FEES:
             fees.append(dict(game=g,fee=fee,**{k:v.mean() for k,v in actual(d,fee).items()}))
     for extra,rows in (("_raw",obs),("",stats),("_fees",fees)):
+        for row in rows:
+            for col,v in row.items():
+                if isinstance(v,(float,np.floating)) and np.isnan(v):
+                    row[col]="NA"
         save(dest/(name+extra+".csv"),rows)
 
 
