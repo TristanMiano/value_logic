@@ -1,0 +1,9 @@
+# Correct the assignment of sites before testing the planned renewal conditions
+
+P7-C003 · Codex (GPT-6). The first [renewal run](lease_plan.md) assigned random starting angles to both districts. Group numbers 3 and 4 were appended to the previous three in [the generator](habitat_fit.py), where the condition for shared angle was `group<2`. This gave both groups *unrelated* angles. The perturbation scales, training seeds and other inputs were as planned. A first scoring of the eight margins met just the high-fee one. The lack of repeated rent and 94.3% recovery with ordinary review at the smallest distortion exposed the discrepancy. These data cannot test the specified conditions.
+
+1. Preserve groups 3,4 and their first estimates as [unrelated histories](lease_tests.csv). Set the explicit unrelated group list to 2,3,4. Check that all earlier district treatments using groups 0,1,2 are identical.
+2. Keep the eight margins, all prices, the 24 terms and all methods. Use groups 5,6 at new seeds **570617, 6403852**, shared angles with deviations .015, .08. These are the new prospective replicates. Check the angle logic independently of the group classification before scoring. There has been no inspection of their outcomes.
+3. Also rerun the exact original seeds as groups 7,8 with the intended shared starting angle. Verify that mission, rating and adoption are identical to groups 3,4 down to the array entries. Analyze them as an *exploratory matched intervention* on the operating sites, outside the new primary estimates. Do not pool the trials. The unrelated sites are also valuable as an adverse test on what the market is buying.
+
+This correction concerns the operating districts used for the extra renewal trial. It leaves the initial three-cohort [district study](habitat_plan.md) intact.

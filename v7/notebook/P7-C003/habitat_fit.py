@@ -5,7 +5,8 @@ import numpy as np
 from gardens import world,train
 from garden_vote import preview,assign
 
-GROUPS=[(881952,.015),(630257,.08),(777431,.12),(804375,.015),(1893552,.08)]
+GROUPS=[(881952,.015),(630257,.08),(777431,.12),(804375,.015),(1893552,.08),
+        (570617,.015),(6403852,.08),(804375,.015),(1893552,.08)]
 PAIRS=96
 
 
@@ -21,8 +22,8 @@ def district(group):
     z=raw(0)
     mission=distort(z)
     u=np.stack([mission,-mission],axis=1).reshape(-1,3,2)
-    site=distort(z if group<2 else raw(1))
-    axes=distort(z if group<2 else raw(2))
+    site=distort(z if group not in (2,3,4) else raw(1))
+    axes=distort(z if group not in (2,3,4) else raw(2))
     old=.5*(np.roll(site,1,axis=1)-np.roll(site,-1,axis=1))
     base=np.concatenate([axes,old],axis=1)
     traffic=rng.lognormal(0.,2*s,(PAIRS,6))
