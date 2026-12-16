@@ -1,10 +1,10 @@
 # Phase 6 · Are judgments made of judgments?
 
-[One task](../TODO_v6.md) · [Instructions](BRIEF.md) · [Evidence](results/README.md) · [Start or resume](CONTINUE.md) · [Phase 7, deferred](../v7/PLAN.md)
+[One task](../TODO_v6.md) · [Instructions](BRIEF.md) · [Evidence](results/README.md) · [Start or resume](CONTINUE.md) · [Phase 7](../TODO_v7.md)
 
 ## Synthesis delivered for Tristan's review
 
-[Are judgments made of judgments?](../paper_v6.md) · [PDF](../paper_v6.pdf) · [Evidence](report/evidence.md) · [Manuscript assessment](report/assessment.md). The integrated case links what later choices require, what learning preserves, and when a returned state can be used indefinitely. I recommend accepting it at that conditional scope. The principal outstanding test is a learner that chooses which judgments to check at a cost, across unfamiliar uses and against an equally informed predictive rival. No research clock is open. Phase 7 remains deferred.
+[Are judgments made of judgments?](../paper_v6.md) · [PDF](../paper_v6.pdf) · [Evidence](report/evidence.md) · [Manuscript assessment](report/assessment.md). The integrated case links what later choices require, what learning preserves, and when a returned state can be used indefinitely. I recommend accepting it at that conditional scope. The principal outstanding test is a learner that chooses which judgments to check at a cost, across unfamiliar uses and against an equally informed predictive rival. No Phase 6 research clock is open. The Phase 7 inquiry has since been authorized separately.
 
 ## After P6-C004 · Research recommendation before synthesis
 

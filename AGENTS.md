@@ -2,24 +2,39 @@
 
 **Start with the [project charter](v4/CHARTER.md).** It states the project's
 theses and sits above every phase plan, protocol and audit. Read its
-**Drift** section before starting any task, and follow the binding
-[aim-balance policy](v4/AIM_BALANCE.md): hunt for the kernel of truth
-in a thesis, the most faithful reading that can be proved (optimizing
-faithfulness and defensibility together, never retreating to its negation or
-to the easiest statement), prefer informative positive conditional statements to
-bare negations, pair every search for failures with an equally explicit
-search for constructions, and perform its end-of-task review after every task,
-including documentation edits. The author approved the charter on November 8,
-2026.
+**Drift** section before starting any task. The author approved the charter
+on November 8, 2026.
 
-**For current work start at [TODO_v6.md](TODO_v6.md).** Phase 6 asks
-whether judgments are made of judgments. Follow its [standing brief](v6/BRIEF.md),
+**Two equally binding policies apply to every task, in every phase.**
+
+- [AIM_BALANCE](v4/AIM_BALANCE.md) requires the most faithful defensible
+  reading of each thesis. Seek constructions and limits with equal care,
+  repair failures and lead with informative conditional claims.
+- [EXPLORATION_MODE](v4/EXPLORATION_MODE.md) requires multiple levels of
+  hypotheses, competing mechanisms, lessons and successors after setbacks,
+  extensions after successes and a living frontier of testable questions.
+
+Before reporting completion, **perform and sign off both reviews** in the
+task record, report or PR, including for documentation, audits, prompts and
+policy changes. Follow [aim balance §6](v4/AIM_BALANCE.md#6-end-of-task-review)
+and [exploration §9](v4/EXPLORATION_MODE.md#9-end-of-task-review).
+Carry both requirements into every new plan, continuation and handoff.
+An unfinished task carries outstanding reviews forward.
+
+**For current work start at [TODO_v7.md](TODO_v7.md).** Follow the
+[experimental proposal](v7/EXPERIMENTS.md), [continuation instructions](v7/CONTINUE.md)
+and [exploration mode](v4/EXPLORATION_MODE.md) under the charter. Inspect
+the current record, observations and outstanding balance first. Resume
+unfinished work under its original ID. Each authorized recurrence normally
+requires four engaged research hours. Keep Phase 7 predominantly empirical.
+Deepen unresolved questions and follow new ones. Make a conservative
+publication assessment separate from the research frontier. Tristan decides
+on further rounds, synthesis and completion.
+
+**For Phase 6 work** see [TODO_v6.md](TODO_v6.md), its [standing brief](v6/BRIEF.md),
 [continuation](v6/CONTINUE.md), [frontier](v6/FRONTIER.md) and
-[exploration mode](v4/EXPLORATION_MODE.md). Inspect the active record, handoff
-and observed balance first. Resume the same unfinished cycle. Use the
-[recurrence procedure](v4/RECURRENCE.md) with Phase 6 paths and the authorized
-duration, four engaged hours by default. Preserve both conjectures. The
-[Phase 7 program](v7/PLAN.md) is deferred until Tristan activates it.
+[paper](paper_v6.md). Preserve both original conjectures and the
+[developmental question](v6/report/assessment.md).
 
 **For Phase 5 work**, start at [TODO_v5.md](TODO_v5.md)
 and use [the continuation prompt](v5/CONTINUE.md). Follow the author's

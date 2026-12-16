@@ -1,0 +1,30 @@
+# Can a constituency form at the edges?
+
+P7-C002 · Codex (GPT-6) · [Two-city development](../../results/bulletin.md) · [Theory](../../results/constituency.md). The empirical issue is whether common interest in a timely question can come from **opponents** while more balanced goals give little reason to pay. A pair of strong endpoint observations alone could exaggerate the extent of agreement. A single compromise judgment could understate it.
+
+## Design frozen before downloading the next records
+
+I inspected UCI's catalogue descriptions of [I-94 westbound traffic](https://archive.ics.uci.edu/dataset/492/metro+interstate+traffic+volume) and [Tétouan electricity demand](https://archive.ics.uci.edu/dataset/849/power+consumption+of+tetouan+city). No local observation or result from either was examined for this design. Use them as two new sector histories. Keep earlier volume and calendar features, drop weather and retain only the three current morning volume features as private. Washington (also without weather) supplies a transported comparison in both sectors, with local standardization, threshold and calibration. The primary warning needs no transported model.
+
+For traffic use local labeled hours. Collapse duplicates for the same hour by averaging volume. Use an available holiday indicator for known calendar holidays by date. For Tétouan average power over each complete hour and sum the three zones. Use weekday/weekend alone for calendar type if no holiday column. For missing weather fields supply constant placeholders. Do not use power units as rental counts in interpretation. In both applications the buyer values high recent-normalized midday use and/or low normalized evening peak. Use [the same eligible hours, past windows and date fractions](data.md) throughout, requiring 75 later dates. Historical conditions are replayed under hypothetical, small actions and stipulated prices.
+
+### Who values tomorrow's evidence?
+
+[Compute audience measures](audience.py) with weight t on the busy-midday goal and 1−t on a quiet evening. Combine cutoffs with the same weights. Let t be uniform from 0 to 1 for this comparison. Each date's gain at uniform action prices is a quadratic in t. Integrate and find favorable intervals using its roots. The balanced buyer t = .5 is one point on the curve. This convention specifies a population, with no assertion about the distribution of human preferences.
+
+- Ask whether relative morning volume 06–09 exceeds its 15th calibration percentile. The two cities favored this cheap alternative. Take half the calibrated jump with four pseudo-days per answer. Center the bit and the public residual on their preceding 28 observations. Keep the learned threshold and jump fixed throughout deployment. Compare with a calibrated but unadjusted receiver.
+- Use **one site unit** equal to the average over the two endpoints of the public decision loss per day on calibration dates (half the mean squared error, with rolling baseline). Charge .04 units per day. Also show .02 and .08, without changing the primary price. A four percent charge removes some agents where even the hindsight proportion would be small.
+- [Subscriptions](renewals.py) last 14 operating dates except the final partial block. Give each buyer its own historical evidence of gain over its public fallback. Buy if the mean over the latest 56 dates exceeds the current fee. Historical decisions on the calibration file use a retrospective reconstruction of today's rule. Later outcomes and the morning reading become public the following date even to nonbuyers. The sale buys earlier access, with no unpaid opportunity to see today's message. Compare fixed initial choices, paying for everyone, declining for everyone and hindsight choice. Record both assigned benefit and what these rules paid to retain. This is continued participation at a fixed posted price with changed incentives in separate forks.
+
+### Predictions
+
+Washington and Seoul were design evidence. At .04 the warning paid both endpoints over the whole later period, while the balanced benefit was under .003. 31.8% and 40.6% of the uniformly weighted objectives profited. The endpoints jointly bought on 55.2% and 88.3% of days while the middle declined. Actual net averaged about .010 site units over all users and dates. Each of the following will be reported separately for each new file. The last two are stronger transfer guesses.
+
+1. The calibrated jump on a yes has opposite signs (midday positive). The average of the two endpoint benefits exceeds the middle benefit by .02 or more on later observations.
+2. Both later endpoint benefits exceed .04 while the midpoint earns less than .02. Positive reach at .04 comprises two tails totaling at least 20%.
+3. The two endpoints buy together while the balanced buyer declines on at least 30% of later dates. Both endpoints net positive overall.
+4. Subscription choice earns at least .003 units net across the population, beats making the service mandatory, and beats the public-only bulletin's population net. For the control repeat with the public ridge forecast of the contrast as the sole paid score.
+5. The simpler count covers at least as large a profitable fraction as a locally fitted contrast bulletin at the same quantile. It keeps at least 75% of the contrast bulletin's positive uniform average gross gain (require a positive count gain if the comparison is nonpositive).
+6. The transferred Washington contrast warning with adjusted responses improves average gross gain by at least .005 over its unadjusted version and covers at least 15% at fee .04.
+
+These are directional finite-record predictions. Whole-period reach measures ex post value. Purchases and renewal are actual simulated choices, subject to forecast error. Report 14-observation deletion sensitivity, exposure and smaller segments. A failure need not disqualify a useful competing time or threshold. Look for one and try to explain any change of audience. Later looks are development. No additional holdout is assumed.

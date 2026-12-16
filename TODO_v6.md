@@ -1,16 +1,18 @@
 # Value Logic Phase 6 · Are judgments made of judgments?
 
+Every task closes with signed reviews of [aim balance §6](v4/AIM_BALANCE.md#6-end-of-task-review) and [exploration §9](v4/EXPLORATION_MODE.md#9-end-of-task-review).
+
 ## One continuing task
 
 - [ ] **P6 · Study the judgments a practical learner uses to make further judgments.** Synthesis authorized and delivered for Tristan's review. [Paper](paper_v6.md) · [PDF](paper_v6.pdf) · [Evidence](v6/report/evidence.md) · [Manuscript assessment](v6/report/assessment.md) · [Rebuild](v6/report/README.md). Recommendation to accept at the stated scope. All four rounds stopped. Phase completion awaits Tristan's decision.
 
-[Standing brief](v6/BRIEF.md) · [Start or resume](v6/CONTINUE.md) · [Current case](v6/FRONTIER.md) · [Evidence index](v6/results/README.md) · [Deferred Phase 7](v7/PLAN.md)
+[Standing brief](v6/BRIEF.md) · [Start or resume](v6/CONTINUE.md) · [Current case](v6/FRONTIER.md) · [Evidence index](v6/results/README.md) · [Phase 7](TODO_v7.md)
 
 > Neural networks trained to make successful practical judgments develop internal representations that can themselves function as collections of judgments. The composition of these representations gives rise to increasingly general evaluative operations, of which probabilistic and classical logical inference are special cases.
 
 The [charter](v4/CHARTER.md), especially Drift, [aim balance](v4/AIM_BALANCE.md) and [exploration mode](v4/EXPLORATION_MODE.md) govern. Seek the strongest faithful positive mechanism and identify the assumptions and alternatives that control its reach. C6 is central. Ask how judging earlier assessments changes the facts an agent needs (C1–C3), how the agent uses and combines them, and how much freedom of choice survives (C7). Preserve [Phase 5's conjecture](v6/BRIEF.md) as a second lens. The [Phase 5 manuscript assessment](v5/report/assessment.md) leaves its formal completion to Tristan.
 
-The questions are starting points within one task. Use the [clock rules](v4/RECURRENCE.md) for each authorized round, normally a four-hour research minimum. Preserve unfinished balances. End a completed round with the [cumulative decision](v6/BRIEF.md#end-every-completed-recurrence-with-a-decision) and one row below. Tristan decides on synthesis, phase closure and any later activation of Phase 7.
+The questions are starting points within one task. Use the [clock rules](v4/RECURRENCE.md) for each authorized round, normally a four-hour research minimum. Preserve unfinished balances. End a completed round with the [cumulative decision](v6/BRIEF.md#end-every-completed-recurrence-with-a-decision) and one row below. Tristan decides on phase closure. The separate Phase 7 investigation has been activated.
 
 ## Recurrences
 
