@@ -2,7 +2,8 @@
 from pathlib import Path
 import sys
 import numpy as np
-from select7 import train,premium,COST
+from select7 import premium,COST
+from valuation import Ensemble,BATCH
 from valuation import COUNT,save
 
 P=.80
@@ -63,11 +64,60 @@ def run(u,k,go,e=ETA,p=P,pre=()):
     return np.array(a),v
 
 
-def trials(offset):
+def trials(offset,w):
     import torch
     torch.set_num_threads(1)
-    m=train(torch,offset)
+    m=Ensemble(torch,w,offset)
+    m.trajectory(1,'zero',offset)
+    m.trajectory(2,'linked',offset)
     u,h=clone(m)
     k=similarity(h)
     z=(np.random.default_rng([58313,offset]).random((N,len(u)))<P).astype(int)
     return m,u,k,h,z
+
+
+WIDTHS=(4,32,128)
+OFF=(4001,4065)
+TYPES=GROUPS+("native",)
+PREFIX={"base":(), "ff":((1,0),(1,0)), "fs":((1,0),(1,1)),
+        "ffs":((1,0),(1,0),(1,1)), "fs0":((1,0),(1,1),(0,1))}
+
+
+def native(m,state,z,pre):
+    lib=m.lib
+    m.reset(state)
+    eye=BATCH*lib.eye(4)
+    for b,y in pre:m.update(eye[2*b+y].repeat(COUNT,1))
+    a=[]
+    for j in range(len(z)+1):
+        v=m.pred().detach().numpy().astype(float)
+        a.append(premium(v,P)>COST)
+        if j==len(z):break
+        chosen=lib.tensor(a[-1],dtype=lib.long)
+        m.update(eye[2*chosen+lib.tensor(z[j],dtype=lib.long)])
+    return np.array(a),v
+
+
+def location(work,w,offset):
+    return work/"ends"/f"features_{w}_{offset}.npz"
+
+
+def fit(work,w,offset):
+    m,raw,k,h,z=trials(offset,w)
+    state=m.state()
+    u=raw.copy()
+    u[:,[0,3]]=Y[[0,3]]
+    d=dict(u=u,raw=raw,k=k,z=z)
+    for name,gram in (*kernels(k),("native",None)):
+        for key,pre in PREFIX.items():
+            a,v=(run(u,gram,z,pre=pre) if name!="native" else native(m,state,z,pre))
+            assert np.isfinite(v).all()
+            d[name+"_"+key]=a.T
+            d["v_"+name+"_"+key]=v
+    f=location(work,w,offset)
+    f.parent.mkdir(exist_ok=True,parents=True)
+    np.savez_compressed(f,**d)
+
+
+if __name__=="__main__":
+    fit(Path(sys.argv[1]),*map(int,sys.argv[2:]))
