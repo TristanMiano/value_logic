@@ -2,7 +2,11 @@
 
 [One task](../TODO_v6.md) · [Instructions](BRIEF.md) · [Evidence](results/README.md) · [Start or resume](CONTINUE.md) · [Phase 7, deferred](../v7/PLAN.md)
 
-## After P6-C004 · READY FOR SYNTHESIS at the existing scope, drafting deferred
+## Synthesis delivered for Tristan's review
+
+[Are judgments made of judgments?](../paper_v6.md) · [PDF](../paper_v6.pdf) · [Evidence](report/evidence.md) · [Manuscript assessment](report/assessment.md). The integrated case links what later choices require, what learning preserves, and when a returned state can be used indefinitely. I recommend accepting it at that conditional scope. The principal outstanding test is a learner that chooses which judgments to check at a cost, across unfamiliar uses and against an equally informed predictive rival. No research clock is open. Phase 7 remains deferred.
+
+## After P6-C004 · Research recommendation before synthesis
 
 [Assessment](notebook/P6-C004/assessment.md) · [Replay the players](notebook/P6-C004/reproduce.md) · [Handoff](notebook/P6-C004/handoff.md) · [Stopped clock](notebook/P6-C004/record.md). No outstanding time or authorization.
 

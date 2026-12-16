@@ -2,6 +2,8 @@
 
 [One task](../../TODO_v6.md) · [Standing brief](../BRIEF.md) · [Frontier](../FRONTIER.md) · [Resume instructions](../CONTINUE.md)
 
+**Synthesis for review** · [Paper](../../paper_v6.md) · [PDF](../../paper_v6.pdf) · [Map from claims to results](../report/evidence.md) · [Assessment](../report/assessment.md) · [Rebuild](../report/README.md)
+
 ## P6-C004 · Can we read values throughout a tic-tac-toe player?
 
 [Record](../notebook/P6-C004/record.md) · [Earlier experiment](../notebook/P6-C004/reading.md) · [Assessment](../notebook/P6-C004/assessment.md) · [Models and unit tables](../notebook/P6-C004/reproduce.md) · Codex (GPT-6) · Stopped, no minimum. Synthesis recommendation stands.

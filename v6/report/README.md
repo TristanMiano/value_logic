@@ -18,4 +18,8 @@ The prebuilt figure pairs are sufficient to compile. To redraw them, run `python
 
 ## Review a revision
 
+For an optional live check after pushing, use Python Playwright with a Chromium browser. With Edge installed, run `python v6/report/github_check.py --channel msedge` from the root. Omit the channel for Playwright Chromium. Supply `--screens DIR` to save display screenshots outside the checkout. This compares the formulas at the published commit with the corresponding Git source. It depends on the current GitHub MathML markup and intentionally checks this edition's table sizes and ending. If the site changes, inspect the page directly and update the selectors as needed.
+
+Keep the equation number in the expression on GitHub. Native TeX tags can pass the syntax checks and still stack symbols vertically in a browser. The build restores native tags in the PDF.
+
 Inspect each rendered page, including the captions and table headings. Compare the source links, all equations and the end of Appendix C. In addition to the local math check, open the published revision on GitHub. Scroll through the full document to load expressions and figures, and check for unrendered delimiters, math errors and missing sections. The repository checker tests portable source syntax, while a live check exercises GitHub's current renderer.

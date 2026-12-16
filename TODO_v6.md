@@ -2,7 +2,7 @@
 
 ## One continuing task
 
-- [ ] **P6 · Study the judgments a practical learner uses to make further judgments.** **P6-C004 stopped.** [READY FOR SYNTHESIS](v6/notebook/P6-C004/assessment.md) at the previous bounded scope. [Tic-tac-toe study](v6/results/tictactoe.md) · [Handoff](v6/notebook/P6-C004/handoff.md). Drafting remains deferred.
+- [ ] **P6 · Study the judgments a practical learner uses to make further judgments.** Synthesis authorized and delivered for Tristan's review. [Paper](paper_v6.md) · [PDF](paper_v6.pdf) · [Evidence](v6/report/evidence.md) · [Manuscript assessment](v6/report/assessment.md) · [Rebuild](v6/report/README.md). Recommendation to accept at the stated scope. All four rounds stopped. Phase completion awaits Tristan's decision.
 
 [Standing brief](v6/BRIEF.md) · [Start or resume](v6/CONTINUE.md) · [Current case](v6/FRONTIER.md) · [Evidence index](v6/results/README.md) · [Deferred Phase 7](v7/PLAN.md)
 

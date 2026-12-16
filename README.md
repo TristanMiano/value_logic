@@ -4,8 +4,9 @@
 
 Value Logic investigates how a model, theory, representation or course of action serves an intended purpose, at a tolerable error and resource cost. Its central question is what reasoning should preserve when neither our models nor our criteria for using them can be assumed final.
 
-The project develops mathematical semantics, inference rules, executable checkers and controlled applications. Five research reports present complementary approaches.
+The project develops mathematical semantics, inference rules, executable checkers and controlled applications. Six research reports present complementary approaches.
 
+- **[Are judgments made of judgments?](paper_v6.md)** ([PDF](paper_v6.pdf)) asks when practical decisions teach a network to use earlier judgments as beliefs or premises. It connects the price of information, learned rules of inference and the values of individual neurons in game players. [Research evidence](v6/report/evidence.md) · [Manuscript assessment](v6/report/assessment.md) · [Build](v6/report/README.md)
 - **[When must agents with different goals learn the same facts?](paper_v5.md)** ([PDF](paper_v5.pdf)) calculates which distinctions each agent must retain, how much a single decision reveals and when one customer's need for review pays for another's learning. [Research evidence](v5/report/evidence.md) · [Manuscript assessment](v5/report/assessment.md)
 - **[Judging Judgment](paper_v4.md)** ([PDF](paper_v4.pdf)) asks when people with different practical interests can discover a common fact. Its answers connect repeated judgments of the same performer, the evidence a successor needs to keep, and the freedom to pursue different ends. [Research evidence](v4/report/evidence.md) · [Revision and review](v4/report/grounding_revision.md)
 - **[Useful Decisions under Unresolved Mathematics](paper_v3.md)** ([PDF](paper_v3.pdf)) synthesizes finite logical uncertainty, counterfactual reuse, fallible-model correction, and the value of further reasoning, with exact retained-range guarantees.

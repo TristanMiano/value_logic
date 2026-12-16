@@ -2,7 +2,7 @@
 
 [Last completed round](notebook/P6-C004/record.md) · [Assessment](notebook/P6-C004/assessment.md) · [Handoff](notebook/P6-C004/handoff.md) · [Live status](../TODO_v6.md)
 
-**P6-C004 is stopped.** [21.280 credited minutes](notebook/P6-C004/record.md) after deductions, no minimum by explicit request, zero outstanding. [READY FOR SYNTHESIS](notebook/P6-C004/assessment.md) at the previous bounded scope. Keep both original conjectures and the [stronger formulation](notebook/P6-C003/record.md). See [the individual player results](results/tictactoe.md) and the separate [recursive mechanism](results/draw_games.md). Await explicit direction. No open recurrence, drafting authorization or Phase 7 activation. The next new recurrence, if authorized, is P6-C005.
+**Synthesis delivered. Await Tristan's decision.** [Paper](../paper_v6.md) · [PDF](../paper_v6.pdf) · [Evidence](report/evidence.md) · [Manuscript assessment and open questions](report/assessment.md). No open recurrence or Phase 7 activation. P6-C004 stopped with [21.280 credited minutes](notebook/P6-C004/record.md) after deductions, no minimum by explicit request, zero outstanding. Synthesis earns no research credit. Keep both original conjectures and the [stronger formulation](notebook/P6-C003/record.md). If a further recurrence is explicitly authorized, use P6-C005.
 
 For further research, copy one instruction, adjusting the duration or ID as appropriate.
 

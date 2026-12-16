@@ -260,7 +260,7 @@ Label goods and customers by the two-bit numbers 0 through 3. A trade $`a`$ rela
 
 Two curricula matched the evidence, target prices, number of updates and marginal frequencies of trades and customers. They differed in which customer followed which trade. A shared rectified network returned four numbers after a trade. Training contained no two-trade chains. For trades 2 then 3 and final customer 1, the intermediate customer is 2. The curriculum serving customer 1 immediately after trade 2 was predicted to lose. Substituting trade 0 for trade 2 reversed the predicted winner. On eight new orders testing the two directions, the curriculum covering the needed intermediate use had .009 cents mean regret, against 18.367 when that use was missing. All 48 paired runs got both directions right. The paired gain was 18.358 cents, 97.5% interval [17.598, 19.118]. Blind bidding costs ten cents in expectation under these stakes. An unsupported use of a learned judgment can be worse than ignoring the evidence.
 
-## 6. Can a learner use its own judgments to make reasoning repeatable?
+## 6. Can a learner make its own judgments reusable?
 
 **Yes. Its answers can tell it which memories to bring together while preserving the distinctions that matter for the next operation.** This can produce reliable logical behavior far beyond the practiced depth. It also creates a danger. An efficient encoding of a conclusion may be a terrible encoding of uncertainty.
 
