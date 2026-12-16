@@ -97,7 +97,6 @@ def audit():
     # explicit grid. Check the first and the second level of valuation.
     rng = np.random.default_rng(810611)
     x = (np.arange(5000)+.5)/5000
-    s = np.eye(2)[:, :, None]
     for j in range(160):
         w,g = rng.uniform(-1, 1, (2,2))
         q = w.clip(0,1)
@@ -112,7 +111,8 @@ def audit():
         assert raw(w+g,new)+1e-12>=raw(w+g,q)
         # Any independent administrative name change preserves free
         # behavior. Replacing it by a command removes that behavior.
-        assert np.isclose((g@(q-q)), 0.)
+        copy = np.array([np.mean(x < value) for value in w])
+        assert abs(g@(q-copy)/2)<.000101
         rule_only = value+appraisal
         assert np.isclose(rule_only-value,appraisal)
 
