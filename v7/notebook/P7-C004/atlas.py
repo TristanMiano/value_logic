@@ -77,7 +77,7 @@ class Results:
             plus = self.pooled(name, signs=False)
             profile.append(dict(teacher=name, **interval(g.mean((1, 2))),
                                 plus=plus.mean(),
-                                minus=2*g.mean()-plus.mean() if name in BASIS else np.nan,
+                                minus=2*g.mean()-plus.mean() if ('minus_'+name, 512, 2) in self.ix else np.nan,
                                 **facts))
             for i, n in enumerate(self.n):
                 for j, width in enumerate(self.d):
