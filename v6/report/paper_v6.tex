@@ -100,10 +100,10 @@ For integer levels from −8 to 8, ask about the 16 half-integer cards from −7
 The judgments can also do the work of updating the belief. A report \(e\) adds to the first reservation level and subtracts from the second. A change of terms \(j\) moves both together. The following operations are closed on the pair while the levels are in range.
 \begin{equation*}
 \begin{aligned}
- \text{Report }e &: (x,y)\mapsto(x+e,y-e),\\
- \text{Terms }j &: (x,y)\mapsto(x+j,y+j),\\
- F &: (x,y)\mapsto(y,x),\\
- R &: (x,y)\mapsto(-y,-x).
+ \text{Report }e &: (x,y)\mapsto(x+e,y-e),
+ \\ \text{Terms }j &: (x,y)\mapsto(x+j,y+j),
+ \\ F &: (x,y)\mapsto(y,x),
+ \\ R &: (x,y)\mapsto(-y,-x).
 \end{aligned}
 \tag{2}
 \end{equation*}
@@ -714,8 +714,8 @@ Choose a decision boundary \(t\). When \(G(f(x,y)z)=t\), the odds \(G(x f(y,z))\
 Put \(a_i=\pi_i\) on A and \(b_j=t\pi_j\) on B. Exchange group names and weights if needed to have at least two A entries, reversing both signs together. For arbitrary positive representatives of the reports we have
 \begin{equation*}
  \begin{aligned}
- F(u,v)&=\sum_{i\in A}a_i u_i v_i-\sum_{j\in B}b_j u_j v_j,\\
- \mathrm{sgn}F(f(x,y),z)&=\mathrm{sgn}F(x,f(y,z)).
+ F(u,v)&=\sum_{i\in A}a_i u_i v_i-\sum_{j\in B}b_j u_j v_j,
+ \\ \mathrm{sgn}F(f(x,y),z)&=\mathrm{sgn}F(x,f(y,z)).
  \end{aligned}
  \tag{16}
 \end{equation*}
@@ -812,4 +812,6 @@ For the upper bound test each proof sign \(s\in\{-1,1\}\) on a copy with \(d_*\)
 If neither passes, test each incentive sign on a copy with \(d_*\) opposite commercial changes. Require \textbf{either} the first customer in direction \(s\) \textbf{or} the second in direction \(-s\) to clear eight. The larger signed score is \(s u+|b|-d_*\). This is at most seven on ordinary histories and at least \(32-d_*\ge8\) for the correct incentive, which sets the terms to \(32s\). The wrong sign gives at most \(-32+L-d_*\). Failure of both tests identifies an ordinary history.
 
 At \(L=32\) a run of 32 positive commercial changes reaches exactly the same coordinates as a single positive incentive. Even unrestricted future ordinary queries cannot recover the origin. This is a limit on identifying a history. Whether it is safe to ignore future evidence is a separate question, answered for the compact rule in §6.
+
+\textbf{Scope of the review.} In our self-review, the main risk was to credit the learner with an inference made by the investigator. We separated the questions supplied to the learner, what it did on its own and which answers survived a change of use. We also checked for the opposite mistake. A factual predictor matching the reward can leave open the question of why a particular judgment became useful to several customers. The \href{https://github.com/TristanMiano/value_logic/blob/63457edcda18f0a7253332f27fbfdb6cb495a9a9/v6/report/evidence.md}{evidence crosswalk} records the tests and the remaining limits.
 \end{document}

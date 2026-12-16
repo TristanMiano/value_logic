@@ -11,6 +11,9 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 BASE = "https://github.com/TristanMiano/value_logic/blob/63457edcda18f0a7253332f27fbfdb6cb495a9a9/"
 FENCE = chr(96) * 3
+# Number within the expression on GitHub. A TeX tag there can produce
+# mlabeledtr rows that some browsers stack a symbol at a time.
+NUMBER = re.compile(r"\\qquad\\text\{\((\d+)\)\}$")
 FORMAL = re.compile(r"\*\*(Theorem|Proposition|Lemma) (\d+) \((.+?)\)\.\*\* (.+)")
 
 
@@ -56,6 +59,9 @@ def prepare(source):
         elif para.startswith(FENCE+"math\n"):
             assert para.endswith("\n"+FENCE)
             body = para.split("\n", 1)[1].rsplit("\n", 1)[0]
+            label = NUMBER.search(body)
+            assert label and r"\tag" not in body
+            body = body[:label.start()] + rf"\tag{{{label[1]}}}"
             blocks.append(raw("\\begin{equation*}\n"+body+"\n\\end{equation*}"))
         elif para.startswith("!["):
             name = re.search(r"v6/report/(offers|reuse|moves)\.png\)$", para)[1]
@@ -80,7 +86,7 @@ def prepare(source):
             blocks.append(para)
     assert nums == list(range(1, 6)) and tabs == list(range(1, 9))
     assert figs == ["offers", "reuse", "moves"]
-    assert re.findall(r"\\tag\{(\d+)\}", source) == list(map(str, range(1, 22)))
+    assert re.findall(r"\\tag\{(\d+)\}", "\n".join(blocks)) == list(map(str, range(1, 22)))
     return (title, author, date), "\n\n".join(blocks)
 
 

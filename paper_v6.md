@@ -37,7 +37,7 @@ At price index $`k`$ the bet costs $`2^{k-u}/(1+2^{k-u})`$ dollars. The merchant
 ```math
  x=b+u,\qquad y=-b+u,\qquad
  b=\frac{x-y}{2},\qquad u=\frac{x+y}{2}.
- \tag{1}
+ \qquad\text{(1)}
 ```
 
 For integer levels from −8 to 8, ask about the 16 half-integer cards from −7.5 to 7.5. Count the acceptances and subtract eight. No probability estimate is requested. A *schedule* in what follows is the vector of binary answers to those 16 questions.
@@ -50,12 +50,12 @@ The judgments can also do the work of updating the belief. A report $`e`$ adds t
 
 ```math
 \begin{aligned}
- \text{Report }e &: (x,y)\mapsto(x+e,y-e),\\
- \text{Terms }j &: (x,y)\mapsto(x+j,y+j),\\
- F &: (x,y)\mapsto(y,x),\\
- R &: (x,y)\mapsto(-y,-x).
+ \text{Report }e &: (x,y)\mapsto(x+e,y-e),
+ \\ \text{Terms }j &: (x,y)\mapsto(x+j,y+j),
+ \\ F &: (x,y)\mapsto(y,x),
+ \\ R &: (x,y)\mapsto(-y,-x).
 \end{aligned}
-\tag{2}
+\qquad\text{(2)}
 ```
 
 The first line implements a Bayesian update in the coordinates of two valuations. The two reversals commute on meanings. If they always occur together, the first answer alone suffices. It simply changes sign.
@@ -97,7 +97,7 @@ Let the $`n`$ causes have strictly positive prior probabilities $`\pi_i`$ and tw
 
 ```math
  G(x)=\frac{\sum_{i\in A}\pi_i x_i}{\sum_{j\in B}\pi_j x_j}.
- \tag{3}
+ \qquad\text{(3)}
 ```
 
 Fix **one** task. Act when $`G>t`$ for fixed $`t>0`$, or buy a check when $`a<G<b`$ for fixed $`0<a<b<\infty`$. The quarter-dollar check has endpoints 1/3 and 3, since it pays when the smaller posterior probability exceeds 1/4. Let $`H`$ encode a report, $`P`$ combine two states and $`D`$ read the task's single bit. No other information passes between steps.
@@ -106,7 +106,7 @@ Fix **one** task. Act when $`G>t`$ for fixed $`t>0`$, or buy a check when $`a<G<
 
 ```math
  P(H(x),H(y))=H(xy).
- \tag{4}
+ \qquad\text{(4)}
 ```
 
 Every finite sequence can therefore be combined in any order or grouping. A continuous embedding of reports up to scale and a continuous closed join suffice for the regularity condition.
@@ -156,7 +156,7 @@ There are $`k`$ equally likely reports. After report $`i`$ an opportunity has co
 ```math
  C_q(t)=\frac{1}{k}\sum_{i=1}^k(q_i-t)_+-(\bar q-t)_+,\qquad
  \bar q=\frac1k\sum_i q_i.
- \tag{5}
+ \qquad\text{(5)}
 ```
 
 Here $`z_+=\max(z,0)`$. The first term prices options exercisable after the report. The subtraction accounts for the option already available. A constant payment has zero inspection value, whether it is zero or one. For a nonconstant vector the curve peaks uniquely at its mean. Adding the subtracted term back reveals the unordered payments by the slope changes and their multiplicities, including endpoints by the interior slopes and known count. No part of this curve names the favorable report.
@@ -176,7 +176,7 @@ Suppose two jobs have conditional success rates $`a_i,b_i`$ given the same repor
 ```math
  f_U(x,y)=(1-x)(1-y)U_{00}+(1-x)yU_{01}
           +x(1-y)U_{10}+xyU_{11}.
- \tag{6}
+ \qquad\text{(6)}
 ```
 
 A designer could program (6). The following result instead asks what continuity, capacity and success on inspection prices require of the actual stored result.
@@ -185,7 +185,7 @@ A designer could program (6). The following result instead asks what continuity,
 
 ```math
  T(h(a),h(b),U)=h(q).
- \tag{7}
+ \qquad\text{(7)}
 ```
 
 Under this alignment, any finite tree of combinations works whenever its conditional payment laws justify (6) at each step.
@@ -230,7 +230,7 @@ A buyer sees a fair sign $`S`$ and an independent uniform reading $`U`$ on $`[-1
 ```math
  X=\tfrac12+aS,\qquad Y=\tfrac12+bU,\qquad
  P=\frac{X+Y}{2},\qquad R=\frac{X-Y}{2},
- \tag{8}
+ \qquad\text{(8)}
 ```
 
 with $`0<a,b\le1/2`$. A delivery pays one with probability $`P`$. A ruling adds or subtracts the adjustment $`R`$, so the relevant reservation price is either $`X`$ or $`Y`$. The buyer must write a memory $`H`$ with at most $`M\ge2`$ possible states **before** learning the ruling or the market price. The ruling selects X with probability $`q`$ strictly between zero and one. The market price is uniform on the unit interval. Both are independent of the observations and one another.
@@ -241,7 +241,7 @@ The conditional mean of the relevant reservation price is the optimal bid from m
 
 ```math
  \mathcal L\ \ge\ F(s)=A(1-s)+\frac{B}{3M^2}(1+cs)^3.
- \tag{9}
+ \qquad\text{(9)}
 ```
 
 At the optimum $`s=0`$ if $`\rho\le c`$, and $`s=1`$ if $`\rho\ge c(1+c)^2`$ and M is even. The cutoffs are approximately .5874 and 1.4802. Thus one more bit of memory, doubling M, can make a ruling with one quarter the relative frequency equally decisive.
@@ -291,7 +291,7 @@ In a fresh 32-start study each batch contained 104 ordinary jobs and 24 designat
 ```math
  \frac{\lambda}{24\cdot16}\sum_{i=1}^{24}
  \left\lVert h_i-\bar h_{g_i}\right\rVert_2^2 .
- \tag{10}
+ \qquad\text{(10)}
 ```
 
 Here $`h_i`$ is the 16-coordinate memory, $`g_i`$ its answer pair and $`\bar h_{g_i}`$ the batch mean in that group. The weight rises linearly to one over 800 updates. Training ends at 4,200. The designer supplied the subset on which to group and the questions. At test time the learned transition runs on its own, with no grouping or correction.
@@ -311,7 +311,7 @@ For one trained set of weights we can answer exactly. We chose the first qualify
 ```math
  h_{\mathrm{proof}}(s)=v+s e_2,\qquad
  h_{\mathrm{incentive}}(s)=v+s e_3,\qquad s\in\{-1,1\}.
- \tag{11}
+ \qquad\text{(11)}
 ```
 
 Start at zero. Ordinary reports, adjustments and reversals leave zero fixed. Each special message maps zero to the corresponding vector in (11). On the proof states F negates the sign, R preserves it. On incentive states R negates the sign, F preserves it. Reports and adjustments preserve these four states. Both customers follow the sign of proof. On incentive the second opposes the first. Moving the sign between the two coordinates keeps the first customer's decision fixed, changes the second's and changes which operation will negate the first decision.
@@ -345,7 +345,7 @@ We scored the board after each candidate move for the player who made it, M. The
 ```math
  W=\tfrac34\mathbf 1[F=1]+\tfrac14 p_M,\qquad
  L=\tfrac34\mathbf 1[F=-1]+\tfrac14 p_R,\qquad S=W-L.
- \tag{12}
+ \qquad\text{(12)}
 ```
 
 A unit increase in F raises S by at least one quarter. An exact score therefore always preserves the optimal game outcome and still distinguishes some equally safe moves. Actual play uses the highest learned score, breaking ties by square order. The network sees one candidate board at a time, with no search. We enumerated all legal positions and used a second solver with exact rational arithmetic to check the labels.
@@ -411,7 +411,7 @@ We therefore varied the rewards for accuracy on the hidden difference between eq
 
 ```math
  (e_M-e_R)^2+d^2(e_M+e_R)^2.
- \tag{13}
+ \qquad\text{(13)}
 ```
 
 At zero only the difference matters. At one the objective is equivalent to separate supervision of the two prices. At any positive d the correct pair is identified at zero error, but a small d makes the sum cheap to get wrong.
@@ -456,7 +456,7 @@ In general let $`a,b`$ be the remaining fractions for the chosen and rejected an
 ```math
  \mathbb E[G]=B(B-A)+\mathrm{Var}(b)-\mathrm{Cov}(a,b)
  -\mathbb E\left[\frac{b(1+a-b)}{n-1}\right].
- \tag{14}
+ \qquad\text{(14)}
 ```
 
 The old judgment can help if its size distinguishes situations with different joint uncertainty. A factual model of the two-vote law also suffices.
@@ -516,7 +516,7 @@ The next decisive test would let the learner itself choose which further judgmen
 
 ```math
  d(f(x,y))=d(xy),\qquad d(f(x,y)z)=d(x f(y,z)).
- \tag{15}
+ \qquad\text{(15)}
 ```
 
 Set $`x`$ or $`z`$ to the neutral vector $`\mathbf 1`$. The two identities and separation give $`f(y,\mathbf1)=f(\mathbf1,y)=y`$.
@@ -527,10 +527,10 @@ Put $`a_i=\pi_i`$ on A and $`b_j=t\pi_j`$ on B. Exchange group names and weights
 
 ```math
  \begin{aligned}
- F(u,v)&=\sum_{i\in A}a_i u_i v_i-\sum_{j\in B}b_j u_j v_j,\\
- \mathrm{sgn}F(f(x,y),z)&=\mathrm{sgn}F(x,f(y,z)).
+ F(u,v)&=\sum_{i\in A}a_i u_i v_i-\sum_{j\in B}b_j u_j v_j,
+ \\ \mathrm{sgn}F(f(x,y),z)&=\mathrm{sgn}F(x,f(y,z)).
  \end{aligned}
- \tag{16}
+ \qquad\text{(16)}
 ```
 
 This includes zero. Interchanging $`x,z`$ proves the identity also for the operation with reversed arguments.
@@ -546,7 +546,7 @@ Express any ratio of two B entries through one A entry. It can depend on $`p`$ o
 ```math
  U(p,q)=((u_i(p_i))_{i\in A},Q(q)),\qquad
  V(r,s)=((v_i(r_i))_{i\in A},R(s)).
- \tag{17}
+ \qquad\text{(17)}
 ```
 
 The functions $`u_i,v_i`$ may still depend on $`q,s`$ respectively. At fixed $`q`$ the order bound gives $`u_i(h)\le K_i(q)h`$ for every positive $`h`$.
@@ -557,7 +557,7 @@ Set $`p_i=h`$ and $`r_i=k`$ for sufficiently small positive $`k`$. Fill the rema
 
 ```math
  v(m(h)k)=h\,v(k).
- \tag{18}
+ \qquad\text{(18)}
 ```
 
 For any $`h,h'>0`$ choose $`k`$ small enough to apply (18) successively and also to their product. Injectivity yields $`m(hh')=m(h)m(h')`$. The positive multiplicative function $`m(h)/h`$ is bounded above on the entire positive half-line. Powers of $`h`$ and its reciprocal force it to equal one. Hence $`u`$ is linear, and likewise $`v`$.
@@ -567,7 +567,7 @@ For any $`h,h'>0`$ choose $`k`$ small enough to apply (18) successively and also
 ```math
  \sum_{j\in B} b_j C_y(q)_j s_j
  =\sum_{j\in B} b_j q_j D_y(s)_j.
- \tag{19}
+ \qquad\text{(19)}
 ```
 
 Testing against bases of positive vectors makes both maps linear. Their matrices are nonnegative by limits to coordinate vectors, with row sums $`y_B`$. For any $`q`$ choose $`p`$ small enough that $`x\preceq\mathbf1`$ too. Comparing the two descriptions of $`f(x,y)`$ with identical A normalization gives $`C_y(q)=D_x(y_B)`$. Its entry $`j`$ is at most $`q_j\max_l y_l`$. Sending $`q_j`$ to zero rules out off-diagonal entries in that row of $`C_y`$. Row sums fix the diagonal. Thus $`f(x,y)=xy`$ if either argument is below the neutral report in this order.
@@ -592,7 +592,7 @@ Otherwise the nonconstant table has an interior saddle,
 
 ```math
  f_U(x,y)=v_0+d(x-x_0)(y-y_0),\qquad d\ne0.
- \tag{20}
+ \qquad\text{(20)}
 ```
 
 Measure heights relative to $`v_0`$. Along a segment to the saddle the height scales by the square of the fraction of distance remaining. Move the possible single point at zero to the saddle and then just below zero, above all negative points. Next move the positive points, smallest first, through the saddle to a fixed negative sector, each time arriving above every point already negative. All heights are now negative in the original order. Move them, largest first, through the saddle to one positive sector. Each arrival is below all earlier positive arrivals. Choose these arrivals on one short horizontal slice approaching a zero-height axis. The table can again be interpolated to the appropriate coordinate or its complement.
@@ -605,7 +605,7 @@ Consider the ideal buyer of §6 after at most $`L`$ ordinary commands and then o
 
 ```math
  d_*=\max(0,L-7)\qquad (0\le L\le31).
- \tag{21}
+ \qquad\text{(21)}
 ```
 
 For the lower bound take $`L\ge8`$ favorable reports. Each reversal preserves the separate magnitudes of evidence and terms. At most $`L-8`$ further commands leave both customers' scores with magnitude at least eight and sign determined by the event reversals. All cards on every permitted copy agree with a positive proof.
@@ -615,3 +615,5 @@ For the upper bound test each proof sign $`s\in\{-1,1\}`$ on a copy with $`d_*`$
 If neither passes, test each incentive sign on a copy with $`d_*`$ opposite commercial changes. Require **either** the first customer in direction $`s`$ **or** the second in direction $`-s`$ to clear eight. The larger signed score is $`s u+|b|-d_*`$. This is at most seven on ordinary histories and at least $`32-d_*\ge8`$ for the correct incentive, which sets the terms to $`32s`$. The wrong sign gives at most $`-32+L-d_*`$. Failure of both tests identifies an ordinary history.
 
 At $`L=32`$ a run of 32 positive commercial changes reaches exactly the same coordinates as a single positive incentive. Even unrestricted future ordinary queries cannot recover the origin. This is a limit on identifying a history. Whether it is safe to ignore future evidence is a separate question, answered for the compact rule in §6.
+
+**Scope of the review.** In our self-review, the main risk was to credit the learner with an inference made by the investigator. We separated the questions supplied to the learner, what it did on its own and which answers survived a change of use. We also checked for the opposite mistake. A factual predictor matching the reward can leave open the question of why a particular judgment became useful to several customers. The [evidence crosswalk](v6/report/evidence.md) records the tests and the remaining limits.
