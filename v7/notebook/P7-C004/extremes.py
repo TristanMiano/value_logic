@@ -24,7 +24,7 @@ BASIC = ['aligned','conflict','irrelevant','recovery','open','lost','depleted','
 CHANNELS = ('plain','cross','anonymous')
 LOG = ('income','nutrition','care','fitness','births','depth','families','learning',
        'explore','dominant','signed','repair','joint','polar','curve','conserve',
-       'both','power','channel','surplus','reverse','vitality')
+       'both','power','abs_pair','surplus','reverse','vitality')
 GRADED = (2,3,6,10)
 
 
