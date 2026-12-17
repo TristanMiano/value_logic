@@ -9,7 +9,7 @@ from audit_net import (N,ANCHOR,START,RIVAL,TOTAL,C,user_data,path,tensor,diff,r
 
 SIZES=(16,64,256)
 RULES=('ridge','heavy','strong','self','peer','basic','ensemble','calibrate',
-       'direction','raw','compact','raw_heavy','compact_heavy')
+       'direction','swap','raw','compact','raw_heavy','compact_heavy')
 
 
 def restore(work,n,index,width,role):
@@ -53,7 +53,7 @@ def probe(data,hidden,size):
     guesses=dict(ridge=s,heavy=predict(h,1.),strong=predict(h,4.),
         self=translation(h,h),peer=anchor,basic=translation(h,b.expand(C*2,-1,-1)),
         ensemble=.5*(s+s.roll(C,0)),calibrate=.5*(anchor+anchor.roll(C,0)),
-        direction=.5*(anchor+s.roll(C,0)),
+        direction=.5*(anchor+s.roll(C,0)),swap=other[:,q]@coef,
         raw=predict(b),compact=predict(u),raw_heavy=predict(b,1.),compact_heavy=predict(u,1.))
     assert tuple(guesses)==RULES
     out={}
@@ -71,7 +71,7 @@ def probe(data,hidden,size):
 
 def run(work,n,i,width):
     folder=path(work,n,i)
-    dest=folder/f'scarce{width}.npz'
+    dest=folder/f'probe{width}.npz'
     if dest.exists():
         return
     data=user_data(work,n,i)
