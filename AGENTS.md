@@ -21,6 +21,11 @@ and [exploration §9](v4/EXPLORATION_MODE.md#9-end-of-task-review).
 Carry both requirements into every new plan, continuation and handoff.
 An unfinished task carries outstanding reviews forward.
 
+**At the end of each completed research recurrence**, commit the reviewed
+changes, push the recurrence branch, and open or update a draft pull request
+against `main`. Share its link with Tristan. Leave merging and authorization
+of the next round to Tristan unless he directs otherwise.
+
 **For current work start at [TODO_v7.md](TODO_v7.md).** Follow the
 [experimental proposal](v7/EXPERIMENTS.md), [continuation instructions](v7/CONTINUE.md)
 and [exploration mode](v4/EXPLORATION_MODE.md) under the charter. Inspect
