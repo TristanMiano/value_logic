@@ -70,24 +70,24 @@ class Building(Class):
         return h,bank
 
 
-def study(work,n,i,role,save_final=False):
+def study(work,n,i,role,save_final=False,*,labeler=targets,built="built",namespace=470056):
     folder=path(work,n,i)
     source='b' if role in ('b','data') else 'a'
-    seeds=np.random.SeedSequence([470056,n,i,W]).generate_state(4)
+    seeds=np.random.SeedSequence([namespace,n,i,W]).generate_state(4)
     seed=int(seeds[2 if role in ('init','b') else 0])
     order=int(seeds[3 if role in ('order','b') else 1])
     with np.load(folder/f'{source}.npz') as f:
         x=f['features']
         mean,sd=standard(x,(0,1),.1,True)
         visible=exposures(len(x),n,i,source)
-        labels=inputs(targets(f,i,source),visible)[list(IDS)].repeat(len(FORMS),1,1,1)
+        labels=inputs(labeler(f,i,source),visible)[list(IDS)].repeat(len(FORMS),1,1,1)
     with np.load(folder/'users.npz') as f:
         v=tensor((f['features']-mean)/sd)
     design=torch.cat([tensor((x-mean)/sd),tensor(visible.reshape(len(x),1,-1)).expand(-1,2,-1)],dim=-1)
     net=Building(x.shape[-1],seed)
     for k in fit(net,design,labels,STEPS,order):
         if save_final and k==max(STEPS):
-            np.savez(folder/f'built_{role}.npz',mean=mean,sd=sd,*net.export())
+            np.savez(folder/f'{built}_{role}.npz',mean=mean,sd=sd,*net.export())
         yield k,net.features(v,(0,1,2),2*TOTAL)
 
 

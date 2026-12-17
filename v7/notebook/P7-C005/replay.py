@@ -67,6 +67,10 @@ def program():
     step('checks','depart_check',kind='check')
     step('curriculum','depart',[8,*range(101,197),*range(1101,1197)])
     score('curriculum','depart_grade')
+    step('checks','court_check',kind='check')
+    step('leagues','seasons',[h*1000+i for h in range(3) for i in range(101,229)])
+    step('leagues','season_eval',range(101,165))
+    score('leagues','season_grade')
     return calls
 
 
