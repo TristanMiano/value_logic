@@ -51,6 +51,17 @@ def program():
     score('responses','override_grade')
     step('draws','announce',[512,7,*panels])
     score('draws','announce_grade')
+    step('checks','repair_check',kind='check')
+    new=[*range(201,253),*range(1201,1253)]
+    step('repair','banks',new)
+    step('repair','repair',['b',*new],'gpu')
+    for role in ('init','order','data'):
+        step('repair','repair',[role,*range(201,209),*range(1201,1209)],'gpu')
+    step('repair','spectrum',new)
+    score('repair','repair_grade')
+    score('open','opening')
+    step('open','tour',[16,*new])
+    score('open','tour_grade')
     return calls
 
 
