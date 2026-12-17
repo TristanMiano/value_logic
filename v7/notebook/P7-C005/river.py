@@ -13,15 +13,18 @@ from book import table
 CITIES=('oslo','bergen','trondheim')
 DURATIONS=(.5,1,2,4,8)
 RESERVES=(0,1,2,3,5)
-BASE=pd.Timestamp('2025-05-05 04:00:00',tz='UTC')  # 06 local
+BASE={2025:pd.Timestamp('2025-05-05 04:00:00',tz='UTC'),
+      2026:pd.Timestamp('2026-05-04 04:00:00',tz='UTC')}  # 06 local
 HOUR=3600*10**9
 DAYS=140
 
 
 def source(work,city,m):
-    assert city in CITIES and 5<=m<=9
-    url=f'https://data.urbansharing.com/{city}bysykkel.no/trips/v1/2025/{m:02}.csv'
-    path=work/f'{city}_2025{m:02}.csv'
+    where=city.removesuffix('26')
+    year=2026 if city.endswith('26') else 2025
+    assert where in CITIES and 5<=m<=9
+    url=f'https://data.urbansharing.com/{where}bysykkel.no/trips/v1/{year}/{m:02}.csv'
+    path=work/f'{where}_{year}{m:02}.csv'
     if not path.exists():
         partial=path.with_suffix('.part')
         subprocess.run(['curl','-fsSL','--retry','2',url,'-o',str(partial)],check=True)
@@ -37,7 +40,7 @@ def source(work,city,m):
     records=[]
     for col,station,q in (('started_at','start_station_id',-1),('ended_at','end_station_id',1)):
         stamp=pd.to_datetime(frame[col],format='ISO8601',utc=True)
-        ns=stamp.to_numpy('datetime64[ns]').astype('i8')-BASE.value
+        ns=stamp.to_numpy('datetime64[ns]').astype('i8')-BASE[year].value
         ids=frame[station].to_numpy()
         assert np.issubdtype(ids.dtype,np.integer)
         records.append(np.column_stack([ns,ids,np.full_like(ids,q)]))
