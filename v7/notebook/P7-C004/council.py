@@ -75,10 +75,14 @@ def build(x, m, seed, d):
     return model
 
 
-def collect(train,exam,rule,seed,steps=512,m=RUNS[-1],batch=256,masks=None):
+def collect(train,exam,rule,seed,steps=512,m=RUNS[-1],batch=256,masks=None,scalar=False):
     x, raw = train
     rng = np.random.default_rng(seed)
-    if masks is None:
+    if scalar:
+        assert masks is None and raw.shape[-1]==T
+        mu,sd = calibrate(raw)
+        y = tensor((raw-mu)/sd).unsqueeze(-1)
+    elif masks is None:
         y = lessons(raw,rule,rng)
     else:
         # Advance the same RNG to match initialization and batches.
@@ -132,6 +136,9 @@ def collect(train,exam,rule,seed,steps=512,m=RUNS[-1],batch=256,masks=None):
             step()
     result = [torch.cat((a.reshape(m,T,*a.shape[1:]),b),1)
               for a,b in zip(hidden(),pre)]
+    if scalar:
+        pred=model.features(exam,(),limit=1024)[0]
+        return result,pred.reshape(m,T,*pred.shape[1:])
     return result
 
 
