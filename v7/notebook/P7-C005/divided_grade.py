@@ -85,3 +85,88 @@ def examine(work,n,ids=IDS):
         for k,z in details.items():
             funds[k].append(np.reshape(z,(2,len(NAMES))).mean(0))
     return w,v,fit,{k:np.stack(u) for k,u in funds.items()}
+
+
+def report(n,w,v,f,market,tests,out):
+    def more(label,q,cut=0.):
+        tests.append((f'{n}_'+label,q,'>',cut))
+    def below(label,q,cut=0.):
+        tests.append((f'{n}_'+label,q,'<',cut))
+    def close(label,q,cut):
+        more(label+'_low',q,-cut)
+        below(label+'_high',q,cut)
+    q=w[:,:,:,-1]
+    u=elections(q,G)
+    d=elections(q,G,acc=.001)
+    averages={k:v.mean(1) for k,v in u.items()}
+    def get(key,label):
+        return averages[key][:,NAMES.index(label)]
+    def live(key,label):
+        return market[key][:,NAMES.index(label)]
+    for j,name in enumerate(NAMES):
+        x=w[:,:,j]
+        fit=f[:,:,j]
+        for a,t in enumerate(SAVE):
+            z=elections(x[:,:,a],t)
+            out['growth'].append(dict(n=n,rule=name,generation=t,
+               **{k:p.mean() for k,p in z.items()}))
+        for b,pay in enumerate(fit.transpose(2,0,1,3)):
+            out['income'].append(dict(n=n,rule=name,end=16*(b+1),net=pay[...,0].mean(),
+                       service=pay[...,1].mean(),mse=pay[...,2].mean()))
+        out['market'].append(dict(n=n,rule=name,**{k:p[:,j].mean() for k,p in market.items()}))
+        out['votes'].append(dict(n=n,rule=name,**{k:p[:,j].mean() for k,p in averages.items()},
+             narrow=d['measured'][:,:,j].mean(),
+             both=np.prod(u['measured'][:,:,j],axis=1).mean(),
+             sd=averages['measured'][:,j].std(ddof=1)))
+        for price in (.002,.005,.01,.02,.04):
+            for bound in (.001,.005,.01):
+                z=elections(q[:,:,j],G,price,bound)
+                out['sweep'].append(dict(n=n,rule=name,price=price,accuracy=bound,
+                        **{k:y.mean() for k,y in z.items()}))
+    for side in (0,1):
+        for j in range(3):
+            out['benefits'].append(dict(n=n,side=side,what=('seat','tactic','forced')[j],
+                first=v[:,0,side,:,j].mean(),second=v[:,1,side,:,j].mean()))
+    a,b='public','common'
+    more('yes',get('enable',a),.5)
+    below('no',get('enable',b),.12)
+    more('different',get('enable',a)-get('enable',b),.45)
+    more('rise',get('measured',a)-get('measured',b),.10)
+    more('often',get('measured',a),.15)
+    more('live',live('impact',a),.00007)
+    more('informed',live('proper',a)-live('informed',a),.00005)
+    below('unneeded',live('impact',b))
+    more('tied_external',live('lost','public_tied')-live('lost',a))
+    more('tied_common',live('lost',b)-live('lost','common_tied'))
+    a,b='public_fixed','common_fixed'
+    more('high',get('measured',a),.25)
+    more('citizen',get('measured',a)-get('measured',b),.10)
+    more('better_forecast',get('error','public_unseen')-get('error',a),.006)
+    more('more_votes',get('measured',a)-get('measured','public_unseen'))
+    more('few_examples',get('measured',a)-get('measured','public_rare'),.06)
+    more('half',get('measured',a)-get('measured','public_split'),.22)
+    more('retained',live('impact','public_split'),.0001)
+    more('informed_benefit',live('lost',a)-live('lost','transparent'),.0002)
+    more('informed_bonus',get('bonus',a)-get('bonus','transparent'),.006)
+    more('tight',d['measured'].mean(1)[:,NAMES.index(a)],.035)
+    for k in (a,b,'transparent'):
+        close('estimated_'+k,get('measured',k)-get('mixed',k),.11)
+    more('neutral',get('left',b),.30)
+    below('voluntary',get('left','common'),.06)
+    more('distribution',live('shares',a),.0004)
+    more('strong',get('bonus',a))
+
+
+def main(work):
+    tests=[]
+    out=defaultdict(list)
+    for n in (8,12):
+        report(n,*examine(work,n),tests,out)
+    assert len(tests)==60
+    for label,q in out.items():
+        table(work,'split_'+label,q)
+    grade(work,'split_tests',tests,IDS)
+
+
+if __name__=='__main__':
+    main(Path(sys.argv[1]))

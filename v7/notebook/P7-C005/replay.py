@@ -113,6 +113,10 @@ def program():
     audits=[*range(701,813),*range(1701,1813)]
     step('forecasts','banks outside divided',audits)
     score('forecasts','divided_grade')
+    step('bargain','district_check',kind='check')
+    seats=[*range(821,965),*range(1821,1965)]
+    step('bargain','banks outside divided district',seats)
+    score('bargain','district_grade')
     return calls
 
 
