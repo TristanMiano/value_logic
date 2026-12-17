@@ -39,6 +39,18 @@ def program():
             step('schools','beacon switch twins',[city,0,n])
     score('schools','beacon_grade',['pilot'])
     score('schools','beacon_grade gate_audit')
+    step('checks','tree_check fair_check forest override_check announce_check lottery',kind='check')
+    score('games','legacy')
+    step('games','power',[*range(101,133),*range(201,233)])
+    score('games','power')
+    panels=[*range(101,153),*range(1101,1153)]
+    step('net','banks',panels)
+    step('net','audit_net scarce trials',panels,'gpu')
+    score('net','grade_net')
+    step('responses','oversight',[512,7,*panels])
+    score('responses','override_grade')
+    step('draws','announce',[512,7,*panels])
+    score('draws','announce_grade')
     return calls
 
 
