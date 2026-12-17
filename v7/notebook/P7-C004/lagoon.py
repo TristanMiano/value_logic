@@ -199,7 +199,7 @@ def offspring(h,i,terms):
 
 
 @njit(cache=True)
-def tick(h,w,terms,t,book):
+def tick(h,w,terms,t,book,transfer=None):
     n = len(h.age)
     places = len(h.fertility)
     local = np.zeros(places)
@@ -218,6 +218,8 @@ def tick(h,w,terms,t,book):
         s = w.calendar[t,site]
         p = chosen[i]
         scale = 1.+terms.reinvest*(h.fertility[site]-.5)
+        if transfer is not None:
+            scale = 1.+terms.reinvest*(transfer.value[i]-.5)
         available = min(1.,h.stock[site,p]/(terms.deplete*demand[site,p]+1.e-9))
         factor = scale*available*(1.+terms.quality*(h.stock[site,p]-1.))
         receipt = w.income[p,s]*factor
@@ -244,6 +246,12 @@ def tick(h,w,terms,t,book):
         for p in range(PLANTS):
             now = max(0.,h.stock[site,p]-terms.deplete*demand[site,p])
             h.stock[site,p] = min(1.,now+.19*(1.-now))
+    if transfer is not None:
+        for i in range(n):
+            conduct = 0.
+            for j in transfer.sources[i]:
+                conduct += (1.+w.traits[chosen[j],2])/(2*len(transfer.sources[i]))
+            transfer.value[i] += .10*(conduct-transfer.value[i])
     # Individuals contest vacancies. Occasional local losses open a patch to
     # recolonization from one other site, based on its average prosperity.
     np.random.seed(w.mutate[t])
