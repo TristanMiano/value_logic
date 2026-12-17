@@ -127,8 +127,9 @@ def nonlinear(p,k,model,j,scale,negative,y,x):
         v=h@z+bias[ell]
         h=np.where(v>0,v,v*negative)
     c=reader(h,y)
-    p['weights'][k,:REP,:S]=c
-    p['weights'][k,:REP,S]=c[:,0]+c[:,1]
+    heads=y.shape[-1]
+    p['weights'][k,:REP,:heads]=c
+    p['weights'][k,:REP,heads]=c[:,0]+c[:,1]
 
 
 @njit(cache=True)

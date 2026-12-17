@@ -71,6 +71,18 @@ def program():
     step('leagues','seasons',[h*1000+i for h in range(3) for i in range(101,229)])
     step('leagues','season_eval',range(101,165))
     score('leagues','season_grade')
+    score('rights','gate_check')
+    step('rights','gate',range(101,261))
+    step('rights','gate_eval',range(101,181))
+    score('rights','gate_grade')
+    last=[*range(301,353),*range(1301,1353)]
+    step('corners','banks',last)
+    step('corners','pawn',['b',*last],'gpu')
+    for role in ('init','order','data'):
+        step('corners','pawn',[role,*range(301,309),*range(1301,1309)],'gpu')
+    score('corners','pawn_grade')
+    step('experts','exchange',[6,*last])
+    score('experts','exchange_grade')
     return calls
 
 

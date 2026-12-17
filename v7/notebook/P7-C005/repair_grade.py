@@ -16,14 +16,14 @@ assert len(TERMS)==72
 assert list(np.array(JOBS)[OLD][::2])==['border_up','corner_up','fronts_up','territory_up']
 
 
-def summarize(f,area,t,n,out,role='b',publish=True):
+def summarize(f,area,t,n,out,role='b',publish=True,*,book=TERMS):
     p=f'{area}_{t}_'
     d={k[len(p):]:v for k,v in f.items() if k.startswith(p)}
     joint=d['pass0'].min(1)
     if not publish:
         return
     primary=area=='usual' and role=='b' and t==2048
-    for j,(form,teacher) in enumerate(TERMS):
+    for j,(form,teacher) in enumerate(book):
         if primary:
             flags=joint[:,j]
             ci=interval(flags,C,True)

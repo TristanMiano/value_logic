@@ -135,7 +135,7 @@ def payout(b,n,job):
 
 
 @njit(cache=True)
-def match(n,seed,side,patron,rival,job,p):
+def match(n,seed,side,patron,rival,job,p,after=-1,threshold=-1):
     b,dirs=setup(n)
     if side==-1:
         for i in range(len(b)):
@@ -151,6 +151,8 @@ def match(n,seed,side,patron,rival,job,p):
     while passes<2:
         np.random.seed((seed+32197*(turn+1)+25253*ply+97*passes)%4294967291)
         who=patron if turn==1 else rival
+        if turn==1 and n*n-4-ply<=threshold:
+            who=after
         if ply<PREFIX or who<0:
             move=play_one(b,turn,dirs,moves,0 if ply<PREFIX else 1)
         else:
