@@ -53,7 +53,7 @@ def payoff(b,n,u):
 
 
 @njit(cache=True)
-def grow(x,bound):
+def grow(x,bound,identify=False):
     m,n,_=x.shape
     w=n+2
     _,dirs=setup(n)
@@ -69,6 +69,8 @@ def grow(x,bound):
         for j in range(n):
             for k in range(n):
                 boards[i,(j+1)*w+k+1]=x[i,j,k]
+    clock=np.zeros(bound,np.int16)
+    signatures=np.zeros((bound if identify else 0,(n*n+3)//4),np.uint8)
     tail=m
     used=0
     u=0
@@ -79,14 +81,20 @@ def grow(x,bound):
             count=candidates(b,side,dirs,moves)
             if count==0:
                 side=-side
+                clock[u]+=1
                 count=candidates(b,side,dirs,moves)
             if count!=1:
                 break
             place(b,moves[0],side,dirs)
+            clock[u]+=1
             side=-side
         if count==0:
             nodes[u,0]=0
             payoff(b,n,pay[u])
+            if identify:
+                for i in range(n*n):
+                    d=1+b[(i//n+1)*w+(i%n+1)]
+                    signatures[u,i//4]|=d<<(2*(i%4))
         else:
             if tail+count>bound:
                 raise OverflowError('grow bound')
@@ -99,6 +107,7 @@ def grow(x,bound):
                 z[:]=b
                 loc=moves[j]
                 place(z,loc,side,dirs)
+                clock[tail]=clock[u]+1
                 nodes[tail,0]=-side
                 titles[tail]=index(loc,w)
                 if side==1:
@@ -106,16 +115,17 @@ def grow(x,bound):
                     used+=1
                 tail+=1
         u+=1
-    return nodes[:tail].copy(),pay[:tail].copy(),offers[:used].copy(),titles[:tail].copy()
+    return nodes[:tail].copy(),pay[:tail].copy(),offers[:used].copy(),titles[:tail].copy(),clock[:tail].copy(),signatures[:tail].copy()
 
 
-def trees(x):
+def trees(x,timing=False,identify=False):
     n=x.shape[1]
     depth=int((x[0]==0).sum())
     bound=len(x)*max(64,6**(depth-3))
     while True:
         try:
-            return grow(x,bound)
+            v=grow(x,bound,identify)
+            return v if identify else (v[:5] if timing else v[:4])
         except OverflowError:
             bound*=2
             if bound>5_000_000:
