@@ -11,9 +11,10 @@ LEVELS=(0,1,2,3)
 
 
 def tariff(pool,b):
-    # Shape histories x price pairs x actions x role. Denominator 20.
-    y=np.rint(pool.prices(b)[0].T*20).astype(int)
-    diff=y[:,None,:]-PRICES[None,:,:]
+    # Shape histories x price pairs x actions x role. Prices are in twentieths.
+    denom=int(np.lcm(20,pool.L))
+    y=np.rint(pool.prices(b)[0].T*denom).astype(int)
+    diff=y[:,None,:]-PRICES[None,:,:]*(denom//20)
     actions=np.array(list(product(range(2),repeat=2)))
     regret=np.maximum(diff[:,:,None,:]*(1-2*actions[None,None,:,:]),0)
     outside=np.stack([regret[:,:,0],regret[:,:,3]],axis=2)
@@ -24,7 +25,7 @@ def tariff(pool,b):
         piece=np.where(gap[:,:,None]<0,x,np.where(gap[:,:,None]>0,z,(x+z)*.5))
         raw.append(piece)
     options=np.concatenate([outside,np.stack(raw,axis=2)],axis=2)
-    return options.reshape(len(y),-1)/20
+    return options.reshape(len(y),-1)/denom
 
 
 def group(pool,weight,raw):
