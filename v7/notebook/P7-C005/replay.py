@@ -118,7 +118,11 @@ def program():
     step('bargain','banks outside divided district',seats)
     score('bargain','district_grade')
     step('renewal','trustees',audits)
-    score('renewal','trustees_grade')
+    score('renewal','trustees_grade trustees_follow lineage_check')
+    step('simplify','needle',seats)
+    score('simplify','needle_grade')
+    step('replicate','needle',audits)
+    score('replicate','ladder_grade')
     return calls
 
 
@@ -126,6 +130,7 @@ def audit(work):
     count=0
     files=list(HERE.glob('*.csv'))
     fail=[]
+    matched=0
     for path in sorted(files):
         with path.open('r',encoding='utf-8',newline='') as f:
             rows=csv.reader(f)
@@ -138,13 +143,18 @@ def audit(work):
                 count+=1
         if work is not None:
             out=work/'tables'/path.name
-            if not out.exists() or path.read_bytes()!=out.read_bytes():
+            if path.name=='legacies.csv' and not out.exists():
+                print('Using frozen C004 input legacies.csv. See legacy.py to regenerate.')
+                continue
+            if not out.exists() or path.read_bytes().replace(b'\r\n',b'\n')!=out.read_bytes().replace(b'\r\n',b'\n'):
                 fail.append(path.name)
+            else:
+                matched+=1
     print(len(files),'tables',count,'data rows')
     if fail:
         raise ValueError(fail)
     if work is not None:
-        print('All tables matched.')
+        print(matched,'generated tables matched (LF normalization only).')
 
 
 def main():

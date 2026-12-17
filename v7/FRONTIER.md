@@ -1,5 +1,22 @@
 # Phase 7 · Open questions
 
+[Conjecture and questions](../TODO_v7.md) · [Evidence](results/README.md) · [P7-C005 assessment and signed reviews](notebook/P7-C005/assessment.md) · [Proposed experiments](notebook/P7-C005/handoff.md)
+
+**After P7-C005, REPEAT recommended.** Opponents can invent the same measurement, even in different languages, and finance it because they use it differently. A shared vote can also conceal conflict. A costly preference can return by neutral inheritance. No further recurrence is active.
+
+| Question and status | Evidence and lesson | Next discriminating comparison |
+|---|---|---|
+| Can agents invent a shared measurement? Strong at restricted scope. | [Active tests](results/inquiry.md) recovered common states. A [small customer](results/small_sites.md) can reveal what large ones never see. [Observed histories](results/where.md) also admit cheap alternatives. | Change the cause separately from the language. Vary the power to run probes. Test private suppliers, forecasts and timely service on a new family. |
+| Will they keep funding it? Open. | [A shared bit](results/room.md) can be perfect yet lose joint per-call support. [A rotating price menu](results/price_range.md) can expose motives cheaply. | Let clients purchase the tests and cancel, charging labor and losses as well as salaries. Vary rarity of harm separately from who pays. |
+| Which teacher travels? Progress, with reversals. | [Two opposed corner lessons](results/corner_pair.md) beat a wider vocabulary over full games. [A switch](results/early_teacher.md) and [one choice about entry](results/outside.md) can do better in their respective settings. | Learn the switch prospectively under matched compute against adapting rivals. Use new goals and games, alter durability and ask whether the selected question follows it. |
+| What needs to agree inside the learner? Positive repair. | [Restricted single fits](results/repeat_teacher.md) pass. The [pupil](results/corner_stability.md) can determine whether apparently convergent geometry is reliable in action. | Retain all-layer, every-teacher checks. Vary distributions, reader incentives and experience. Test whether stability screens improve purchases beyond trials when common errors can pass. |
+| Which end survives? Mechanism partly identified. | [A report intervention](results/ledgers.md) leaves costly duties. [Joint votes](results/districts.md) can preserve dissent. [Withdrawal](results/return_votes.md) lets neutral innovations restore a costly stance. | Match behavior while varying invisible variation, retire the old vocabulary and test private renewal and rediscovery against a forecast of neutral return. |
+| What makes an attractor move? Conditional evidence. | [Rights over future use](results/bracket.md) reverse pressures on unpaid sites. [Retirement](results/sunset.md) helps one interest while hurting another. | Give entrants power over the learning rule, maintenance costs, niche and descendants. Look for shared abstractions and useful persistent pluralism after old languages disappear. |
+
+**Review.** [Signed aim-balance and exploration reviews](notebook/P7-C005/assessment.md) cover these changes. Keep both selection among agents and revision by a continuing agent open. The [next study](notebook/P7-C005/handoff.md) tests them separately.
+
+## Earlier ledger · P7-C004
+
 [Conjecture and questions](../TODO_v7.md) · [Evidence](results/README.md) · [P7-C004 assessment and signed reviews](notebook/P7-C004/assessment.md) · [Next experiment and alternative](notebook/P7-C004/handoff.md)
 
 **After P7-C004, REPEAT recommended.** A common practical dependency can bring a vanished lesson back even for opponents. The ability to measure that dependency was supplied. Agreement can also persist because leaving alone is expensive. No further recurrence is active.

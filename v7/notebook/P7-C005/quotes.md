@@ -10,7 +10,7 @@ Use the [two anonymous alternatives](directions.md). More generally let $`X,Y\in
 
 ```math
 G_s=\tfrac14\mathbb E|X+sY|,\qquad
-G_+-G_-=\tfrac12\mathbb E[\operatorname{sign}(XY)\min\{|X|,|Y|\}].
+G_+-G_-=\tfrac12\mathbb E[\mathrm{sign}(XY)\min\{|X|,|Y|\}].
 ```
 
 The last identity follows by considering like and unlike signs. This contrast is a question about the *kind of lesson* to teach across opportunities. It does not yet tell us which alternative to pick on a particular occasion.
@@ -18,8 +18,8 @@ The last identity follows by considering like and unlike signs. This contrast is
 Consider earlier customers with the same objectives, personally informed about their own advantage. Each may pay for the right to choose on a separate copy of the problem in place of a coin toss. They are risk neutral in common service units and choose myopically. Each gets the purchased right independently of what the other does. The posted prices are $`U/2,V/2`$ with both draws uniform on $`[0,1]`$, independent of the opportunity, with arbitrary coupling between them. The observed purchases, signed by the chosen alternative, are
 
 ```math
-B_1=\operatorname{sign}(X)\mathbf 1_{\{U<|X|\}},\qquad
-B_2=\operatorname{sign}(Y)\mathbf 1_{\{V<|Y|\}}.
+B_1=\mathrm{sign}(X)\mathbf 1_{\{U<|X|\}},\qquad
+B_2=\mathrm{sign}(Y)\mathbf 1_{\{V<|Y|\}}.
 ```
 
 A nonpurchase gives zero. A customer with advantage magnitude $`a`$ buys with probability $`a`$, and pays $`a^2/4`$ on average. The consumer surplus is also $`a^2/4`$. These remain unchanged in all comparisons below. The observations disclose willingness to pay only through decisions. A statistician with direct access to the advantages can bypass the experiment entirely.
@@ -30,7 +30,7 @@ Use the sign of the average of $`Z=B_1B_2`$. This counts joint purchases for lik
 
 **Proposition 1.** With the same draw for both customers, $`\mathbb E Z=2(G_+-G_-)`$. This coupling is unique up to null sets if this unweighted joint vote must rank the lessons correctly for every such population. Independent draws give $`\mathbb E Z=\mathbb E XY`$, a different criterion.
 
-**Proof.** Write $`C(a,b)=\Pr(U<a,V<b)`$. The conditional expected vote is $`\operatorname{sign}(XY)C(|X|,|Y|)`$. Common draws give $`C=\min`$ and independent draws give $`C=ab`$. For uniqueness, mix an agreeing pair with magnitudes $`a,b>0`$ and a disagreeing pair with magnitudes 1,1, including both possible orders in each. As the mass on the former increases, a correct vote must change sign at the same point as the benchmark. Therefore $`C(a,b)=\min(a,b)`$. This at every rational diagonal point implies $`U=V`$ almost surely. For just the station model one can use a disagreeing pair of magnitudes 1/2, 1/2 instead. These are feasible, and agreeing magnitudes 1,1 fix the proportionality constant. This proves uniqueness even there.
+**Proof.** Write $`C(a,b)=\Pr(U<a,V<b)`$. The conditional expected vote is $`\mathrm{sign}(XY)C(|X|,|Y|)`$. Common draws give $`C=\min`$ and independent draws give $`C=ab`$. For uniqueness, mix an agreeing pair with magnitudes $`a,b>0`$ and a disagreeing pair with magnitudes 1,1, including both possible orders in each. As the mass on the former increases, a correct vote must change sign at the same point as the benchmark. Therefore $`C(a,b)=\min(a,b)`$. This at every rational diagonal point implies $`U=V`$ almost surely. For just the station model one can use a disagreeing pair of magnitudes 1/2, 1/2 instead. These are feasible, and agreeing magnitudes 1,1 fix the proportionality constant. This proves uniqueness even there.
 
 The difference permits a sharp reversal. In 80% of offers the advantages are $`(.1,.1)`$ and in 20% they are $`(.3,-.3)`$, with uniformly random order in each. All fit the station law. The dispatcher earns .04 from matching responses and .03 from opposite responses. Shared quotes favor matching by .02 in expected signed votes. Independent quotes favor opposite responses by .01. The actual fraction of agreeing offers alone is also unreliable. Changing the first magnitude to .05 for both customers leaves the signs fixed and reverses the best lesson.
 

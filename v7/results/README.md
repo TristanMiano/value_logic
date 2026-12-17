@@ -2,6 +2,26 @@
 
 **Current answer.** Opponents can acquire a costly interest in the same outcome, and sometimes in preserving the disposition to choose it. Whether they do depends on what their experience distinguishes, which revisions they can consider and who decides. They can agree about which fact should be taught and disagree about who should teach it. Stronger agreement, more accurate beliefs and greater fidelity to original goals can move in different directions.
 
+## P7-C005 · When do different interests discover the same question?
+
+[Assessment across five rounds](../notebook/P7-C005/assessment.md) · [Record](../notebook/P7-C005/record.md) · [Reproduction and evidence](../notebook/P7-C005/reproduce.md) · [Frontier](../notebook/P7-C005/handoff.md)
+
+**Start with the choice a fact makes possible.** A service operator needs to know whether an extra bike matters. A teacher must decide whether to show which move wins or whether a position is worth taking at all. A hiring officer can forecast what a school will earn and still care who runs it. Changing the question can make agreement emerge, expose a difference in the purposes it serves, or reveal an untested freedom in the judge.
+
+| What did we change? | Main finding | What else could explain it? |
+|---|---|---|
+| Who invents the measurement? | [Independent inquiries](inquiry.md) recovered the same distinctions in 82/96 pairs at each scale. [Which customers suffice](small_sites.md) has an exact answer. | Random trials can be highly accurate while missing rare histories. [Precedents](service_prior.md) include active automata learning and inventory control. |
+| Who buys it? | [Both pay to learn a timing](promptness.md). A [common reporter](room.md) works especially well when the two private reporters give each other nothing. | A per-call decision can erase joint demand for a perfect shared bit. |
+| Does this travel? | [Station histories](where.md) in two more cities distinguish common measurements from common allocations. [Price experiments](pricing_lessons.md) separate selecting a question from estimating its answer. [Changing the common cause](beacons.md) changes which measurement serves new customers. | Volume, static baselines and a rank-one predictor are strong. These are replays and interventions on recorded streams. [Attribution and limits](../notebook/P7-C005/sources.md) · [Related work](schools_prior.md). |
+| Why teach opposite ends? | [Strategic continuation](agency_game.md) makes the two judgments informative. [Teaching both](teach_opposites.md) beats merely reversing labels. [Authority](intervene_game.md) and [when the goal becomes public](public_draw.md) change their use. | A second action sometimes beats a second expert. [Relevant alternatives](agency_prior.md). |
+| Do fits agree? | [Original networks](transfer_reliability.md) missed strict stability. [New single networks](repeat_teacher.md) passed across all layers. A [reader intervention](corner_stability.md) moved 2/80 to 80/80. | Similarity, agreement after calibration and direct interchange of weights differ. |
+| What happens in full games? | [Opening play](whole_games.md) reverses a ranking from late moves. [Two corner lessons](corner_pair.md) beat a wider curriculum and [changing teacher late](early_teacher.md) improves again. | [Minority exit](minority.md) weakens demand. A [positional counter](corner_prior.md) is a serious competitor. |
+| What does evolution preserve? | Opponents converge on [unpaid sites](unpaid.md). Moving [the future right alone](bracket.md) reverses selection. [Timing of removal](sunset.md) has opposite effects. | [Revocable and binding choices](public_price.md) differ. [A retained signal](withdraw.md) may have another use. |
+| Which value information travels? | [Identical actions](same_moves.md) can teach different things. [One bit about entry](outside.md) nearly recovers full transfer. [Scheduling public prices](one_offer.md) helps recover the scale too. | A fixed zero option already works well and a [known outside alternative](disclosure_prior.md) is an established way to elicit value. |
+| Do useful judgments become ends? | [Appointing a powerless judge](appointment.md) survives [direct correction of beliefs](ledgers.md) in many cases. [Joint authorization](districts.md) can include a contested clause. | [Tracing descent](return_votes.md) identifies a neutral cause of reappearance. [Which prices are tested](price_range.md) can matter more than how many. |
+
+**Review.** [Signed aim-balance and exploration reviews](../notebook/P7-C005/assessment.md) cover the difference between shared practical information, independent willingness to use it and a common end that survives changes in pressure. The next question is which comparisons agents will fund themselves.
+
 ## P7-C004 · What makes the same reward worth teaching again?
 
 [Assessment across four rounds](../notebook/P7-C004/assessment.md) · [Research record](../notebook/P7-C004/record.md) · [Reproduction](../notebook/P7-C004/reproduce.md) · [Next questions](../notebook/P7-C004/handoff.md)

@@ -11,14 +11,14 @@ Let $`x_i=d_i`$ and $`y_i=-r_i`$ be the two users' payoffs for allocating the ex
 =n\sum_i Z_i(x_i-\bar x).
 ```
 
-Thus the initial probability of both reading the pilot in the same sense is $`q=1-\arccos(\operatorname{corr}(x,y))/\pi`$. In their two-dimensional span the angle of the normal is uniform and the opposite-sign sectors have total angle twice the angle between the vectors. For an indifferent user choose a fair coin. This is the familiar [random hyperplane calculation](https://www.cs.princeton.edu/courses/archive/spring04/cos598B/bib/CharikarEstim.pdf). Independent [price votes](quotes.md) point toward the more likely sign because $`\mathbb E[\Delta x\Delta y]`$ has the sign of the same covariance. Common price votes point toward the greater *average gain*.
+Thus the initial probability of both reading the pilot in the same sense is $`q=1-\arccos(\mathrm{corr}(x,y))/\pi`$. In their two-dimensional span the angle of the normal is uniform and the opposite-sign sectors have total angle twice the angle between the vectors. For an indifferent user choose a fair coin. This is the familiar [random hyperplane calculation](https://www.cs.princeton.edu/courses/archive/spring04/cos598B/bib/CharikarEstim.pdf). Independent [price votes](quotes.md) point toward the more likely sign because $`\mathbb E[\Delta x\Delta y]`$ has the sign of the same covariance. Common price votes point toward the greater *average gain*.
 
 ## What happens after fitting?
 
 Write $`w=x+y`$, $`p=x-y`$, so the contrasts are $`W,P`$. Given the initial readings, the dispatcher maximizes training return. Both users then accept the resulting common-direction rule exactly when
 
 ```math
-\mathbb E|W|\ \ge\ |\mathbb E[P\operatorname{sign}(W)]|.
+\mathbb E|W|\ \ge\ |\mathbb E[P\mathrm{sign}(W)]|.
 ```
 
 Indeed the two gains are the left side plus and minus the signed cross term, divided by four. Tied observations are randomized. The reverse-reading rule has the exchanged condition. A user can strictly improve by inverting precisely when its gain is negative. The globally better rule is always stable. If the other is unstable, just one user needs to switch, then the dispatcher can refit and the process stops. Both can be stable at the same time.
@@ -33,7 +33,7 @@ q=\frac{2}{\pi}\arctan\frac{4m^{-3}}{\sqrt{u(1-u)}}\longrightarrow0 .
 
 Both conventions persist under local refitting. Two schools are increasingly likely to rediscover the inferior one independently. The rare large variation sets the direction of learning, while the smaller variation matters in many more choices.
 
-**Why the absolute stakes shrink.** Assume nonconstant profiles, set $`\sigma=\max(\sigma_x,\sigma_y)`$ using population standard deviations and let $`z=x/\sigma_x+y/\sigma_y`$. If both differences have the same sign then $`\min(|\Delta x|,|\Delta y|)\le\sigma|\Delta z|/2`$. Pairs with opposite signs subtract from the welfare advantage of matching. The [joint vote identity](quotes.md), Cauchy–Schwarz, and $`\operatorname{Var}(z)=2+2\operatorname{corr}(x,y)`$ give
+**Why the absolute stakes shrink.** Assume nonconstant profiles, set $`\sigma=\max(\sigma_x,\sigma_y)`$ using population standard deviations and let $`z=x/\sigma_x+y/\sigma_y`$. If both differences have the same sign then $`\min(|\Delta x|,|\Delta y|)\le\sigma|\Delta z|/2`$. Pairs with opposite signs subtract from the welfare advantage of matching. The [joint vote identity](quotes.md), Cauchy–Schwarz, and $`\mathrm{Var}(z)=2+2\mathrm{corr}(x,y)`$ give
 
 ```math
 G_+-G_-\le\frac{\sigma}{4}\mathbb E|\Delta z|
