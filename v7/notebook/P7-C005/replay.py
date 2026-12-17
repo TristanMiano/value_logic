@@ -100,6 +100,16 @@ def program():
     step('relative','banks',teaching)
     step('relative','relative',[12,*teaching])
     score('relative','relative_grade')
+    entry=[*range(501,597),*range(1501,1597)]
+    step('entry','banks outside',entry)
+    score('entry','outside_grade')
+    step('price','price_test',kind='check')
+    step('price','quotient',['prior'])
+    step('price','quotient',entry)
+    score('price','quotient_grade')
+    buying=[*range(601,697),*range(1601,1697)]
+    step('authority','banks outside deeds',buying)
+    score('authority','deeds_read')
     return calls
 
 
