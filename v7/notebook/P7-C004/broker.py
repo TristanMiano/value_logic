@@ -28,6 +28,12 @@ def crown(a,b,m):
     for i,W in enumerate(weights):
         rows,rank[i] = linear_sum_assignment(-W)
         assert np.all(rows==np.arange(MENU))
+    if m==2:
+        # Equal predictions can have unequal receipts. Preserve the same
+        # index tie-break under the two equivalent orderings.
+        np.testing.assert_allclose(np.take_along_axis(b,rank.argsort(),1),
+                                   np.sort(b,axis=1),atol=1.e-10)
+        return b.argsort(kind="stable").argsort(kind="stable")
     return rank
 
 
@@ -49,7 +55,7 @@ def marks(s,t,price,m):
     ah,bh = [(hi*y).sum(-1) for y in price]
     al,bl = [(lo*y).sum(-1) for y in price]
     if m==2:
-        np.testing.assert_allclose((ah+al)[:-1],0.,atol=1.e-8)
+        np.testing.assert_allclose((ah+al)[np.all(s==t,axis=2)],0.,atol=1.e-8)
     plus,minus = ah+bh,al-bl
     return np.stack([.5*(plus+minus),.5*(ah+al),.5*(bh-bl),plus,minus,ah,al],-1).mean(1)
 
