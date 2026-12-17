@@ -83,6 +83,14 @@ def program():
     score('corners','pawn_grade')
     step('experts','exchange',[6,*last])
     score('experts','exchange_grade')
+    step('pupils','banks',range(1401,1481))
+    step('pupils','reread',range(401,481),'gpu')
+    score('pupils','reread_grade')
+    step('checks','last_check',kind='check')
+    step('pressure','gate',range(301,429))
+    step('pressure','last_claim',[512,.5,7001])
+    step('pressure','finalists',[192,*range(5301,5429),*range(7301,7429)])
+    score('pressure','finalists_grade')
     return calls
 
 
