@@ -117,6 +117,8 @@ def program():
     seats=[*range(821,965),*range(1821,1965)]
     step('bargain','banks outside divided district',seats)
     score('bargain','district_grade')
+    step('renewal','trustees',audits)
+    score('renewal','trustees_grade')
     return calls
 
 
