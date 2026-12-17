@@ -101,6 +101,15 @@ def publish(work):
                 cells.append(dict(method=label,size=size,A=b,B=c,
                              **dict(zip(FIELDS[:7],row.mean(0))),
                              **interval(row[:,0]-x[:,m,:,:,0,a,0].mean((1,2)))))
+    exploratory = []
+    for m,size in enumerate(SIZES):
+        for name,i,j in [('six_three',2,1),('extract',17,2),('six_two',2,0),('order',14,2)]:
+            v = u[:,m,i]-u[:,m,j]
+            for key,p in [('payoff',v[:,0]),('first',v[:,3]),('second',v[:,4]),
+                          ('source',same[:,m,0,i,0]-same[:,m,0,j,0])]:
+                exploratory.append(dict(size=size,change=name,measure=key,
+                                    improved=(p>0).sum(),**interval(p)))
+    table(work,'compound_post',exploratory)
     table(work,'compound_history',paths)
     table(work,'compound_use',reported)
     table(work,'compound_same',moving)
