@@ -2,7 +2,7 @@
 import sys,time
 from pathlib import Path
 import numpy as np
-from tutors import (NAMES,HEADS,TIMES,WIDTHS,ROLES,train,tensor,targets,path,DEVICE,
+from tutors import (NAMES,NS,FIRST,HEADS,TIMES,WIDTHS,ROLES,train,tensor,targets,path,DEVICE,
                     N,MAP,START,MAIN,RIVAL,TOTAL,NEW,costs)
 from banks import inspect,JOBS
 from learn import ridge,diff
@@ -37,11 +37,12 @@ def rotate(moment):
 
 def accuracy(net,payload,school,index):
     # Scalar teachers each have one output and an arbitrary scale.
-    a,b=targets(payload,index,school)
+    a,b,c=targets(payload,index,school)
     z=diff(net)
     actual=tensor(a[:,:,0]-a[:,:,1]).unsqueeze(-1)
     multi=diff(tensor(b))
-    return torch.cat([summary(z[:-4,:,:1],actual),summary(z[-4:-2,:,2:4],multi[:,2:4]),
+    return torch.cat([summary(z[:NS,:,:1],actual),summary(z[NS:FIRST,:,2:4],multi[:,2:4]),
+                      summary(z[FIRST:-2,:,2:4],diff(tensor(c))),
                       summary(z[-2:],multi)])
 
 
@@ -122,8 +123,8 @@ def evaluate(banks,data,index,role,n):
             out[name+'competence']=torch.stack(z)
             va,vb=[diff(pack[0][:,q]) for pack in banks]
             out[name+'output']=torch.cat([
-                 compare(va[:-4,...,0],vb[:-4,...,0]).mean(1),
-                 compare(va[-4:-2,:,2:4],vb[-4:-2,:,2:4]).mean((1,2)),
+                 compare(va[:NS,...,0],vb[:NS,...,0]).mean(1),
+                 compare(va[NS:-2,:,2:4],vb[NS:-2,:,2:4]).mean((1,2)),
                  compare(va[-2:],vb[-2:]).mean((1,2))])
         rows=[]
         for j in range(1,LAYERS+1):
@@ -176,7 +177,7 @@ def save(dest,parts):
 def run(work,n,i,width,full=True):
     folder=path(work,n,i)
     roles=ROLES if full else ROLES[:2]
-    todo=[role for role in roles[1:] if not (folder/f'check{width}_{role}.npz').is_file()]
+    todo=[role for role in roles[1:] if not (folder/f'profile{width}_{role}.npz').is_file()]
     if not todo:
         return
     print(n,i,width,DEVICE,flush=True)
@@ -191,7 +192,7 @@ def run(work,n,i,width,full=True):
             with torch.no_grad():
                 info=evaluate([base[k],z],data,i,role,n)
                 out.update({str(k)+'_'+key:v for key,v in info.items()})
-        save(folder/f'check{width}_{role}.npz',out)
+        save(folder/f'profile{width}_{role}.npz',out)
         print('  ',role,round(time.perf_counter()-start,2),flush=True)
 
 

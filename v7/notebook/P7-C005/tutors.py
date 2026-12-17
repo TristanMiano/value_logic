@@ -11,7 +11,10 @@ import torch
 SCALARS=('random_win','random_loss','half_win','win','lose','margin','anti_margin',
          'edge','corner','churn','initiative','derivative','weight','count','mine',
          *FOUND,'neutral_space','shuffled')
-NAMES=(*SCALARS,'dual','one_of_two','one_of_many','joint')
+PAIRS=('same','negated','related','mixed','victories','fixed','blur','one_of_two')
+NAMES=(*SCALARS,'dual',*PAIRS,'one_of_many','joint')
+NS=len(SCALARS)
+FIRST=NS+1
 HEADS=16
 TIMES=(64,512,2048)
 WIDTHS=(32,96)
@@ -31,7 +34,12 @@ def targets(data,index,source):
         data['tally'][:,:,2],data['aux'][...,2],*np.moveaxis(plus[:,:,22:27],-1,0),
         v[...,23],plus[rng.permutation(len(v)),:,0]]
     assert len(values)==len(SCALARS)
-    return np.stack(values),costs(r)[...,:HEADS]
+    a=plus[...,1]
+    pairs=[(a,a),(a,-a),(a,plus[...,4]),(a,plus[...,16]),
+           (plus[...,0],minus[...,0]),(v[...,1],-v[...,1]),
+           (r[:,:,1,1],r[:,:,2,1]),(a,minus[...,1])]
+    assert len(pairs)==len(PAIRS)
+    return np.stack(values),costs(r)[...,:HEADS],np.stack([np.stack(x,-1) for x in pairs])
 
 
 def standard(x,l,minimum=1.e-5,stats=False):
@@ -47,9 +55,9 @@ class Stack(Class):
     def __init__(self,size,width,seed):
         super().__init__(size,(width,)*3,len(NAMES),HEADS,seed)
         mask=np.zeros((len(NAMES),1,HEADS),np.float32)
-        mask[:-4,0,0]=np.sqrt(HEADS)
-        mask[-4,0,2:4]=np.sqrt(HEADS/2)
-        mask[-3,0,2:4]=np.sqrt(HEADS)
+        mask[:NS,0,0]=np.sqrt(HEADS)
+        mask[NS,0,2:4]=np.sqrt(HEADS/2)
+        mask[FIRST:-2,0,2:4]=np.sqrt(HEADS)
         mask[-2,0]=np.sqrt(HEADS)
         mask[-1,0]=1.
         self.mask=tensor(mask)
@@ -63,8 +71,9 @@ class Stack(Class):
             return p*self.mask,h
         assert x.ndim==2 and x.size(-1)==d+2*HEADS
         visible=x[:,d:].view(-1,2,HEADS).transpose(0,1)
-        return torch.cat([p[:-3]*self.mask[:-3],
-                          p[-3:-1]*visible*np.sqrt(HEADS),
+        return torch.cat([p[:FIRST]*self.mask[:FIRST],
+                          p[FIRST:-2]*visible[:1]*np.sqrt(HEADS),
+                          p[-2:-1]*visible[1:]*np.sqrt(HEADS),
                           p[-1:]],dim=0),h
 
 
@@ -76,17 +85,22 @@ def exposures(size,n,index,source):
 
 
 def inputs(labels,visible):
-    s,j=labels
+    s,j,paired=labels
     y=torch.zeros((len(NAMES),len(j),2,HEADS),device=DEVICE)
-    y[:-4,:,:,0]=tensor(standard(s,(1,2)))*np.sqrt(HEADS)
+    y[:NS,:,:,0]=tensor(standard(s,(1,2)))*np.sqrt(HEADS)
     y[-1]=tensor(standard(j,(0,1)))
-    y[-4,:,:,2:4]=y[-1,:,:,2:4]*np.sqrt(HEADS/2)
+    y[NS,:,:,2:4]=y[-1,:,:,2:4]*np.sqrt(HEADS/2)
     for i in (0,1):
         for k in range(HEADS):
             mask=visible[:,i,k]!=0
             if mask.any():
-                y[i-3,tensor(mask).bool(),:,k]=tensor(
-                    standard(j[mask,:,k],(0,1)))*np.sqrt(HEADS)
+                where=tensor(mask).bool()
+                if i==0:
+                    y[FIRST:-2,where,:,k]=tensor(
+                        standard(paired[...,k-2][:,mask],(1,2)))*np.sqrt(HEADS)
+                else:
+                    y[-2,where,:,k]=tensor(
+                        standard(j[mask,:,k],(0,1)))*np.sqrt(HEADS)
     return y
 
 
@@ -111,7 +125,7 @@ def train(work,n,index,width,role='a',times=TIMES,save_last=True):
     for k in fit(schools,X,values,times,order,batch=256):
         out,h,m,z=schools.features(U,save=(0,1,2),limit=2*TOTAL)
         if save_last and k==max(times):
-            file=folder/f'net{width}_{role}.npz'
+            file=folder/f'final{width}_{role}.npz'
             np.savez(file,mean=mean,sd=sd,step=k,*schools.export())
         yield k,(out,h,m,z)
 
