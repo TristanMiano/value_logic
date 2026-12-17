@@ -42,7 +42,7 @@ def court(h):
 def tally(b,k,ledger):
     ledger[:]=0
     for j in range(11,89):
-        if k[j]>=0:
+        if k[j]>=0 and b[j]!=2:
             ledger[k[j]]+=b[j]
 
 
@@ -117,7 +117,7 @@ def respond(b,dirs,moves,p,w,k,seed,noise,orientation=1.):
 
 
 @njit(cache=True)
-def simulate(h,seed,side,w,v,noise,n2,s=1.,t=1.,first=START):
+def simulate(h,seed,side,w,v,noise,n2,s=1.,t=1.,first=START,gate=1.):
     b,dirs,k=court(h)
     moves=np.empty(N*N,np.int32)
     passes=ply=0
@@ -132,6 +132,13 @@ def simulate(h,seed,side,w,v,noise,n2,s=1.,t=1.,first=START):
             passes+=1
         else:
             place(b,act,p,dirs)
+            if gate!=1. and k[act]==h:
+                # The ledger paid for taking the square. Before the next move
+                # its occupant becomes a permanent closing bracket or a wall.
+                if gate<0.:
+                    b[act]=2
+                elif shuffle(seed+73857*act+198327771)>=gate*4294967296.:
+                    b[act]=-p
             ply+=1
             passes=0
         p=-p

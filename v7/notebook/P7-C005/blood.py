@@ -3,7 +3,7 @@ import sys,time
 from pathlib import Path
 import numpy as np
 from numba import njit
-from courts import N,F,LENS,court,simulate,value,shuffle
+from courts import N,F,LENS,court,simulate,value,shuffle,START
 
 POP=24
 GAMES=12
@@ -30,7 +30,7 @@ def normalize(a):
 
 
 @njit(cache=True)
-def vote(h,bank,signs,tests,seed,goal,noise):
+def vote(h,bank,signs,tests,seed,goal,noise,gate=1.):
     # Each new student gets four paired practice games per aim against
     # contemporaries still using their inherited signs.
     n=len(bank)
@@ -49,7 +49,7 @@ def vote(h,bank,signs,tests,seed,goal,noise):
                 orientation=signs[other,side]
                 diff=0.
                 for a in (1.,-1.):
-                    y=simulate(h,s,1-2*(t%2),bank[j],bank[other],noise,noise,a,orientation)
+                    y=simulate(h,s,1-2*(t%2),bank[j],bank[other],noise,noise,a,orientation,START,gate)
                     diff+=a*value(y,goal)
                 estimate+=d*diff
             if estimate<0. or (estimate==0. and shuffle(seed+313*j+side)%2==1):
@@ -58,7 +58,7 @@ def vote(h,bank,signs,tests,seed,goal,noise):
 
 
 @njit(cache=True)
-def league(h,bank,uses,first,seed,goal,noise,pairs):
+def league(h,bank,uses,first,seed,goal,noise,pairs,gate=1.):
     n=len(bank)
     income=np.zeros(n)
     rounds=np.zeros((n,2))
@@ -70,7 +70,7 @@ def league(h,bank,uses,first,seed,goal,noise,pairs):
             i=seq[k]
             j=seq[k+1]
             s=shuffle(seed+1738421*t+7323*k)
-            y=simulate(h,s,1,bank[i],bank[j],noise,noise,uses[i,side],uses[j,side])
+            y=simulate(h,s,1,bank[i],bank[j],noise,noise,uses[i,side],uses[j,side],START,gate)
             u=(1.-2.*side)*value(y,goal)
             games[i,side]+=1
             games[j,side]+=1
@@ -82,7 +82,7 @@ def league(h,bank,uses,first,seed,goal,noise,pairs):
 
 
 @njit(cache=True)
-def dynasty(h,seed,first,style,goal,generations=EPOCHS,number=POP,games=GAMES,noise=NOISE):
+def dynasty(h,seed,first,style,goal,generations=EPOCHS,number=POP,games=GAMES,noise=NOISE,gate=1.):
     # first: 0 increase, 1 decrease, 2 both. earn and drift cannot reverse.
     # 2 is mixed with mandatory use as given. 3 can learn separately per job.
     # 4 knows whether to reverse by decree.
@@ -100,12 +100,12 @@ def dynasty(h,seed,first,style,goal,generations=EPOCHS,number=POP,games=GAMES,no
     for epoch in range(generations+1):
         old=np.random.randint(0,2**31)
         if style==3:
-            signs=vote(h,bank,signs,4,old,goal,noise)
+            signs=vote(h,bank,signs,4,old,goal,noise,gate)
         hist[epoch]=bank
         uses[epoch]=signs
         if epoch==generations:
             break
-        a,d,g=league(h,bank,signs,first,old+7804353,goal,noise,games)
+        a,d,g=league(h,bank,signs,first,old+7804353,goal,noise,games,gate)
         earned[epoch]=d/np.maximum(1.,g)
         a+=np.random.rand(number)*1.e-7
         if style==1:
