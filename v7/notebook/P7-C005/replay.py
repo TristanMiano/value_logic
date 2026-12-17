@@ -91,6 +91,15 @@ def program():
     step('pressure','last_claim',[512,.5,7001])
     step('pressure','finalists',[192,*range(5301,5429),*range(7301,7429)])
     score('pressure','finalists_grade')
+    step('timing','late_check',kind='check')
+    step('timing','gate',range(501,693))
+    step('timing','sunset',[768,96,*range(501,597)])
+    step('timing','exchange_late',[512,96,*range(501,597)])
+    score('timing','sunset_grade')
+    teaching=[*range(401,465),*range(1401,1465)]
+    step('relative','banks',teaching)
+    step('relative','relative',[12,*teaching])
+    score('relative','relative_grade')
     return calls
 
 
