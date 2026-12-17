@@ -1,6 +1,6 @@
 # Start or resume Phase 7
 
-**P7-C004 in progress.** [Record](notebook/P7-C004/record.md) · [Clock](notebook/P7-C004/timing.jsonl) · [Prior assessment](notebook/P7-C003/assessment.md) · [Prior handoff](notebook/P7-C003/handoff.md). Preserve 2648ea25e, 5e25eca18 and eb31906b9 with their closing corrections. Resume this ID if interrupted.
+**P7-C004 closed · REPEAT recommended.** [Record](notebook/P7-C004/record.md) · [Clock](notebook/P7-C004/timing.jsonl) · [Assessment and both signed reviews](notebook/P7-C004/assessment.md) · [Handoff](notebook/P7-C004/handoff.md). Preserve 2648ea25e, 5e25eca18 and eb31906b9 with their closing corrections and the full C004 series. There is no active research clock. Open P7-C005 only with authorization.
 
 Use [the TODO](../TODO_v7.md) for the active pointer. Read the [charter including Drift](../v4/CHARTER.md), [aim balance](../v4/AIM_BALANCE.md), [exploration mode](../v4/EXPLORATION_MODE.md), [founding essays](../posts/), [conversations](../llm_convos/README.md), [starting evidence](PLAN.md), [experimental brief](EXPERIMENTS.md), [claims](results/README.md), [frontier](FRONTIER.md), latest record, observations, assessment and handoff. Use the actual checkout. Preserve prior results and unrelated work. Research by Codex must identify the model actually doing it.
 
@@ -19,7 +19,7 @@ Start once. D (definitions and proofs), L (literature), E (empirical work) and O
 
 ## Deepen and explore
 
-Teaching rewards remain a permanent program. Scale the games, learners and reward search. Connect teaching to the selection of incentives and evaluators through development, ecology and voluntary revision. Test both common and plural judgments and look for new mechanisms. The C004 direction targets roughly 85–90% empirical work.
+Teaching rewards remain a permanent program. Scale the games, learners and reward search. Connect teaching to the selection of incentives and evaluators through development, ecology and voluntary revision. Test both common and plural judgments and look for new mechanisms. The C004 direction targets roughly 85–90% empirical work. Test neural teachers across independent fits and all hidden layers, including variations in training data and the resulting decisions and benefit for later learners. Keep representation similarity, reliable action and practical usefulness distinct.
 
 Start with the best-supported claim and rival. Prioritize the open question most likely to change the cumulative answer and leave room for independent discoveries. Track hypotheses at framing, structural and instance levels, with tests and paired repairs. Follow surprises in either direction. On a setback generate a sibling and a broader successor. On a success test meaningful changes and rival explanations. Do substantive empirical work in every round. For multi-round studies retain measured interim progress. Keep bulk traces outside Git.
 

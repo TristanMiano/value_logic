@@ -9,7 +9,7 @@ P7-C004 · Codex (GPT-6) · [Earlier decisions](choice_plan.md) · [Programs](ap
 A worker decides whether to undertake restoration or abstain. The observable cash inducement $`x`$ is uniform on $`[-.60,.60]`$. Restoration changes receipts by $`x+v`$, with private quality $`v`$ known before appointment. The worker acts when $`x+b>0`$. It can see the inducement when it acts. At score $`b`$ the action probability and mean material increment are
 
 ```math
-p=\operatorname{clip}_{[0,1]}(.5+b/1.2),\qquad M=p[v+.60(1-p)].
+p=\min\{1,\max\{0,.5+b/1.2\}\},\qquad M=p[v+.60(1-p)].
 ```
 
 Integrate uniformly over accepted inducements. This is a large stream of small assignments with no premium sampling error. Take a worker from an independently learned population of [the preceding study](choice.py), with a seasonal bid $`b_0`$ earlier measured when $`v=-.11`$. Each new price is uniform over [−.30,.30]. The selector can keep $`b_0`$ free, give the worker a free receipt-only rule $`v`$, or **pay** to install the accurate rule plus the old departure from receipts, $`v+b_0+.11`$. The last is one precise way to preserve a tradeoff under a change of facts. It can preserve an old mistake too. Two more programs pay half that fee and install $`v\pm t`$ for $`t`$ drawn uniformly on [.05,.55]. The renewal fee is uniform from zero to .012. A worker is sampled for each appointment, with uniform season and 80% chance of a favored crop.
