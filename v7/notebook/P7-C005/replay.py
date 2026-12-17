@@ -62,6 +62,11 @@ def program():
     score('open','opening')
     step('open','tour',[16,*new])
     score('open','tour_grade')
+    step('market','minority',[*range(301,557),*range(1301,1557)])
+    score('market','minority_grade')
+    step('checks','depart_check',kind='check')
+    step('curriculum','depart',[8,*range(101,197),*range(1101,1197)])
+    score('curriculum','depart_grade')
     return calls
 
 
