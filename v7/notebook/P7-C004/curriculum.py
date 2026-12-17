@@ -69,7 +69,7 @@ def random_lesson(rng, size, width):
 
 def discover(data, rng, pop=48, ages=20, fixed=False, score=trial):
     """Independent restarts. Compare sustained selection with equal-budget random search."""
-    d = data[0].shape[1]
+    d = data[0].shape[1] if isinstance(data[0], np.ndarray) else data[0][0].shape[1]
     pool = random_lesson(rng, pop, d)
     past = []
     for t in range(ages):
