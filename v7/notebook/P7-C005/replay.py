@@ -26,6 +26,19 @@ def program():
     score('contracts','toll_grade compact_grade')
     step('contracts','late',range(101,357))
     score('contracts','late_grade')
+    step('checks','harbor_check quotes_check beacon_check',kind='check')
+    cities=['oslo','bergen','trondheim']
+    fresh=[s+'26' for s in cities]
+    step('transit','river',cities)
+    step('transit','harbor quotes renew',cities)
+    score('transit','harbor_grade')
+    step('schools','river',fresh)
+    for group,n in [(cities,24),(fresh,192)]:
+        step('schools','silence',group)
+        for city in group:
+            step('schools','beacon switch twins',[city,0,n])
+    score('schools','beacon_grade',['pilot'])
+    score('schools','beacon_grade gate_audit')
     return calls
 
 
