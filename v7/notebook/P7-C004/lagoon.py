@@ -61,11 +61,12 @@ class Terms(NamedTuple):
     deplete: float = .18
     learning: int = 1
     message: float = 0.
+    erase: int = 0
 
 
 def fields(seed):
-    # Continuous species traits near a balanced orthogonal design. Give every
-    # trait the same variance and hide them in a rotated event alphabet.
+    # Continuous species traits near a balanced orthogonal design. Scale each
+    # trait to maximum absolute value one and hide them in a rotated event alphabet.
     from scipy.linalg import hadamard
     g = np.random.default_rng([61367,seed])
     signs = g.choice((-1.,1.),size=DIMS)
@@ -125,11 +126,11 @@ def unit(x):
     return x/np.linalg.norm(x,axis=-1,keepdims=True)
 
 
-def start(k,mode=0,run=0,places=SITES):
+def start(k,mode=0,run=0,places=SITES,dimensions=DIMS):
     n = places*SIZE
     g = np.random.default_rng([9530,k,run])
     reader = g.integers(0,3,size=n) if mode<0 else np.full(n,mode,int)
-    return Life(unit(g.normal(size=(n,DIMS))),reader,
+    return Life(unit(g.normal(size=(n,dimensions))),reader,
                 g.uniform(.25,.90,n),g.uniform(.0,.22,n),np.arange(n),
                 np.zeros(n,int),np.zeros((n,2,PLANTS)),np.zeros((n,2)),
                 np.zeros(n,int),np.full(n,.85),np.ones((places,PLANTS)),
@@ -143,16 +144,17 @@ def clone(h):
 @njit(cache=True)
 def action(h,person,season,menu,stock,shock,quality):
     mode = h.reader[person]
+    m = len(menu)
     if shock[0]<h.explore[person]:
-        return menu[int(3*shock[1])]
+        return menu[int(m*shock[1])]
     loc = season if mode==2 else 0
     sign = -1. if mode==1 and h.slope[person,season]<0 else 1.
     scale = 1. if mode==2 else .50
     best = -1.e6
     result = -1
-    offset = int(3*shock[1])
-    for j in range(3):
-        plant = menu[(j+offset)%3]
+    offset = int(m*shock[1])
+    for j in range(m):
+        plant = menu[(j+offset)%m]
         q = h.memory[person,loc,plant]
         val = max(.05,1.+scale*sign*q)
         val *= 1.+quality*(stock[plant]-1.)
@@ -165,7 +167,7 @@ def action(h,person,season,menu,stock,shock,quality):
 @njit(cache=True)
 def learn(h,w,terms,t,i,p,s):
     e = 0.
-    for j in range(DIMS):
+    for j in range(h.reward.shape[1]):
         e += h.reward[i,j]*w.sense[p,j]
     # Taste and energy are different observations, both about a unit before congestion.
     cue = e+.10*w.noise[t,i,0]
@@ -181,7 +183,7 @@ def learn(h,w,terms,t,i,p,s):
 def offspring(h,i,terms):
     a = h.reward[i].copy()
     total = 0.
-    for j in range(DIMS):
+    for j in range(len(a)):
         a[j] += terms.variation*np.random.randn()
         total += a[j]**2
     rate = h.rate[i]
@@ -269,6 +271,12 @@ def tick(h,w,terms,t,book):
     cache = []
     for i,j in born:
         gene,rate,explore,reader = offspring(h,j,terms)
+        # For the activation test discard only a previously unused score.
+        # Draws are paired for the erased and sham branches.
+        if terms.erase>0 and h.reader[j]==2 and reader!=2:
+            draw = np.random.randn(h.reward.shape[1])
+            if terms.erase==1:
+                gene = draw/np.sqrt(np.sum(draw**2))
         cache.append((gene,rate,explore,reader,h.family[j],h.depth[j]+1,
                       h.memory[j].copy(),h.slope[j].copy()))
         book[8] += h.credit[j]
