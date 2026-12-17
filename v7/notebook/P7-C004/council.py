@@ -75,10 +75,16 @@ def build(x, m, seed, d):
     return model
 
 
-def collect(train,exam,rule,seed,steps=512,m=RUNS[-1],batch=256):
+def collect(train,exam,rule,seed,steps=512,m=RUNS[-1],batch=256,masks=None):
     x, raw = train
     rng = np.random.default_rng(seed)
-    y = lessons(raw,rule,rng)
+    if masks is None:
+        y = lessons(raw,rule,rng)
+    else:
+        # Advance the same RNG to match initialization and batches.
+        rng.permutation(len(raw))
+        mu,sd = calibrate(raw)
+        y = tensor((raw-mu)/sd).unsqueeze(2).expand(-1,-1,T,-1).contiguous()
     width = y.size(-1)
     model = build(x,m,rng.integers(2**32),width)
     idx = torch.zeros((m,batch),dtype=torch.long,device=DEVICE)
@@ -87,6 +93,8 @@ def collect(train,exam,rule,seed,steps=512,m=RUNS[-1],batch=256):
     scale = torch.zeros((T,1,width),device=DEVICE)
     scale[:-1,0,0] = 1
     scale[-1,0,:] = 1/width
+    if masks is not None:
+        scale = tensor(masks/masks.sum(1,keepdims=True)).unsqueeze(1)
     scale = scale.repeat(m,1,1)
     cuda = DEVICE=='cuda'
     opt = torch.optim.Adam(model.parameters,lr=.002,fused=cuda,capturable=cuda)
