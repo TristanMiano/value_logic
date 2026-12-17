@@ -1,0 +1,20 @@
+# Would two schools keep paying for an arbitrary convention?
+
+P7-C004 · Codex (GPT-6) · [Shared-error experiment](ties_plan.md) · [Pairing actions](convention.py) · [Deciding whether to renew](incumbent.py)
+
+Each school can independently choose a teaching incentive to govern its next cohort of learners. Both serve the same future clients on the same offers with the same 256 labeled examples. A school receives the clients' actual future gain per decision over a fair coin. It pays $`p`$ per mismatch with the other school's recommendation. The incumbent also charges .0003 per decision for renewal. Both schools know the entire table of measured benefits. This grants information to the decision makers, including about future play. The question is whether even with this advantage one can rationally keep a **particular common arbitrary ingredient**, while it is possible to replace it by mutual agreement.
+
+Choose the incumbent beforehand. Use shared .40 noise added to protected ownership, where both pay the same random incentive (covariate weights) and train their own 16 networks. Customers use ridge as in the [earlier experiment](ties_plan.md), with the stronger penalty at the last layer. Compute both schools' receipts for every pair of teaching decisions. Allow switching to the exact protected reward, the designed reward in common or independently rebuilt, the reflected design, a larger shared disturbance, random alone, victory or final border. Add three public school rules without network training in the open menu. These are the exact protected reward or the archived design with a slope fitted on the same 256 examples per purpose, and simply choosing the first option. Public rules resolve zero predictions in favor of the first option. The neural scores have no common tie mechanism. Prices charge realized differences in recommended actions. Applying the same direct rule in both schools eliminates them. All alternatives to the incumbent are free. Free adoption presumes access including, where needed, to the underlying locations and public coefficients.
+
+A renewal requires strictly better return from keeping the incumbent than from *any* unilateral deviation. A simultaneous escape requires strict benefit for both from changing together. Check all joint decisions, including those giving different teachers to the two. Also examine removing the coordination cost, changing the incumbent, and how much task benefit would be lost by choosing a shared teacher solely for the highest agreement. Interpret the pressure as external. No innate desire for matching or internal motive for the perturbation is assumed.
+
+**Forecasts.** Same 1–4 pilots. The 401–436 results remain unopened. Use the same 36 independent panels per size as the noise study. At $`p=.04`$ on both sizes in the open menu, use simultaneous exact binomial intervals over four comparisons. Require the fraction with mutual strict renewal **and** a common superior alternative to exceed .55, and the fraction renewing with both strictly leaving when matching becomes free to exceed .50. In a separate family of eight paired Student intervals require at each size
+
+* mean largest improvement for the worse beneficiary of a simultaneous escape (zero allowed) above .002,
+* average gains available from joint changes (maximum mean welfare less incumbent welfare) above .002,
+* increase in that opportunity over allowing only neural teachers above .001,
+* ignoring mismatch costs, mean task gain lost by choosing the highest-agreement common neural teacher over the best shared neural teacher above .003 on 8×8 and .001 on 12×12, using the same fee.
+
+This is a forecast about being locked into a legacy, conditional on its prior installation. Varying those initial conditions, the allowed replacements or the conflict prices may favor direct agreement, competing conventions or no coordination.
+
+**Review.** [Assessment](assessment.md) covers the paid decision, counterfactual removal and the distinction between coordinated action and internalization.

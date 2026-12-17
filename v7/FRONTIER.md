@@ -1,5 +1,22 @@
 # Phase 7 · Open questions
 
+[Conjecture and questions](../TODO_v7.md) · [Evidence](results/README.md) · [P7-C004 assessment and signed reviews](notebook/P7-C004/assessment.md) · [Next experiment and alternative](notebook/P7-C004/handoff.md)
+
+**After P7-C004, REPEAT recommended.** A common practical dependency can bring a vanished lesson back even for opponents. The ability to measure that dependency was supplied. Agreement can also persist because leaving alone is expensive. No further recurrence is active.
+
+| Open question | What moved | Decisive next observation |
+|---|---|---|
+| Can agents invent the common measurement? | [Two schools independently recovered the same sites](results/rediscovery.md), even from signs. [A physical check](results/hearing.md) distinguished worlds their judgments could not. | Give unrelated communities different partial records and measurement languages. Let them invent and price tests. Move the practical constraint separately from its public description. Does a new lesson travel with the constraint? |
+| Which teacher is worth repeating? | [Individual fits often disagreed](results/repeatability.md). Committees repaired this for joint teaching. [Shared errors](results/conventions.md) can also look exceptionally reliable. | Test a prospective [agreement screen plus trials](results/stability_choice.md) against trials alone under equal total cost and costlier outcome measurement. Include common mistakes. |
+| Does a good lesson win in adaptive play? | [Searched rewards beat a victory teacher](results/full_games.md) against scripted opposition. [Endgames](results/chess_lessons.md) expose a gap between local and adversarial skill. | Change the opponent during teaching and evaluation. Match competence and budget. Test actions, safety from forced losses and value for genuinely new clients. |
+| What guides a learner's choice of descendants? | [Evolution](results/latent.md) can select a reproducible signal while displacing its users. [Alternative workers](results/officers.md) can increase the target behavior and cut purchases of the judge. | Let entrants choose their own learning mechanism and niche. Erase agents, latent carriers and environmental pressure separately. Compare demand, survival and rediscovery. |
+| When do opponents choose different objectives together? | [A second lesson](results/federation.md) can resolve abrupt switches of influence. [Conditional repeal](results/conventions.md) changes the seemingly dominant judgment. | Charge the actual cost to separate parties. Allow private histories, entry, bargaining and [withdrawal](results/exit.md). Measure both behavior and willingness to renew after the strategic reason disappears. |
+| Which commitments survive correction? | [Paid evidence selection](results/binding.md) and [voluntary appointments](results/appointments.md) can deliver gains while changing the power to revise. | Compete against accurate private forecasts and revocable agreements. Distinguish choosing a single improvement from actually accepting the resulting sequence. |
+
+**Review.** [Signed reviews of aim balance and exploration](notebook/P7-C004/assessment.md) cover the positive and rival predictions. Preserve the independent ecological route and the permanent teaching experiments alongside the proposed new-domain test.
+
+## Earlier ledger · P7-C003
+
 [Conjecture and questions](../TODO_v7.md) · [Evidence](results/README.md) · [P7-C003 assessment and signed reviews](notebook/P7-C003/assessment.md) · [Next experiment and alternative](notebook/P7-C003/handoff.md)
 
 **After P7-C003, REPEAT recommended.** An agent may buy protection for a new interest even with good access to the evidence against its earlier use. The hardest new question is who gets to place that order. No further recurrence is active.
