@@ -110,6 +110,9 @@ def program():
     buying=[*range(601,697),*range(1601,1697)]
     step('authority','banks outside deeds',buying)
     score('authority','deeds_read')
+    audits=[*range(701,813),*range(1701,1813)]
+    step('forecasts','banks outside divided',audits)
+    score('forecasts','divided_grade')
     return calls
 
 

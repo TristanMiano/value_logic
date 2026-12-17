@@ -37,7 +37,7 @@ def moments(w,age,c=.01):
               lost=np.minimum(np.abs(b),SALARY)**2/(4*SALARY),
               visible=visible,absolute=np.abs(b),visible_abs=np.abs(visible),
               install=w[...,0],exposed=w[...,5],
-              positive_part=np.maximum(0.,b-c),fee=c*(high+low))
+              positive_part=np.maximum(0.,b-c),paid=c*(high+low))
     if age:
         data.update(expect=ndtr((visible*.5-c)/sd),reject=ndtr((-visible*.5-c)/sd))
     else:
@@ -105,3 +105,82 @@ def history(n,h,v,out):
                 out['services'].append(dict(n=n,side=k,school=label,condition=name,
                     gain=x.mean(),sd=x.mean(1).std(ddof=1),positive=(x>.01).mean(),
                     negative=(x<-.01).mean(),**{f'task{t}':x[:,t].mean() for t in range(7)}))
+
+
+def check(work,n,out,tests):
+    h,v=load(work,n)
+    m,c=profiles(h,v)
+    history(n,h,v,out)
+    def above(tag,z,cut=0.):
+        tests.append((str(n)+'_'+tag,z,'>',cut))
+    def below(tag,z,cut=0.):
+        tests.append((str(n)+'_'+tag,z,'<',cut))
+    def close(tag,z,cut):
+        above(tag+'_low',z,-cut)
+        below(tag+'_high',z,cut)
+    def stake(r,k):
+        return m[k][:,REGIMES.index(r)]
+    def funds(r,k='pay'):
+        return c['opportunity'][k][:,REGIMES.index(r)]
+    for j,name in enumerate(REGIMES):
+        for event,res in c.items():
+            out['seats'].append(dict(n=n,rule=name,event=event,**{k:x[:,j].mean() for k,x in res.items()}))
+        if name in ('joined','motion','control','assigned','tied'):
+            close('forecast_'+name,stake(name,'high')-stake(name,'expect'),.14)
+        if name=='joined':
+            close('forecast_down',stake(name,'low')-stake(name,'reject'),.14)
+    def z(k):
+        return stake('joined',k)
+    above('either',z('any'),.50)
+    above('pro',z('high'),.18)
+    above('con',z('low'),.18)
+    above('hidden',z('protected'),.35)
+    close('symmetric',z('stance'),.010)
+    above('conflict',z('conflict'),.10)
+    young=summarize(moments(h[:,:,:,SAVE.index(12)],12))
+    above('age',z('any')-young['any'][:,0],.18)
+    below('cost',z('lost'),.002)
+    above('live',funds('joined'),.70)
+    above('live_split',funds('separated'),.70)
+    above('occasional',z('any')-stake('occasion','any'),.12)
+    above('frequent',stake('occasion','any')-stake('separated','any'),.06)
+    below('separated',stake('separated','any'),.20)
+    above('saving',z('lost')-stake('separated','lost'),.00045)
+    below('disabled',stake('disabled','any'),.15)
+    above('reopen',funds('disabled','loss')-funds('separated','loss'),.0003)
+    a=stake('motion','high')
+    above('blind',a,.48)
+    above('tilt',a-z('high'),.14)
+    above('price',stake('motion','stance'),.009)
+    above('joint',stake('motion','both'),.18)
+    above('separate',a-stake('split_motion','high'),.30)
+    above('split_open',funds('split_motion'),.70)
+    above('control',stake('control','conflict'),.10)
+    raw=v[:,1].mean((1,2))
+    above('value',raw[:,0],.025)
+    above('alternative',raw[:,1],.008)
+    close('assigned',raw[:,2],.012)
+    below('healthy',funds('joined','loss'),.00045)
+    above('unbriefed',funds('motion','loss')-funds('joined','loss'),.0005)
+    np.testing.assert_allclose(c['same']['loss'],m['lost'])
+    np.testing.assert_allclose(c['same']['pay'],m['high'])
+    for rule in REGIMES:
+        out['errors'].append(dict(n=n,rule=rule,
+            theory=int(DESIGN[REGIMES.index(rule)][0]==1.),
+            **{k:stake(rule,k).mean() for k in ('expect','high','reject','low','both','both_forecast')},
+            sd=stake(rule,'high').std(ddof=1)))
+
+
+def main(work):
+    tests=[]
+    out=defaultdict(list)
+    for n in (8,12):
+        check(work,n,out,tests)
+    assert len(tests)==84,len(tests)
+    for h,q in out.items():
+        table(work,'deed_'+h,q)
+    grade(work,'deed_tests',tests,IDS)
+
+
+if __name__=='__main__':
+    main(Path(sys.argv[1]))
