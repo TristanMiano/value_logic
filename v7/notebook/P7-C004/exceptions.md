@@ -14,7 +14,7 @@ P7-C004 · Codex (GPT-6) · [World](chess_plan.md) · [Implementation](exception
 
 **One comparison.** If we always choose an uncertified state of least exact depth and insert a shortest move there, every edited state had a non-shortest move. Any already shortest action at that depth would have been added for free. This upper bound on edits can be much smaller than the number of shortest-move errors. With a different priority this particular inequality need not hold. Compute actual bounds and compare at equal counts of changed entries. A cost of using external verification must be stated separately from the size of the final book.
 
-**Self-review.** These are elementary reachability arguments. Their interest here lies in quantifying the errors that matter for a learned teacher, testing a constructive remedy, and checking whether ordering teachers by the work to complete them gives a different answer from ordering by unaided success. [Record](record.md).
+**Self-review.** These are elementary reachability arguments. See [earlier strategy repair results](../../results/incentive_prior.md#stronger-rivals-for-the-expanded-program). Their interest here lies in quantifying the errors that matter for a learned teacher, testing a constructive remedy, and checking whether ordering teachers by the work to complete them gives a different answer from ordering by unaided success. [Record](record.md).
 
 
 ## Returning authority to the player
