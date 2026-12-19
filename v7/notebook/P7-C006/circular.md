@@ -68,3 +68,32 @@ Every equilibrium comparison among products is identical across these strengths,
 Assume strictly unique greedy recipes at baseline so they remain fixed under small perturbations. Set $`P_{ij}=M_{ia_i,j}v_j/(\lambda v_i)`$, a strictly positive stochastic matrix of output value shares. Let $`\pi`$ be its invariant probability row. A proportional reduction by a small $`d`$ at $`k`$ has first-order effect $`-\pi_k`$ on log expansion in the free circle. For the fully protected case the derivative of $`\log a`$ at zero is $`-\pi_k/\pi_j`$. To see this, write $`x_i`$ for the price log derivative. The derivatives of the log ratios of potential output to received price are $`-1_{i=k}+(Px)_i-x_i`$. Their $`\pi`$-weighted sum is $`-\pi_k`$. All are equal in the free case. Only the protected row can have a nonzero one at fixed discount. This establishes both formulas.
 
 The derivative suggests testing a frequently visited shop in this *value-weighted* chain. A high quoted price alone need not measure how much other workshops depend on it. Neither derivative establishes the best test at finite changes, where recipes can switch, or with noisy observations. Those are empirical questions.
+
+
+## A second anchor restores information
+
+Does the invisibility of degree persist if two or more products have protected value? Let each workshop update to $`\beta_i v_i+(1-\beta_i)T_i(w)`$. A positive coefficient marks a protected shop. At least one positive coefficient suffices for contraction in two steps, as before. Use one intervention per workshop, reducing its output. Each starts from the same baseline. Observe only relative prices, so the actual $`w^k`$ under cut $`k`$ is $`c_k x^k`$ for a known report $`x^k`$ and unknown scale $`c_k>0`$. Assume the belief about technology and the old discount are known.
+
+**Proposition 9 · Two or more.** In this family the panel of one-shop cuts identifies every protected shop. With at least two, the panel identifies all their strengths, even if no absolute price is ever observed. Two direct hits at two distinct protected shops suffice for the strengths of those two. One anchor is exactly the exceptional positive count.
+
+**Proof.** Express all reported values relative to their own original values. Set
+
+```math
+a_i^k=x_i^k/v_i,\quad
+b_i^k=(x_i^k-T_i^k(x^k))/v_i,\quad
+s_k=1/c_k .
+```
+
+At every unprotected shop $`b_i^k=0`$. For a protected shop let $`t_i=(1-\beta_i)/\beta_i`$. Its price equation gives
+
+```math
+a_i^k+t_i b_i^k=s_k .
+```
+
+Its own hit gives $`b_i^i>0`$. Indeed prices decrease weakly under every cut, and the potential output value at the hit strictly decreases. The difference between received price and potential is its positive protected weight times that loss. Thus the full panel locates the protected indices. A completely free system can be separated first by the constant output-to-price ratios. If every firm is protected, a direct hit still has a special signature unless the pattern happens to leave those ratios equal for that cut. The full panel resolves this case below.
+
+Take distinct protected shops $`i,j`$. For cuts $`i,j`$ equate their left sides to remove the unknown scales. These are two linear equations for $`t_i,t_j`$. If both protections are partial, write $`d_l^k=1-w_l^k/v_l`$ for fractional price loss in the physical unit. For a hit at $`k`$ with partial protection, the largest loss occurs **uniquely at the shop hit**. It suffers a positive loss. Every unhit shop's potential relative price is at least the strictly positive weighted average of relative prices for its old optimal recipe. This is strictly above the minimum whenever the relative prices are not all equal. They cannot all equal the same reduced fraction, since the other protected shop would then raise its relative price. Consequently $`d_i^i>d_j^i`$ and $`d_j^j>d_i^j`$. Since $`t_l b_l^k=s_k d_l^k`$, we have $`b_i^i b_j^j>b_j^i b_i^j`$. The determinant does not vanish. If either protection is full, its own hit leaves all prices unchanged and the other residual zero. Both diagonal residuals are positive, so the conclusion still holds. Pair every remaining protected workshop with one already solved.
+
+Finally a free circle with recomputed expansion has residual vector proportional to its reported price at every cut, with positive relative shortfall common across shops. When at least one shop is unprotected this is impossible at a protected hit. If all are protected, a full anchor supplies a separating direct hit. Otherwise common shortfall at each cut would imply that the physical relative prices $`w_l^k/v_l`$ equal $`1/(1+t_l e_k)`$ for some common shortfall $`e_k>0`$. The largest loss would have to occur at the largest $`t_l`$ for every hit. This contradicts the changing unique maximum just proved.
+
+The argument uses finite reductions, including changes that switch the best recipes. The second protected price supplies the comparison the first cannot supply by itself. Existence of an inverse gives neither noise tolerance nor a reason to think that the price anchor is an ultimate concern outside the mechanism.
