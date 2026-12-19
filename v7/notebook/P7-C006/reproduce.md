@@ -230,3 +230,22 @@ python "$r/recheck_tests.py" "$o/vote" 169000 128 7
 python "$r/bills_tests.py" "$o/bill" 173000 128 7
 python "$r/district_test.py" "$o/dist" 177000 128 7
 ```
+
+## Appointments as evidence
+
+38. [Plan 38](plan38.md) at `a06506ba7`. [Voluntary purchases](../../results/evidence_choice.md). The `$gpu` interpreter also runs the small scorers for the last two studies because they import the training code. In `receipt`, `fixed=1` means the .40 direct credit, `fixed=0` pays that amount on exercising power. `silent` and `hidden` split the contribution from fits that would have had **no** experiences under `expensive`, for all rows including other policies. `never` refers to the actual lack of further paid observations on that row excluding preliminary offers.
+39. [Plan 39](plan39.md) at `82339fd2d`. [Selecting own lessons](../../results/buy_lessons.md). Uses `records.npz` from study 38 as a development source. `spent` counts appointments and `net` incorporates both current and later settlements. The exact row always buys once and is included even where declining would do better.
+
+```powershell
+python "$r/licence.py" "$o/pick" 185000 144 7
+& $gpu "$r/receipt.py" "$o/pick" 16 0 48
+& $gpu "$r/receipt_test.py" "$o/pick"
+& $gpu "$r/price_lessons.py" "$o/pick" 16 48 0
+python "$r/licence.py" "$o/teach" 189000 192 7
+& $gpu "$r/price_lessons.py" "$o/teach" 16 48 0
+& $gpu "$r/lesson_votes.py" "$o/pick" "$o/teach"
+```
+
+## Independent arithmetic checks inside the repository
+
+Run `python "$r/recount.py"` using CPU Python, NumPy and SciPy. From the ten-digit exports alone, [this separate implementation](recount.py) rebuilt means, intervals and decisions for 793 contrasts across 36 matched table pairs. This includes post hoc estimates. It does not turn exploratory comparisons into precommitted tests. The grouped teaching samples in `offers_units` are a different format and excluded. Linear programming against all 72 alternatives independently checked each proposed allocation in study 28, including the block denominators and gains. The check also reconstructed net benefits in studies 38–39 from settlement and purchase columns. Aggregates rounded through independent single-precision paths differed from this last recomputation by up to .00000155. The check allows .000003, well below the reported .001 unit. This self-check does not rerun training or independently replicate the data generator.
