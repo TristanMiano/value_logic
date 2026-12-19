@@ -140,3 +140,12 @@ python "$r/pending_rank.py"
 python "$r/pending_trials.py" "$o/loto1" 108000 144 4
 python "$r/pending_score.py" "$o/loto1" 108000 144 4
 ```
+
+
+22. [Plan 22](plan22.md) at `b06dc9c34`. [Inherited revision](../../results/plasticity.md). Additional independent CPU PyTorch 2.8 update, derivative and numerical integration checks at pilot seed 120.
+
+```powershell
+python "$r/memory_eval.py" "$o/n1" 113000 192 7
+python "$r/memory_tests.py" "$o/n1" 113000 192
+python "$r/memory_check.py"
+```
