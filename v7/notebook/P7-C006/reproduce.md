@@ -191,3 +191,13 @@ python "$r/ring_check.py"
 ```powershell
 python "$r/flex_run.py" "$o/fl" 132000 40 7 4 cpu
 ```
+
+
+29. [Plan 29](plan29.md) at `b49cd3c8e`. [Workshop contrasts and costs](../../results/autonomous.md). The optional full ratio check was added afterwards. In this directory `sum(forge(i,all_ratios=True)[-1] for i in range(138000,138192))` using `workshop_axes.forge` gives 192. The within-unit observations `axis.csv` and `history.csv` are external. The proportion of higher grid minima at .5 compares `best` at .5 with 0 within seed at mix 1.
+30. [Plan 30](plan30.md) at `b1c79720f`. [Quantization tests](../../results/rounded.md). Additional .49 and .4999 diagnostic for 141103 uses `x,y,u,v,_=discrete(forge(141103)[1],128)` in `prices_digital`. For each phase `d` take `np.floor(.5+.001*(u-x)+d)+np.floor(.5+.001*(u-x)-d)`, reshape to 257 by 257 and count rows of nonzero range. Clipping does not affect the reported example, since attempted moves at the two extreme prices are inward.
+
+```powershell
+python "$r/workshop_axes.py" "$o/axa" 138000 192 7
+python "$r/digital_check.py"
+python "$r/digital_trials.py" "$o/df" 141000 160 7
+```

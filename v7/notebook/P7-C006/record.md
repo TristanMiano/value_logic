@@ -67,3 +67,10 @@ Use Othello students with different objectives. [Plans 11](plan11.md) and [12](p
 A stronger observer may be just an idealization. [Trained nonlinear buyers](../../results/flexibility.md) found a real improvement, but testing them under variation in the intensity of prices reversed it. Anticipating that variation in training helps in turn, with a cost. When allowed to carry more information a simple buyer did well under both conditions.
 
 **Feedback into the teaching program.** [The second Othello bank](../../results/school_prices.md) supported the priced challenge to the 56-school roster. Adding multi-label schools undermined the argument about eliminating waste. The separate [single-judge comparison](../../results/elected.md) distinguished persistent changes within an institution from being able to reproduce particular votes across empirical price measurements. The affordable strength of a mandate can change both persistence and its value. [New test](plan28.md) with all 72 schools.
+
+
+## Eighth investigation · Is there a hidden independent concern after all?
+
+The earlier expansion interpretation of a circle of shops might coexist with a hidden internal end. [Exact autonomy](../../results/autonomous.md) studies all recodings under both unrestricted and arbitrarily small changes. The positive institutional control is permanent protection. A short record can resemble that control even at real cost and yet end quite differently. Distinguish the observation with incomplete protection from what the agent could ever do.
+
+[Finite valuation](../../results/rounded.md) asks if the effect would survive discrete computation. The amount of information needed to continue reporting just one bid depends on more than what the bid currently says. Repeating the experiment with a richer menu of prices and two small changes exposed a large gap between what is observable in principle and what frequent passive examination can reveal. The .49-tick prediction failed. A follow-up read of separating rows suggests moving the disturbance can relocate the revealing pressures to another price, without requiring many fewer memory states.
