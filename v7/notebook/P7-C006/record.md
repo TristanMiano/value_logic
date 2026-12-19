@@ -62,3 +62,8 @@ Use Othello students with different objectives. [Plans 11](plan11.md) and [12](p
 ## Seventh investigation · Can an end emerge without an assigned office?
 
 [Which prices to carry](../../results/messages.md) starts from a known material objective and places two learning roles behind a restricted channel. No allocation of that channel is imposed. The law of deployment can force a shift in what information gets through. The cost of a single reliably chosen mixture prompted a harder check. Can an apparently missing price system be completely inferred from the original message? [The ideal nonlinear buyer](../../results/intensity.md) can recover it under specific conditions, including cases where learning made it progressively less useful under even small perturbations.
+
+
+A stronger observer may be just an idealization. [Trained nonlinear buyers](../../results/flexibility.md) found a real improvement, but testing them under variation in the intensity of prices reversed it. Anticipating that variation in training helps in turn, with a cost. When allowed to carry more information a simple buyer did well under both conditions.
+
+**Feedback into the teaching program.** [The second Othello bank](../../results/school_prices.md) supported the priced challenge to the 56-school roster. Adding multi-label schools undermined the argument about eliminating waste. The separate [single-judge comparison](../../results/elected.md) distinguished persistent changes within an institution from being able to reproduce particular votes across empirical price measurements. The affordable strength of a mandate can change both persistence and its value. [New test](plan28.md) with all 72 schools.

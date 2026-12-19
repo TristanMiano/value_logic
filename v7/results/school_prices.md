@@ -22,3 +22,22 @@ Use **only** [earlier C005 returns](../notebook/P7-C006/old_school.csv) to desig
 Total mass moved is one. Every B step charges a positive price. The R plans include a rebate, which matters because their unpriced order admits a common score. Both planned conjunctions across board sizes **failed**. At size 12 the client seeking a narrow win missed on the first step by .0003 and .0009 respectively. One-sided lower limits were −.0023 and −.0030. This is failure to certify the claimed transfer. Even when the total fee is well below what a new seller could in principle extract, it matters exactly who is to pay on which step.
 
 A comparison of an entire closed plan would reject all four unanimously. Local approval, pricing an unseen population and getting consent to the full consequence are separate tests.
+
+
+## Is disagreement an artifact of asking clients to choose wastefully?
+
+In the first test, the broad 26-client packages were all dominated. Give each client a strictly positive weight, and look for a triangle of teachers all maximizing that weighted sum. Any mix of those three is Pareto efficient in the roster. Improving any client without hurting someone would raise the weighted sum. This also pinpoints room for disagreement. Two clients can together outvote the third by imposing a large enough loss on it, even on that efficient surface.
+
+We searched the first bank and froze the following [new test](../notebook/P7-C006/slate.md) for **384 additional blocks on each board size**. Consider the 56 teachers using one structured label at a time. The clients want to lose, hold corners, or win despite a negative border balance. Use teachers 20 (alternating strategic margins), 25 (rotating targets) and 65 (another architecture for the margins).
+
+| Move into this allocation from the previous row, cyclically | Supporters | Weaker supporting gain 8 / 12 |
+|---|---|---:|
+| 46% to 25 and 54% to 65 | Corners, win from behind on border | .00929 / .00758 |
+| 25% to 25 and 75% to 65 | Lose, win from behind on border | .00919 / .01494 |
+| All to 20 | Lose, corners | .0144 / .0072 |
+
+All twelve supporting gains cleared the charge of .002 per client per change. One lower limit cleared by only **.0000403**. The [supporting weights](../notebook/P7-C006/tables/seats_terms.csv) were all positive. The nearest outside teacher lost .0115 and .0032 in the weighted prices on the two sizes. All 53 outsiders on each board were strictly below the plane by the planned tests. [All-layer repeatability](../notebook/P7-C006/tables/seats_teachers.csv) passed at least 377 of 384 blocks on every named teacher and size. This is evidence about the *population* of trained teachers. Only 15.63% and 13.28% of [individual blocks](../notebook/P7-C006/tables/seats_outcomes.csv) passed the whole price sequence.
+
+**The original price tests failed again** on 12×12. A single advance change, a .005 discount on the first step there only, passed both panels on the new evidence, with positive total charges of .02905 and .00461. [Prices and frequencies](../notebook/P7-C006/tables/seats_fee.csv) · [Training blocks](../notebook/P7-C006/tables/seats_samples.csv) · [Audit](../notebook/P7-C006/tables/seats_banks.csv). Each of the three claims required every component to clear its one-sided .05/3 test. This controls the three conjunctions under the stated approximations. It does not give simultaneous 98% coverage of every displayed margin.
+
+**A real limitation.** Bring back the joint teachers with multiple labels and the shuffled controls. The first and second allocations now have mixtures that improve the returns of **all three** clients at both board sizes. The extra school making this possible is 51 on one board and 24 on the other. [All-school comparison](../notebook/P7-C006/tables/cover_check.csv) · [Code](../notebook/P7-C006/all_school.py). The efficiency result depends on the actual alternatives available. This prompted a [final prospective comparison on the full 72-school menu](../notebook/P7-C006/plan28.md).

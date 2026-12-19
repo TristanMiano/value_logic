@@ -174,3 +174,20 @@ python "$r/carry_check.py"
 python "$r/intensity.py" "$o/int" 128000 160 7
 python "$r/intensity_tests.py" "$o/int" 128000 160
 ```
+
+
+19. [Plan 19](slate.md) at `486d00a70`. On the first bank, `python "$r/seat_search.py" "$o/b1"` runs the development screen. The following uses a new bank. [Results](../../results/school_prices.md).
+24. [Plan 24](plan24.md) at `5fc4c1191` after launch, before inspecting outcomes. [Cyclic replacements](../../results/elected.md). Same second bank, different analyses. The additional check enumerates order prices, tests path lengths against an independent shortest-path implementation and evaluates the polygon criterion.
+
+```powershell
+& $gpu "$r/classroom.py" "$o/b2" 3600 384 5
+python "$r/seats.py" "$o/b2"
+python "$r/succession_ring.py" "$o/b2" 3600 384
+python "$r/ring_check.py"
+```
+
+27. [Plan 27](plan27.md) at `2f1627fcd`. [Trained nonlinear agents](../../results/flexibility.md). CPU PyTorch, groups of four. One independent paired unit is two fits on the same evaluation panel.
+
+```powershell
+python "$r/flex_run.py" "$o/fl" 132000 40 7 4 cpu
+```
