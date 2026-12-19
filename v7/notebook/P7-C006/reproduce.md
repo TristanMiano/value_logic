@@ -157,3 +157,12 @@ python "$r/memory_check.py"
 python "$r/advice.py" "$o/a2" 117000 256 7
 python "$r/advice_tests.py" "$o/a2" 117000 256
 ```
+
+
+25. [Plan 25](plan25.md) at `09e29a778`. The supplementary independent checks use numerical differentiation and a direct weighted SVD. Run the training workers with the above thread settings and Numba cache.
+
+```powershell
+python "$r/carrier_eval.py" "$o/car" 122000 128 7
+python "$r/carrier_tests.py" "$o/car" 122000 128
+python "$r/carry_check.py"
+```
