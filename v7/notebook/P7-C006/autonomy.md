@@ -63,3 +63,42 @@ W(x)=(I-\alpha ee^\top)G(x)+\alpha ee^\top x .
 At one, $`e^\top x`$ is autonomous. Suppose in addition to Proposition 41's ratio test and strict row diagonal dominance that the maximum off-diagonal coefficient squared is smaller than the minimum off-diagonal times the minimum diagonal. Then for **every** smaller weight there is no proper autonomous statistic of the full system under all the stated external changes.
 
 **Proof.** The period argument still applies. The extra linear term contributes a constant along any curve $`W(w+d)-W(w)`$ with $`d`$ fixed. The other term multiplies the previous spanning derivatives by an invertible map. It remains to check injectivity. If $`W(x)=W(y)`$, then $`G(x)-G(y)=k e`$. Take $`k>0`$ by ordering the states unless the first injectivity argument already applies. Rescale the second price vector to equate its third output to the first's (number the two relevant shops 1 and 2). Output differences now have signs $`+,-,0`$. The intervening row-convex matrix in the proof of Proposition 41 has inverse with positive diagonal and negative off-diagonal entries. Its determinant is positive by continuous reduction of off-diagonal entries to zero preserving strict dominance. Its cofactors give the claimed signs by the extra inequality. Thus input differences at 1 and 2 have signs $`+,-`$ too. Their log ratio strictly increases, contradicting equality of the protected update. At any weight arbitrarily close to one the dependence of the protected ratio on other judgments is correspondingly small on bounded probes.
+
+
+## Proposition 43 · Long histories distinguish an exact end from every imperfect copy
+
+Assume three shops, every recipe coefficient in $`[m,M]=[.10,.82]`$, stationary estimates and no additional shocks after the initial condition. For **every** $`\alpha<1`$ all starting quotes approach the same fixed point as for $`\alpha=0`$. At one, every starting ratio remains, with a unique limiting quote on that slice. The two limits, full protection and infinite time, give different answers whenever the starting ratio differs from the unconstrained one.
+
+**Proof.** A row of the derivative before centering is a distribution proportional to the active recipe coefficients times prices. For two such rows, the ratio of largest to smallest likelihood ratio is at most $`(M/m)^2`$. If a likelihood ratio lies in $`[a,b]`$ with $`a<1<b`$, its mean is one under the denominator law. Bounding its positive excess over one by the chord gives total variation at most
+
+```math
+\frac{(1-a)(b-1)}{b-a}
+\le \frac{\sqrt{b/a}-1}{\sqrt{b/a}+1}
+\le \tau=\frac{M-m}{M+m}.
+```
+
+The middle bound follows by maximizing at fixed $`b/a`$ or by AM–GM. Identical rows give zero. Thus the difference of two directional derivatives is bounded by $`\tau`$ times the range of the direction. Integrate along a segment. The maxima are continuous and piecewise smooth along it, with identical branches on a tie interval sharing directional derivative. Centering preserves range. In three dimensions, range is at most $`\sqrt 2`$ times Euclidean norm, and the centered norm is at most $`\sqrt{2/3}`$ times range (maximize on the vertices of the box). Hence $`G`$ is Euclidean Lipschitz with $`L=\sqrt{4/3}\,\tau<1`$.
+
+Put $`D=I-\alpha ee^\top`$. For incomplete protection $`D`$ is invertible, so fixed points are unchanged. Squaring the convex combination in the protected direction and summing with weight $`D^{-1}`$ gives, for $`z=x-y`$,
+
+```math
+\begin{aligned}
+\|W(x)-W(y)\|_{D^{-1}}^2
+&\le \|z\|_{D^{-1}}^2-\|z\|^2+\|G(x)-G(y)\|^2\\
+&\le [1-(1-L^2)(1-\alpha)]\,\|z\|_{D^{-1}}^2 .
+\end{aligned}
+```
+
+This is a contraction. For full protection, project onto the orthogonal direction at fixed protected coordinate and use $`L`$ directly. Continuity in protection for every finite history proves the limit comparison. In particular a long observation with finite accuracy cannot generally establish permanent commitment. Discrete actions also require margins away from ties.
+
+## Proposition 44 · A test over the entire circle
+
+Let $`w`$ be a unit contrast in the log price plane, $`u`$ its perpendicular. Test whether $`w^\top W(x)`$ can be predicted from $`w^\top x`$ alone. Draw $`\phi`$ uniformly from 41 midpoints on $`(0,\pi)`$ and give equal chances to
+
+```math
+x_\pm=R(w\cos\phi\pm u\sin\phi).
+```
+
+The scalar reveals the angle and hides the sign. The minimum RMSE over **all** scalar predictors on this distribution is the root mean square over angles of $`d_\phi=|w^\top(W(x_+)-W(x_-))|/2`$. A posted threshold uniform within $`.1`$ of the conditional midpoint, independent of sign, gives minimum error $`\tfrac12\operatorname{mean}\min(d_\phi/.1,1)`$ on whether the new quote clears it. Both statements follow by conditioning on the two equiprobable possibilities. This deliberately tests nearby offers and uses probes rotated with the candidate.
+
+In general $`W`$ is Lipschitz with constant at most $`K=\sqrt3+\alpha`$ because each uncentered log output changes by at most the largest absolute input change. Rotating the axis by $`\delta`$ moves each state by at most $`R|\delta|`$. Rotating the output test as well changes each half gap by at most $`2KR|\delta|`$, and hence the RMSE by the same bound. The grid of $`q`$ axes on a half circle thus bounds the best continuous-axis RMSE below by its sampled minimum minus $`KR\pi/q`$ (opposite axes give the same errors). This numerical bound allows interpolation, apart from floating point error. It makes no assertion about approximate nonlinear recodings.
