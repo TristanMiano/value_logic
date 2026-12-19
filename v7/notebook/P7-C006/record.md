@@ -25,3 +25,10 @@ Codex (GPT-6) · opened December 18, 2026 Pacific · **IN PROGRESS** · [Clock](
 ## Second investigation · How many protected judgments?
 
 [Workshop systems](../../results/workshops.md) use no fixed outside price. [The growth account](circular.md) is a serious rival to an irreducible circle. The surprising comparison is that a single protected shop becomes identifiable after a shock even though its degree of protection is hidden at every equilibrium. Giving the system an additional protected price restores that information. A fresh trial after [the single-anchor experiment](plan5.md) tested [two anchors](plan6.md). Knowledge of what the agent believes about production matters even to this controlled diagnosis.
+
+
+## Third investigation · What pressures leave behind
+
+[The fleet](../../results/fleets.md) evolves under private and shared shocks. Changing what the choices insure reverses the best reading of the same original purchases. A surprising failure under diversification prompted [new, longer tests](plan9.md) of whether pressure can increase apparent independence from its source. An ordinary four-point interpolation proved a demanding rival to a fitted preference.
+
+[Appointment and renewal](../../results/authority.md) uses another set of independently evolved purchasing schedules, then lets directors choose which rule will judge future appointments. [Two kinds of zero](authority.md) distinguish self-endorsement and independent support. High hidden agreement despite very different actions prompted [the hidden difference question](silent.md).

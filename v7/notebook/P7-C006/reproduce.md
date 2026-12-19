@@ -52,3 +52,22 @@ python "$r/yard.py" "$o/y1"
 ```
 
 `works_base` reports absolute per-generation multipliers, not logarithms. `local` and `gain` normalize improvements over uniform production by the available improvement. `works_infer` uses all ten labels for `top`, free only for `free`, known protected identity class for `known` and `hinted`, exact shared technology for `exact`. `cheap` predicts some protection even on free trials. `predict`, `all_free`, `fixed`, `cheap_predict` and `oracle` are integrated disagreement fractions on the held-out shock. The `gap` columns of `works_beta` measure RMS changes of centered log prices. The chance classifier always returns the first label on analytical ties. `yard_choice` reports pair/individual accuracy, absolute grade error, integrated offer disagreement and centered log error. `yard_scale` includes maximum continuous error per economy averaged over economies. The script also asserts the maximum over all trials.
+
+
+## Lineages, licenses and service
+
+7. [Plan 7](plan7.md) at `465a52760`. Selection by actual reinvestment, six architectures or exposure changes plus controls as listed in `cubes`. [Fleets](../../results/fleets.md).
+8. [Plan 8](plan8.md) at `5bc60f63a`. Fresh fleets as licensors, competing learned claims on future service. [Authority](../../results/authority.md).
+9. [Plan 9](plan9.md) at `426072ef0`. [Extended exposure](../../results/fleets.md#follow-the-same-industry-for-longer) using the same production model in new histories.
+
+```powershell
+python "$r/fleet_score.py" "$o/e1" 66100 128 8
+python "$r/fleet_report.py" "$o/e1"
+python "$r/licence.py" "$o/i1" 67000 144 8
+& $gpu "$r/licence_net.py" "$o/i1"
+python "$r/licence_score.py" "$o/i1"
+python "$r/long_fleet.py" "$o/t1" 68000 128 8
+python "$r/long_score.py" "$o/t1"
+```
+
+`fleet_fit` labels the original background with aligned badge as `old`, badge reversal as `repainted`, the opposite load at original badge as `inverted`, zero exposure as `split`, and both full exposures as `all`. In `long_paths`, `old` instead covers both full exposures with *all* backgrounds. `same` there means continuation of fully varied backgrounds. `majority` applies the cost test to population mean bids. The exposure and log observations in `fleet_fit` and `long_paths` use separate quadrature panels. License scores always compare bids with audited service alone. Positive bias is intended on direct credits. `combo` combines the four tests in the plan. `renew_repeat` is disagreement across pairs of replications. `cause` is alignment of hidden contrasts between the two separate null-service tests.
