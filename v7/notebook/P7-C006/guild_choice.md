@@ -12,7 +12,7 @@ For a junior of occupation zero who joins, even conditional on that person's own
 
 ```math
 \begin{aligned}
-M&=(1+\operatorname{Binomial}(n-1,p))/n,\\
+M&=(1+\mathrm{Binomial}(n-1,p))/n,\\
 F(p)&=ba^2\mathbb E(1+bM/2)^2 .
 \end{aligned}
 ```

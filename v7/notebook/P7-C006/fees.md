@@ -15,7 +15,7 @@ For three voters the error of score $`i`$ is exactly the probability it alone di
 
 ## Proposition 18 · The largest charge in a closed walk equals the least uniform price error
 
-Keep any finite number of schools and an odd number of linear voters. Allow signed transfers in common units with constant marginal value one for each client. A change $`d`$ of zero coordinate sum moves mass $`h(d)=\|d\|_1/2`$. Its reservation price is $`f(d)=\operatorname{median}_i u_i^\top d`$. It passes at any charge strictly below that number. A negative charge subsidizes the change. Every approval is considered separately. Define
+Keep any finite number of schools and an odd number of linear voters. Allow signed transfers in common units with constant marginal value one for each client. A change $`d`$ of zero coordinate sum moves mass $`h(d)=\|d\|_1/2`$. Its reservation price is $`f(d)=\mathrm{median}_i u_i^\top d`$. It passes at any charge strictly below that number. A negative charge subsidizes the change. Every approval is considered separately. Define
 
 ```math
 E=\min_w\max_{h(d)=1} |f(d)-w^\top d|.

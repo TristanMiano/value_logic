@@ -12,7 +12,7 @@ The first members of a new occupation have a chance to give their future selves 
 
 Each occupation has 500 new members to recruit. The two existing occupations start with 160 seniors each. Their next 22 cohorts have a direct interest in joining worth .32 apiece. A new member of the third occupation changes what those seniors will receive **today**. That changes what their two occupations will learn and hence whether they will supply the services the new member needs **tomorrow**. The new occupation has no seniors to learn from today.
 
-Let $`p`$ be the highest cost accepted by anyone following a common rule, with costs uniform between zero and one. Conditional on one's **own** enrollment the fraction volunteering in the occupation is $`M=(1+\operatorname{Binomial}(499,p))/500`$. In expectation each of the other two occupations will then volunteer at rate $`.32(1+1.36M/2)`$ after updating halfway toward what its seniors experienced. The two responses are conditionally independent given $`M`$. The exact material value of joining is
+Let $`p`$ be the highest cost accepted by anyone following a common rule, with costs uniform between zero and one. Conditional on one's **own** enrollment the fraction volunteering in the occupation is $`M=(1+\mathrm{Binomial}(499,p))/500`$. In expectation each of the other two occupations will then volunteer at rate $`.32(1+1.36M/2)`$ after updating halfway toward what its seniors experienced. The two responses are conditionally independent given $`M`$. The exact material value of joining is
 
 ```math
 F(p)=1.36(.32)^2\,\mathbb E(1+1.36M/2)^2.

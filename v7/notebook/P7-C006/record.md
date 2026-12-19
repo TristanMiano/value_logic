@@ -1,6 +1,6 @@
 # P7-C006 · Can an agent have judgment without ultimate ends?
 
-Codex (GPT-6) · opened December 18, 2026 Pacific · **IN PROGRESS** · [Clock](timing.jsonl) · [Standing procedure](../../CONTINUE.md) · [C005](../P7-C005/assessment.md) · [Handoff](../P7-C005/handoff.md)
+Codex (GPT-6) · opened December 18, 2026 Pacific · **COMPLETE · 240.036 engaged minutes · REPEAT recommended** · [Clock](timing.jsonl) · [Standing procedure](../../CONTINUE.md) · [C005](../P7-C005/assessment.md) · [Prior handoff](../P7-C005/handoff.md) · [Answer](../../results/terminality.md) · [Assessment and reviews](assessment.md) · [Handoff](handoff.md)
 
 **Authorization.** Tristan Miano requested P7-C006 on the foundations of the terminal and instrumental distinction. Verified [PR 73](https://github.com/TristanMiano/value_logic/pull/73) merged into main at 837a65a7a. C005 closed with no remaining obligation. No time carries over. The new request sets the central question while preserving both permanent research programs. The previous proposal about who funds a check remains available.
 
@@ -93,3 +93,22 @@ The [scope of an amendment](../../results/coalition.md) gives a different answer
 ## Eleventh investigation · Would the agent pay to discover what its end is?
 
 Giving one controller a direct concern and another a reason relating only to service originally produced different training histories. We [matched the complete histories](../../results/evidence_choice.md) across accounts, then offered the directors opportunities to select their own evidence. Greater willingness to preserve a real concern and greater willingness to abandon a means responded in opposite ways to who selected the lessons. This prompted an [independent curriculum test](../../results/buy_lessons.md). A learner judging other learners made useful purchases even when immediate incentives alone would have recommended quite different experience. Simple fixed lessons and an explicit hypothesis test proved to be demanding competitors. [Plans and reproduction](reproduce.md).
+
+The company could itself profit from a lesson in one payment regime. [Eliminating this possibility](../../results/lesson_range.md) still left a large range over which the same pair of examples repaid its price across company mixtures. Near certainty this changed to a single example that differed by account. An archive-based rule almost duplicated the prices' purchases. This follow-up deliberately distinguished economic benefit to the company from the learner's access to the reason for that benefit.
+
+A final [price calculation](teaching_price.md) checked how much the second lesson can be worth with at most one receipt needed to identify the contract. Recalculating the same opportunities at .54 against a fit-specific choice of cheaper courses still favored teaching both extremes over the entire tested inner range at both neural widths. The affine comparison reversed. The experiment reaches a substantive boundary here. Independent invention of the permission to choose a class, and of the standards used to judge whether it worked, remain open.
+
+## Verified close
+
+[309 observations](timing.jsonl) from December 19, 2026 02:50:05 through 07:09:32 UTC, December 18 Pacific. Same host, Windows last boot observed at start and close as December 14 01:22:42.500 UTC. The clock's Linux boot field is unavailable here. Monotonic timestamps increase, longest gap 385.630 seconds, every UTC interval agrees within one second. Eighteen deductions remove 825.465 seconds, in addition to uncredited overhead and excluded boundaries. Parallel experiments earned no extra credit. No unattended execution, administration, PR or handoff time counts.
+
+| Work | Nanoseconds credited to category | Minutes |
+|---|---:|---:|
+| D | 1,014,241,180,500 | 16.904 |
+| L | 954,659,227,400 | 15.911 |
+| E | 12,433,285,220,300 | 207.221 |
+| Research | 14,402,185,628,200 | **240.036** |
+
+Empirical share 86.33%. Outstanding balance zero. Check using `python v4/notebook/clock.py v7/notebook/P7-C006/timing.jsonl --sum`. Forty linked designs, including repeated use of some environments, are indexed in [reproduction](reproduce.md). No subsequent cycle started.
+
+**Review.** The [two signed self-reviews](assessment.md) trace the evidence at each level and the most useful directions that remain. A strong explanation of a learned controller can coexist with no exact independent part in its current judgment. The additional question of who will pay for a better standard generated a new positive result about teaching, with a strong simpler rival. Both qualifications matter in judging philosophical progress.

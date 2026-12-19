@@ -29,7 +29,7 @@ These are 128 independent population histories per treatment. The challenge emph
 Write $`s`$ for productive enrollment and $`F(s)`$ for the return to a user from successful membership. Let $`u,l`$ be the yes/no flags for use and contribution, $`p`$ the price and $`\rho`$ the share that will change its behavior together. A candidate pricing rule is
 
 ```math
-p=\operatorname{clip}_{[0,1]}
+p=\mathrm{clip}_{[0,1]}
 \left(uF(s)+\rho\,l F'(s)\mathbb E[up]\right).
 ```
 

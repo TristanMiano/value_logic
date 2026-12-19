@@ -11,7 +11,7 @@ Use the closing-only contract. Each input receives the closing target $`u_i`$ wi
 **Proposition 5.** The population update is
 
 ```math
-M_i(v)=\operatorname{clip}\big(u_i, s_{ik}(v), s_{i,m+1-k}(v)\big).
+M_i(v)=\mathrm{clip}\big(u_i, s_{ik}(v), s_{i,m+1-k}(v)\big).
 ```
 
 It cannot leave the range of its successors. It commutes with any common clipping of the state scores to a fixed interval, even if the external payments are left untouched. In particular, if $`v`$ is a fixed point or a periodic orbit, then any such clipping is a fixed point or an orbit with period dividing the original one.

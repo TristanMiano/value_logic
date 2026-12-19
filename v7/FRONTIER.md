@@ -1,5 +1,21 @@
 # Phase 7 · Open questions
 
+[P7-C006 answer](results/terminality.md) · [Assessment and self-reviews](notebook/P7-C006/assessment.md) · [Restart and alternatives](notebook/P7-C006/handoff.md)
+
+**After P7-C006, REPEAT recommended. No recurrence active.** Pressure can favor keeping one judge for outcomes and another for how to obtain them. An additional experience can be worth buying even after the relevant fact is known. Do agents themselves acquire and maintain the power to make that distinction?
+
+| Open problem | What changed | Next test |
+|---|---|---|
+| Identifying a concern | [Matched public ballots](results/constituencies.md) help where a private test is unavailable. A successful prediction can conceal wrong attribution. | Vary consequences, information and who decides separately. Offer an unmeasured local substitute. Test recovery on a new form of service. |
+| Privileged internal ends | [Exact autonomy](results/autonomous.md) can be excluded alongside a growth interpretation. [Digital evidence](results/rounded.md) changes with precision. | Find the cheapest approximate internal representation at real stakes. Compare a learned hierarchy with a complete outcome objective. |
+| Who pays to test and change a desire? | [Selective observation](results/evidence_choice.md) can conceal a genuine end. [A second lesson](results/lesson_range.md) can pay after identification. | Let buyers opt into inquiry or order the action, change teachers and take back authority. Measure voluntary payments and cost-matched outcomes. |
+| Which teachers deserve support? | [Three Othello banks](results/school_prices.md) separate reliability and collective price. The stronger roster defeated the first supporting allocation. | Continue new reward and game search. Vary teaching and learning compute, teacher stability in every layer, exploitation and exit. |
+| Evolution and recursion | [Guilds](results/guild.md) persist after direct credit vanishes. [Separately mutable judgments](results/adjustment.md) distinguish two sacrifices. | Let coalitions form and dissolve, test the return of a preference after genuine erasure against a neutral prediction, compare action commitments. |
+
+**Review.** [Both signoffs](notebook/P7-C006/assessment.md) preserve fixed ends, graded commitments, reciprocal determination and changes in the rules governing revision as live possibilities. Revisit the earlier inquiry and ecological branches even if synthesis becomes possible.
+
+## Earlier ledger · P7-C005
+
 [Conjecture and questions](../TODO_v7.md) · [Evidence](results/README.md) · [P7-C005 assessment and signed reviews](notebook/P7-C005/assessment.md) · [Proposed experiments](notebook/P7-C005/handoff.md)
 
 **After P7-C005, REPEAT recommended.** Opponents can invent the same measurement, even in different languages, and finance it because they use it differently. A shared vote can also conceal conflict. A costly preference can return by neutral inheritance. No further recurrence is active.

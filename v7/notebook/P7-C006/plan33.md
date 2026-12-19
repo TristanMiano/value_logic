@@ -31,7 +31,7 @@ Evaluate on 160 heterogeneous new economies per history with $`h>0`$ and the mid
 For new economies, predict the twenty-member mean bids by three mechanisms. A local optimum over interior bids when the population uses a common rule and variants can affect fraction $`\rho`$ would obey the clipped marginal conditions
 
 ```math
-p_{ul}=\operatorname{clip}_{[0,1]}
+p_{ul}=\mathrm{clip}_{[0,1]}
 \left(uF(s)+\rho\,l F'(s)\,\mathbb E[u p]\right).
 ```
 

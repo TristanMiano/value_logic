@@ -246,6 +246,15 @@ python "$r/licence.py" "$o/teach" 189000 192 7
 & $gpu "$r/lesson_votes.py" "$o/pick" "$o/teach"
 ```
 
+40. [Plan 40](plan40.md) at `29727cf5e`. [Strict cost and domain](../../results/lesson_range.md). The later `coverage_read` is a descriptive check of which two courses actually bought the same cases and of the advantage over targeting a cheap course with foreknowledge of the test scores. Its columns `gap22`, `gap50` and `gap78` are within-fleet means and `shared_win` is a count out of four.
+
+```powershell
+python "$r/licence.py" "$o/advance" 195000 192 7
+& $gpu "$r/price_lessons.py" "$o/advance" 16 48 0
+& $gpu "$r/coverage_vote.py" "$o/advance"
+python "$r/coverage_read.py" "$o/advance"
+```
+
 ## Independent arithmetic checks inside the repository
 
-Run `python "$r/recount.py"` using CPU Python, NumPy and SciPy. From the ten-digit exports alone, [this separate implementation](recount.py) rebuilt means, intervals and decisions for 793 contrasts across 36 matched table pairs. This includes post hoc estimates. It does not turn exploratory comparisons into precommitted tests. The grouped teaching samples in `offers_units` are a different format and excluded. Linear programming against all 72 alternatives independently checked each proposed allocation in study 28, including the block denominators and gains. The check also reconstructed net benefits in studies 38–39 from settlement and purchase columns. Aggregates rounded through independent single-precision paths differed from this last recomputation by up to .00000155. The check allows .000003, well below the reported .001 unit. This self-check does not rerun training or independently replicate the data generator.
+Run `python "$r/recount.py"` using CPU Python, NumPy and SciPy. From the ten-digit exports alone, [this separate implementation](recount.py) rebuilt means, intervals and decisions for 846 contrasts across 37 matched table pairs. This includes post hoc estimates. It does not turn exploratory comparisons into precommitted tests. The grouped teaching samples in `offers_units` are a different format and excluded. Linear programming against all 72 alternatives independently checked each proposed allocation in study 28, including the block denominators and gains. The check also reconstructed net benefits in studies 38–39 from settlement and purchase columns. Aggregates rounded through independent single-precision paths differed from this last recomputation by up to .00000155. The check allows .000003, well below the reported .001 unit. This self-check does not rerun training or independently replicate the data generator.

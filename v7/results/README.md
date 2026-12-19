@@ -2,6 +2,24 @@
 
 **Current answer.** Opponents can acquire a costly interest in the same outcome, and sometimes in preserving the disposition to choose it. Whether they do depends on what their experience distinguishes, which revisions they can consider and who decides. They can agree about which fact should be taught and disagree about who should teach it. Stronger agreement, more accurate beliefs and greater fidelity to original goals can move in different directions.
 
+## P7-C006 · Does intelligence need terminal values?
+
+**[Read the answer](terminality.md)** · [Assessment of all eight questions](../notebook/P7-C006/assessment.md) · [Experiment record](../notebook/P7-C006/record.md) · [40 study designs, data and commands](../notebook/P7-C006/reproduce.md) · [Handoff](../notebook/P7-C006/handoff.md)
+
+An agent can have a reason to protect the way it judges results while repeatedly revising its bids. A stable global objective can explain a system even when no smaller part of its live judgment can update independently. Which of these descriptions is useful depends on the comparison we need to make.
+
+| Question | Positive evidence | Most useful pressure test |
+|---|---|---|
+| Can one read the goal from a scalar network? | [Value under changing risk](ferry.md), [one network](local_rates.md) and [a learning intervention](deadline.md) recover distinct credits. | A [change of learning rule](lessons.md) alters what the measurement means. |
+| Can the judgments depend on each other all the way around? | [Workshops](workshops.md) can sustain production. [Internal autonomy](autonomous.md) can fail under every recoding. | [Finite precision](rounded.md) can restore an exact separation. [Regulation](regulate.md) and [pending work](pending.md) distinguish choice cycles from hidden consequences. |
+| Does self-endorsement settle the matter? | [Evolved insurance](fleets.md), [paid renewal](authority.md) and [unused differences](silent.md) isolate different causes of persistence. | [Selection at identical value](plasticity.md) and [purchasing separate authority](advice.md) change the ability to revise a rule. |
+| Can several interests look like one? | [Reliable Othello schools](school_vote.md), [prices](school_prices.md), [a single learned judge](deputies.md) and [a minority](veto.md). | [Repeated exposure](commitment.md) can force a consistent price under strong conditions. [Succession](elected.md) also depends on which price gets authority. |
+| What is worth preserving for a successor? | A [limited message](messages.md) can have to preserve the prices of means. | An [ideal reader](intensity.md) can see more than a [learned buyer](flexibility.md). |
+| Whose end is it? | [Indefinite participation](guild.md), [a voluntary common purchase](enroll.md) and [evolutionary selection](membership.md). | [Independent revision](adjustment.md), [scope](coalition.md) and [matched public votes](constituencies.md) separate private prices from effects on others. |
+| Who would pay to find out? | [Self-chosen evidence](evidence_choice.md) and [the price of a lesson](buy_lessons.md) predict when a neglected example helps. | A [costlier class](lesson_range.md) can pay even when its second receipt supplies no new fact about the reward. Simple alternatives nearly match it. |
+
+**Review.** [Both self-reviews](../notebook/P7-C006/assessment.md) distinguish tested roles, interpretations and open questions. The philosophical reach is narrower than the experimental result on teaching.
+
 ## P7-C005 · When do different interests discover the same question?
 
 [Assessment across five rounds](../notebook/P7-C005/assessment.md) · [Record](../notebook/P7-C005/record.md) · [Reproduction and evidence](../notebook/P7-C005/reproduce.md) · [Frontier](../notebook/P7-C005/handoff.md)

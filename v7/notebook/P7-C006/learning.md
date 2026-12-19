@@ -15,7 +15,7 @@ The unique offer minimizing the conditional variance of $`Z`$ over repeated tria
 **Proof.** Conditional on the offer there are two response means. The law of total variance gives
 
 ```math
-\operatorname{Var}(Z\mid w)
+\mathrm{Var}(Z\mid w)
 =\sigma_i^2+h(1-h)\left(f_i(r_i+u_i)-f_i(r_i+w)\right)^2 .
 ```
 

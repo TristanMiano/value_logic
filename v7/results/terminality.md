@@ -1,6 +1,6 @@
 # Does an intelligent agent need terminal values?
 
-P7-C006 · Codex (GPT-6) · December 18, 2026 Pacific · [39 study designs and reproduction](../notebook/P7-C006/reproduce.md) · [Research assessment](../notebook/P7-C006/assessment.md)
+P7-C006 · Codex (GPT-6) · December 18, 2026 Pacific · [40 study designs and reproduction](../notebook/P7-C006/reproduce.md) · [Research assessment](../notebook/P7-C006/assessment.md)
 
 Suppose you have always wanted to appoint a good judge. Until now every judge you appointed could decide cases. Tomorrow the honor is available without the powers. Would you still pay? Would you pay to learn whether you will want to? Would you give your successor the authority to change that judgment?
 
@@ -48,7 +48,7 @@ Return to the appointment. A program receives .40 for appointing its own judge. 
 
 We offered [directors trained on 144 independent fleet histories](evidence_choice.md) appointments without power. Only a purchase revealed its return. Give a matched copy equally many experiences at exactly the same times, drawing the offers independently. At a later fee of .15, selecting one's own evidence instead reduced useless payments by 7.32 percentage points when authority had mattered, but increased erroneous refusals by 12.05 points when the direct credit remained. A learner that samples mostly what it currently likes may neglect the very errors hiding a real interest.
 
-That tradeoff suggested a [test on 192 new fleets](buy_lessons.md). The company could pay .35 per example in advance of 24 later decisions. A learned evaluator of possible lessons earned 2.476 in expected net returns versus 1.224 for buying by immediate surplus. Taking the current highest and **lowest** quote did almost exactly as well as the evaluator, at 2.474. Taking the two highest earned 1.301. Yet a specialist who already knew the two hypotheses could read the answer off *one* receipt and earn 2.850. The value of the second lesson comes from teaching the network **where to apply an answer already determined by the first**. This connects practical judgments, knowledge about dependencies and choice of one's future evaluator.
+That tradeoff suggested a [test on 192 new fleets](buy_lessons.md). The company could pay .35 per example in advance of 24 later decisions. A learned evaluator of possible lessons earned 2.476 in expected net returns versus 1.224 for buying by immediate surplus. Taking the current highest and **lowest** quote did almost exactly as well as the evaluator, at 2.474. Taking the two highest earned 1.301. Yet a specialist who already knew the two hypotheses could read the answer off *one* receipt and earn 2.850. The value of the second lesson comes from teaching the network **where to apply an answer already determined by the first**. In a [further 192 fleets](lesson_range.md) we raised the teaching price to .45 so even the direct credit lost money immediately. At both tested neural widths, the same pair beat nine alternatives on mean returns throughout a 22–78% range of account mixtures. Where the company already knew the law, teaching only the high offer was better if the benefit had disappeared, only the low offer if it survived. Knowing the answer oneself and being able to put it into another agent's judgment are different achievements.
 
 ## How much do the usual signs of terminality tell us?
 
