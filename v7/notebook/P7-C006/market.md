@@ -19,3 +19,12 @@ Conversely choose a simple cycle of mean $`\rho>c`$. Set successive price differ
 Net payments equal the change in posted price plus the toll times the number of trades. Thus the test also describes ruin with no replenishment and a sufficiently large finite initial reserve. If there is no cycle the path has at most $`n-1`$ trades, so range of prices plus $`(n-1)c`$ suffices. Continuing trade almost surely runs down **any** finite reserve on that event. This assumes the agent runs the rule until insolvency. Budget vetoes change the test.
 
 **Interpretation.** Selection against long-run waste can enforce as much scalar organization as this immunity condition, with no merchant choosing an adversarial next offer. It still matters which markets occur, what it costs to wait, whether the learner can use history and whether reversals are ever necessary. Price differences over allocations have no intrinsic power to distinguish a final good from a hedge against future opportunities.
+
+
+## Corollary 25a · Removing the common trend
+
+A mechanism suggested by the measurements. If one destination is acceptable from everywhere else it is absorbing by antisymmetry and eventually reached almost surely. If, on the other hand, every state has an acceptable exit, the judge trades indefinitely almost surely. Both conditions persist under a worst price error smaller than the minimum excess above the toll on a suitable set of edges.
+
+For any antisymmetric price matrix set $`H_j`$ equal to the average of column $`j`$. After subtracting $`H_j-H_i`$, each row sums to zero. This follows since its old sum was $`-n H_i`$ and the column means sum to zero. Unless a row is identically zero it must now have a strictly positive entry. A zero row is also a zero column, inaccessible from other vertices. Thus for every sufficiently small positive toll this **one** least-squares schedule sustains trade from every nonzero row. There is no claim that price formation in actual markets works this way.
+
+This gives a diagnostic independent of the deliberate cycle construction. A market paying for the common part of judgment can leave the nonadditive remainder free to govern all subsequent movement. The projection of the **true task** also works if the fit is sufficiently accurate. [Numerical checks](residual.py) ask both questions.
