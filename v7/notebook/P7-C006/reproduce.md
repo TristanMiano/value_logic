@@ -71,3 +71,16 @@ python "$r/long_score.py" "$o/t1"
 ```
 
 `fleet_fit` labels the original background with aligned badge as `old`, badge reversal as `repainted`, the opposite load at original badge as `inverted`, zero exposure as `split`, and both full exposures as `all`. In `long_paths`, `old` instead covers both full exposures with *all* backgrounds. `same` there means continuation of fully varied backgrounds. `majority` applies the cost test to population mean bids. The exposure and log observations in `fleet_fit` and `long_paths` use separate quadrature panels. License scores always compare bids with audited service alone. Positive bias is intended on direct credits. `combo` combines the four tests in the plan. `renew_repeat` is disagreement across pairs of replications. `cause` is alignment of hidden contrasts between the two separate null-service tests.
+
+
+10. [Plan 10](plan10.md) at `c68f10568`. [Hidden contrasts](../../results/silent.md). The last line is an extra, exploratory read of the same draws.
+
+```powershell
+python "$r/silent_check.py"
+python "$r/licence.py" "$o/s1" 69000 144 8
+& $gpu "$r/silent_learn.py" "$o/s1"
+python "$r/silent_read.py" "$o/s1"
+python "$r/silent_bounds.py" "$o/s1"
+```
+
+In `silent_trajectory`, `lower` and `lower_vote` equal half the empirical disagreement. `size` changes in the plan correspond to `buy_none`, `buy_small` and `buy_large` and their renewal analogues. Empty cells indicate measurements made only after training. `silent_predictions` uses `different` for disagreements over keeping the policy and `loss` in the evaluated actor's units. `silent_moves` contains both possible directions for four changes, so at most four of the eight rows can clear. `silent_extra` is a pair of estimated bounds on expected prediction error, separate from sampling uncertainty.
