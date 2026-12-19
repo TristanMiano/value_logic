@@ -50,3 +50,10 @@ Use Othello students with different objectives. [Plans 11](plan11.md) and [12](p
 [Regulation](../../results/regulate.md) asks whether even the existence of a scalar proof of competent control implies an ordering of the goods as valued by the controller. We looked for both a constructive guarantee and a measurable test. The same test originally implicated a system known to use one final cost. Separating the good delivered from the initiating act made a major difference.
 
 [Pending work](../../results/pending.md) asks whether even the repaired diagnosis could be overturned by an ordinary belief about something that happens later. The answer led to a second experiment about the value of local questions as a controller gets better at its job. Exact identification and effective recovery came apart. Simple structure plus diverse probes helped with both.
+
+
+## Sixth investigation · Which judgments survive revision?
+
+[Exact functional identity](revision.md) permits a new experiment with no difference whatsoever in the scalar value functions before a lesson. [Selection](../../results/plasticity.md) could give the two populations highly useful and opposing patterns of revision. We learned the value of measuring ease of change separately from protection.
+
+[Repeated challenges](../../results/advice.md) quickly eliminated the resistant purchases. When an update is actually useful, would the agent want that lesson to govern **other judgments**, including whether to undo its own appointment? A reversal under two individually beneficial appointments prompted a [criterion distinguishing two-way and longer paid changes](role_loops.md). Ask where that leaves the teaching program with the observed prices of real Othello teachers, granting one price at a time authority in both roles.

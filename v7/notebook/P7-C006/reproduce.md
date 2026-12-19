@@ -149,3 +149,11 @@ python "$r/memory_eval.py" "$o/n1" 113000 192 7
 python "$r/memory_tests.py" "$o/n1" 113000 192
 python "$r/memory_check.py"
 ```
+
+
+23. [Plan 23](plan23.md) at `4cdbfd476`. [Who keeps authority](../../results/advice.md). `advice_renewal` contains identical two-term results under both headings for the one-term evidence variation. The two-term judge always uses receipts.
+
+```powershell
+python "$r/advice.py" "$o/a2" 117000 256 7
+python "$r/advice_tests.py" "$o/a2" 117000 256
+```
