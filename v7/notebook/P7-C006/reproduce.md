@@ -166,3 +166,11 @@ python "$r/carrier_eval.py" "$o/car" 122000 128 7
 python "$r/carrier_tests.py" "$o/car" 122000 128
 python "$r/carry_check.py"
 ```
+
+
+26. [Plan 26](plan26.md) at `7700db58b`. [Available information](../../results/intensity.md). Each worker uses an independent old-price direction per test case and common intensity draws across the held comparisons.
+
+```powershell
+python "$r/intensity.py" "$o/int" 128000 160 7
+python "$r/intensity_tests.py" "$o/int" 128000 160
+```

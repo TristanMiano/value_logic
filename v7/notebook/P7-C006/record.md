@@ -57,3 +57,8 @@ Use Othello students with different objectives. [Plans 11](plan11.md) and [12](p
 [Exact functional identity](revision.md) permits a new experiment with no difference whatsoever in the scalar value functions before a lesson. [Selection](../../results/plasticity.md) could give the two populations highly useful and opposing patterns of revision. We learned the value of measuring ease of change separately from protection.
 
 [Repeated challenges](../../results/advice.md) quickly eliminated the resistant purchases. When an update is actually useful, would the agent want that lesson to govern **other judgments**, including whether to undo its own appointment? A reversal under two individually beneficial appointments prompted a [criterion distinguishing two-way and longer paid changes](role_loops.md). Ask where that leaves the teaching program with the observed prices of real Othello teachers, granting one price at a time authority in both roles.
+
+
+## Seventh investigation · Can an end emerge without an assigned office?
+
+[Which prices to carry](../../results/messages.md) starts from a known material objective and places two learning roles behind a restricted channel. No allocation of that channel is imposed. The law of deployment can force a shift in what information gets through. The cost of a single reliably chosen mixture prompted a harder check. Can an apparently missing price system be completely inferred from the original message? [The ideal nonlinear buyer](../../results/intensity.md) can recover it under specific conditions, including cases where learning made it progressively less useful under even small perturbations.
