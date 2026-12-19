@@ -94,7 +94,7 @@ def sample(work,seed,count,batch):
         for j,t in enumerate(TERM):
             rows.append(meanrow({key:v[:,j] for key,v in obj.items()},steps=t,market=market))
     table(work,'arrival_population',rows)
-    def x(k,label='posted',i=-1):return z[label][k][:,i]
+    def x(k,label='posted',i=-1):return z[label][k][:,i].astype(float)
     tests=[
         ('value',x('linked'),'>',.025),
         ('difference',x('gap'),'>',.021),

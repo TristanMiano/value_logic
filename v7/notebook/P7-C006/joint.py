@@ -94,7 +94,8 @@ def fit(q,person,banks,market):
         stable_cycle=survive>.001,cycle=(strong.max(-1)>.001).mean(0),
         peak_margin=np.maximum(survive,0.),fail_repeat=~consistency(pick),
         allchange=maximum(pressure),switched_loss=regret,paired_loss=alt)
-    metrics['gentle']=maximum(p>.001).astype(float)
+    metrics['gentle']=maximum(p>.001).mean(0)
+    assert all(a.shape==(len(TERM),len(MODES)) for a in metrics.values())
     for i,name in enumerate(NAMES):metrics[name]=(pick==i).mean(0)
     return metrics
 

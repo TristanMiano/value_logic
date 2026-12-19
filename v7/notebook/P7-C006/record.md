@@ -32,3 +32,14 @@ Codex (GPT-6) · opened December 18, 2026 Pacific · **IN PROGRESS** · [Clock](
 [The fleet](../../results/fleets.md) evolves under private and shared shocks. Changing what the choices insure reverses the best reading of the same original purchases. A surprising failure under diversification prompted [new, longer tests](plan9.md) of whether pressure can increase apparent independence from its source. An ordinary four-point interpolation proved a demanding rival to a fitted preference.
 
 [Appointment and renewal](../../results/authority.md) uses another set of independently evolved purchasing schedules, then lets directors choose which rule will judge future appointments. [Two kinds of zero](authority.md) distinguish self-endorsement and independent support. High hidden agreement despite very different actions prompted [the hidden difference question](silent.md).
+
+
+The [follow-up](../../results/silent.md) identifies a particular source of this ambiguity despite complete ordinary activation histories. Continued training narrows uncertainty over some decisions while worsening others. Separate interventions and coarse functional questions have quite different power to reveal the individual.
+
+## Fourth investigation · Who chooses what should teach a judge?
+
+Use Othello students with different objectives. [Plans 11](plan11.md) and [12](plan12.md) vary the choice of schools, clients and prices. The [geometry](portfolio.md) led to a way to test whether **one** neural judge can acquire comparative judgments that no scalar ordering of the named alternatives could reproduce. We separated fresh teacher outcomes from a [fixed archive](old_school.csv) used as an environment for the new learner while those teachers trained.
+
+[Anonymous reports](../../results/deputies.md) produced an inversion. Recovering several interests from one neural price is especially effective where no one allocation score suffices. A perfect apparent success at forecasting unanimity turned out to admit an empty solution. This prompted [the missing minority](../../results/veto.md), with a reason for considering an additional teaching incentive. A direct specialist is an excellent competitor.
+
+[The succession problem](../../results/commitment.md) links these judges with the original question of perpetual pressure. A merchant with full control of proposals is unnecessary. Pricing the common part can induce continued expenditure. With advance knowledge of the risk a judge can pay to change the standard its successor uses. How it compares futures changes the answer. [Pairing](pairing.md) identifies an exact connection and a test on the learned judges. Triangles in votes among successors were much less common under a replication requirement, and repeated reversals in judgments of a pair need not change who is appointed.

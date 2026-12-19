@@ -84,3 +84,44 @@ python "$r/silent_bounds.py" "$o/s1"
 ```
 
 In `silent_trajectory`, `lower` and `lower_vote` equal half the empirical disagreement. `size` changes in the plan correspond to `buy_none`, `buy_small` and `buy_large` and their renewal analogues. Empty cells indicate measurements made only after training. `silent_predictions` uses `different` for disagreements over keeping the policy and `loss` in the evaluated actor's units. `silent_moves` contains both possible directions for four changes, so at most four of the eight rows can clear. `silent_extra` is a pair of estimated bounds on expected prediction error, separate from sampling uncertainty.
+
+
+## Schools and their judges
+
+11. [Plan 11](plan11.md) at `dcbcb0df3`. The C005 programs are shared dependencies. `classroom` writes every fitted school pair to the external court directory.
+12. [Plan 12](plan12.md) at `366c610ad`, after launch without looking at outcomes, additional population scoring `7669608d8`. `old_school.csv` supplies C005 summaries. Optional archive verification takes the original C005 external root containing `court` as an extra argument to `offers.py check`. No prior arrays needed for the following.
+
+```powershell
+& $gpu "$r/classroom.py" "$o/b1" 2100 320 5
+python "$r/audience.py" "$o/b1"
+python "$r/offers.py" "$o/b1"
+python "$r/range_panel.py" "$o/b1"
+python "$r/charge_check.py"
+```
+
+13. [Plan 13](plan13.md) at `7669608d8`. [Neural prices](../../results/deputies.md). CPU PyTorch 2.8.0, two threads as specified in the code.
+14. [Plan 14](plan14.md) at `8c0f6a091`. The LP check found worst difference below 4e-16 on 180 problems and passed 90 exhaustive cover comparisons.
+15. [Plan 15](plan15.md) at `a4a410f49`. Matrix checks passed 360 cases, maximum finite error below 6e-11. The last line tests an additional explanation after the outcome.
+16. [Plan 16](plan16.md) at `8b5ee0950`. [Movement and delegation](../../results/commitment.md). Plans 14–16 were set on pilot data during fitting for plan 13. All use the same blocks. Those three families are secondary, despite prospective margins.
+
+```powershell
+python "$r/deputy_fit.py" "$o/m1" 71000 112 --batch 4 --reps 4 --widths 4 16 --seed 86134 --device cpu
+python "$r/deputy_score.py" "$o/m1" 71000 112 4
+python "$r/inherit_check.py"
+python "$r/inherit.py" "$o/m1" 71000 112 4
+python "$r/market_check.py"
+python "$r/market.py" "$o/m1" 71000 112 4
+python "$r/deeds.py" "$o/m1" 71000 112 4
+python "$r/residual.py" "$o/m1" 71000 112 4
+```
+
+17. [Plan 17](plan17.md) at `a42c95aca`. [Vetoes](../../results/veto.md). `minority` entries called `fixed` give the same coupled bound across rows. Use this bound on the two opposed panels together. `true_core` still estimates the outsiders. `core_access` applies the exact three-group minimum alone.
+18. [Plan 18](plan18.md) at `3c1eaac63`. After the freeze, fix subtraction on Boolean arrays in `arrival` and an extra replicate axis of an auxiliary export (`gentle`) in `joint`. Both rerun at the original seeds. `arrival.fee` in the tables is mean total trading expense excluding appointment. `joint` entries for `change` and `flip_pair` always compare to shared futures.
+
+```powershell
+python "$r/minority_fit.py" "$o/minority" 84000 128 4
+python "$r/minority_score.py" "$o/minority" 84000 128 4
+python "$r/joint.py" "$o/m1" 71000 112 4 128
+python "$r/arrival.py" old "$o/m1" 71000 112 4
+python "$r/arrival.py" new "$o/m1" 96500 768 16
+```

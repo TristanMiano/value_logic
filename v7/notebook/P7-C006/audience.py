@@ -193,7 +193,6 @@ def voting(x,size):
 
 def alltests(work,first=START,count=BLOCKS):
     claims=[]
-    units=[]
     pair=[]
     hist=[]
     freq=[]
@@ -202,7 +201,9 @@ def alltests(work,first=START,count=BLOCKS):
         x=inputs(work,n,first,count)
         comps,values=evidence(x,n)
         claims.extend(comps)
-        units.extend(dict(index=first+j,size=n,**{u:z[j] for u,z in values.items()}) for j in range(count))
+        # YES specifies different supporters by size, hence distinct columns.
+        units=[dict(index=first+j,size=n,**{u:z[j] for u,z in values.items()}) for j in range(count)]
+        table(work,'audience_histories_'+str(n),units)
         hist.append(dict(size=n,count=count,**{t:x[t].sum() for t in BANK}))
         pair.extend(audit(x,n))
         a,b=voting(x,n)
@@ -215,7 +216,7 @@ def alltests(work,first=START,count=BLOCKS):
         result.append(dict(group=j,tests=len(d),passed=sum(a['clears'] for a in d),
                          size=term['size'],weakest=term['item'],min_excess=term['slack'],
                          clears=int(term['slack']>0)))
-    for tag,series in [('checks',hist),('claims',claims),('blocks',units),('primary',result),
+    for tag,series in [('checks',hist),('claims',claims),('primary',result),
                        ('repeated',pair),('rates',freq),('prices',rows)]:
         table(work,'audience_'+tag,series)
     print('approved',sum(r['clears'] for r in result),'of',len(result))
