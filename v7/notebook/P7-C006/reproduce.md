@@ -210,3 +210,23 @@ python "$r/digital_trials.py" "$o/df" 141000 160 7
 python "$r/guild_panel.py" "$o/g31" 146000 1024 6
 python "$r/guild_limits.py" "$o/g32" 151000 4096 7
 ```
+
+## The full teaching comparison and measuring direct interests
+
+28. [Plan 28](plan28.md) at `48741bb3f`. Development `all_school` uses the second bank after `seats` above. It generates `cover_check` and prints the search. The third bank needs no previous bank. [Prices](../../results/school_prices.md). For each plan and board take the median over the three slots at each step in `unrestricted_samples`, then count histories whose minimum median clears the fee. For the mean result take averages over histories **first**. Stability uses pairs within blocks. The same 320 blocks at each size are used for both proposals.
+33. [Plan 33](plan33.md) at `70bc7f216`. [Full and partial deployment](../../results/membership.md).
+34. [Plan 34](plan34.md) at `c7846ae93`. [Matched changes to available mutations](../../results/adjustment.md).
+35. [Plan 35](plan35.md) at `132a40c44`. [Who pays](../../results/coalition.md). Average the six scopes equally for pooled policy performance.
+36. [Plan 36](plan36.md) at `39170bc36`. [Same decision, different constituents](../../results/constituencies.md).
+37. [Plan 37](plan37.md) at `06ce4cbb5`. [Unknown exposures](../../results/constituencies.md). `tricked` scores the alternative local account on exactly the same observations as `wrong`.
+
+```powershell
+python "$r/all_school.py" "$o/b2"
+& $gpu "$r/classroom.py" "$o/b3" 4500 320 5
+python "$r/full_school.py" "$o/b3" 4500 320
+python "$r/duty_test.py" "$o/duty" 160000 128 8
+python "$r/branch_test.py" "$o/fk" 165000 160 8
+python "$r/recheck_tests.py" "$o/vote" 169000 128 7
+python "$r/bills_tests.py" "$o/bill" 173000 128 7
+python "$r/district_test.py" "$o/dist" 177000 128 7
+```
