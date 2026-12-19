@@ -125,3 +125,6 @@ python "$r/joint.py" "$o/m1" 71000 112 4 128
 python "$r/arrival.py" old "$o/m1" 71000 112 4
 python "$r/arrival.py" new "$o/m1" 96500 768 16
 ```
+
+
+For plan 11, the specified broad supporters differ by board size. Split `audience`'s unit export by board size after the common table's column check caught the mismatch, then reran on the same completed banks. The `price` and `rates` tables compare distributions over teachers, excluding ties as supporters. Rates without the `pop` prefix refer to individual blocks. `range_combinations` lists empirical hull faces over the single-label structured roster. The two split subsets `early` and `late` are even and odd positions within the ordered banks. Do not read them as learning epochs. `range_decision` uses 65,536 pairs of allocations and varying fees uniform on ±.12 per unit mass.
