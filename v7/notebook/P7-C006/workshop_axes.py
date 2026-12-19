@@ -14,7 +14,7 @@ AXES=np.array([[A,B],[-A,B],[0.,-2*B]])
 RADIUS=1.5
 
 
-def forge(seed,trials=128):
+def forge(seed,trials=128,all_ratios=False):
     rng=np.random.default_rng(seed)
     # Material recipes. Own output versus support for others.
     own=np.linspace(.05,.95,WIDTH)[None,:]
@@ -42,6 +42,15 @@ def forge(seed,trials=128):
     for i in range(3):
         for j in range(i):
             bold&=bool(np.all(test[i,1:]*test[j,0]!=test[j,1:]*test[i,0]))
+    if all_ratios:
+        bold=True
+        for i in range(3):
+            for j in range(i):
+                for a in range(3):
+                    for b in range(a):
+                        left=measured[i,:,a,None]*measured[None,j,:,b]
+                        right=measured[i,:,b,None]*measured[None,j,:,a]
+                        bold&=bool(np.all(left!=right))
     return (bot+span*r)/100,measured/(den*100),bold
 
 
