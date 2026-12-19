@@ -39,3 +39,16 @@ python "$r/lesson_score.py" "$o/l1"
 ```
 
 Read the model definitions before comparing scores across tables. `gain` is generally normalized return and can be negative. For the ferry, menu-level disagreement only includes distinct options, with a strict versus tied comparison worth half. Battery contrasts are charged minus uncharged at matched other features. Linear centered kernel alignment compares hidden-feature Gram matrices after centering columns across the probe states. Alignment of contrasts uses the differences as probes. In the ferry panel the single direct model encodes zero closing vector. Undefined zero-direction comparison fields in these diagnostics use cosine zero. In the dock probe, `slope`, `active` and `outside` are properties of an intervention set, copied to all its rows. `learn` denotes squared loss, `sign` absolute loss. The 85 rows also change the route map. In the flags tables `fit_err` concerns internal model fit and `credit_err` concerns residual error against actual credit. In the lesson tables the suffix 0 denotes population fitting, `span` is standard deviation, `constant` uses a range below $`10^{-8}`$ and `copies` tests literal equality to the closing amount. The calibration estimate is for the diagnostic only. It was not available to the original controllers.
+
+
+## Production and commitment
+
+5. [Plan 5](plan5.md) at `907be4d46`. Five intervention choices, all ten rules, an independently estimated belief model and the equilibrium/early comparison. Parallelizes eight blocks over four worker processes.
+6. [Plan 6](plan6.md) at `15855cb00`. Two anchors, a change of the beneficiary's instruction and the temporary external reference. [Results of both studies](../../results/workshops.md).
+
+```powershell
+python "$r/works_panel.py" "$o/w1"
+python "$r/yard.py" "$o/y1"
+```
+
+`works_base` reports absolute per-generation multipliers, not logarithms. `local` and `gain` normalize improvements over uniform production by the available improvement. `works_infer` uses all ten labels for `top`, free only for `free`, known protected identity class for `known` and `hinted`, exact shared technology for `exact`. `cheap` predicts some protection even on free trials. `predict`, `all_free`, `fixed`, `cheap_predict` and `oracle` are integrated disagreement fractions on the held-out shock. The `gap` columns of `works_beta` measure RMS changes of centered log prices. The chance classifier always returns the first label on analytical ties. `yard_choice` reports pair/individual accuracy, absolute grade error, integrated offer disagreement and centered log error. `yard_scale` includes maximum continuous error per economy averaged over economies. The script also asserts the maximum over all trials.
