@@ -201,3 +201,12 @@ python "$r/workshop_axes.py" "$o/axa" 138000 192 7
 python "$r/digital_check.py"
 python "$r/digital_trials.py" "$o/df" 141000 160 7
 ```
+
+
+31. [Plan 31](plan31.md) at `ece16a7cf`. [Guild histories](../../results/guild.md). Empty invitation records retain the old estimate.
+32. [Plan 32](plan32.md) at `457be80dd`. [First cohort offers](../../results/enroll.md). Training information in `ballots` is separate from launch histories. `total` and `early` are sums over dates of net material scores per person, before transfers.
+
+```powershell
+python "$r/guild_panel.py" "$o/g31" 146000 1024 6
+python "$r/guild_limits.py" "$o/g32" 151000 4096 7
+```
