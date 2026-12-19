@@ -1,6 +1,6 @@
 # Start or resume Phase 7
 
-**P7-C005 complete. No active recurrence.** [Record](notebook/P7-C005/record.md) · [Clock](notebook/P7-C005/timing.jsonl) · [Assessment and both signed reviews](notebook/P7-C005/assessment.md) · [Handoff](notebook/P7-C005/handoff.md). Preserve the full C001–C005 series and corrections. REPEAT recommended. Wait for Tristan to authorize the next round. Check the merge and observed balance first. The next unused ID at this close is P7-C006.
+**P7-C006 complete. No recurrence active.** [Record](notebook/P7-C006/record.md) · [Closed clock](notebook/P7-C006/timing.jsonl) · [Assessment and reviews](notebook/P7-C006/assessment.md) · [Handoff](notebook/P7-C006/handoff.md). REPEAT recommended. Only on new authorization open P7-C007. Follow Tristan’s direction or use the proposed test of who would buy rights to inquiry and revision. Preserve C001–C006, both long-running programs and both review duties.
 
 Use [the TODO](../TODO_v7.md) for the active pointer. Read the [charter including Drift](../v4/CHARTER.md), [aim balance](../v4/AIM_BALANCE.md), [exploration mode](../v4/EXPLORATION_MODE.md), [founding essays](../posts/), [conversations](../llm_convos/README.md), [starting evidence](PLAN.md), [experimental brief](EXPERIMENTS.md), [claims](results/README.md), [frontier](FRONTIER.md), latest record, observations, assessment and handoff. Use the actual checkout. Preserve prior results and unrelated work. Research by Codex must identify the model actually doing it.
 
