@@ -14,3 +14,12 @@ The essay asks why repeated evaluation of the same concern should not produce wi
 ## What must be challenged
 
 Reapplying a delivery forecast to an already derived value is a known potential mistake. A preprogrammed error alone says little about a competent judge. Make protection feasible. Vary the duration of responsibility, relative cost and resources required to separate roles, physical reliability and the evidence and authority each judge gets. Check what survives prolonged advice even without inheritance, then what the current judge pays to protect. Distinguish instrumental use, reuse with changed authority, a learned mechanism and an agent consciously aiming at value drift. A physical role change that preserves all intended outcomes may merely be a needed recoding. Track outcomes independently.
+
+
+## What was already known about the cycle test
+
+The no-positive-total condition obtained by summing the replacement gains is classical [cyclic monotonicity](https://www.math.utoronto.ca/mccann/assignments/477/Rockafellar66.pdf). [Bauschke, Borwein and Wang, Theorem 7.8](https://carmamaths.org/resources/jon/linearfp.pdf#page=23) give exactly the plane rotator threshold behind [Proposition 37](role_loops.md). Multiplication by a positive scalar does not affect their sign test. Credit here belongs at the level of the interpretation by voluntary successor pricing, the explicit opportunity to pay on **each** step, and the empirical comparisons. Neither the operator threshold nor the need to test longer than pairs in general is new.
+
+## A harder successor
+
+[Singh et al.](https://web.eecs.umich.edu/~baveja/Papers/IMRLIEEETAMDFinal.pdf) separate fitness from the reward useful to a bounded learner. [Zheng et al.](https://arxiv.org/abs/1912.05500) ask what can be captured by learning rewards across lifetimes. We next ask whether access to a relatively independent standard arises *without assigning different offices* to the learner. A mechanistic claim needs more than fitting behavior with an equivalent two-part model.
