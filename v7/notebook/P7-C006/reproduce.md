@@ -1,0 +1,41 @@
+# Reproduce P7-C006
+
+Codex (GPT-6) · [Record](record.md) · [Assessment](assessment.md) · [Tables](tables/)
+
+Run from the repository root. All worlds are generated locally. Use fresh external output directories. The study used Windows 11 (build 26300), Python 3.13.14, NumPy 2.2.5, SciPy 1.15.3, Numba 0.61.2 and a separate PyTorch 2.8.0+cu128 CUDA environment on an RTX 5070. The CPU and GPU environments have the same Python and NumPy versions. GPU calls need SciPy for the shared table routines imported by the experiment modules. The original CPU runs used one BLAS thread. Fixed seeds, batch sizes and ordering are part of the specifications. Expect floating point and possibly policy differences on other stacks. Compare unrounded implementations with the ten-significant-digit exports. The scripts write the files in the named output's `tables` directory. Bulk arrays stay outside Git.
+
+```powershell
+$r = 'v7/notebook/P7-C006'
+$o = Join-Path $env:TEMP 'replay-six'
+$gpu = 'python'  # Python with CUDA PyTorch
+$env:NUMBA_CACHE_DIR = Join-Path $o 'nbcache'
+$env:PYTHONDONTWRITEBYTECODE = '1'
+$env:OMP_NUM_THREADS = '1'
+$env:MKL_NUM_THREADS = '1'
+$env:OPENBLAS_NUM_THREADS = '1'
+$env:CUBLAS_WORKSPACE_CONFIG = ':4096:8'
+```
+
+All claims distinguish exploratory work from fresh comparisons. [Common functions](support.py) reuse [C005 table routines](../P7-C005/book.py). A row in a `*_tests_units.csv` is one independent contribution to the reported mean, with internal pairing as described in each design. Student limits are approximations over the specified worlds, including for some bounded rates. A degenerate sample interval is not a guarantee of zero failures. For example, 160 worlds with no failing fit yield a one-sided exact 95% upper bound of about 1.86% on the probability of a world with a failure under that protocol. Simultaneous coverage is per named family. Separate experiments, exploratory follow-ups and the choice to present a finding have no common error guarantee. A missed directional floor remains a miss.
+
+## Visit, closure and opportunity
+
+1. [Plan 1](plan1.md) at `a01f49d18`. [Ferry](../../results/ferry.md). `ferry_review.py` adds a descriptive split only.
+2. [Plan 2](plan2.md) at `04209a256`. [Deadline](../../results/deadline.md). Includes an independent CPU derivative and solver check.
+3. [Plan 3](plan3.md) at `28262cfed`. [Local rates](../../results/local_rates.md). Isolated world and seed streams. The same stratified worlds test two questions.
+4. [Plan 4](plan4.md) at `0ebf9e24a`. [Lessons](../../results/lessons.md). Use all three fits to check each teacher. Transmit fit zero.
+
+```powershell
+& $gpu "$r/ferry_learn.py" "$o/f1" --first 61000 --n 160 --master 73161 --batch 16 --reps 6
+python "$r/ferry_panel.py" "$o/f1"
+python "$r/ferry_review.py" "$o/f1"
+& $gpu "$r/dock_run.py" "$o/d1"
+python "$r/dock_check.py" "$o/d1"
+python "$r/dock_score.py" "$o/d1"
+& $gpu "$r/flags_run.py" "$o/z1"
+python "$r/flags_score.py" "$o/z1"
+& $gpu "$r/lesson_fit.py" "$o/l1" 63100 144 24 981442
+python "$r/lesson_score.py" "$o/l1"
+```
+
+Read the model definitions before comparing scores across tables. `gain` is generally normalized return and can be negative. For the ferry, menu-level disagreement only includes distinct options, with a strict versus tied comparison worth half. Battery contrasts are charged minus uncharged at matched other features. Linear centered kernel alignment compares hidden-feature Gram matrices after centering columns across the probe states. Alignment of contrasts uses the differences as probes. In the ferry panel the single direct model encodes zero closing vector. Undefined zero-direction comparison fields in these diagnostics use cosine zero. In the dock probe, `slope`, `active` and `outside` are properties of an intervention set, copied to all its rows. `learn` denotes squared loss, `sign` absolute loss. The 85 rows also change the route map. In the flags tables `fit_err` concerns internal model fit and `credit_err` concerns residual error against actual credit. In the lesson tables the suffix 0 denotes population fitting, `span` is standard deviation, `constant` uses a range below $`10^{-8}`$ and `copies` tests literal equality to the closing amount. The calibration estimate is for the diagnostic only. It was not available to the original controllers.
