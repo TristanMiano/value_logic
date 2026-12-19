@@ -128,3 +128,15 @@ python "$r/arrival.py" new "$o/m1" 96500 768 16
 
 
 For plan 11, the specified broad supporters differ by board size. Split `audience`'s unit export by board size after the common table's column check caught the mismatch, then reran on the same completed banks. The `price` and `rates` tables compare distributions over teachers, excluding ties as supporters. Rates without the `pop` prefix refer to individual blocks. `range_combinations` lists empirical hull faces over the single-label structured roster. The two split subsets `early` and `late` are even and odd positions within the ordered banks. Do not read them as learning epochs. `range_decision` uses 65,536 pairs of allocations and varying fees uniform on ±.12 per unit mass.
+
+
+20. [Plan 20](plan20.md) at `99aebc2f4`. [Regulation](../../results/regulate.md).
+21. [Plan 21](plan21.md) at `454188aec`. [Pending work](../../results/pending.md). SymPy 1.14.0 for exact rank.
+
+```powershell
+python "$r/office_read.py" "$o/o1" 104000 192 4
+python "$r/office_tests.py" "$o/o1" 104000 192 4
+python "$r/pending_rank.py"
+python "$r/pending_trials.py" "$o/loto1" 108000 144 4
+python "$r/pending_score.py" "$o/loto1" 108000 144 4
+```

@@ -43,3 +43,10 @@ Use Othello students with different objectives. [Plans 11](plan11.md) and [12](p
 [Anonymous reports](../../results/deputies.md) produced an inversion. Recovering several interests from one neural price is especially effective where no one allocation score suffices. A perfect apparent success at forecasting unanimity turned out to admit an empty solution. This prompted [the missing minority](../../results/veto.md), with a reason for considering an additional teaching incentive. A direct specialist is an excellent competitor.
 
 [The succession problem](../../results/commitment.md) links these judges with the original question of perpetual pressure. A merchant with full control of proposals is unnecessary. Pricing the common part can induce continued expenditure. With advance knowledge of the risk a judge can pay to change the standard its successor uses. How it compares futures changes the answer. [Pairing](pairing.md) identifies an exact connection and a test on the learned judges. Triangles in votes among successors were much less common under a replication requirement, and repeated reversals in judgments of a pair need not change who is appointed.
+
+
+## Fifth investigation · What can mutual pressures do?
+
+[Regulation](../../results/regulate.md) asks whether even the existence of a scalar proof of competent control implies an ordering of the goods as valued by the controller. We looked for both a constructive guarantee and a measurable test. The same test originally implicated a system known to use one final cost. Separating the good delivered from the initiating act made a major difference.
+
+[Pending work](../../results/pending.md) asks whether even the repaired diagnosis could be overturned by an ordinary belief about something that happens later. The answer led to a second experiment about the value of local questions as a controller gets better at its job. Exact identification and effective recovery came apart. Simple structure plus diverse probes helped with both.
