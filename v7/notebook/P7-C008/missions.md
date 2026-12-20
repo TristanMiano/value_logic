@@ -27,3 +27,16 @@ Consider a sponsor who judges a ticket over *curricula*. The desired provision $
 4. **Economic and teaching family.** [34 contrasts](expect.py) in one two-sided 95% Bonferroni family, paired Student intervals on 80 independent block quantities and exact binomial intervals on threshold counts. Includes adverse calls for a nonresponsive teacher doing better on some tasks, the distinct two-output rival and a much simpler tactical control. A zero-dispersion continuous outcome does not earn a pass. Thresholds on gain are fractions of available improvement, on TV fractions of the full possible range of the sponsor's service values. Count wins by institution too, as development evidence. No cross-study multiplicity claim.
 
 **Design review.** The most serious alternatives are an informed sponsor with a more specific interest in who succeeds and a mistaken one pricing a different law. Diagnose the first by the targeted substitutions and the second with explicit changes of service and the [forecast experiments](../../results/shell_assignment.md). A failed comparison invites a better match and a broader test of what counts as the same consequence.
+
+
+## Additional checks outside those families
+
+While schools were training, asked whether a pure interest in assignment to `both` can be explained by any class of finite size if every additional success must be welcome. Derived a [criterion and approximate boundary](monotone.md), applied it as an exploratory calculation using [active-exam code](monotone.py). The schools are judged as actual draws from the offered finite procedures, not as unknown means of all possible training runs. Use the measured conditional pass probabilities, including any numerical errors. For each support calculate the largest one-pupil affinity between an informed-switch school and any other. A proposed cross-class gap $`b`$ in units of the maximum range of utility requires at least
+
+$$
+\left\lceil \frac{\log(1-b^2)}{2\log A}\right\rceil
+$$
+
+pupils by [Proposition 108](repeat.md), since one pair already bounds the difference in expectation for any common utility. This is only necessary and does not even use monotonicity.
+
+The [independent check](certificate.py) forms integer residues of the polynomial moment columns over the exact binary rationals of the recorded exam gains. A full row rank minor surviving reduction certifies the rank over the rationals. It also checks all three layers and both cues of eight selected fit pairs in NumPy at higher precision using a separate implementation of student fitting and of U-centering. Compare [C007's check](../P7-C007/recount.py).

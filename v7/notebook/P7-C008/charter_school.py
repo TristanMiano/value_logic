@@ -73,7 +73,7 @@ def assess(service, other):
         broad=tv(d, one), rich=tv(d, fine),
         single=tv(d, near), same_pair=tv(d, pairs(near)),
         g_one=tv(tight, one), g_two=tv(twin, two), g_fine=tv(direct, fine),
-        # Check rank on a better-scaled basis equivalent to product-law columns.
+        # Numerical rank of the product law. Use certificate.py for an exact lower bound.
         rank=np.linalg.matrix_rank(two),
         least=np.linalg.svd(two, compute_uv=False)[-1],
         strongest=np.abs(d @ service[0, :32]).max()/2,
