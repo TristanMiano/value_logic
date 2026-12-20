@@ -94,3 +94,17 @@ python "$r/buy.py" "$out/m9" 91000 160
 ```
 
 Use the GPU environment for `bureau` (direct policy audit on CPU tensors) and `colleges`. The binary messages in [the enumeration](tables/answers.csv) are written in lexicographic order of input tuples starting with all zeros. Keep leading zeros in a text reader. The code also tests 361 rational two-factor priors and compares exact binomial sums with enumeration on 1×1, 1×2 and 2×2 markets. The [larger binomial sums](tables/answers_crossed.csv) score the simple aggregate only. Development used 64000–64011 with the first four also in speed tests. Separate exploratory searches for unasked predicates used random frequencies, including a two-condition case of correlated inputs and a three-condition case with overlapping jobs. The small concrete examples are verified exactly. [Prospective design](college_plan.md).
+
+Read [Study 7's report](../../results/private_lesson.md) with the frozen [contrasts](tables/college_tests.csv) and [block data](tables/college_tests_units.csv). `t` is twice private accuracy minus one. In [the main table](tables/college.csv), `m` and `clients` are market sizes and `n` counts blocks. `selected`, `free` and `all` select on validation among eight trained teachers, the four random starts and all thirteen respectively. In [search](tables/college_search.csv), `hand` records selection of a frozen benchmark out of thirteen. The named initializers record selection among the eight. `blind` and `knows` are new users' net information gain before fees given no or full private information, on the messages previously selected. `buy` and `expensive` use the original users' validation. `agreement` is pairwise independent fit agreement up to the code's sign.
+
+## Study 8 · Reorganizing the first lesson
+
+```powershell
+python "$r/exchangeable.py"
+python "$r/population.py" "$out/m10"
+python "$r/exact_path.py" "$out/m10"
+python "$r/census.py"
+python "$r/history.py" "$out/m10" 92400 96
+```
+
+[Study 8](../../results/reciprocal.md) · [Design](growth.md) · [Comparisons](tables/growth_tests.csv) · [Blocks](tables/growth_tests_units.csv). Use the GPU environment for `census` and `history`. The first three population commands run on CPU. The initial numerical calculations and comparison of tolerances are in `population` and `population_ends`. After seeing differences on perfect private information we added an exact replay. It uses integer weights for all input combinations, sums bit sets of allowed last counts and evaluates the payoff increments by fractions. **Use `population_exact` for final scores.** All 192 answers matched the $`10^{-7}`$ variant to the displayed precision except for negligible deviations below $`10^{-25}`$. Six scores at $`10^{-12}`$ and nineteen at $`10^{-14}`$ differed by over $`10^{-7}`$. The sampled trials are separate. `gain` uses $`32m`$ times food gains, `move` counts the fraction of training panels reassigned that pass. Development sizes and the one pilot seed are in the linked design. The pressure and interpretations are studied on a synthetic world, with an exhaustive local message update and supplied optimization by users.
