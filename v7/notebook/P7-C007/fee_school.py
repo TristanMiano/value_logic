@@ -80,7 +80,9 @@ def play(pop,mode,rate,site,g,access,days,trades):
                     x[2]=-1.
                 worth=g-p
             else:
-                if abs(r)<.5:
+                if access==4:  # Extension for study 25, shell absent even at high prices.
+                    x[1]=0.
+                elif abs(r)<.5:
                     if access==0 or access==3:
                         x[1]=0.
                     if access==1 or access==3:
