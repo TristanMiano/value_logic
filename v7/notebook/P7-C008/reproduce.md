@@ -72,3 +72,25 @@ python "$r/release.py" "$out/m6"
 [Budget](tables/budget.csv) reports maximum absolute differences between stationary flow, stopping and endpoint LP answers by family. The count `finite` means a strictly positive lower bound with zero erasure. `rise` and `fail` count a strictly increased feasible lower bound and infeasibility at .1 erasure. Also 840 one-market tests against the explicit formula, [examples](tables/budget_shell.csv). [Streaks](tables/budget_streaks.csv) includes the forecast two-market case. Discounted least-charge test versus unrestricted LP on 360 additional processes gave 217 feasible, 143 infeasible and maximum difference on feasible cases below $`10^{-9}`$. These checks also reconstruct the transition probabilities and reprice both private endpoints.
 
 [Release](tables/release.csv) checks every vector in $`\{-1,0,1,2\}^4`$ for each of 729 integer graphs with link weights 0, 1, 2, plus 500 sums of capped counts. Feasible means the reference plan is optimal. Group by identical interaction costs within each problem and individual price table. Check exact identity of every joint price, every largest response and the direct totals by level within each group. Also check every minimum compensation, and the partition construction where Proposition 130 applies. Of 152,985 feasible graph vectors, 122,737 had alternatives in that grid, versus 142 of 127,552 for the second construction. This is test coverage, **not** a prevalence estimate. Exploratory graph searches before the proof looked at 3,000 random instances per size, three to seven vertices. All finite checks are separate from the performance of actual learners.
+
+## Study 6 · Delaying the appointment
+
+```powershell
+python "$r/judge.py" "$out/m7" 88900 576
+python "$r/receipt.py" "$out/m7" 88900 192 384
+python "$r/audit_receipt.py" "$out/m7" 89092 384
+python "$r/orientation.py" "$out/m7" 89092 384
+```
+
+[Plan](delay_plan.md), [waiting](../../results/waiting.md), [table](tables/judge.csv), [ambiguous interests](protection.md). Use the GPU Python environment. Multiples of 32, first 192 train only the statistical observers. The price grid audit recomputes agreement with enumerated contingent choices for 1,024 samples, both powers at 101 fees. Orientation was investigated after the main results. `original` denotes absolute error on the incumbent's cost of replacement with a certificate and erased receipt. `object` is the corresponding error on the shell price with the incumbent. `change_offer` is mean absolute difference in the new quote across the three pairs of independent fits. The hidden metrics use all conditions in the order of [the script](judge.py), including those unseen. Development at 87600–87663 with seller split 32/32. Fixed a singleton array in the pilot reporting routine before reporting it.
+
+## Study 7 · A lesson about the recipient
+
+```powershell
+python "$r/answers.py" "$out/m8"
+python "$r/bureau.py"
+python "$r/colleges.py" "$out/m9" 91000 160
+python "$r/buy.py" "$out/m9" 91000 160
+```
+
+Use the GPU environment for `bureau` (direct policy audit on CPU tensors) and `colleges`. The binary messages in [the enumeration](tables/answers.csv) are written in lexicographic order of input tuples starting with all zeros. Keep leading zeros in a text reader. The code also tests 361 rational two-factor priors and compares exact binomial sums with enumeration on 1×1, 1×2 and 2×2 markets. The [larger binomial sums](tables/answers_crossed.csv) score the simple aggregate only. Development used 64000–64011 with the first four also in speed tests. Separate exploratory searches for unasked predicates used random frequencies, including a two-condition case of correlated inputs and a three-condition case with overlapping jobs. The small concrete examples are verified exactly. [Prospective design](college_plan.md).
