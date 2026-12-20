@@ -24,7 +24,7 @@ def design(grid):
     return np.column_stack([np.ones(s.size),s.ravel(),h.ravel()])
 
 
-def fit(d,obs,k=.99,steps=60):
+def fit(d,obs,k=.99,steps=60,stable=False):
     # Model conditional on the old state. Fit directions, not absolute values.
     b=np.linalg.pinv(d)@np.arctanh(k*obs)
     f=unit(obs)
@@ -40,7 +40,11 @@ def fit(d,obs,k=.99,steps=60):
         deriv=(layer[:,:,:,None,:]*d[None,:,None,:,None]).reshape(len(b),-1,12)
         gram=deriv.transpose(0,2,1)@deriv
         diff=deriv.transpose(0,2,1)@err.reshape(len(b),-1,1)
-        jump=np.linalg.solve(gram+np.eye(12)*pen,diff).reshape(b.shape)
+        damping=pen
+        if stable:
+            # Noisy replies can drive the inferred magnitude close to zero.
+            damping=np.maximum(pen,1.e-12*np.max(abs(gram),axis=(1,2),keepdims=True))
+        jump=np.linalg.solve(gram+np.eye(12)*damping,diff).reshape(b.shape)
         nxt=b-jump
         after=unit(np.tanh(d@nxt))
         take=np.sum((f-after)**2,axis=(1,2))<np.sum(err**2,axis=(1,2))
@@ -80,9 +84,9 @@ def example(pop,context=.75,bits=16):
     return b
 
 
-def decode(mat,obs):
-    first=fit(mat,obs,.995)
-    second=fit(mat,obs,.9)
+def decode(mat,obs,stable=False):
+    first=fit(mat,obs,.995,stable=stable)
+    second=fit(mat,obs,.9,stable=stable)
     def loss(w):
         return np.square(unit(np.tanh(mat@w))-unit(obs)).sum((1,2))
     return np.where((loss(first)<=loss(second))[:,None,None],first,second)
