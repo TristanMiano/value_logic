@@ -1,0 +1,62 @@
+# Reproducing P7-C008
+
+Codex (GPT-6) · [Record](record.md) · [Timing](timing.jsonl) · [Tables](tables/)
+
+Work from the repository root. Use a short, fresh **untracked** output directory. The game banks can take several GB, the stored tables are much smaller. The commands below use one environment with the union of dependencies. On this Windows system CPU Python 3.13.14 had NumPy 2.2.5, SciPy 1.15.3, Numba 0.61.2, pandas 2.3.3 and scikit-learn 1.6.1. Neural experiments used an environment with the same Python and numerical libraries plus PyTorch 2.8.0+cu128 on an RTX 5070. Use the CUDA build for the neural fit and aggregation commands. Exact numerical replication depends on versions and hardware. Table values are rounded for export, never for computing the reported contrasts. Some exported tables include timing. Keep the underlying banks isolated from all other runs.
+
+```powershell
+$r = 'v7/notebook/P7-C008'
+$pr = 'v7/notebook/P7-C007'
+$out = Join-Path $env:TEMP 'c008-replay'
+$env:NUMBA_CACHE_DIR = Join-Path $out 'cache'
+$env:OPENBLAS_NUM_THREADS = '1'
+$env:OMP_NUM_THREADS = '1'
+$env:MKL_NUM_THREADS = '1'
+$env:CUBLAS_WORKSPACE_CONFIG = ':4096:8'
+```
+
+Use [the imported table and interval utilities](../P7-C005/book.py) via [evidence.py](evidence.py). The independent unit and hypothesis families are specified in each plan. The usual estimates are two-sided Bonferroni 95% intervals, Student on block-level means or Clopper–Pearson on event counts. Seeds within a named world, learners within a fit, tasks and actions sharing positions are not independent replications of a new world. No omnibus significance statement across studies. Pilots, diagnostics following a result and analyses outside the named families are exploratory.
+
+## Conditional assignments and correcting prices
+
+[Plan 1](measure_plan.md) · [Plan 2](mend_plan.md) · [Corresponding forecasts](measure.py) · [Independent check](audit_mend.md)
+
+```powershell
+python "$r/dispatch.py" "$out/proof"
+python "$r/berth.py"
+python "$r/measure.py" "$out/m1" 818200 192
+python "$r/mend.py" "$out/m2" 831000 384
+python "$r/audit_mend.py"
+python "$r/substitute.py" "$out/m3"
+```
+
+## School choice and substitution
+
+[Plan 3](missions.md) · [Further theory](monotone.md). The GPU runs can take several minutes. Generation uses the C007 endgame code and identical seed indexing per block and role. Use fresh indices as specified. Each invocation of `clubs.py` audits its entire panel for duplicates modulo board symmetries. Zero observed in all three panels here.
+
+```powershell
+python "$pr/clubs.py" "$out/campus" --sizes 18 --first 82000 --last 82080 --items a b study deeper plain hold --jobs 10
+python "$r/faculty.py" "$out/campus" "$out/m4" 82000 82080
+python "$r/marks.py" "$out/m4" 82000 82080
+python "$r/certificate.py" "$out/campus" "$out/m4" 82000 82080
+python "$r/monotone.py" "$out/m4" 82000 82080
+python "$r/shortlist.py" "$out/m4" 82000 82080
+```
+
+3,338,240 positions. The last two steps pursue implications after the main design. For the exploratory menu counts the benchmarks outside the original menu are the `dual` and `mean` curricula. The `stable` filter uses the observed reliability verdicts on these same samples. Two analysis processes initially reached incomplete output directories and were run again on the complete samples.
+
+## Grading, choice of goals and optimistic forecasts
+
+[Plans 4–5](scope.md) · [Additional check on forecasts](routes.md). Development samples for studies 3–5 were 81800–81803 at size 18, not counted among the fresh blocks.
+
+```powershell
+python "$pr/clubs.py" "$out/scale" --sizes 14 22 --first 84000 --last 84072 --items a b study deeper hold --jobs 10
+python "$r/intensity.py" "$out/scale" "$out/m5" 84000 84072 14 22
+python "$r/returns.py" "$out/m5" 84000 84072 14 22
+python "$r/weights.py" "$out/scale" "$out/m5" 84000 84072 2 14 22
+python "$r/ranking.py"
+python "$r/box.py" "$out/scale" "$out/m5" 84000 84072 14 22
+python "$r/disjoint.py" "$out/scale" 84000 84072 14 22
+```
+
+2,856,960 positions per size. During generation a temporary file for block 84067 at width 22 was missing. Repeated the generator with five workers using cached complete banks, regenerated the absent bank at the identical index and completed the outstanding fits including 84067. No seed filtering or changes of specification. The first exploratory interval calculation on 84000 at width 14 preceded design of the global order test. `power_box` uses all saved fit pairs (multiples of 12), `teacher` indexes `GAMES` in [intensity.py](intensity.py), `aim` 0 or 1 indicates maximizing or minimizing. The `weight` series concerns different constructed judges on the same games. `bits=0` means unrounded odds, not absence of evidence. `target` 1 and 4 are margin and closeness. The path-only error in the [article](../../results/strength.md) is `error + added * (direct_new - new)` per block.
