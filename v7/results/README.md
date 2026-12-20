@@ -2,6 +2,21 @@
 
 **Current answer.** Opponents can acquire a costly interest in the same outcome, and sometimes in preserving the disposition to choose it. Whether they do depends on what their experience distinguishes, which revisions they can consider and who decides. They can agree about which fact should be taught and disagree about who should teach it. Stronger agreement, more accurate beliefs and greater fidelity to original goals can move in different directions.
 
+## P7-C007 · Do agents spontaneously distinguish ends from means?
+
+**[Read the answer](emergence.md)** · [Assessment of all eight questions](../notebook/P7-C007/assessment.md) · [Record](../notebook/P7-C007/record.md) · [26 designs and reproduction](../notebook/P7-C007/reproduce.md) · [Sensitivity](../notebook/P7-C007/sensitivity.md) · [Handoff](../notebook/P7-C007/handoff.md)
+
+Which judgment can be a standard depends on how the world changes. Even a computation doing valuable work can support opposite judgments on a future choice. Different demands on the same learner determine which judgment becomes protected.
+
+| Question | Evidence |
+|---|---|
+| Which distinctions become independently revisable? | [Parental decisions and messages](provision.md), [interventions and paid reminders](unasked.md), [neural rankings and missing uses](hidden_ranking.md) |
+| Which apparent ends survive scrutiny? | [Persistent bids](islands.md), [reversed influence on successors](reverse_vote.md), [common grades and profiles](grades.md) |
+| What should learners with opposing goals learn? | [Timing](announcement.md), [conditional teachers and stability](conditional_school.md), [uncertainty about goals](weak_message.md) |
+| What will they shield and what will they ask? | [Evolved lessons](two_bids.md), [changes of control and rediscovery](exchange_control.md), [inquiry](ask.md) |
+| Can the judgment of a successor teach today's agent? | [Pricing authority](certificates.md), [learning unknown prices](learning_prices.md), [prediction before closure](before_closure.md) |
+| What remains when the old pressure disappears? | [Hierarchies and alternatives](competing_orders.md), [descendants, reversal and causal use](descendants.md) |
+
 ## P7-C006 · Does intelligence need terminal values?
 
 **[Read the answer](terminality.md)** · [Assessment of all eight questions](../notebook/P7-C006/assessment.md) · [Experiment record](../notebook/P7-C006/record.md) · [40 study designs, data and commands](../notebook/P7-C006/reproduce.md) · [Handoff](../notebook/P7-C006/handoff.md)

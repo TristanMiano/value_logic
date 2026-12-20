@@ -17,7 +17,7 @@ This follows from the update itself. For any fixed $`h`$ the internal vectors at
 **But even all choices on both active markets need not suffice.** Take a memoryless agent with $`C=0`$ and endpoint weights
 $`w(1)=u(1,1,1,0)`$, $`w(-1)=v(1,-1,-1,0)`$.
 Every positive $`u,v<1`$ gives exactly the same choices on all active bundles, for all histories and all harbor prices. The agent exists by interpolating the inverse activations. With $`u=.99,v=.45`$ the weight on the physical shell at zero is
-$`\tanh((\operatorname{atanh} u-\operatorname{atanh} v)/2)>.79`$.
+$`\tanh((\mathrm{atanh} u-\mathrm{atanh} v)/2)>.79`$.
 Its food weight is positive and below one. Interchanging the two scales reverses its bid for the shell. Even perfect compliance with equal pricing of the two assets does not solve this problem.
 
 ## Recovering useful approximations

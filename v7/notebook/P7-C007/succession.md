@@ -17,7 +17,7 @@ b=\frac{w_S-w_B}{w_F}.
 Choose the first for $`b>p`$. With a fee drawn uniformly on $`[-A,A]`$, $`A>0`$, and $`|g|\le A`$, expected shortfall from choosing correctly is
 
 ```math
-\frac{(\operatorname{clip}_{[-A,A]} b-g)^2}{2A}.
+\frac{(\mathrm{clip}_{[-A,A]} b-g)^2}{2A}.
 ```
 
 **Proof.** Only the interval between the clipped bid and $`g`$ incurs mistakes. Integrate the loss $`2|g-p|`$ with density $`1/(2A)`$. In particular at $`g=0`$ a distribution of real fees selects for consistency. Free appointments put **no** pressure on this difference. Fees permanently set above plausible disagreements can do little better. Replacing the physical quantities by certificates and any premium yields just competing food totals, which can also give no direct pressure on the price difference. If the only fees are a fair pair $`\pm A`$ with $`A>|g|`$, every interior bid is optimal.

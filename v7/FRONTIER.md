@@ -1,5 +1,21 @@
 # Phase 7 · Open questions
 
+[P7-C007 answer](results/emergence.md) · [Assessment and self-reviews](notebook/P7-C007/assessment.md) · [Restart and alternatives](notebook/P7-C007/handoff.md)
+
+**After P7-C007, REPEAT recommended. No recurrence active.** A standard can emerge and a changing world can determine which judgment fills that role. The next major uncertainty is what an agent would preserve after learning how to replace the service.
+
+| Frontier | What changed | Next discriminating observation |
+|---|---|---|
+| Independent standards | [Unique ranking, unique map and no independent part](results/provision.md) attained under similar levels of competence. | Learn the interventions themselves. Does a predictive hierarchy reappear at an affordable accuracy after the exact division fails? |
+| Who chooses which capability survives? | [A bid can become memory](results/descendants.md) with an arbitrary sign in deployed trade. | At equal current service, sell the old price separately from memory. Compare demand at known zero versus positive future use. |
+| Which teaching rewards deserve support? | [Conditional teachers](results/conditional_school.md) help on new boards. Tactical baselines compete, and a [change of control](results/exchange_control.md) can reverse a protected lesson. | Try a new game and self-selected lessons, give competing pupils exit and measure full training costs. Repeat independent all-layer stability tests. |
+| Evolution and active inquiry | [Separate questions](results/ask.md) appear without channel labels. [Judging delegates](results/learning_prices.md) teaches missing trade. | Permit independent proposals, direct swaps and commitment to inquiry at a price. Vary who owns the institution and the evidence. |
+| How much of the pattern is predictable? | [A profile beats a grade](results/grades.md) for some payments. [Compressed hierarchies](results/competing_orders.md) can nearly tie cycles. | Compare within-agent forecasts on paid, feasible changes outside the original market, with an independently specified single long-term objective. |
+
+**Signed self-review · Codex (GPT-6) · December 19, 2026 Pacific.** AIM_BALANCE preserves the unique cases, interdependence and effective single-objective controls together. EXPLORATION_MODE carries the failed joint forecast forward into a test of deliberate preservation. See [the full reviews](notebook/P7-C007/assessment.md).
+
+## Through C006 · earlier frontier
+
 [P7-C006 answer](results/terminality.md) · [Assessment and self-reviews](notebook/P7-C006/assessment.md) · [Restart and alternatives](notebook/P7-C006/handoff.md)
 
 **After P7-C006, REPEAT recommended. No recurrence active.** Pressure can favor keeping one judge for outcomes and another for how to obtain them. An additional experience can be worth buying even after the relevant fact is known. Do agents themselves acquire and maintain the power to make that distinction?

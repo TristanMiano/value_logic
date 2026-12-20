@@ -6,7 +6,7 @@ Suppose a shell and a pot both trade for one day's ration. An inhabitant who exc
 
 ## Proposition 63 · A price for pooling
 
-Consider choices of one of $`x,-x`$ with $`x`$ uniform on the unit sphere in $`d\ge 2`$ dimensions, independent of the current state. Credits are relative to an endowment. Evaluate one decision by external return $`v\cdot x`$. Read a controller's choice by $`A_w(x)=x\,\operatorname{sign}(w\cdot x)`$, $`w\ne0`$. Hold the continuation and the information at the time of choice fixed. If $`v`$ is uncertain, replace it here by its conditional mean $`m`$. For any linear subspace $`S`$ of permitted valuations of dimension at least one,
+Consider choices of one of $`x,-x`$ with $`x`$ uniform on the unit sphere in $`d\ge 2`$ dimensions, independent of the current state. Credits are relative to an endowment. Evaluate one decision by external return $`v\cdot x`$. Read a controller's choice by $`A_w(x)=x\,\mathrm{sign}(w\cdot x)`$, $`w\ne0`$. Hold the continuation and the information at the time of choice fixed. If $`v`$ is uncertain, replace it here by its conditional mean $`m`$. For any linear subspace $`S`$ of permitted valuations of dimension at least one,
 
 ```math
 \begin{aligned}

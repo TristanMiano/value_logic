@@ -44,7 +44,7 @@ Indeed the independent multipliers along the realized ancestral path have expect
 After removal, try one quote for a physical shell against food. Let $`t`$ be its bid in food, $`\bar t`$ that bid clipped to $`[-1,1]`$, and $`h`$ the actual net contribution of a shell. Offer either side of a swap at a uniform signed fee $`p\in[-1,1]`$. Under positive food weight the agent selects the side giving $`h-p`$ when $`t>p`$ and the opposite side otherwise. Direct integration gives
 
 ```math
-\mathbb E[\operatorname{sgn}(t-p)(h-p)]
+\mathbb E[\mathrm{sgn}(t-p)(h-p)]
 =h\bar t+\tfrac12(1-\bar t^2).
 ```
 

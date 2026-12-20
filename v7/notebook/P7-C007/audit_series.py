@@ -36,7 +36,7 @@ def run():
         assert set(panel[0])=={'index',*(row['test'] for row in data)}
         assert len(set(row['index'] for row in panel))==len(panel)
         panels.append((family,data,panel))
-    assert len(panels)==27
+    assert len(panels)==28
     total=sum(len(a) for _,a,_ in panels)
     hist=[]
     for family,data,panel in panels:
@@ -63,7 +63,7 @@ def run():
                              wide_low=lo,wide_high=hi,wide=clears(lo,hi)))
     print('Recomputed',total,'contrasts from',len(panels),'families')
     print('Constant paired tests',[(r['family'],r['test']) for r in hist if r['flat']])
-    assert total==1064
+    assert total==1094
     return hist
 
 

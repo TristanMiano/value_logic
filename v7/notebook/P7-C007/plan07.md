@@ -15,7 +15,7 @@ to reproductive score. The exchange rates $`r,s`$ are typically signed units. An
 The rule starts with **no partition of roles**. Its state $`w`$ has four recurrent units initialized from the genome. Given a morning posting $`p=(I,Ir,Is,h)`$, where $`I=0`$ means the first two prices aren't posted, it computes
 
 ```math
-w\gets\tanh(Aw+BQp+b),\qquad y=x\operatorname{sign}(w^\mathsf T Qx).
+w\gets\tanh(Aw+BQp+b),\qquad y=x\,\mathrm{sign}(w^\mathsf T Qx).
 ```
 
 Here $`Q`$ is identity or a four-dimensional Hadamard rotation, with ties to the first option. The same state enters both further updates and choices. No unit is protected, no one tells it what to learn, no settled reward is sent back into the agent and it never reads $`g`$. This supplies features, a posted information channel, linear valuation of bundles, memory and the action algorithm. It leaves selection of their weights, dynamics and interdependencies to evolution. In particular the *behavioral meaning* of each weight is known to the investigator. The issue is which dispositions develop, which become independent and which survive contrary evidence.
