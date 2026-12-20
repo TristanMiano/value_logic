@@ -1,0 +1,19 @@
+# What could have been predicted before the market closed?
+
+P7-C007 · Codex (GPT-6) · [Limits of identification](veiled.md) · [Probe](forecast_gap.py) · [Populations](detect.py) · [Tests](detection_tests.py)
+
+The traders expose something like an end when opportunities disappear or reverse. Does knowing that a system has internal judgments make that response predictable beyond what we can learn from the actions? Try to predict the physical price, offer choices and willingness to pay after the change **without ever inquiring at a low shell price**. An obvious problem is saturation. Looking nearly indifferent between assets in the active market can conceal very different judgments when the rate changes.
+
+## The test
+
+Use an earlier pressure, the port price, to identify what varies with the shell market. Start each generation-1,200 champion at eight days of +1, harbor price ±.75, all posted. Use independent copies of that state for questions. Vary today's harbor price from −1.5 to +1.5 in nine equally spaced steps and shell rate over ±1. Ask only which offer is preferred, with no access to the output strength for the behavioral method.
+
+For each of the 18 combinations, find the signs of four coordinates in the known sensory basis by four comparisons, the strongest by another three and all prices relative to that signed anchor by three binary searches to half-width $`2^{-m}`$. Use $`m=7,11,16`$. This is up to 990 useful binary choices for the most precise test per history. Code also computes a redundant comparison column on the winning coordinate to simplify vectorization. Check equivalence to direct rounding. No observation noise beyond this resolution. Access to copied histories, public coding of the goods and the known update family are meaningful assumptions.
+
+Fit a conditional tanh model **only to normalized directions** as a function of rate and port price with free coefficients for each unit ([Proposition 91](veiled.md)). Sixty damped Gauss–Newton iterations from each of two starts. Choose by active fit. Compare linear interpolation of the exact unit-length responses at the matching port only, fixing the missing endpoint scales at .995 maximum absolute activation and interpolating before the nonlinearity (`alone`, 16 bits, also `naive` at 18), and reading actual internal valuations at the two endpoints then interpolating as prescribed by the model. This last reader has no need to vary the port. Forecast today's judgments when only the shell rate changes to zero or −.25. These differ from the earlier true-price tests. The target is the **player**, including costly mistakes.
+
+Score predictions of physical bids within .05 food (both quoted and predicted prices clipped to [−2,2], failures on nonpositive food), decisions to pay .35 for a shell, and this same purchase combined with the relative fee test and certificate within .20 of the true rate. This last test uses the clipped bids. Also compute [the probability of disagreement](prices.md) on uniform trades. For thresholds require success on both prices and both port histories within each independent island. Measures labeled `good` average over individual prices and histories.
+
+## Prospective scope
+
+Developed on 40 histories per condition at 4250. Looked at resolution including high precision beyond 16 and the sensitivity to the starting scale. [Final pilot](tables/resolution0.csv) verified choice-only replay. Use new organisms at 4850 trained as in [study 19](plan19.md), 256 paired histories in each of seven conditions. [38 contrasts](detection_tests.py) with 95% Bonferroni intervals (paired Student or exact binary). Predict high rates of accurate prices and decisions from 16 bits, losses against internal access at lower resolution and gains over both behavioral alternatives in the key settings. Outright failure is possible even with full access to all active choices. This approach relies on controlled interventions, not passive observation.
