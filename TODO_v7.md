@@ -4,7 +4,7 @@ Every task closes with signed reviews of [aim balance §6](v4/AIM_BALANCE.md#6-e
 
 **When agents with different beginnings and purposes develop independently, do their judgments about what is worth caring about become more alike? What do they come to value, why, and how does the answer change with the world and the capacities of the agent?**
 
-- [ ] **P7 · The empirical convergence of values.** One continuing investigation toward one integrated paper. **[P7-C007 complete · REPEAT recommended](v7/notebook/P7-C007/record.md)** · [Clock](v7/notebook/P7-C007/timing.jsonl) · [Assessment and both reviews](v7/notebook/P7-C007/assessment.md) · [Next investigation](v7/notebook/P7-C007/handoff.md) · [Continuation procedure](v7/CONTINUE.md) · [Frontier](v7/FRONTIER.md) · [Claims and evidence](v7/results/README.md)
+- [ ] **P7 · The empirical convergence of values.** One continuing investigation toward one integrated paper. **[P7-C008 in progress](v7/notebook/P7-C008/record.md)** · [Clock](v7/notebook/P7-C008/timing.jsonl) · [Prior assessment and both reviews](v7/notebook/P7-C007/assessment.md) · [Handoff received](v7/notebook/P7-C007/handoff.md) · [Continuation procedure](v7/CONTINUE.md) · [Frontier](v7/FRONTIER.md) · [Claims and evidence](v7/results/README.md)
 
 [Charter](v4/CHARTER.md) · [Aim balance](v4/AIM_BALANCE.md) · [Exploration](v4/EXPLORATION_MODE.md) · [Original plan](v7/PLAN.md) · [Full experimental brief](v7/EXPERIMENTS.md) · [Phase 6 handoff](v6/report/assessment.md)
 
@@ -35,7 +35,7 @@ Use the same panel where feasible for [advice, criticism and authority](v7/EXPER
 
 ## Decisions and depth
 
-Every authorized round normally has **240 engaged research minutes**. Aim for roughly 85–90% empirical research under Tristan’s C004 direction. Use the [procedure](v7/CONTINUE.md) and the [full proposal](v7/EXPERIMENTS.md#how-each-recurrence-adds-evidence). Each new round must say what will deepen, how its observations might change the strongest answer, and which independent alternative or surprising lead to explore. Each closes with measured progress, remaining questions and a separate publication assessment and research frontier. Preserve the earlier evidence and decisions.
+Every authorized round normally has **240 engaged research minutes**. Tristan lifted the C004 fraction in C008. Choose the mix of theory, conceptual investigation, literature and experimentation by the questions. Keep empirical grounding wherever useful. Use the [procedure](v7/CONTINUE.md) and the [full proposal](v7/EXPERIMENTS.md#how-each-recurrence-adds-evidence). Each new round must say what will deepen, how its observations might change the strongest answer, and which independent alternative or surprising lead to explore. Each closes with measured progress, remaining questions and a separate publication assessment and research frontier. Preserve the earlier evidence and decisions.
 
 **Default to continued investigation while important answers are thin.** Recommend synthesis conservatively, when every standing question has a strong, intelligible answer at a stated scope and their connections support one paper. A well-tested conditional answer or a characterized boundary with a serious constructive test can be strong. A compelling example, high numerical scores or elapsed time alone cannot decide. Distinguish an early defensible paper claim from readiness to synthesize the whole phase, and both from exhaustion of the research. Only Tristan can authorize another round, synthesis, closure or redirection.
 
