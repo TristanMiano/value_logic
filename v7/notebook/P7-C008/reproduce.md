@@ -60,3 +60,15 @@ python "$r/disjoint.py" "$out/scale" 84000 84072 14 22
 ```
 
 2,856,960 positions per size. During generation a temporary file for block 84067 at width 22 was missing. Repeated the generator with five workers using cached complete banks, regenerated the absent bank at the identical index and completed the outstanding fits including 84067. No seed filtering or changes of specification. The first exploratory interval calculation on 84000 at width 14 preceded design of the global order test. `power_box` uses all saved fit pairs (multiples of 12), `teacher` indexes `GAMES` in [intensity.py](intensity.py), `aim` 0 or 1 indicates maximizing or minimizing. The `weight` series concerns different constructed judges on the same games. `bits=0` means unrounded odds, not absence of evidence. `target` 1 and 4 are margin and closeness. The path-only error in the [article](../../results/strength.md) is `error + added * (direct_new - new)` per block.
+
+## Deferral and sale of a judgment
+
+```powershell
+python "$r/budget.py" "$out/m6"
+python "$r/streaks.py" "$out/m6"
+python "$r/release.py" "$out/m6"
+```
+
+[Budget](tables/budget.csv) reports maximum absolute differences between stationary flow, stopping and endpoint LP answers by family. The count `finite` means a strictly positive lower bound with zero erasure. `rise` and `fail` count a strictly increased feasible lower bound and infeasibility at .1 erasure. Also 840 one-market tests against the explicit formula, [examples](tables/budget_shell.csv). [Streaks](tables/budget_streaks.csv) includes the forecast two-market case. Discounted least-charge test versus unrestricted LP on 360 additional processes gave 217 feasible, 143 infeasible and maximum difference on feasible cases below $`10^{-9}`$. These checks also reconstruct the transition probabilities and reprice both private endpoints.
+
+[Release](tables/release.csv) checks every vector in $`\{-1,0,1,2\}^4`$ for each of 729 integer graphs with link weights 0, 1, 2, plus 500 sums of capped counts. Feasible means the reference plan is optimal. Group by identical interaction costs within each problem and individual price table. Check exact identity of every joint price, every largest response and the direct totals by level within each group. Also check every minimum compensation, and the partition construction where Proposition 130 applies. Of 152,985 feasible graph vectors, 122,737 had alternatives in that grid, versus 142 of 127,552 for the second construction. This is test coverage, **not** a prevalence estimate. Exploratory graph searches before the proof looked at 3,000 random instances per size, three to seven vertices. All finite checks are separate from the performance of actual learners.
