@@ -36,7 +36,7 @@ def run():
         assert set(panel[0])=={'index',*(row['test'] for row in data)}
         assert len(set(row['index'] for row in panel))==len(panel)
         panels.append((family,data,panel))
-    assert len(panels)==26
+    assert len(panels)==27
     total=sum(len(a) for _,a,_ in panels)
     hist=[]
     for family,data,panel in panels:
@@ -53,11 +53,17 @@ def run():
             lo,hi=interval(x,total,r['method'])
             fixed=int(r['method']=='paired' and np.ptp(x)<1.e-10)
             oriented=(1 if r['direction']=='>' else -1)*(x-float(r['target']))
+            # Sensitivity for the probability that the paired observation
+            # itself clears the target. A new estimand, distinct from its mean.
+            hit=oriented>0
+            gl,gu=interval(hit.astype(float),total,'binomial')
             hist.append(dict(family=family,test=tag,original=clears(a,b),flat=fixed,
-                             fraction=np.mean(oriented>0),median=np.median(x),
+                             n=len(x),count=sum(map(int,hit)),fraction=np.mean(hit),
+                             frac_low=gl,frac_high=gu,median=np.median(x),
                              wide_low=lo,wide_high=hi,wide=clears(lo,hi)))
     print('Recomputed',total,'contrasts from',len(panels),'families')
     print('Constant paired tests',[(r['family'],r['test']) for r in hist if r['flat']])
+    assert total==1064
     return hist
 
 
@@ -73,3 +79,13 @@ if __name__=='__main__':
             for row in rows:
                 out.writerow({k:format(x,'.10g') if isinstance(x,(float,np.floating)) else x
                               for k,x in row.items()})
+    else:
+        saved=read(HOME/'sensitivity.csv')
+        assert len(saved)==len(rows)
+        for calc,stored in zip(rows,saved):
+            for key,val in calc.items():
+                if key in ('family','test'):
+                    assert stored[key]==val
+                else:
+                    np.testing.assert_allclose(float(stored[key]),val,atol=1.e-7,rtol=1.e-7)
+        print('Verified sensitivity table')
