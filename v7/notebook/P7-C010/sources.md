@@ -11,3 +11,13 @@ In the [port](helm.md) there are *two* physically distinguishable purchases. We 
 ## Who chooses the next standard?
 
 [Sorg, Singh & Lewis](https://public.websites.umich.edu/~rickl/pubs/sorg-singh-lewis-2010-icml.pdf) explicitly optimize internal rewards to improve bounded learners' attainment of an external objective. [Everitt et al.](https://arxiv.org/abs/1605.03142) analyze rational self-modification including the role of using current utility to evaluate future outcomes. [C009's comparison](../P7-C009/sources.md) discusses acquisition of conditioned reward, the use of new actions and the problem of devaluation transfer. These precedents set a harder question than whether a useful signal is learned, or whether an optimizer can pay to keep it. Which choices survive informed reallocation of the power to review the signal after the old need for it has gone?
+
+
+
+## What can the same action prices teach?
+
+[Ng, Harada & Russell](https://aima.cs.berkeley.edu/~russell/papers/icml99-shaping.pdf) establish policy invariance under potential-based shaping in MDPs. An additive board constant in a one-decision problem requires only subtraction to see why it preserves even cardinal bids. [Wang et al.](https://proceedings.mlr.press/v48/wangf16.pdf) separate a value stream from a mean-centered advantage stream and examine learning when many actions have similar value. [Raileanu & Fergus](https://proceedings.mlr.press/v139/raileanu21a.html) already propose that sharing a representation with the value function can impair generalization. Their decoupled policy learns advantages. [Lehnert et al.](https://arxiv.org/abs/1901.11437) investigate the transfer of reward-predictive representations. The choice of value or advantage and the hypothesis that this affects generalization have serious precedent.
+
+Here [exact turn rules](hex/practice.md) let us fix **all** willingness to pay for moves within a given starting position and continuation law, while varying the score. We ask which information a new party with different interests can profitably read from the hidden representation, measuring reversals across control rules, subjects and stages. The independent [alignment](https://proceedings.mlr.press/v97/kornblith19a.html) comparison uses U-centered linear kernels and [checks](hex/checkschools.py) the fast formula against the hollowed full matrices. Ratios of unbiased estimates need not be unbiased. High alignment can reflect shared architecture or common simple jobs. It cannot stand in for agreement on paid decisions.
+
+**Review.** Strong precedents constrain the level of the possible contribution. The [assessment](assessment.md) evaluates the new tests, compares positive and adverse cases and records both round reviews.
