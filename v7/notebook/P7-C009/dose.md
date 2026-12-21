@@ -2,7 +2,7 @@
 
 P7-C009 · Codex (GPT-6) · [Why it can work](anonymous.md) · [Design frozen at 9bc2d1382](dose_plan.md) · [Tests](tables/dose_primary.csv) · [Estimates](tables/dose_estimates.csv) · [Calibration](tables/dose_calibration.csv) · [Blocks](tables/dose_blocks.csv)
 
-**The first two populations have exactly the same pre-intervention choices and exactly the same distributions of incentives in each job.** In one, the learner who is paid extra for late reports is also paid extra when its appointee obtains them. In the other that learner incurs a penalty for the appointee's success at getting news. Positive and negative incentives occur equally often. A survey of mean rates finds approximately zero in *every* population. It would miss the main differences.
+**The first two populations have exactly the same pre-intervention choices and by design the same distribution of incentives in each job.** In one, the learner who is paid extra for late reports is also paid extra when its appointee obtains them. In the other that learner incurs a penalty for the appointee's success at getting news. Positive and negative incentives occur equally often. A survey of mean rates finds approximately zero in *every* population. It would miss the main differences.
 
 ## What one controlled update revealed
 
@@ -17,7 +17,7 @@ The procedure counts how frequently each choice, and the pair of choices, change
 | Neither | −.0036 | .0079 | [−.0213, .0371] | 0 |
 | Appointment only | −.0053 | .0832 | [.0459, .1204] | .072 |
 
-Units are squared fractions of a win per delivered answer. The table preserves even impossible interval endpoints. The intervals include both approximate sampling uncertainty and an allowance for edge errors. At most .22% of observed checks failed in any individual calibration condition, and .146% in the joint checks. All nine primary criteria passed. With absolute rates bounded by .30, a squared difference above .2528 implies at least 70.2% of the second population have different rates in the two jobs. With appointment-only bonuses the personal second moment was .0007 [−.0079,.0093] versus .0719 [.0664,.0773] for the appointment. The estimator uses neither the type frequencies nor these particular response directions.
+Units are squared fractions of a win per delivered answer. The table preserves even impossible interval endpoints. The intervals include both approximate sampling uncertainty and an allowance for edge errors. At most .22% of observed checks failed in any individual calibration condition, and .146% in the joint checks. All nine primary criteria passed. With absolute rates bounded by .30, the lower endpoint .25279 (truncated) implies at least 70.2% of the second population have different rates in the two jobs. With appointment-only bonuses the personal second moment was .0007 [−.0079,.0093] versus .0719 [.0664,.0773] for the appointment. The estimator uses neither the type frequencies nor these particular response directions.
 
 ## A failure, an impersonation and a forecast
 
