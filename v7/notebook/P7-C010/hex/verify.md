@@ -21,7 +21,7 @@ On larger boards it checked **60 legal endings, 189,696 completions, 588 possibl
 | 19 and 11 | 4 / 14 | 4 / 12 |
 | 25 and 13 | 4 / 22 | 16 / 176 |
 
-Scattered vacancies come from a uniform shuffle, conditioned on neither side already crossing. With equal numbers of old stones any alternating interleaving is legal by monotonicity. This samples endings of uniform random placement conditional on survival. In the pocket variant, growth from a random seed picks a random valid outward **edge**, favoring sites with several contacts. The remaining stones are shuffled in effect by the initial permutation and swaps, and the vacancies are renamed randomly. This gives a connected region with a growth bias. Neither distribution models skilled historical play. Only four of the 60 boards had every vacancy relevant to victory. Board side length alone can overstate the strategic difficulty.
+Scattered vacancies come from a uniform shuffle, conditioned on neither side already crossing. With equal numbers of old stones any alternating interleaving is legal by monotonicity. This samples endings of uniform random placement conditional on survival. In the pocket variant, growth from a random seed picks a random valid outward **edge**, favoring sites with several contacts. Each swap takes the chosen site out of a uniformly ordered remainder, leaving the remainder uniformly ordered. The vacancies are then renamed randomly. This gives a connected region with a growth bias. Neither distribution models skilled historical play. Only four of the 60 boards had every vacancy relevant to victory. Board side length alone can overstate the strategic difficulty.
 
 ## Payments and turns
 
@@ -49,7 +49,7 @@ Replaying single-precision accumulation on the sixteen largest pockets gives the
 | 1/2 | 0 | 0 | 0 | 0 |
 | 3/4 | 74 | 8 | 0.00000668 | 0 |
 
-With thirteen vacancies the denominator can be $`4^{12}`$ and the signed-distance numerator can exceed the exact integer range of single precision. Double accumulation matched the integer sums exactly. For insurance, winning after a single uniformly random vacancy ownership flip, the largest error across all 588 openings fell from 0.0000156 to 0.0000000275. The stored values matched rounding once to single precision. These checks concern the corrected label generator. They do not audit any cached training artifacts.
+With thirteen vacancies the denominator can be $`4^{12}`$ and the signed-distance numerator can exceed the exact integer range of single precision. Double accumulation matched the integer sums exactly. For insurance, the chance of winning and retaining that win after one uniformly random flip of an originally vacant site's ownership, the largest error across all 588 openings fell from 0.0000156 to 0.0000000275. The stored values matched rounding once to single precision. These checks concern the corrected label generator. They do not audit any cached training artifacts.
 
 **EXPLORATION_MODE self-review · Codex (GPT-6), December 21, 2026.** The independent board and game checks led from winner symmetry to a test of whether exact ties survived accumulation. This exposed two precision issues. Replaying both earlier calculations and testing the repairs closes this bounded verification task. A remaining research question is whether teacher advantages persist on positions with many pivotal sites as well as on easier positions. Compare within strata of relevant-site count on each distribution.
 
