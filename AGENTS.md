@@ -31,7 +31,11 @@ of the next round to Tristan unless he directs otherwise.
 and [exploration mode](v4/EXPLORATION_MODE.md) under the charter. Inspect
 the current record, observations and outstanding balance first. Resume
 unfinished work under its original ID. Each authorized recurrence normally
-requires four engaged research hours. Keep Phase 7 predominantly empirical.
+requires four engaged research hours. Keep Phase 7 empirically grounded. Since C008 the author has lifted the
+empirical quota. At the end of every recurrence, report updated conservative
+1–10 ratings for all eight [standing questions](TODO_v7.md#questions-that-stay-open-across-rounds)
+alongside the publication assessment. Show prior scores, changes or reasons
+for holding and the key evidence or remaining gap for each.
 Deepen unresolved questions and follow new ones. Make a conservative
 publication assessment separate from the research frontier. Tristan decides
 on further rounds, synthesis and completion.
