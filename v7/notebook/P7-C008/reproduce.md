@@ -158,3 +158,12 @@ python "$r/audit_guide.py" "$out/m14"
 Use CPU with at least six Numba threads. [Study 12](../../results/guide.md) · [Scalar design](guide_plan.md) and [13 comparisons](tables/guide_tests.csv) · [Binary design](duel_plan.md) and [nine comparisons](tables/duel_tests.csv). The final scale comparison requires both bounds inside ±.10, check both printed results. Raw contrast entries [here](tables/guide_tests_units.csv) and [here](tables/duel_tests_units.csv). In [effort](tables/guide.csv) and [binary](tables/duel.csv) divide total cases or comparisons by the number of letters to get `per`. A comparison evaluates **both** plans. The guide is private to the clerk, so these are counts normalized by vocabulary size, not separately labeled demonstrations of each letter. Development on sizes 16, 32, 64 used 99000–99015 in the scalar study only. No tuning on the binary arm.
 
 [First](tables/guide_transfer.csv) and [second](tables/duel_transfer.csv) buyers pay .12 of all possible checks if adopting once per evaluation. All cost magnitudes in the transfer tables are fractions of $`n^2`$. Gross is the benefit of adopting before the fee, net includes the fee and nonadoption, new language is unannounced after adoption. [Audit](audit_guide.py) checked 8,512 signs by explicitly searching a proposal at a time and 10,076 verdict orders against the transfer formula. The [analytic expected savings](tables/guide_analytic.csv) at the learned fractions agree with the 12 corresponding empirical gross savings within .00087. No exact matching of simulations and expectations is required. The new buyer can already decide correctly. Its only reason for purchasing a lesson here is reduction of future checking costs.
+
+
+## Permanent plans · Exact check
+
+```powershell
+python "$r/automata.py" "$out/automata.csv"
+```
+
+[Propositions 176 and 177](persistence.md) · [All 46,916 labeled tables for sizes 1 to 3](tables/automata.csv), initial state 0. Standard library. Assertions check coverage and distinguishing periods, whether a continuation satisfying a recurrence condition exists versus whether fair bits attain it in every closed class, and all explicit lower witnesses against periods through twice their size bound. The invariant-language test uses the reachable pairs of machine states as starting pairs for two readings of the same suffix, not a sample of finite traces. The executable comparisons are exact checks of the proof on small systems, with no earmarked fresh empirical contrasts.
