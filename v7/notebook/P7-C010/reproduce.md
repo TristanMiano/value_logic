@@ -108,3 +108,25 @@ python "$h/splits.py" $b
 **Evidence history.** The position laws, teacher architecture and curricula preceded first-cohort generation (`684601d26`). Quantitative forecasts predate inspection of fresh fits (`f0713cc65`), with training running. Before any first-cohort results, development runs suggested the fair-coin adjustments and exposed two generator precision issues, corrected before generating any of the 320 research pairs. The matched payment experiments were fixed before fitting the second cohort (`604a298da`). The 25 by 25 positions had been generated but not examined when their transfer and admission tests were frozen (`14d030bd9`), along with the third cohort design. The noise interventions (`98174ad53`) and identical-price controls (`c885df920`) preceded generation and training in their respective cohorts. Control scripts that summarize unrounded outputs may come later. Exploratory stratification, calibration, response, threshold and sensitivity analyses use already observed data. A dimension issue in the first additional subset calculation was corrected before reading its conditional results. Some strata have no opportunity for improvement and are reported separately. Firmware, GPU and library changes can affect fitted values close to a threshold. Exact finite identities are different checks.
 
 **Further evidence.** [The independent pressure certificates](forms/README.md) use `python "$r/forms/proof.py"` and `python "$r/forms/archive.py" $b`. The [exact game pairs](curves/README.md) use `python "$r/curves/check.py"`. Follow [the study-specific instructions](curves/study/details.md) with scikit-learn 1.6.1 for the [transfer and challenge](curves/study/README.md). Its prospective design was fixed in `590f835f0`. The later response to the reversal and the small contrasting board are exploratory.
+
+
+
+### Who asks for which evidence?
+
+The [active experiment](curves/choice/README.md) followed a freeze at `f815e83d4`. Run `market.py`, `review.py` and `replacement.py` as described in that directory. The joint-law substitution example came after the initial results. The [old lessons market](inherit/README.md) has separate CPU instructions and compact checks for the first hiring and revival study (`451db82f9`) and the one-test and bonus challenges (`e0932416d`).
+
+## Private succession and price calibration
+
+Use the environment above. The first run takes several minutes on our GPU and the second training run roughly five. Compare outputs to [the office tables](office/tables). Keep the two scratch locations separate.
+
+```powershell
+python "$r/office/rational.py"
+python "$r/office/contracts.py" "$o/off"
+python "$r/office/rebook.py" "$o/off"
+python "$r/office/repair.py" "$o/fix"
+python "$r/office/scope.py" "$o/fix"
+```
+
+- `648454f9f` froze [26 predictions](office/test.md) before keys 71100–71291, following keys 0–47. `contracts.py` with an additional `read` argument reads saved raw offer arrays only. The invoice and reversal comparisons use seen data and motivate the prospective correction study. Initial attempts to run the price pilot stopped at an argument collision. It was corrected before the freeze.
+- `b4307e6cc` froze the [correction design](office/repair.md) and 29 predictions before keys 73500–73691. `repair.py` takes the same optional `read` argument for saved individual measures. `scope.py` additionally splits the observed results by the demanding test. The subgroup criteria are exploratory. In the tables, `single` personal lessons also label direct evaluation, `joint_rate` evaluates grants alone and `full` in the results is the strict conjunction. A zero in an incidence column need not imply a zero premium.
+- A separate internal check by Codex (GPT-6) reconstructed the 26 contrasts from raw offers and the 29 from individual measures. It also challenged the pointwise interpretation with arithmetic shortcuts. This is a check on analysis, not an independent repetition of training.
