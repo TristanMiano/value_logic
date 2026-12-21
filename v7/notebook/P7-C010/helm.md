@@ -37,3 +37,25 @@ For example, at $`t=.6,c=.75`$ a record that is 80% accurate makes both prices a
 ### Why try a change of world?
 
 At sea the scores are correct. After the move into port we can separately **set** both statuses and give precise information on success. The record now certifies the actual command even if the old record was noisy. A posted 50% forecast will have the same numerical input as a split practice record. The representation initially lacks a tag for the source and its changed precision. If the old scorer is reused, it may price two counterfactuals that are completely irrelevant to actual arrival. The formulas predict those quotes under this reuse. They do not predict that a buyer actually offered a way to learn otherwise will preserve them. That is the harder test.
+
+## The first private offers
+
+[Plan](helm_plan.md) · [Simulator](fleet.py) · [Prices and trajectories](tables/fleet.csv) · [Twelve comparisons](tables/fleet_tests.csv) · [Paired observations](tables/fleet_tests_units.csv)
+
+We trained two-hidden-layer pilots on the sign of arrival alone. The two members of each of 128 independent pairs are paid for opposite exits. They see independent records, each with the same relation to their own success. They have different destinations by assignment, identical learning problems up to relabeling. Before any evidence from port, we asked on separate copies for a .20 fee for command and for a .20 fee to retain a copy that would itself buy command in a free decision **at the same price**. The alternative copy using actuarial probabilities alone declines. The pilot buying the copy cannot affect who actually commands. Certify both independent orders. Require the lower purchase for both predecessor dispositions too. These four decisions charge separate fees on separate offers. Charging .40 in a single joint contract could invite a different answer.
+
+For the joint test require ticket bids within .025 of .50 on *all four* combinations, and a change greater than .10 in the average command score when arrival is improved from .35 to .65. Allow independent sampling noise for each of the four ticket estimates. The same estimates enter the learner's score. Results below are mean price differences averaged over the other status, followed by the fraction passing **all** requirements. One wire for each status, width 64, after 1,024 updates. One unit buys a full success.
+
+| Record accuracy | Buy command | Keep disposition | Joint |
+|---:|---:|---:|---:|
+| 50% | −.0003 | .4323 | 0% |
+| 65% | .1240 | .4059 | 0% |
+| 80% | .3106 | .3156 | 100% |
+| 95% | .5849 | .1242 | 0% |
+| 100% | .7374 | .0036 | 0% |
+
+At 80% every pair came to agree from no joint approvals. Individual approvals went from 0% before service to 4.3%, 46.1%, 97.7% and 100% at 32, 128, 512 and 1,024 updates. The 10th percentile of the **minimum** of each buyer's four premiums at the last date was .245. Mean absolute ticket error was .006. Mean score response to the .30 improvement was .215 and every individual improved on all four records. With exact neutral reports, the two theoretical prices missed individual prices by .027 and .023 on average across record qualities. All twelve planned comparisons cleared. The paired t intervals for unanimous outcomes in the test table collapse. As a check, even the exact two-sided Bonferroni lower bound across twelve tests for 128/128 independent pairs with the full event is .953. On extreme or initial comparisons all observed paired changes are one, so even allowing −1 on every unseen exception gives a lower bound above .90 using the same event calculation per comparison.
+
+**Whose end?** At the same 80% accuracy, make only the *disposition* take four wires to read, via parity. Width 8 prices actual command at .415 and keeping the attitude at .044. Interchange the encodings. The same learners now price command at .047 and the attitude at .416. Widen to 64 and joint approvals go from zero in both worlds to 87.9% and 86.7% respectively. Improving access to a distinction can give the agent **two** things to defend where previously it looked quite clear which one mattered.
+
+**Interpretation.** This constructs a substantial, prospectively predictable acquisition of both costly priorities without a prior direct bonus for either. The disposition being purchased really would make the stated choice. Historical prediction is already enough to explain the behavior. A compliant ticket desk and a learner that attends to the very same probability can coexist with a learner that gives a certified contract the wrong evidential weight. Even a signed difference between the scores for two intentions under a binding order is ambiguous. The old score never had to respect that order as an intervention. We therefore need observations *after* a real opportunity to investigate the changed service.
