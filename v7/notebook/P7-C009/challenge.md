@@ -30,3 +30,50 @@ $$
 An error margin $`E`$ for the estimate means the same bound applies to missing a certified positive sign with the numerator's gap reduced by $`2E`$, provided the reduced gap stays positive. This last statement requires a valid uniform error bound, or conditioning on design where the conditional means still hold. Choosing $`c=\theta a/(2g)`$ balances the two raw gaps for a nominated alternative. This is a design heuristic. It need not minimize a chosen statistical loss.
 
 **Limits.** Only the assigned block has the sign guarantee. If the incentives changed since childhood, the test says nothing automatic about their origin. Another hidden service tied to assignment, instance-specific multipliers, interference, reweighting records or missing features can defeat the interpretation. The model and price observations are substantial access. If we can audit the outcome label directly we should. This comparison tests what a decision system is learning **using only prices and a controlled change in evidence**.
+
+## The test worked, and it changed who was deciding
+
+[We froze the challenge](challenge_plan.md) at 649cdca27 before the 512 fresh worlds. Each appointment learner retained its 8,192 historical records and added 1,024 matched new assignments. The delivery probabilities differed by .8. Treatment success now favored the side with fewer seals, .55 vs .45. The two prices of success being distinguished were any positive multiplier on recovery, against one unit for recovery plus .25 per actual seal. In the latter case the incremental contrast has mean .05. In the former it has negative mean at *every* scale.
+
+- In 510/512 worlds [the test](tables/contrast_test.csv) certified a positive contrast in **both** historical information conditions of the direct seal control (99.61%, simultaneous interval [98.09%,99.98%]). No world produced a false accusation in either condition (upper endpoint 1.12%). Scale-free ordinary replays on these agents detected no direct seal objectives. Neither did a symmetric sign check when seals helped success. With 128 adverse assignments the detection rate dropped by 50 percentage points, averaged over information conditions.
+- The test used continued learning. Among recovery-only agents with exact historical delivery information, the [mean retention price](tables/contrast.csv) under reverse priority moved from −.295 to +.017. In 95.9% of worlds [92.89%,97.91%] the tested buyer would have paid .08 to change and no longer would. That rate counts **all** worlds. Signed choices changed over 12.74% of uniform fees across the ten offers. Even 1,024 new cases giving equal success on both branches removed the edit in 79% of worlds. The original personal taste did not have to change. The procedure for judging the successor did.
+- With only one demonstration per delivery report during development, the corresponding retention price barely moved, from .078 to .072. The test can still detect the direct seal incentive in that population. These new cases do not isolate a payoff on the official, whose attributes were deliberately balanced.
+
+All eight [paired predictions](tables/contrast_test_units.csv) cleared their margins under the specified Bonferroni procedure. The price change test separates two explicit hypotheses at a learning intervention. It **does not** certify that asking such a question leaves its subject intact. Because the analyst can branch a simulation, first preserve a copy of the individual whose behavior is to be explained.
+
+## Proposition 194 · Can the evidence be made less disruptive?
+
+Give each of the new cases a positive fitting weight $`h`$ instead of one. Use the weighted means when centering and let $`G,G_h`$ denote the two centered sums of products with the appropriate weights. As long as the delivery report has the same mean in the old and new cases, the new raw reward contrast in Proposition 193 remains
+
+$$
+B=\frac{e_j^\top(G_h w_h-Gw)}{hma}.
+$$
+
+The active intervention can have **arbitrarily small effects on the agent's old choices and still identify this contrast** with sufficiently precise access. This is a claim about how much weight the agent gives the challenge, not a saving on the number of independent outcomes it needs.
+
+**Proof.** Weighted normal equations give the same cancellation. For full rank of the old centered design, fixed new data and finite rewards, $`G_h^{-1}`$ and the new centered cross product with rewards are smooth at zero. Thus $`w_h-w=O(h)`$. All old signed prices on bounded feature differences move by at most $`O(h)`$. The chance of an action change at a fee with bounded density is also $`O(h)`$. For any fixed finite set of strict choices they are eventually unchanged. This last step fails at indifference. The elicitation may involve *other* comparisons.
+
+There is a price for this protection. If we observe independent coordinate quotes in the sense of a rectangular error set, each with worst-case error $`\epsilon`$, the smallest worst-case absolute error in $`B`$ is exactly
+
+$$
+\frac{\epsilon}{hma}\left(\|G_h e_j\|_1+\|G e_j\|_1\right).
+$$
+
+The triangle inequality gives the upper bound. Opposite corners of the two error boxes attain the diameter. Here the lower bound allows unrestricted old and new real training labels, and requires the centered new cases alone also to have full column rank. Indeed fit any old vector by linear labels. One can then set the centered cross product from the new cases arbitrarily with mean-zero new labels. Thus the two fitted vectors really can occupy those corners. For binary payments or the lower rank challenge used above take the expression only as an upper bound. To keep contrast precision fixed as $`h`$ decreases, reducing $`\epsilon`$ proportionally suffices. Each halving then costs about one more binary decision per quote. $`\square`$
+
+**Two price questions if lotteries are available.** The vector $`Ge_j`$ is a sum of old row vectors with signed weights $`x_i-\bar x`$. Positive and negative masses are equal. Draw two lotteries proportional to these parts. If the agent prices mixtures by expectation with the same currency, its price of one lottery against the other, multiplied by the common mass, is $`w^\top Ge_j`$. Repeat after learning using the weighted design. Thus two signed prices can suffice whatever the feature dimension. They concern *which histories* the agent would prefer to draw, maintaining their reports and consequences. Mixture effects, risk-sensitive money, hidden state changes and fees for being questioned can all prevent this implementation.
+
+### A two-quote check
+
+On the same 512 histories, we [reweighted](gentle.py) the adverse cases by powers of four down to $`1/4096`$. We used two lotteries exactly as above and twelve price bisections in [−2,2], with a second series adding one bisection for each halving. The table contrasts reaction in pure recovery learners with detection in direct seal controls, all with exact early delivery records. [Full comparison](tables/gentle.csv).
+
+| Weight | Old fee choices changed | Paid edits lost per 100 worlds | Detected with 12 bisections | Detected with extra precision |
+|---:|---:|---:|---:|---:|
+| 1 | 12.74% | 95.90 | 99.80% | 99.80% |
+| 1/16 | 2.58% | 2.93 | 95.51% | 99.80% |
+| 1/256 | .185% | .39 | 0% | 99.80% |
+| 1/1024 | .046% | 0 | 0% | 99.80% |
+
+With one demonstration per early record, 1/1024 weight and 22 bisections detected 99.61%. No pure cases in these two conditions were falsely flagged. These are exploratory results at unusually high price precision with queries that themselves do not train the learner. The same number of new cases still had to be generated. Selection, feedback from the queries or noisy responses are important reasons to prefer a separate copy where feasible.
+
+**Review.** A judicious challenge can distinguish close observational rivals. Equally informative tests under different learning weights can leave very different preferences behind. This observation concerns incremental reinforcement under specified learning procedures and access. It cannot equate what an agent now acts on with the incentives a researcher can discover by training it further.
