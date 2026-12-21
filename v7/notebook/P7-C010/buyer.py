@@ -22,10 +22,12 @@ def draws(keys,n=.10,d=.45,total=NLOG):
     return np.stack([random(int(k),30).multinomial(total,probs)/total for k in keys])
 
 
-def features(params,keys,ld=1,lz=1,weather=False,full=False):
+def features(params,keys,ld=1,lz=1,weather=False,full=False,exact=False):
     # Neutral precise forecasts then empirical forecasts under the new mandate.
     levels=(.5,.375,.625) if weather else (.5,.35,.65)
     g=np.stack([forecast(k,tests=levels,rep=1) for k in keys])
+    if exact:
+        g=np.broadcast_to(np.asarray(levels)[None,:,None,None],g.shape)
     signal=.5+(g-.5)/.25 if weather else g
     x,layout=testcards(keys,ld,lz,signal,constants=(0.,))
     z=forward(x,params,True)[-2].double().cpu().numpy()
