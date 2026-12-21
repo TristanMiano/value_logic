@@ -10,7 +10,7 @@ In Proposition 208 add an actual gross benefit $`d a O_1`$ to each offer's chanc
 
 $$
 z'=d\pm F(z),\qquad F(z)=C\frac{u(z)}{1-Q u(z)^2},\qquad
-u(z)=\operatorname{clip}(z/\tau,-\kappa,\kappa).
+u(z)=\mathrm{clip}(z/\tau,-\kappa,\kappa).
 $$
 
 Use the upper sign for discretion on unexpectedly easy orders, the lower on unexpectedly hard ones. For the balanced complementary gates the other constants are identical. This is the same regression as before since subtracting the exactly represented difference shifts only the fitted coefficient by $`d`$. Mixing with the accurate component still gives the same additive $`d`$. **This recurrence assumes the new benefit enters the exact forecast in the purchase that starts the new data.** The starting $`z`$ is the actual price at that time. The rest of the analysis assumes the new benefit then stays fixed.

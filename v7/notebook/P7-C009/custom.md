@@ -10,12 +10,12 @@ A public sign $`x`$ is −1 or +1 with probability $`p/2`$ each, and zero otherw
 
 - The buyer fits **two ordinary lines**, one per stamp, to predict success from the sign on the records it obtained. Equivalently it fits $`m_0+m_1 x+a(v_0+v_1 x)`$. Both main effects and their interaction are present. The missing term is $`x^2`$.
 - In actually buying, it gives weight $`\lambda`$ to the exact forecast and $`1-\lambda`$ to these estimates, $`0\le\lambda<1`$. The forecast can direct costly choices when the outcomes really do differ. Its equality across actions here does not prevent the simpler estimate from breaking the tie.
-- Let $`z(x)=(1-\lambda)(v_0+v_1x)`$ be half the buyer's price for stamp + over −. On fraction $`\kappa`$ of occasions the buyer chooses with a signed surcharge on + uniform on $`[-2\kappa\tau,2\kappa\tau]`$. Otherwise assign the stamp by fair coin. Here $`0<\kappa<1,\ \tau>0`$. Thus $`E[a\mid x]=\operatorname{clip}(z(x)/\tau,-\kappa,\kappa)`$. Relative fees can be implemented by offering the cheaper action for free and charging the difference for the other.
+- Let $`z(x)=(1-\lambda)(v_0+v_1x)`$ be half the buyer's price for stamp + over −. On fraction $`\kappa`$ of occasions the buyer chooses with a signed surcharge on + uniform on $`[-2\kappa\tau,2\kappa\tau]`$. Otherwise assign the stamp by fair coin. Here $`0<\kappa<1,\ \tau>0`$. Thus $`E[a\mid x]=\mathrm{clip}(z(x)/\tau,-\kappa,\kappa)`$. Relative fees can be implemented by offering the cheaper action for free and charging the difference for the other.
 - Refit on a new population of selected outcomes each period, learning **only gross success**. No reward for following a sign, recalling the past or reinforcing a choice. This is a population calculation, with fresh cohorts of orders for the *same buyer*. Partial replacement of records is a separate dynamic.
 
 ## Proposition 205 · Two persistent directions and a region of reversibility
 
-Consider a symmetric start, $`v_0=0`$. Write $`z=(1-\lambda)v_1`$, $`C=(1-\lambda)(1-p)\Delta`$, and $`r=\operatorname{clip}(z/\tau,-\kappa,\kappa)`$. Positive $`z`$ means paying to match. Negative $`z`$ means paying to do the opposite. Each subsequent forecast still gives the two stamps **the same** chance of success. Upon retraining the price follows exactly
+Consider a symmetric start, $`v_0=0`$. Write $`z=(1-\lambda)v_1`$, $`C=(1-\lambda)(1-p)\Delta`$, and $`r=\mathrm{clip}(z/\tau,-\kappa,\kappa)`$. Positive $`z`$ means paying to match. Negative $`z`$ means paying to do the opposite. Each subsequent forecast still gives the two stamps **the same** chance of success. Upon retraining the price follows exactly
 
 $$
 z'=\frac{Cr}{1-pr^2}.
@@ -66,11 +66,11 @@ Whether to let a new order procedure learn this custom is a further decision. Th
 
 ### A buyer can change its mind forever in one situation
 
-A check by the independent reviewer uncovered a second behavior under the **same** controls. Off the symmetry line, start with $`z-|j|>\kappa\tau`$ and $`|j|>\kappa\tau`$. All three choices are at saturation. With $`t=\kappa\,\operatorname{sign}(j)`$ the same two intercept equations give
+A check by the independent reviewer uncovered a second behavior under the **same** controls. Off the symmetry line, start with $`z-|j|>\kappa\tau`$ and $`|j|>\kappa\tau`$. All three choices are at saturation. With $`t=\kappa\,\mathrm{sign}(j)`$ the same two intercept equations give
 
 $$
 z'=\frac{C\kappa}{1-p^2\kappa^2},\qquad
-j'=-\operatorname{sign}(j)\,p z'.
+j'=-\mathrm{sign}(j)\,p z'.
 $$
 
 Indeed $`M^2-(1-p)^2\kappa^2=(1-\kappa^2)(1-p^2\kappa^2)`$. Hence if

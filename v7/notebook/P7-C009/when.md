@@ -12,11 +12,11 @@ $$
 m(X)+a\,v^\top O .
 $$
 
-Here $`m`$ lies in a finite-dimensional feature space $`A`$ containing the constant. Let $`P_A`$ be population projection. Again mix the estimated price with an exact forecast of weight $`\lambda`$, so the actual half-price vector is $`z=(1-\lambda)v`$. The institution gives the buyer the option to shop with probability $`g(X)`$. In that case use the [fee lottery with exploration](custom.md#an-ordinary-restricted-predictor), otherwise assign a random license. In particular the mean sign of the selected option given $`X,O`$ is $`g(X)\operatorname{clip}(z^\top O/\tau,-\kappa,\kappa)`$. Write
+Here $`m`$ lies in a finite-dimensional feature space $`A`$ containing the constant. Let $`P_A`$ be population projection. Again mix the estimated price with an exact forecast of weight $`\lambda`$, so the actual half-price vector is $`z=(1-\lambda)v`$. The institution gives the buyer the option to shop with probability $`g(X)`$. In that case use the [fee lottery with exploration](custom.md#an-ordinary-restricted-predictor), otherwise assign a random license. In particular the mean sign of the selected option given $`X,O`$ is $`g(X)\mathrm{clip}(z^\top O/\tau,-\kappa,\kappa)`$. Write
 
 $$
 R=\langle g,(I-P_A)\mu\rangle,\qquad Q=\|P_A g\|^2,\qquad
-w(z)=E_O[O\operatorname{clip}(z^\top O/\tau,-\kappa,\kappa)] .
+w(z)=E_O[O\mathrm{clip}(z^\top O/\tau,-\kappa,\kappa)] .
 $$
 
 After a full population refit on the new records the next price is exactly

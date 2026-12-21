@@ -54,7 +54,7 @@ $$
 \prod_t \frac{a_t+b_t}{b_t-a_t}.
 $$
 
-Interpolate linearly in each rate at the two endpoints and multiply the absolute weight sums. For the matching lower bound use $`h(x)=\prod_t(a_t+b_t-2x_t)/(b_t-a_t)`$. Its expected value factors, each factor in [−1,1]. This experiment allows distinct rates by date. A single common rate is a further restriction. For instance with five dates and bounds .20 to .65 the independent multiplier is about 24, the adaptive one about 6.05. The latter needs two quotes. A useful engineering change is thus to **raise the chance of intervening only after runs of inaction**.
+Interpolate linearly in each rate at the two endpoints and multiply the absolute weight sums. For the matching lower bound use $`h(x)=\prod_t(a_t+b_t-2x_t)/(b_t-a_t)`$. Its expected value factors, each factor in [−1,1]. This experiment allows distinct rates by date. A single common rate is a further restriction. For instance with five dates and bounds .20 to .65 the independent multiplier is about 24, the adaptive one about 6.05. The latter needs two quotes. A useful engineering change is thus to **raise the grant chance until the first grant, then revert to the baseline**.
 
 Equal mean opportunity across all contracts would impose an entirely different obstacle. If $`E_R\sum_t x_t=m>0`$ is fixed, adding any multiple of $`1-\sum_t x_t/m`$ leaves all quotes unchanged and moves the no-use premium. Where authority falls matters for learning, as in the [calendar experiments](calendar.md). It can take a change in **how much** authority is available to price a continuing disposition.
 
@@ -76,7 +76,7 @@ $$
 
 since $`R(0)\le S_T`$. Swap the extra plan between sides. All-zero observations fit both worlds, with targets $`+c`$ and $`-c`$. $`\square`$
 
-Thus with five dates at a minimum of .20 the entire range of no-opportunity differences is possible even at **zero measurement error**. The example can have exactly the same chosen plans throughout the observed region. The freedom to do something else *outside* this region causes the failure. For a positive-price example let one office provide a first-date service worth one when needed. Under the other office the buyer can purchase identical backup for $`a_1`$. At every permitted first-date probability $`r`$ the premium for the first office is $`r-(r-a_1)_+=a_1`$. This is indistinguishable from enjoying the office itself for $`a_1`$. With no future need, backup would be declined and the service premium would vanish.
+Thus with five dates at a minimum of .20 the entire range of no-opportunity differences is possible even at **zero measurement error**. The example can have exactly the same chosen plans throughout the observed region. The freedom to do something else *outside* this region causes the failure. For a separate positive-price example in net units, let one office provide a first-date service worth one when needed. Under the other office the buyer can purchase identical backup for $`a_1`$. At every permitted first-date probability $`r`$ the premium for the first office is $`r-(r-a_1)_+=a_1`$. This is indistinguishable from enjoying the office itself for $`a_1`$. With no future need, backup would be declined and the service premium would vanish.
 
 **Repair with commitments.** For every pair of plans measure the price of one against the other under both calendars. For finite menus take the maximum over first-office plans of the minimum over second-office plans of the reconstructed differences. This is exactly the difference of the separately optimized no-opportunity values for exact quotes. Neither maximum nor minimum increases a uniform error bound, so the original multiplier suffices. This requires complete menus or a guarantee of coverage, including plans nobody chooses in any available calendar.
 
@@ -88,7 +88,7 @@ $$
 
 The original calculation on optimized prices recovers the desired premium **minus** $`(I_A-I_B)/K`$. Identical values of advance notice suffice for exact recovery, even if each office replans. Measuring the difference separately repairs the estimate. One can instead price a contract with advance notice promised, getting the same amplification as before. This is an additional information intervention. On one branch the planner now knows there can be no opportunity. It can be precisely what the original restriction on contracts rules out.
 
-For the backup example alone, let the first opportunity fall below the backup price, or match the contracts for substitutes. If the agent's actual beliefs about these opportunities change with the holder, the physical lottery alone no longer suffices.
+For the backup example alone, let the first opportunity fall below the backup price, or match the contracts for substitutes. The illustration also fits the bounded-payoff class by adding $`a_1`$ to every path payoff on both sides and dividing by $`1+a_1`$, rescaling the premium to $`a_1/(1+a_1)`$. If the agent's actual beliefs about these opportunities change with the holder, the physical lottery alone no longer suffices.
 
 ## Relation and review
 

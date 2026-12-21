@@ -28,13 +28,13 @@ There are exceptional starts. For example, exact indifference stays indifferent.
 **Derivation.** Define
 
 $$
-w(z)=E_O\left[O\,\operatorname{clip}(O^\top z/\tau,-\kappa,\kappa)\right],
+w(z)=E_O\left[O\,\mathrm{clip}(O^\top z/\tau,-\kappa,\kappa)\right],
 \qquad z'=\frac{C w(z)}{1-p\|w(z)\|^2}.
 $$
 
 The second equation is the actual refit. With $`j=0`$ the conditional mean of $`a O`$ is $`xw`$. The conditional matrix of second moments is identity since $`a^2=1`$. Symmetry makes $`n,u`$ vanish on refitting. The two remaining equations are $`m+p w^\top v=\mu_L+p\Delta`$ and $`v=w(\mu_L+\Delta-m)`$. Solve, then restore the forecast mixture. The matrix is nonsingular by overlap. Also $`\|w\|\le\kappa`$ by Cauchy–Schwarz on each unit direction.
 
-**Why there is no cycle here.** Let $`h(0)=0`$ and $`h'(t)=\operatorname{clip}(t/\tau,-\kappa,\kappa)`$. Set
+**Why there is no cycle here.** Let $`h(0)=0`$ and $`h'(t)=\mathrm{clip}(t/\tau,-\kappa,\kappa)`$. Set
 
 $$
 G(z)=E_O h(O^\top z),\qquad
