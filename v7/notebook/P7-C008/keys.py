@@ -90,7 +90,7 @@ def probes(U,P,c,extent):
     # Only rounded cutoffs, never plans or state-conditional frequencies,
     # enter the two forecasters.
     M=np.linalg.pinv(slope,rcond=.012)
-    diff=T[:,:,[1,2],:,0]-T[:,:,0,None,:,0]
+    diff=T[:,:,1:3,:,0]-T[:,:,0,None,:,0]
     diff[:,:,0]*=-1
     recovered=diff@M.swapaxes(-1,-2)
     pooled=(T[:,:,2,:,0]-T[:,:,1,:,0])[...,None,:]@M.swapaxes(-1,-2)/2

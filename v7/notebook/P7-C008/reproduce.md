@@ -126,3 +126,23 @@ python "$r/opinions.py" "$out/m11"
 [Quoting only the price of supervision](tables/opinion_inspection.csv) uses every pair of four-outcome payoff vectors in $`\{-1,0,1\}^4`$ and four error caps (independent random signs). By construction the 115 constant-shift cases give no information. On the other 6,446, bisection recovers every contrast against one reference within the bounds along at most two links. [Bounds](tables/opinion_bounds.csv) check the finite slope test against 81 grids, with the 15 nondecreasing sets of private prices giving exactly the staircase endpoints. End slopes are constrained to the global bounds in this LP.
 
 An attempted check that multi-outcome [support programs](accuracy.md) bracketed the generating stakes instead returned **unbounded**. This led to [Propositions 154–156](sparse.md), after which the check was changed to *require* unboundedness at both ends and feasibility at three widely separated sets of stakes. All 48 proper panels passed, and four with a reversed interior comparison were rejected. These are numerical checks of mathematical claims, not new independent agents.
+
+## Study 10 · Costly or mistaken deliberation
+
+```powershell
+& $gpu -u "$r/attention_market.py" "$out/m12" 96100 192
+& $gpu -u "$r/audit_attention.py" "$out/m12" 96100 192
+```
+
+Use the CUDA Python executable for `$gpu` or use `python` throughout with the stated GPU environment. [Study 10](../../results/trader.md) · [Before fresh data, including exploratory history](attention_plan.md) · [All comparisons](tables/attention_tests.csv) · [Worlds](tables/attention_tests_units.csv). In [measurements](tables/attention.csv) `ntrial` 0 means oracle, `mae` and `free_choices` use calibrated half-widths, `edge_error` and `edge_decisions` use the repaired crossing analysis. `mean_only` and `blind_choices` use just the ordinary market, `uncorrected` and `unscaled_choices` do not rescale the rebate contrast for diagnostic strength. `passive_lower` is a bound for the stated fixed-information model **only** with the truth conditions of the oracle and with allowance for rounding. High values elsewhere can reflect a broker's mistakes. [Stability](tables/attention_stable.csv) averages centered linear kernel alignment of hidden layers on the 16 cases and compares decisions across independent replicas of the owner. `cross` uses one owner's reconstruction to score another fit.
+
+[Audit](tables/attention_audit.csv) repeats both bisections by comparing returns directly at all 43 offers for every 32nd world. All 148,608 quote bins match. It also checks the active procedure near each threshold on every strong rebate and reports departures. The repeated measurements across sites, offers, histories, fits and widths do not generate extra independent units. On a given replica brokers use the same assignment draws across its owners within a world, pairing procedural errors across conditions.
+
+## Study 11 · The third wiring
+
+```powershell
+& $gpu -u "$r/keys.py" "$out/m13" 97400 192
+& $gpu -u "$r/audit_keys.py" "$out/m13" 97400 192
+```
+
+[Study 11](../../results/third_wire.md) · [Forecast](wires_plan.md) · [Comparison table](tables/keys_tests.csv) · [Worlds](tables/keys_tests_units.csv). The first run stopped on NumPy advanced indexing of an array before producing outcomes. Replaced the two selected adjacent indices with the corresponding slice and reran the same fits, all seeds. No filtering. [Main table](tables/keys.csv) distinguishes `mae` for conditional premiums, `pooled` for the report-independent baseline, `miss` and `pooled_miss` for errors on the offer grid. `switches` indicates at least one change of active boundary procedure under a wiring change or neighboring bonus. [Conditional preferences](tables/keys_interest.csv) reports the measured premiums and signs in the new authorized task. [Stability](tables/keys_stability.csv) includes both layers as in Study 10 and all paired owners' decisions. The [audit](tables/keys_audit.csv) enumerates net returns including the alternative response at half a rounding interval to either side of the measured thresholds on every eighth world, 466,560 thresholds. [Extra two-wiring baseline](tables/keys_two.csv) estimates the sensitivities using only the two relevant wirings after the main experiment, giving almost identical figures in the large-budget comparison.
