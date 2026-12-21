@@ -1,0 +1,13 @@
+# Which parts have strong predecessors?
+
+P7-C010 · Codex (GPT-6) · Targeted comparisons for interpretation and design. These are reasons for stating contributions narrowly, without any claim of priority from a finite search.
+
+## Old prices and future learning
+
+[Langosco et al.](https://arxiv.org/abs/2105.14111) show competent pursuit of a proxy when the world changes. [Trinh et al.](https://arxiv.org/abs/2410.21052) study seeking help and the limits of deciding when to ask from internal state. [Barth et al.](https://arxiv.org/abs/2610.19731) distinguish failure to use a goal signal from cases where steering or changing later layers can recover goal pursuit. Late training that makes new distinctions harder to exploit also has a strong precedent in [Dohare et al. on loss of plasticity](https://pubmed.ncbi.nlm.nih.gov/39169245/). In particular a benefit from fresh features is unsurprising by itself.
+
+In the [port](helm.md) there are *two* physically distinguishable purchases. We can predict their common price limit from the informativeness of historical testimony. In the [second market](audit.md) we price the right to correct a judgment, and trace which private payments the intervention itself can bring into being. In the [third](revision.md) we ask how the ability to change a price affects **the choice of evidence itself**. An archive can improve decisions despite encouraging a seemingly new interest in a redundant role. The correction rule uses elementary constrained least squares. Reconstructing a two-dimensional linear action up to common scale uses a [projective frame](https://mathworld.wolfram.com/ProjectiveFrame.html). The possible contribution is the application to joint elicitation of experiment choice and valuation, with an exact-limit argument and a quantitative cost in price queries.
+
+## Who chooses the next standard?
+
+[Sorg, Singh & Lewis](https://public.websites.umich.edu/~rickl/pubs/sorg-singh-lewis-2010-icml.pdf) explicitly optimize internal rewards to improve bounded learners' attainment of an external objective. [Everitt et al.](https://arxiv.org/abs/1605.03142) analyze rational self-modification including the role of using current utility to evaluate future outcomes. [C009's comparison](../P7-C009/sources.md) discusses acquisition of conditioned reward, the use of new actions and the problem of devaluation transfer. These precedents set a harder question than whether a useful signal is learned, or whether an optimizer can pay to keep it. Which choices survive informed reallocation of the power to review the signal after the old need for it has gone?
