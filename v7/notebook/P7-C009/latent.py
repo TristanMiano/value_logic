@@ -100,8 +100,11 @@ def train(keys,cells=PILOT,rep=0,width=16,steps=24,steps0=None,history=False,
     agg = None
     for t in range(max(frames)+1):
         # Separate streams per time and condition with common random seeds.
-        banks = [np.random.default_rng(child(keys[0],768,rep,t)) for _ in cells]
-        counts,score = experiment(banks,cohort,old,t,cells)
+        records=[]
+        for i,key in enumerate(keys):
+            banks=[np.random.default_rng([key,768,rep,t]) for _ in cells]
+            records.append(experiment(banks,1,old[i*s:(i+1)*s],t,cells))
+        counts,score = (np.concatenate(parts) for parts in zip(*records))
         if history:
             if t: counts,score = counts+agg[0],score+agg[1]
             agg=counts,score

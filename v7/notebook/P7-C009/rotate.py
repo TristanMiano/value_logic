@@ -73,15 +73,18 @@ def features(form):
     return m
 
 
-def draws(first,count,rep,old,names,epoch):
+def draws(keys,rep,old,names,epoch):
     # Receipts of buyers who selected different mixtures are allowed to differ.
     # Share seeds and presentation distribution within the block.
     n,y=np.zeros_like(old), np.zeros_like(old)
     d=np.empty(len(names))
+    # Each buyer has an independent stream for this period, restored
+    # before each cell. Consumption in one buyer cannot affect another.
+    banks=[np.random.default_rng([k,912,rep,epoch]) for k in keys]
+    records=[g.multinomial(N,2*RATE[USE]) for g in banks]
+    snapshots=[g.bit_generator.state for g in banks]
     for j,name in enumerate(names):
         effect,_,_,hist=CELLS[name]
-        g=np.random.default_rng(child(first,912,rep,epoch))
-        records=g.multinomial(N,2*RATE[USE],size=count)
         if epoch==0:
             d[j]=hist
             prob=.5
@@ -90,10 +93,12 @@ def draws(first,count,rep,old,names,epoch):
             q=old[:,j,USE]-old[:,j,OTHERUSE]
             score=(1-MIX)*q+2*MIX*effect
             prob=.5+.5*gate(name,epoch)[USE]*np.clip(score/(2*STEP),-K,K)
-        plus=g.binomial(records,prob)
-        for idx,num,inc in [(USE,plus,d[j]),(OTHERUSE,records-plus,-d[j])]:
-            n[:,j,idx]=num
-            y[:,j,idx]=g.binomial(num,MU[idx]+inc)
+        for i,g in enumerate(banks):
+            g.bit_generator.state=snapshots[i]
+            plus=g.binomial(records[i],prob[i] if epoch else prob)
+            for idx,num,inc in [(USE,plus,d[j]),(OTHERUSE,records[i]-plus,-d[j])]:
+                n[i,j,idx]=num
+                y[i,j,idx]=g.binomial(num,MU[idx]+inc)
     return n,y
 
 
@@ -142,7 +147,7 @@ def series(keys,width,rep,names,steps,initial_steps=96,extras=True):
     out=[]
     activations=[]
     for epoch in range(END+1):
-        n,y=draws(keys[0],len(keys),rep,old,names,epoch)
+        n,y=draws(keys,rep,old,names,epoch)
         if width:
             old,first,last=fit(params,x,n,y,steps if epoch else initial_steps)
             if epoch in (0,END) and extras:

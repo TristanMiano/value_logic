@@ -28,8 +28,8 @@ def lessons(keys,width,rep,objectives,steps=160):
     # Independent samples and initializations between repeats. Identical case
     # counts plus common uniforms at positive and negative stamp objectives.
     n=np.full((len(keys),k,H),N//H)
-    g=np.random.default_rng(child(keys[0],971,rep))
-    pos=g.random((len(keys),N//H,1,H))
+    pos=np.stack([np.random.default_rng([k,971,rep]).random((N//H,1,H))
+                  for k in keys])
     rewards=(pos<labels).sum(1)
     out,a,b=fit(params,x,n,rewards,steps)
     acts=np.stack([a.cpu().numpy(),b.cpu().numpy()],1)
@@ -61,7 +61,7 @@ def transfer(keys,acts,rep,names,reg=.0002):
     truth=np.array([MU+CELLS[name][0]*O[:,0] for name in names])
     saved=[]
     for epoch in range(END+1):
-        n,y=draws(keys[0],people,rep,old.reshape(people,-1,H),names*length,epoch)
+        n,y=draws(keys,rep,old.reshape(people,-1,H),names*length,epoch)
         old=reprice(rs,n.reshape(old.shape),y.reshape(old.shape),reg)
         saved.append((1-MIX)*old+MIX*truth)
     prices=np.stack(saved,-2)

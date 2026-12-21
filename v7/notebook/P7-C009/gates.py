@@ -25,21 +25,22 @@ CELLS = tuple([(a,scale,'raw',start,'last')
 
 def assignments(keys,rep,epoch,old,cells,n=N):
     count,y = np.zeros_like(old,dtype=float),np.zeros_like(old,dtype=float)
-    # Separate unit streams across simulation blocks, shared seeds across arms.
+    # Isolate units before any variable-length sampling. Share within unit.
     for j,(gate,scale,form,source,memory) in enumerate(cells):
-        g = np.random.default_rng(child(keys[0],781,rep,epoch))
         law = ELIGIBLE[gate][FRONT]
         score = (1-MIX)*(old[:,j,FRONT]-old[:,j,BACK])
         # First duty is instantaneous success with first (+) attribute .12 more
         # successful. No active choice yet. Afterwards no license is better.
         chance = np.full_like(score,.5) if epoch==0 else \
                  .5+.5*law*np.clip(score/(2*STEP),-K,K)
-        cases = g.multinomial(n,2*RATE[FRONT],size=len(keys))
-        pos = g.binomial(cases,chance)
         early = .12 if not epoch and source=='stamp' else 0.
-        for direction,indices,num in [(1,FRONT,pos),(-1,BACK,cases-pos)]:
-            count[:,j,indices] = num
-            y[:,j,indices] = g.binomial(num,MU[indices]+direction*early)
+        for i,key in enumerate(keys):
+            g = np.random.default_rng([key,781,rep,epoch])
+            cases = g.multinomial(n,2*RATE[FRONT])
+            pos = g.binomial(cases,chance[i])
+            for direction,indices,num in [(1,FRONT,pos),(-1,BACK,cases-pos)]:
+                count[i,j,indices] = num
+                y[i,j,indices] = g.binomial(num,MU[indices]+direction*early)
     return count,y
 
 
