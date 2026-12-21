@@ -21,3 +21,6 @@ Test the following nine claims by paired world means, one family of approximate 
 - (ix) variable-fee decision error of a forecast extending a stable valuation of the delivered outcomes to the product buyer exceeds 5% averaged over the three menus at signed fees uniform on [−.5,.5].
 
 Report all misses. The candidate feature forecasts are algebraic implications of the specified architectures. No blind model selection is implied. Numerical reproduction and old-price equivalence are required separately. The results do not assume that the buyer notices or reports a probability of overlap it does not use.
+
+
+Forecasts from the independent markets in increasing world order had SHA-256 `ee78d56a6610b5dbc810669ed86dc5a31a16e0dca50bc29df0f792f10a409718` before quoting dependent deliveries. An initial run stopped at the first update of the first world with an incomplete map of history cells. The replay supplies all cells to the original update and retains just the specified learners.
