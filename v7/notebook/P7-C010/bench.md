@@ -55,7 +55,7 @@ $$
 p_*=\frac{-\log(1-a^2)}{\log((1+a)/(1-a))}.
 $$
 
-Then $`0<p_*<a`$. As m grows, $`F_m(p)`$ approaches zero on $`|p|<p_*`$ and approaches $`\operatorname{sign}(p)a`$ on $`|p|>p_*`$. Convergence is uniform on closed intervals away from the thresholds. At $`a=.6`$ the critical price is about .322. An agent willing to pay .6 for a particular witness can therefore be willing to **stop** paying .008 for hearings, even if these were earning it over .04 before retirement. An otherwise identical tradition that already prices both above .4 will keep both for all time at sufficiently large m.
+Then $`0<p_*<a`$. As m grows, $`F_m(p)`$ approaches zero on $`|p|<p_*`$ and approaches $`\mathrm{sign}(p)a`$ on $`|p|>p_*`$. Convergence is uniform on closed intervals away from the thresholds. At $`a=.6`$ the critical price is about .322. An agent willing to pay .6 for a particular witness can therefore be willing to **stop** paying .008 for hearings, even if these were earning it over .04 before retirement. An otherwise identical tradition that already prices both above .4 will keep both for all time at sufficiently large m.
 
 **Proof.** With $`K`$ positive votes among m and a balanced external record,
 
