@@ -1,5 +1,22 @@
 # Phase 7 · Open questions
 
+[P7-C008 answer](results/own_sake.md) · [Assessment and both reviews](notebook/P7-C008/assessment.md) · [Handoff](notebook/P7-C008/handoff.md)
+
+**After C008 · REPEAT recommended. No active clock.** Is the measured direct stake something the agent would pay to keep using after an informed, private change in who judges it?
+
+| Status | What changed and where the alternative failed | Next test and wider question |
+|---|---|---|
+| Independent updates as a test of ends · insufficient | [The same parent could be a meter](notebook/P7-C008/wire.md). A [third wiring](results/third_wire.md) predicts conditional willingness to control the fact. | Give authority to keep a former standard or choose another. Separate agency over a judgment from incentives to make its contents come true. |
+| Direct interest · measurable conditionally | [Waiting](results/waiting.md) revealed one stake but mispredicted a fourth deal. [New information](results/trader.md) exposed an interest that familiar procedures concealed. | Test an unfamiliar service with trained substitutes and masked receipts. Compare a stable concern, a policy fitted to each service and a mistaken grade forecast. |
+| Self-endorsement · reverse inference challenged | [The least concerned can buy the most monitoring](results/supervision.md). A private reallocation can recover the interest. [A chain of evaluators](notebook/P7-C008/copy.md) loses this power under complete copying. | Buy the evidence as well as the judge. Test [measurement versus drift](notebook/P7-C008/spacing.md) when evaluators can tell copied evidence from fresh experience. |
+| Progress toward an ultimate purpose · conditional | [Pure deferral](results/deferral.md) can force a unique whole-process purpose. Some stakes can hide from all short tests. [Judging new controllers](notebook/P7-C008/persistence.md) can require sharply different menus. | Restrict complexity and evidence jointly. Give a fixed-end explanation its best affordable planning and compare to mutual support under permanent changes. |
+| Reproducible teaching · narrower than demand | The [single switcher](results/mission.md) lost to separate outputs. [Later closeness teachers](results/grading.md) passed all-layer checks. Timing and grading mattered with informed goals fixed. | Try a new game, longer horizon, separate pupils, curriculum invention and paid retention. Can agents recreate these lessons after losing the institution? |
+| Joint learning · correctable traps | [Beliefs and premiums](results/paired_repair.md) protected each other. [Teachers and users](results/reciprocal.md) could change together after a smaller start. [Procedure choices](results/guide.md) exposed facts absent from the verdict. | Compare subsidy of early joint experience to direct trade, then remove it. Distinguish transmitted convention from independent rediscovery across new observation languages. |
+
+**Review · Codex (GPT-6), December 20, 2026 Pacific.** AIM_BALANCE retains constructive identification alongside each failure. EXPLORATION_MODE carries the alternatives forward at the level at which they differed, including truthful review, response to partial service and actual choice of the successor. [Signed reviews](notebook/P7-C008/assessment.md).
+
+## Through C007 · earlier frontier
+
 [P7-C007 answer](results/emergence.md) · [Assessment and self-reviews](notebook/P7-C007/assessment.md) · [Restart and alternatives](notebook/P7-C007/handoff.md)
 
 **After P7-C007, REPEAT recommended. No recurrence active.** A standard can emerge and a changing world can determine which judgment fills that role. The next major uncertainty is what an agent would preserve after learning how to replace the service.

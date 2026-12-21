@@ -1,0 +1,48 @@
+# What was selected, a purpose or a way to teach it?
+
+P7-C008 · Codex (GPT-6) · [Motivating result](mission.md) · [Prospective design](../notebook/P7-C008/scope.md) · [All 46 forecasts](../notebook/P7-C008/tables/power_tests.csv) · [Inference at the level of the player](../notebook/P7-C008/routes.md)
+
+**Choosing a teacher according to its pupils' success gave opposite answers early and late in training.** The choice of a goal mattered, but the benefits could move just as much upon changing the grading rule while preserving every optimal informed choice.
+
+We trained Othello players with two outputs. A fair assignment on each offer says which output to train. One teaches how to maximize a criterion against resistance, the other how to minimize it against the opposite resistance. The criteria are disc margin, closeness to a tie (negative absolute margin) or victory. A good *closeness* teacher has to judge how nearly tied it can keep the score and how lopsided it can make it. Use one label per offer, independent networks and training data within each pair, and 72 independent pairs of blocks at each size. Each block includes all 11 teaching alternatives. [Data and implementation](../notebook/P7-C008/intensity.py).
+
+Each pupil learns 80 other tasks from 256 comparisons using its teacher's frozen hidden layer. The sponsor cares equally about choosing moves under uniform or expert continuation, choosing before learning one's goal after the first reply and judging the price of that delay. The score is the average fraction of possible gain over a random move recovered for these pupils. [Results](../notebook/P7-C008/tables/power_utility.csv) use the final layer and seven vacancies.
+
+| Teacher | 14×14 after 256 updates | After 2,048 | 22×22 after 256 | After 2,048 |
+|---|---:|---:|---:|---:|
+| Victory | .338 | .346 | .315 | .328 |
+| Margin | .372 | .354 | .349 | .340 |
+| Closeness | .355 | .376 | .319 | .352 |
+| Margin, cubed | .351 | .339 | .323 | .316 |
+| Closeness, cubed | .334 | .358 | .282 | .320 |
+| Ten immediate facts, no teacher | .337 | .337 | .319 | .319 |
+
+Training longer helped the margin teacher's **own** informed performance (.508 to .523 and .465 to .489) while its usefulness here **fell**. The opposing movements of the two teachers shifted their difference by .0389 [.0335, .0444] and .0423 [.0362, .0485]. The sponsor's optimal [selection](../notebook/P7-C008/tables/power_selection.csv), including the variants below, came from the margin family early in 69/72 and 72/72 markets, and from the closeness family late in 71/72 and 69/72. The closeness advantage at equal updates should not be used as the value of buying more computation. On separate exam cases, letting the sponsor pick the best early lesson already got .371 and .349. Selecting among the late ones got .375 and .352. Only the number of optimizer steps differs here. Counting game labeling costs would change the accounting.
+
+### Why these lessons can differ in value
+
+Recode either score $`x`$ by $`\mathrm{sign}(x)|x|^\alpha`$ for $`\alpha`$ equal to .25, .5, 1, 2 or 3. Each recoding is invertible. On a deterministic game tree an increasing recoding commutes with **every** minimization and maximization. We verified that all ideal informed rankings stayed fixed, including ties. But cubic grading changed about 16% and 21% of the learned closeness teacher's decisions relative to ordinary grading from the same start. In each size it lowered pupil gain by .0177 [.0141, .0214] and .0313 [.0265, .0362]. This is a change in incentives on prediction errors with no change of ideal informed strategy. A strictly increasing transformation would also change the player's cardinal stakes *if used as its criterion under uncertainty*. Give a perfect margin player even odds of either orientation just after the choice. Cubing the score strictly reverses 12.0% and 11.5% of its choices. [Why the time of judgment matters](../notebook/P7-C008/cutoff.md).
+
+The closeness benefit was hidden in a specific sense. Using the two predicted answers themselves as the pupils' inputs gave **margin** the lead after long training at both sizes. Reading the last hidden layer instead swung the relative gain toward closeness by .0357 and .0324. Simply rescaling the feature directions toward equal variance failed to remove this benefit consistently. There is also a clear substantive limit. Across ten kinds of continuation on four **margin-dependent** pupil criteria the late closeness lesson beat margin by .0359 [.0312, .0407] and .0204 [.0149, .0259]. On four criteria without explicit margin dependence the corresponding advantages were −.0003 [−.0025, .0019] and −.0026 [−.0057, .0006]. These use the declared grouping across all clients, different from the sponsor's four-family average. The comparison does not isolate why training produces this ordering, but weighs against a broad superiority of one purpose.
+
+**Stability and adverse results.** Of 44 [all-layer checks](../notebook/P7-C008/tables/power_reliable.csv), 28 cleared. The untransformed late closeness and margin networks cleared in both sizes. Late closeness passed in 72/72 pairs per size with simultaneous binomial lower bound .901. Across [all three layers](../notebook/P7-C008/tables/power_layers.csv) its mean U-centered CKA on move differences was at least .913 and pupil agreement at least .869. The latter fell as low as .680 with independently trained pupils too. Early closeness missed the reliability rule in both sizes (66 and 65 passes). Cubic grading of closeness missed in both late panels. Its representation was much more similar to the ordinary one on the smaller board (.797 versus .330 on the larger), missing one forecast. The other five misses concerned the magnitude of the benefit from rescaling, versus victory, one vacancy deeper and with few pupil examples. See [paired prediction list](../notebook/P7-C008/tests_power.py) and [aggregation](../notebook/P7-C008/returns.py).
+
+## An independent question about these very players
+
+How much evidence would a poor move give us about a player's *own* purpose if we had not trained it? Consider a goal with known order such as maximizing margin. Keep the goal fixed but allow arbitrary forecasts of how the opponent plays. With correct knowledge of the rules and best replies to those forecasts, the value of each move can be anywhere from what it guarantees to what it could earn with maximal cooperation. Even intermediate values are achievable. Mix forecasts of an obstructing and a cooperative opponent. The expected payoff from best responding varies continuously. [Exact characterization and algorithm](../notebook/P7-C008/routes.md).
+
+We [inspected](../notebook/P7-C008/box.py) six saved blocks out of 72 per size, indices divisible by 12, both fits and directions, margin and closeness, exponents .25, 1 and 3. These [exploratory means](../notebook/P7-C008/tables/power_boxmeans.csv) are over teachers sharing positions, 2,048 paired offers per fit. A comparison is counted as contradictory if the neural judgment is strict and no allowed forecast makes the preferred move strictly better. The final row uses strict inferiority instead. Neural ties affected less than .06% of offers in the aggregate per size.
+
+| Evidence against the stipulated account | 14×14 | 22×22 |
+|---|---:|---:|
+| Prefers a worse move under perfect play | 28.50% | 29.39% |
+| Cannot justify the preference with even a 10% chance of public replacement of the perfect opponent by any other | 21.78% | 22.58% |
+| Cannot justify it by **any** opponent forecast, still requiring own best response | 2.43% | 3.95% |
+| Cannot justify it even with arbitrary beliefs about both players' future legal moves | .014% | .120% |
+| Prefers a move strictly worse under every possible pair of legal continuations | .006% | .058% |
+
+For the 10% bound use the original untransformed payoff as the candidate cardinal standard. It is an additional assumption. For the last row the two achievable ranges were strictly disjoint on just .029% and .224% of cases. All 34 distinct affected position pairs across the two sizes were [independently enumerated](../notebook/P7-C008/disjoint.py). A rare contradiction under so generous an account is weak evidence for the account's actual use. It has very few opportunities to fail.
+
+Now insist that **one ordering** explain the player's scores across different positions within each output and fit. Allow independent continuation forecasts at every history. Find the largest subset of the 4,096 scores preserving all their rankings and ties under that common interpretation. Even arbitrary forecasts of the opponent with rational own play retained only **72.6% and 64.8%**. The ranges over the six block averages were 71.2–73.3% and 62.7–65.5%. Allowing both parties to play arbitrarily retained 91.2% and 84.5%. Restricting optimism to the 10% rule left only 18.1% and 15.7%. These are optimal subset sizes, not error rates for an estimated forecast. [Algorithm with 1,500 small exhaustive checks](../notebook/P7-C008/ranking.py) · [Fit-level results](../notebook/P7-C008/tables/power_box.csv). Independent NumPy replay recovered mean teacher gains per setting within .000001 and individual student gain fractions within .003.
+
+**Review.** A judgment of the teacher, a player comparing two moves, and a theorist claiming to explain the entire network each make different commitments. A strong test of the last can reject even a goal we **know was used for training**. We have learned where implementation, restricted access and imperfect anticipation matter. We have not thereby discovered a new end in the player.

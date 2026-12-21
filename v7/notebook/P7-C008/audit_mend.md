@@ -1,0 +1,11 @@
+# Testing the update calculations
+
+P7-C008 · Codex (GPT-6) · [Analytic model](repair.md) · [Simulation](crossing.py) · [Check](audit_mend.py)
+
+Reconstruct individual reports, contingent actions and gross settlement shocks from a separate implementation of the sampler, then take central finite differences of the average squared loss before the first update. Across 504 tests covering the bounded and learned-match treatments these match the update produced by grouped moments within $`3\cdot10^{-9}`$. For the same agents integrate the fee difference between choices word by word over the eight possible triples. All expected losses agree within $`10^{-12}`$. These are internal arithmetic checks. They do not test alternative dynamics or the appropriate interpretation of the physical premium.
+
+The achieved premium tests include a transaction *before* the reports, with balanced probabilities of matching under either choice. If instead testing after the report, offset the match by the match value actually used by the judge. The arm also learning the match could disagree about the appropriate offset. The before-report test avoids that difference.
+
+All 24 prospective intervals in the [comparison file](tables/mend_tests.csv) meet their predeclared margins. The constant zero or one proportions use exact binomial bounds. Several similarities are induced by shared information or objectives. The tightest predictive challenge is the transition near 10 advance jobs. Even the deterministic trajectory with the true expected gradient predicts the wrong side in 9.11% of cases. At this same operating point the fraction with a premium below −.60 drops from 73.44% to 50.00% on moving to smooth activations. The rates should not be generalized from the simple threshold for existence.
+
+**Interpretive review.** Perfectly correcting each coordinate is a generous control. The direct estimator shows that the data already suffice without accessing either perfect value. The payoffs to installing one correction with no further learning and those to temporary instruction followed by learning answer different questions. Treating the latter as a free way out of the former would omit the cost of the transition.

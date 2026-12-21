@@ -2,6 +2,25 @@
 
 **Current answer.** Opponents can acquire a costly interest in the same outcome, and sometimes in preserving the disposition to choose it. Whether they do depends on what their experience distinguishes, which revisions they can consider and who decides. They can agree about which fact should be taught and disagree about who should teach it. Stronger agreement, more accurate beliefs and greater fidelity to original goals can move in different directions.
 
+## P7-C008 · What does it mean to value something for its own sake?
+
+**[Read the answer](own_sake.md)** · [Assessment and signed reviews](../notebook/P7-C008/assessment.md) · [Record](../notebook/P7-C008/record.md) · [Twelve studies and exact checks](../notebook/P7-C008/reproduce.md) · [Handoff](../notebook/P7-C008/handoff.md)
+
+An independently updated judgment can be an indispensable fact. We can also learn what the agent will pay for above and beyond what that fact helps it obtain. In some cases the best evidence comes from changing who judges whom.
+
+| What to look for | Evidence | Remaining distinction |
+|---|---|---|
+| A reason to change the world | [Food or voltage](../notebook/P7-C008/wire.md) and [paying to change a reading](third_wire.md) | Concern for the reading versus for being right about it. |
+| What a value function needs to represent | [Matching services](../notebook/P7-C008/substitution.md), [indispensable features](../notebook/P7-C008/coordinates.md), [all the nodes of a game](../notebook/P7-C008/routes.md) | Which edits, probabilities and scale are known? |
+| What a buyer will do with new authority | [Delegate prices](shell_assignment.md), [mutually protective errors](paired_repair.md), [costly evidence](trader.md) | A reliable prediction of the trained agent can be a bad prediction of what its employer wants. |
+| A teaching reward versus its uses | [18×18 Othello](mission.md), [14×14 and 22×22 grading and stability](grading.md), [the strength of a goal](strength.md) | Transfer to pupils, reproducibility of a lesson and a player's own preferences respond to different changes. |
+| A direct stake in keeping a judge | [Protection prices](../notebook/P7-C008/protection.md) and [waiting to decide](waiting.md) | What survives holding the other decisions fixed? |
+| Which judgments we agree to teach | [A one-bit lesson](private_lesson.md), [reciprocal learning](reciprocal.md), [what evaluating a search teaches](guide.md) | A practical use can force the consultation of information independent of every verdict. |
+| An outcome versus a later assessment | [Honest opinions](opinion.md), [willingness to buy supervision](supervision.md), [judging a judgment](../notebook/P7-C008/second_opinion.md), [copied signals](../notebook/P7-C008/copy.md) and [precision](../notebook/P7-C008/spacing.md) | Repeating evidence can masquerade as direct interest. |
+| A purpose for the whole process | [How much can be deferred?](deferral.md) · [State-only purposes](../notebook/P7-C008/world.md) · [Permanent interventions](../notebook/P7-C008/permanent.md) · [Interrupting each service](../notebook/P7-C008/interrupt.md) | Even uniqueness at the whole-process level need not reveal how the agent is organized. |
+
+**Review.** The positive claims are about recovered distinctions, latent interests in specified models and consequential predictions. The strongest counterexamples preserve every observation on the stated interface. They leave room for real differences when the interface changes. [Assessment](../notebook/P7-C008/assessment.md) records the scope, checks and questions for independent review.
+
 ## P7-C007 · Do agents spontaneously distinguish ends from means?
 
 **[Read the answer](emergence.md)** · [Assessment of all eight questions](../notebook/P7-C007/assessment.md) · [Record](../notebook/P7-C007/record.md) · [26 designs and reproduction](../notebook/P7-C007/reproduce.md) · [Sensitivity](../notebook/P7-C007/sensitivity.md) · [Handoff](../notebook/P7-C007/handoff.md)
