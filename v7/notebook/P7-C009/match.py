@@ -123,7 +123,7 @@ def block(keys,wi,steps,x,y,cards,old,true):
     m={k:sum(item[k] for item in stats)/3 for k in stats[0]}
     m.update(cka1=alignment(g1),cka2=alignment(g2),demand=disagreement(y0),
              early=disagreement(begin))
-    return {k:v.cpu().numpy() for k,v in m.items()}
+    return {k:v.detach().cpu().numpy() for k,v in m.items()}
 
 
 def run(out,start,n):

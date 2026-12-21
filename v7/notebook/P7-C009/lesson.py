@@ -33,8 +33,13 @@ def matrices(keys):
     personal=m[:,0,::2]
     # 0 places decline first, request second. 1 places request first.
     # Price is always high delivery minus low delivery.
-    ordinary=np.stack((m[:,2,0],m[:,1,2]),1)
-    contrary=np.stack((m[:,1,0],m[:,2,2]),1)
+    ordinary=np.stack((m[:,1,0],m[:,2,2]),1)
+    contrary=np.stack((m[:,2,0],m[:,1,2]),1)
+    # Original game convention: -1 declines, +1 requests.
+    assert (ordinary[..., -1]==np.array([[-1],[1]])).all()
+    assert (contrary[..., -1]==np.array([[1],[-1]])).all()
+    assert np.array_equal(ordinary[..., :-1],contrary[..., :-1])
+    assert np.allclose(ordinary[..., -4],np.array([[-.8],[.8]]))
     return np.stack([personal,ordinary,contrary],1)
 
 
@@ -177,6 +182,7 @@ def run(out,first,n,settle=False,prior=None):
     torch.use_deterministic_algorithms(True)
     torch.set_num_threads(1)
     digest=hashlib.sha256()
+    original=hashlib.sha256()
     parts=[]
     for lo in range(first,first+n,16):
         keys=np.arange(lo,lo+16)
@@ -197,13 +203,18 @@ def run(out,first,n,settle=False,prior=None):
                         raw=list(f.values())
                 theta,step,b,x0,x1=quote(raw,menus)
                 for a in [b,x0,x1]:
-                    digest.update(np.ascontiguousarray(a.cpu().numpy(),dtype='<f8').tobytes())
+                    z=a.cpu().numpy()
+                    digest.update(np.ascontiguousarray(z,dtype='<f8').tobytes())
+                    if a is b:
+                        z=z[...,::-1,:]
+                    original.update(np.ascontiguousarray(z,dtype='<f8').tobytes())
                 if settle:
                     data.append(grade(theta,step,menus,b,x0,x1,len(keys)))
         if settle:
             parts.append({k:np.mean([np.stack([data[w+2*j][k] for w in (0,1)],1)
                                      for j in range(3)],0) for k in data[0]})
     print('committed quote arrays',digest.hexdigest())
+    print('opposite coding',original.hexdigest())
     if not settle:
         return
     full={k:np.concatenate([p[k] for p in parts]) for k in parts[0]}
