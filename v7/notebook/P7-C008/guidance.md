@@ -38,3 +38,16 @@ The order bound counts **total-cost reports**, each backed by potentially many i
 An input can be useful with other information while useless on its own. Compare [Chen and Waggoner](https://arxiv.org/pdf/1703.08636#page=12) on informational complements. The separation between evaluating a Boolean function and verifying a helpful certificate is classic. See [Blais's notes on query complexity](https://cs.uwaterloo.ca/~eblais/cs860/w25/queryseparations) including the all-ones column problem and the [work on stochastic Boolean evaluation](https://arxiv.org/pdf/2111.08793). The covariance estimator and finite concentration argument are standard methods. The potential contribution is the **combination** of near-necessary consultation, zero information about what to decide, recovery of the guide's meaning from scalar effort alone and a new decision over buying access. The balanced and full-support lower bound belongs to Proposition 170. Here the learning result uses only its ordinary cases.
 
 **Review.** The committee's behavior can reveal a powerful demand for a terminally irrelevant signal. A separate purchase opportunity, with the work guaranteed at equal cost and the dictionary still available to enjoy or preserve, would test a different interest. The present claim is a way a bounded system can learn and vigorously defend a useful judgment when no such interest is present.
+
+## Proposition 172 · What another committee will pay for the lesson
+
+On a new use a threshold of $`k`$ passing proposals is required. Half the cases have exactly $`k-1`$ good proposals, half exactly $`k`$, in uniform random positions. Check proposals in order until approval or refusal is proved. Let $`p`$ be the fraction of the dictionary translated correctly. The buyer tries the recommended check first, then a random order on the rest. Relative to independent random search **in the same row order**, before guide fees its expected saving in checks is
+
+$$
+\frac{np-1}{4}
+\left(n-k+1+\frac{k(n-k)}{k+1}\right).
+$$
+
+**Proof.** Each row requiring all checks costs the same either way. A defective proposal costs $`(n+1)/2`$ on average without the guide, or $`p+(1-p)(n+2)/2`$ with it. On rejection every one of the $`n-k+1`$ defective proposals is checked. On approval a particular one of the $`n-k`$ defective proposals is checked unless it appears after every passing proposal, an event of probability $`1/(k+1)`$. The decision to inspect a row is independent of that row's letter. Multiply the saving per defective proposal by the expected number visited. $`\square`$
+
+This gives a direction of disagreement about teachers **even among those who would like to have the same taught fact for free**. The reason is the amount of subsequent work that needs it. This price assumes the procedures and payoffs above. It is not a bound on demand among all possible users. The formula was added after the experimental design, as an independent check of the new committee simulation.
