@@ -69,7 +69,7 @@ $$
 Q\le h+(1+r)l+o(1).
 $$
 
-Let $`P_*`$ be the conditional probability of a one given the large signs, and put $`D=\operatorname{Var}(P_*)/[P(1-P)]`$. Projection gives $`h\le D`$. The key complementary bound is
+Let $`P_*`$ be the conditional probability of a one given the large signs, and put $`D=\mathrm{Var}(P_*)/[P(1-P)]`$. Projection gives $`h\le D`$. The key complementary bound is
 
 $$
 l\le \frac2\pi(1-D)+o(1).

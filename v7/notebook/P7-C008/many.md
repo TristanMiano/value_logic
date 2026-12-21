@@ -27,7 +27,7 @@ Thus even with *no* separate use for the fact the best lesson becomes arbitraril
 
 **Proof.** Two-group squared-error optimization has positive value here since $`A`$ itself scores $`p(1-p)L>0`$. Thus both groups have positive mass and their weighted means differ. All inputs with $`A=0`$ give the same zero vector of targets. They cannot be split across the groups at an optimum. A strictly nearer mean would attract them all. In a tie, moving zero vectors from one group to the other and recomputing the means would strictly improve the score, since the distinct means at equal distance from zero are nonzero. Neither group disappears in this case. This proves the claimed form.
 
-Let $`S`$ be the indicator of retention as a function of the interest bits, $`t=E S=1-r>0`$, and $`c_i=\operatorname{Cov}(S,B_i)`$. If $`r>0`$, put $`U=\sum_{i\ge1} w_i B_i`$ and $`\mu=E[U\mid S=0]`$. Then $`\sum w_i c_i=r(q(1-w_0)-\mu)`$ over the individual jobs. Substitution of $`M=AS`$ into the variance formula gives
+Let $`S`$ be the indicator of retention as a function of the interest bits, $`t=E S=1-r>0`$, and $`c_i=\mathrm{Cov}(S,B_i)`$. If $`r>0`$, put $`U=\sum_{i\ge1} w_i B_i`$ and $`\mu=E[U\mid S=0]`$. Then $`\sum w_i c_i=r(q(1-w_0)-\mu)`$ over the individual jobs. Substitution of $`M=AS`$ into the variance formula gives
 
 ```math
 \begin{aligned}
@@ -71,7 +71,7 @@ $$
 
 $$
 \sqrt{V(M)}
-\le \sqrt{p(1-p)L}\,|\operatorname{Corr}(M,A)|
+\le \sqrt{p(1-p)L}\,|\mathrm{Corr}(M,A)|
      +\sqrt{p q(1-q)\max_{i\ge1}w_i}.
 $$
 

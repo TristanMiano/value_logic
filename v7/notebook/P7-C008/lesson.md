@@ -13,7 +13,7 @@ On a given job a buyer's ideal premium for a shell over the certificate is $`d-L
 Using premium $`v`$ instead of the correct $`u`$, both in range, costs $`(u-v)^2/(4a)`$ on average. Integrate the cost $`|u-t|`$ over the interval of fees $`t`$ between them. Thus the best estimate uses the conditional mean. The value of receiving bit $`M`$ before purchase is
 
 $$
-\frac{L^2}{4a}\operatorname{Var}(E[Y\mid M]).
+\frac{L^2}{4a}\mathrm{Var}(E[Y\mid M]).
 $$
 
 For different jobs weight these variance reductions by their frequencies times $`L^2/(4a)`$ and add. We report the weighted sum $`V`$ with weights normalized to sum to one. Multiply by the sum before normalization to recover the gain in the units of purchase. A price for a lesson before the job is known can be calculated directly this way. Use a constant estimate on any event of probability zero.
@@ -35,8 +35,8 @@ Let the possible jobs require $`A`$, $`B`$ or $`AB`$, with any nonnegative weigh
 **Proof.** Use squared correlations with the three targets as the components of the score. Their variances are fixed and can be absorbed into the weights. If a candidate is no better in each component than a mixture of the three basic lessons, it cannot beat their best weighted score. Up to bit reversal only seven nonconstant deterministic codes exist. Put
 
 $$
-a=\operatorname{Corr}^2(A,AB)=\frac{q(1-p)}{1-pq},\qquad
-b=\operatorname{Corr}^2(B,AB)=\frac{p(1-q)}{1-pq}.
+a=\mathrm{Corr}^2(A,AB)=\frac{q(1-p)}{1-pq},\qquad
+b=\mathrm{Corr}^2(B,AB)=\frac{p(1-q)}{1-pq}.
 $$
 
 For an alternate code write $`u,v,z`$ for its three squared correlations. By orthogonality $`u+v\le1`$.

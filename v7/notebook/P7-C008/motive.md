@@ -61,7 +61,7 @@ Here probabilities $`\pi`$ are a column. The identified outcome contrasts are pr
 
 $$
 \langle u,(I-R)u\rangle_\pi
-=\sum_s w_s\,\operatorname{Var}_{P_s}(u).
+=\sum_s w_s\,\mathrm{Var}_{P_s}(u).
 $$
 
 It vanishes exactly for functions constant on each connected component. This gives the null space and hence all identifiable contrasts. To see that the ambiguity is genuine, change $`u`$ by any such function $`v`$ and subtract $`q\cdot v`$ from $`b(q)`$ at every belief. This leaves every public price and every stated private comparison unchanged. $`\square`$

@@ -167,3 +167,32 @@ python "$r/automata.py" "$out/automata.csv"
 ```
 
 [Propositions 176 and 177](persistence.md) · [All 46,916 labeled tables for sizes 1 to 3](tables/automata.csv), initial state 0. Standard library. Assertions check coverage and distinguishing periods, whether a continuation satisfying a recurrence condition exists versus whether fair bits attain it in every closed class, and all explicit lower witnesses against periods through twice their size bound. The invariant-language test uses the reachable pairs of machine states as starting pairs for two readings of the same suffix, not a sample of finite traces. The executable comparisons are exact checks of the proof on small systems, with no earmarked fresh empirical contrasts.
+
+
+## Interruptions · Exact check
+
+```powershell
+python "$r/interrupt.py" "$out/interrupt.csv"
+```
+
+Uses SymPy 1.14.0 and standard-library rational arithmetic. [Propositions 178 and 179](interrupt.md) · [Checks](tables/interrupt.csv). In `visible` difference is the change of the first direct benefit with equal baseline and equality of the indicated number of probes, one short of full recovery. `late` reports the difference in the indefinite component. `immediate` reports the difference in direct component and its proved lower bound. Equality checks are exact before display.
+
+
+## Judging a judgment · Exact check
+
+```powershell
+python "$r/second_opinion.py" "$out/second_opinion.csv"
+```
+
+Uses SymPy 1.14.0 and integer enumeration. [Propositions 180 and 181](second_opinion.md) · [Summary](tables/second_opinion.csv). Use case frequencies proportional to the one-based index, merits equal to the square of the zero-based index and weights 0, 1/3, 4/5 and 1. `nonzero_tests` excludes unchanged first prices. The separate succession test uses a direct interest reciprocal to the one-based index and a squared departure from one for the interest in the first report. `short_span` counts ranks strictly below outcomes minus one. This checks algebra, not statistical identifiability in noise.
+
+The same program also checks [the third review](copy.md) with an unmarked, fixed 40% rate of signal copying. `copy_recovered` counts instances with strictly changed second prices and exact recovery of the hidden rate. Exact recovery of the direct interest is tested even where the rate is unidentifiable.
+
+
+## Further evidence by experiment
+
+- [Numerical and exact checks of reconstruction](dispatch_check.md) and [recovering frequencies under a conditional appointment](frequency.md) extend the first pricing test.
+- For the original teaching choices see [teachers](tables/faculty_teachers.csv), [alternatives](tables/faculty_alt.csv), [winners](tables/faculty_winners.csv), [paired contrasts](tables/faculty_checks_units.csv) and [reliability by block](tables/faculty_reliability_units.csv).
+- For changes of grade and task see [raw and tactical baselines](tables/power_baseline.csv), [reliability by block](tables/power_reliable_units.csv), [switching contrasts by block](tables/weight_checks_units.csv) and [delayed judge contrasts](tables/judge_units.csv).
+
+**Review.** The study reports and [assessment](assessment.md) record the competing explanations, assumptions behind the checks and revisions after an adverse comparison. The tables distinguish numerical implementations from independent replications. All studied instances have been seen.

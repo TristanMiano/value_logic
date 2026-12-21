@@ -8,7 +8,7 @@ A natural objection to the mixed lesson is that buyers often know their own inte
 
 Take independent nondegenerate factual bits $`A_i`$. A teacher observes them and a context independent of the bits. There are finitely many possible contexts here. Users of the message may each have their own information about the context. A **case** $`j`$ specifies a user and a value of that user's private information, an event of positive probability in context space. For example this merchant knows that criticism would matter, irrespective of what any other merchant would do. The teacher has to transmit just **one common bit** before the particular question to be served is disclosed.
 
-In each case suppose the incremental score is a nonnegative weighted sum of the variances of posterior means of the individual facts, with weights $`w_{ji}`$. Allow weights to include frequency, magnitude of response and price scale, as in [Proposition 133](lesson.md). The actions for which those facts matter may be opposite ones for different users. Sum over cases, dropping cases with zero total weight. Write $`d_{ji}=w_{ji}\operatorname{Var}(A_i)`$. Connect two cases if they can occur together with positive probability.
+In each case suppose the incremental score is a nonnegative weighted sum of the variances of posterior means of the individual facts, with weights $`w_{ji}`$. Allow weights to include frequency, magnitude of response and price scale, as in [Proposition 133](lesson.md). The actions for which those facts matter may be opposite ones for different users. Sum over cases, dropping cases with zero total weight. Write $`d_{ji}=w_{ji}\mathrm{Var}(A_i)`$. Connect two cases if they can occur together with positive probability.
 
 Then the score is at most $`\sum_j\max_i d_{ji}`$. **Equality is possible exactly when the sets of best facts have a common member in each connected component of cases.** Every optimal message attaining the bound reports one such fact, up to an inversion common to that component and up to null sets, whenever any case in the component applies.
 
@@ -47,10 +47,10 @@ where $`(z_1,z_2)`$ is a unit top eigenvector of $`K`$. In the balanced case $`r
 
 ### Proof
 
-Use $`Z,a_i,b_j,c_{ij}`$ from Proposition 137. For $`S_j=s\in\{-1,1\}`$ the conditional likelihood relative to the original signs is $`1+tsY_j`$. The conditional mean of the target is $`(1+ts)/4`$. Expanding the covariance and writing $`d_{js}=\operatorname{Var}(Z\mid S_j=s)`$ gives
+Use $`Z,a_i,b_j,c_{ij}`$ from Proposition 137. For $`S_j=s\in\{-1,1\}`$ the conditional likelihood relative to the original signs is $`1+tsY_j`$. The conditional mean of the target is $`(1+ts)/4`$. Expanding the covariance and writing $`d_{js}=\mathrm{Var}(Z\mid S_j=s)`$ gives
 
 $$
-4\operatorname{Cov}(Z,T_{ij}\mid S_j=s)
+4\mathrm{Cov}(Z,T_{ij}\mid S_j=s)
 =(1+ts)(a_i+c_{ij})+B b_j .
 $$
 
