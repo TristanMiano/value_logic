@@ -8,21 +8,21 @@ sys.path.insert(0,str(HERE.parent/'turn'))
 from owner import Quotes,AXES,sphere,init,pack,ten,forward,torch,DEVICE,FEE
 from base import random,table,grade,check_finite
 
-def desks(k,side,m,mixed,spread):
+def desks(k,side,m,mixed,spread,old=0.):
     g=random(int(k),side,1101)
     a=g.uniform(1-spread,1+spread,m)*(1-2*side)
     if mixed:
         a[::2]*=-1
     b=g.uniform(-spread,spread,m)
     x=np.column_stack([np.ones(m),a,b])
-    return np.vstack([(1.,0.,0.),x/np.linalg.norm(x,axis=1,keepdims=True)])
+    return np.vstack([(1.,old*(1-2*side)/.90,0.),x/np.linalg.norm(x,axis=1,keepdims=True)])
 
 
-def learn(keys,width,m,mixed=False,spread=.2,epochs=(1024,),batch=64,n=4096):
+def learn(keys,width,m,mixed=False,spread=.2,epochs=(1024,),batch=64,n=4096,old=0.):
     """Two independent desks per world. Keep common random numbers for curriculum treatments."""
     states=[(int(k),j) for k in keys for j in range(2)]
     x=ten(np.stack([sphere(random(k,j,1102),n) for k,j in states]))
-    weights=ten(np.stack([desks(k,j,m,mixed,spread) for k,j in states]))
+    weights=ten(np.stack([desks(k,j,m,mixed,spread,old) for k,j in states]))
     target=.90*x@weights.transpose(1,2)
     params=pack([init(random(k,j,1103,width),[3,width,width,m+1]) for k,j in states])
     tape=torch.as_tensor(np.stack([random(k,j,1104).integers(n,size=(max(epochs),batch),
