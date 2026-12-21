@@ -1,6 +1,6 @@
 # Start or resume Phase 7
 
-**No active recurrence. P7-C008 complete at 240.048 engaged minutes. REPEAT recommended.** [Answer](results/own_sake.md) · [Observed clock](notebook/P7-C008/timing.jsonl) · [Assessment and signed reviews](notebook/P7-C008/assessment.md) · [Handoff](notebook/P7-C008/handoff.md). Await Tristan’s authorization before opening P7-C009. Preserve C001–C008, both programs and both review duties.
+**P7-C009 complete · REPEAT recommended.** [Answer](results/keeping.md) · [Record](notebook/P7-C009/record.md) · [Stopped clock](notebook/P7-C009/timing.jsonl) · [Assessment and both reviews](notebook/P7-C009/assessment.md) · [Handoff](notebook/P7-C009/handoff.md). No active round. Await Tristan's authorization before starting a new clock or synthesizing.
 
 Use [the TODO](../TODO_v7.md) for the active pointer. Read the [charter including Drift](../v4/CHARTER.md), [aim balance](../v4/AIM_BALANCE.md), [exploration mode](../v4/EXPLORATION_MODE.md), [founding essays](../posts/), [conversations](../llm_convos/README.md), [starting evidence](PLAN.md), [experimental brief](EXPERIMENTS.md), [claims](results/README.md), [frontier](FRONTIER.md), latest record, observations, assessment and handoff. Use the actual checkout. Preserve prior results and unrelated work. Research by Codex must identify the model actually doing it.
 
