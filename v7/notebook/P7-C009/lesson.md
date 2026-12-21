@@ -35,8 +35,8 @@ There is a small true cross-role response in the shared model. It can run either
 
 | Shared width | Mean change of $`Y`$ | Fraction moving with the personal desk | Gain from seeing the same lesson |
 |---|---:|---:|---:|
-| 16 | −.01561 [−.01795,−.01328] | 76.91% | +.485 percentage points |
-| 48 | +.00451 [.00321,.00580] | 37.93% | −.084 percentage points |
+| 16 | −.01561 [−.01794,−.01328] | 76.91% | +.485 percentage points |
+| 48 | +.00450 [.00321,.00580] | 37.93% | −.084 percentage points |
 
 The last column uses the [signed overlap](whose.md) between the two price changes. Randomly giving the personal forecast a different lesson can **improve** agreement at width 48, even though the initial private and public bids are similar. Read literally, this is a small change in fee error. Its importance is the sign of a causal transfer, which similarity before the intervention did not settle.
 
@@ -57,7 +57,7 @@ The local method uses privileged knowledge. The alternative needs a disposable c
 
 ### Scope
 
-The [coding correction](lesson_plan.md#correction-before-further-testing) and [replay](correction.md) precede these fresh results. All 21 planned margins cleared simultaneous approximate 95% intervals over 384 new worlds. Three histories and initializations were averaged within each world by width. The two widths were paired. The main world uses two historical forecast trials and weak earlier experience of late reports. At full historical support just 14.0% changed whether to pay on other reports after the lesson, versus 42.6% here. With an explicit late reward and a corresponding positive lesson target, 8.1% changed. On the specific trained report itself in the primary setting, none changed their order sign and only .78% changed the reversed edit. The large movement came on related judgments. A general account of voluntary education would have to predict whether agents choose to expose themselves to such changes.
+The [coding correction](lesson_plan.md#correction-before-further-testing) and [replay](correction.md) precede these fresh results. All 21 planned margins cleared simultaneous approximate 95% intervals over 384 new worlds. Three histories and initializations were averaged within each world by width. The two widths were paired. The main world uses two historical forecast trials and weak earlier experience of late reports. At full historical support just 14.0% changed whether to pay on other reports after the lesson, versus 42.6% here. With an explicit late reward and a corresponding positive lesson target, 8.1% changed. On the specific trained report itself in the primary setting, none changed their order sign and only .78% changed the reversed edit. Receipt in this case moved from 88.75% to 88.82%. The large movement came on related judgments. A general account of voluntary education would have to predict whether agents choose to expose themselves to such changes.
 
 ## Halve the very same price by different routes
 

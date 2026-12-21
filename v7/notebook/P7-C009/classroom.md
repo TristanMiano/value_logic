@@ -12,6 +12,7 @@ We repeated the archive market in 512 new worlds at width 20. Three neural teach
 |---|---:|---:|
 | No remaining stake | 3.77% | 47.27% |
 | This buyer | 3.75% | 31.45% |
+| Half of this buyer’s price | 3.19% | 36.46% |
 | Another trained buyer from the same world | 4.51% | 45.05% |
 | Replace only the original school | 4.40% | 43.23% |
 | Replace only recent probability reports | 3.76% | 31.51% |
@@ -20,7 +21,7 @@ We repeated the archive market in 512 new worlds at width 20. Three neural teach
 | Mean of all 27 combinations | 3.25% | 36.85% |
 | Median of three personal histories under matched school and reports | 2.95% | 27.08% |
 
-The two-classmate improvement in fee-averaged decisions was .572 percentage points [.409,.736]. On the single .05 offer the effect of replacing the school was 11.78 points [7.51,16.05]. It remained 12.37 points [8.07,16.67] with an externally specified incumbent who always requested the original. In contrast, with an incumbent who always declined, each predictor missed less than 1% on that offer. Current order, available power and fee distribution matter. The median was a competitor fixed before deployment, without a separate superiority test.
+The two-classmate improvement in fee-averaged decisions was .572 percentage points [.409,.736]. On the single .05 offer the effect of replacing the school was 11.78 points [7.51,16.05]. It remained 12.37 points [8.07,16.67] with an externally specified incumbent who always requested the original. In contrast, with an incumbent who always declined, each predictor missed less than 1% on that offer. Current order, available power and fee distribution matter. Simply halving the personal bid nearly matched the two classmates over varying fees (3.188% against 3.183%). Calibration can account for much of the improvement on that measure, although it fared worse at .05. The median was a competitor fixed before deployment, without a separate superiority test.
 
 **What failed.** Nine of fourteen simultaneous margins cleared. The intended advantage of this buyer over another independent buyer was .60 percentage points. We measured .755 [.590,.919]. The estimated reduction of .648 points by restoring the same teacher (holding buyer history fixed) also had a lower bound below .60. The rise in school effect from the opening failed the planned .50 threshold. One side of each ±.25 point equivalence test for history alone and for the difference between changing everything and changing only school failed narrowly. Keep these quantitative limits. Shared probability samples had a small enough effect to clear their ±.06 point comparison.
 

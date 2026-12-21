@@ -21,7 +21,7 @@ def gram(h):
     return torch.nn.functional.normalize(a.flatten(1))
 
 
-def match(pre,cards,old,true):
+def match(pre,cards,old,true,offer_details=False):
     """Bisect along five update directions on the original comparison."""
     theta=[x.double().requires_grad_() for x in pre]
     x0=price(theta,cards,0)[:,0,:]
@@ -104,6 +104,8 @@ def match(pre,cards,old,true):
                              ('late',gap),('live',change),('equal',abs(ychange[:,:,2:]).mean(-1)),
                              ('reduced',(dy<0))]:
                 info[v+'_'+name]=val[:,i].double()
+        if offer_details:
+            return info,begin,end[:,0],x1[:,0,1]
         return info,g1,g2,y0,begin
 
 
