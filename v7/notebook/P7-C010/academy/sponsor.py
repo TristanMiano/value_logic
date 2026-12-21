@@ -11,7 +11,7 @@ def paper(out,g,b,keys):
         v=SIGNS*val
         z,pair,one=study(keys,g,b,val,[8,64],False)
         for label,size,bits in [('coarse',64,14),('many',512,7),('fine',512,14)]:
-            angle,tax=posted(keys,g[::2],b[::2],v,size,GRANT,bits)
+            angle,tax=posted(keys[::2],g[::2],b[::2],v,size,GRANT,bits)
             events[code,label]=bill(g[::2],b[::2],v,angle,tax,GRANT)
         for name,d in z.items():
             events[code,name]={k:x[::2] for k,x in d.items()}
