@@ -34,3 +34,30 @@ $$
 **Example.** Take $`X=\pm1`$ each one-quarter of the time, zero otherwise. Success chances are .62 for nonzero and .38 for zero. Fit intercept and $`X`$. Put the gate on all nonzero cases. Then $`R=.06`$, $`Q=.25`$. With $`\lambda=1/3`$ and $`\kappa=.8`$ the corresponding price update has the form in Proposition 207 with coefficient .04 instead of .12 and denominator unchanged. The same fourteen-way classification therefore holds at $`\tau=.014`$. On the three single-role axes of either sign the absolute half-price is about .0381. With the gate on zero cases the method reconstructs then repudiates the same commitments in alternating periods. No old stamp reward is needed in either calculation. A price of exactly zero remains zero. Sampling, history or other disturbance is needed to depart from it.
 
 The gate formulation emerged when more flexible predictors largely corrected the one-stamp mistake. It tests a different bottleneck. Each case can display all the same license attributes. A model need only miss the common baseline for where its own decisions have force. Whether flexible learners actually do so, for how long and what would correct them are empirical questions.
+
+## The buyer keeps every old reason to want it
+
+**Proposition 208A · A rate for equal-size population batches.** From independent review by Codex (GPT-6). Suppose the first batch was fair assignment, with the same baseline and a genuine advantage $`a O^\top d_0`$. Every later batch has no advantage, the same negative $`R`$, and the same information. Use all batches with equal weight. Include every old success **without correcting it for the change in service**. Once the change occurs the exact forecast component has zero current contrast.
+
+Index by total batch count $`n`$, so $`B_1=0`$, $`B_{n+1}=B_n+w(z_n)`$, and let $`b_n=B_n/n`$. In the normal equations the fair first batch contributes $`d_0/n`$ to the fitted difference and zero to the baseline change. Thus
+
+$$
+J_n=(I-Q b_n b_n^\top)^{-1},\qquad
+z_n=\frac{1-\lambda}{n}J_n(R B_n+d_0).
+$$
+
+Here $`0\le\lambda<1`$. The price without the additive first-batch term is a nonpositive multiple of $`B_n`$. Its selection vector therefore has nonpositive dot product with $`B_n`$. The map $`w`$ is $`1/\tau`$-Lipschitz by Cauchy–Schwarz on each unit direction and $`E[O O^\top]=I`$. Since $`\|B_n\|\le n\kappa`$, reinstating the term changes that dot product by at most
+
+$$
+\frac{\kappa(1-\lambda)\|d_0\|}{\tau(1-Q\kappa^2)} .
+$$
+
+Expanding $`\|B_{n+1}\|^2`$ now gives $`\|B_n\|^2=O(n)`$, so $`z_n`$ tends to zero. In finite dimension eventually no offer saturates and $`w(z_n)=z_n/\tau`$. Put $`a_*=(1-\lambda)|R|/\tau`$ and $`B_*=d_0/|R|`$. Then exactly
+
+$$
+B_{n+1}-B_*=(I-a_*J_n/n)(B_n-B_*).
+$$
+
+The eigenvalues of $`J_n`$ lie between one and $`1/(1-Q\kappa^2)`$. For sufficiently large $`n`$ this update contracts norm by a factor at most $`1-a_*/n`$. Multiply the bounds, or sum their logarithms, to obtain $`\|B_n-B_*\|=O(n^{-a_*})`$. Hence $`\|z_n\|=O(n^{-1-a_*})`$. $`\square`$
+
+In the example $`a_*=20/7`$. Old records alone would suggest an error on the scale of their fraction $`1/n`$. Endogenous corrections here give an upper bound of order $`n^{-27/7}`$. The buyer accumulates offsetting evidence through its own choices. This is a property of the noiseless population recurrence. Sampling fluctuations, limits of optimization or changing representations may dominate that rate in practice.

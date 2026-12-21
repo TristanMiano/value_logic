@@ -47,3 +47,41 @@ $$
 The right side of the normal equation above is at most quadratic in $`s`$. Interpolate to zero and divide by $`1-k^2/4`$. This recovers $`D`$ even for heterogeneous effects and even when every probe leans the same way. Interpolation weights can be expensive in noise. For example $`s=1/3,2/3,1`$ gives weights $`3,-3,1`$ on the three $`y_s`$. The calculation assumes we know the projection of the assignment variables, and we hold the judge's inclination fixed on all permitted orders. In a freely adapting population the grants can change the inclination, making the quadratic inapplicable.
 
 **Implication for a learned interest.** A price can be informative beyond the choices it predicts. An institution can use several prices, each systematically wrong, to recover a practically relevant fact. Conversely incomplete cancellation can leave a discrepancy when **all** the agent's reward is for the service. A residual price per se does not certify a terminal commitment.
+
+## How much ignorance matters, and how an imperfectly used fact helps
+
+**Proposition 209A · A sharp price guarantee.** From independent review by Codex (GPT-6). Put $`r=4\|P(g-1/2)\|^2`$, the fraction of variance in eligibility explained by the ordinary features. Since $`h-1/2=2(g-1/2)P(g-1/2)`$, we have $`E h=(1+r)/2`$ and $`\mathrm{Var}(h)=r(1-r)/4`$. For the average fitted price $`\bar v`$, subtract $`D`$ in the formula above and apply Cauchy–Schwarz. Then
+
+$$
+\bar v-D=\frac{-k^2\mathrm{Cov}(h,d)}{2-k^2 E h},
+\qquad
+|\bar v-D|\le
+\frac{k^2\sqrt{r(1-r)}}{4-k^2(1+r)}\,\mathrm{SD}(d).
+$$
+
+If the measured advantage clears this bound in absolute value its sign transfers. A uniform bound on the coefficient for any $`r`$ is
+
+$$
+\frac{k^2}{2\sqrt{(4-k^2)(4-2k^2)}}.
+$$
+
+Indeed the squared ratio is largest at $`r=(4-k^2)/(8-3k^2)`$ by differentiation. The maximizing value is attainable, for example by projecting the centered eligibility on a line whose unit vector makes angle $`\arccos \sqrt r`$ with it, alongside constants on four equiprobable cases. The uniform bound is about .106 at $`k=.8`$. Severe distortions of either price need not be severe ambiguity about the *average* service.
+
+For sharpness at any fixed $`0<r<1`$, take $`d=D+c(h-E h)`$ and choose $`D=k^2 c\,\mathrm{Var}(h)/(2-k^2 E h)`$. Then the mean price is zero. Adjust the ordinary success law along $`(I-P)g`$ to zero both prices, then negate the two perturbations as before. For small $`c`$ both worlds are legal with the same observed pair and standard deviation, opposite true effects and equality in the bound. Knowing the individual price coefficients adds no general saving on these worlds.
+
+**When the buyer occasionally trusts good information.** The ambiguity experiment observes only refitted constant coefficients. Suppose the student quotes situation-specific half-prices after learning,
+
+$$
+q_j(X)=(1-\lambda)v_j+\lambda d(X),
+$$
+
+where $`j`$ is the copy, and the exact forecast gets a known weight $`\lambda>0`$. Observe each situation, keeping the training assignments as before. With $`\bar q`$ denoting the two-copy average, the variation around its mean reads out $`\lambda(d-D)`$. Thus
+
+$$
+D=E\bar q+\frac{1-\lambda}{\lambda}
+\frac{k^2\,\mathrm{Cov}(h,\bar q)}{2-k^2 E h}.
+$$
+
+This follows by substitution into the bias identity. Even a small amount of usable knowledge restores exact recovery in this experiment. The correction is sensitive to price noise at small weights. Knowing the weight without observing the **variation** of those bids does not supply the missing covariance. This reason for obtaining personalized quotes is separate from any intrinsic value the buyer places on self-knowledge.
+
+[Exact four-case normal equations and intervention check](halves.py).
