@@ -2,6 +2,17 @@
 
 **Current answer.** Opponents can acquire a costly interest in the same outcome, and sometimes in preserving the disposition to choose it. Whether they do depends on what their experience distinguishes, which revisions they can consider and who decides. They can agree about which fact should be taught and disagree about who should teach it. Stronger agreement, more accurate beliefs and greater fidelity to original goals can move in different directions.
 
+## P7-C009 · Would an agent pay to change what it values in order to get more of it?
+
+**[Read the answer](keeping.md)** · [Assessment and signed reviews](../notebook/P7-C009/assessment.md) · [Record](../notebook/P7-C009/record.md) · [Evidence and checks](../notebook/P7-C009/reproduce.md) · [Handoff](../notebook/P7-C009/handoff.md)
+
+A win-seeker can benefit from both adopting and bypassing the same judge. A newly acquired price can explain paying to reverse the very ranking that revealed the interest. The best tests vary who bears the cost, how services overlap and when the buyer can arrange alternatives.
+
+- [What the fourth deal measured](../notebook/P7-C009/marks.md) and [what the next one exposed](../notebook/P7-C009/overlap.md). [Teaching for transfer](../notebook/P7-C009/credit.md) can make even the full continuum of deliveries compatible with one approximate valuation.
+- [The private decision to change judges](../notebook/P7-C009/arena/README.md), [what an appointment buys without power](../notebook/P7-C009/rare.md) and [why protect a mistake](../notebook/P7-C009/veto.md).
+- [Learning without a separate reward](../notebook/P7-C009/press.md), [which apparent aims reinforce themselves](../notebook/P7-C009/licences.md) and [which can alternate](../notebook/P7-C009/calendar.md).
+- [Who benefits from a common school](../notebook/P7-C009/ecology/README.md) and [when populations with different customs change together](../notebook/P7-C009/towns/README.md).
+
 ## P7-C008 · What does it mean to value something for its own sake?
 
 **[Read the answer](own_sake.md)** · [Assessment and signed reviews](../notebook/P7-C008/assessment.md) · [Record](../notebook/P7-C008/record.md) · [Twelve studies and exact checks](../notebook/P7-C008/reproduce.md) · [Handoff](../notebook/P7-C008/handoff.md)

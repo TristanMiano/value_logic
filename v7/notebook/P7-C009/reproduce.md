@@ -20,6 +20,7 @@ Experiments are simulations. Dates, menu items, prices and units of practice wit
 | How does a personal lesson change succession? | [Construction](coupling.md), [first study](lesson_plan.md), [matched lessons](match_plan.md), [results](lesson.md) | [Correction](correction.md) to both menu labels. New cohorts 384 and 128. The replays of 393000 and 395000 are not independent of the original observations. |
 | Who protects the obsolete bid? | [Design](veto_plan.md), [committee study](veto.md), [all fits](tables/veto_panel.csv) | 256 fresh worlds. Control mandates and charged fees are supplied. Joint membership across controls and the conditional savings are post-test. |
 | Does a common valuation survive a common delivery failure? | [Plan](overlap_plan.md), [evidence and price bounds](overlap.md), [units](tables/overlap_tests_units.csv) | 256 additional worlds. The fee sweep and the nine-price minimax comparison are exploratory reanalyses. |
+| Can teaching restore a common price? | [First plan](credit_plan.md), [mixed course](mix_plan.md), [results and all-contract bound](credit.md), [units](tables/mix_tests_units.csv) | 192 worlds at two widths in each of two cohorts. The alternative allocations, other prices, grid and continuum use the same mixed-course cohort and are exploratory. |
 | What do two payments purchase in a game of inquiry? | [Game and markets](arena/README.md), [proofs](arena/argument.md), [reproduction and design](arena/methods.md) | Three prospective comparisons of schools and appointments, contingent vetoes, and public reporting, with secondary resolution and audit results. |
 | What is the price at no possible use? | [Two optimality results](rare.md), [test plan](backup_plan.md), [the backup option](backup.md) | Sharp guarantees under different information. 1,024 new machine histories. Known control stakes. No extrapolation across reoptimization without conditions. |
 | Do evolution and teaching select the same motive? | [Reef studies](ecology/README.md), [proofs and commands](ecology/method.md), [audit](ecology/audit_addendum.md), [near optimality](ecology/extent.md) | Prospective ecology, variable opportunities, unconstrained search and search repair. The repeated blind merger was exploratory. Count worlds or founder pairs as specified. |
@@ -99,6 +100,11 @@ python "$r/overlap.py" forecast "$o/over" 443000 256
 python "$r/overlap.py" score "$o/over" 443000 256
 python "$r/overlap_curve.py" "$o/over"
 python "$r/fit_prices.py" "$o/over"
+python "$r/printshop.py" "$o/credit" 451000 192
+python "$r/credit.py" "$o/credit"
+python "$r/printshop.py" "$o/mix" 452000 192
+python "$r/mix.py" "$o/mix"
+python "$r/envelope.py" "$o/mix"
 ```
 
 ### Prices and authority

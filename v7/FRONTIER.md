@@ -1,5 +1,19 @@
 # Phase 7 · Open questions
 
+[P7-C009 answer](results/keeping.md) · [Assessment and both signed reviews](notebook/P7-C009/assessment.md) · [Handoff](notebook/P7-C009/handoff.md)
+
+**After C009 · REPEAT recommended. No active clock.** Will agents pay to discover what sustains their own judgments, then independently protect a standard they have acquired?
+
+| Status | What changed | Next observation and rival |
+|---|---|---|
+| Interests across authorities · conditional | [A personal price](notebook/P7-C009/clinic.md) can forecast replacement, yet a competent training model can do better. Peers from the same school can match personal evidence. | Forecast the first private change using a small set of self-chosen diagnostic trades. Compare causal history, school and a learned taste on new obligations. |
+| Evidence of caring about a criterion · open | Even perfect [no-use prices](notebook/P7-C009/rare.md) may price the backup. Protecting an [error](notebook/P7-C009/veto.md) can be profitable. | Announce authority before backup choices. Preserve all services, side effects and opportunity costs. Vary who decides what the successor learns. |
+| Portable apparent ends · constructive | Equal [success lessons](notebook/P7-C009/credit.md) can teach conflicting bids. Combined practice restored broad agreement. A single contrast can identify a fixed calculation. | Test out-of-sample transport to a second office without assuming its calculation. Give the learner an opportunity to invent that test or choose an alternative. |
+| Multiple stable and alternating judgments · depend on opportunity in a restricted model | [Fourteen apparent interests](notebook/P7-C009/offices.md) and [reversals](notebook/P7-C009/when.md) can arise through selected evidence. | Let agents choose the schedule and revisit after free exploration. Look for protected aims as well as choices that merely preserve a biased sample. |
+| Learning in common · stronger | [Reef owners](notebook/P7-C009/ecology/README.md) select the same lessons more often when allowed to choose opposite judges. Discovery requires variation. | Give future users the right to propose a test. Compare common curricula, blind variation and arbitrary conventions under hidden and newly arriving users. |
+
+## Earlier directions
+
 [P7-C008 answer](results/own_sake.md) · [Assessment and both reviews](notebook/P7-C008/assessment.md) · [Handoff](notebook/P7-C008/handoff.md)
 
 **After C008 · REPEAT recommended. No active clock.** Is the measured direct stake something the agent would pay to keep using after an informed, private change in who judges it?

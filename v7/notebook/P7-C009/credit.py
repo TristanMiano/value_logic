@@ -21,7 +21,7 @@ def add(old,extra):
     return tuple(x+y for x,y in zip(old,extra))
 
 
-def follow(seed,role,start,h,p,hi,lo):
+def follow(seed,role,start,h,p,hi,lo,mixes=None):
     live=tuple(a[:,:,role] for a in start)
     w=[coefficients(live)]
     scan=slice(1,None) if role else slice(0,1)
@@ -44,6 +44,7 @@ def follow(seed,role,start,h,p,hi,lo):
     order=1 if role else 0
     def make(d,report):
         return features(h,d,.5,report,order,'complete')
+    contrasts=[]
     for high,low in [(1.,0.),(.5,.5)]:
         contrast=make(high,a)-make(low,b)
         # Exact same panel, successes and costs. Only original receipt
@@ -51,9 +52,21 @@ def follow(seed,role,start,h,p,hi,lo):
         np.testing.assert_allclose(contrast[0,0,:,3],benefit,atol=1e-12)
         if high==low:
             assert not np.delete(contrast,3,-1).any()
+        contrasts.append(contrast)
+        if mixes is not None:
+            continue
         for n in SIZES:
             extra=additions(contrast,y[:,:n],np.ones((1,DRAWS,n)),idx[:,:n])
             w.append(coefficients(add(live,extra)))
+    if mixes is not None:
+        w=[]
+        for count in mixes:
+            bank=live
+            for x,z in zip(contrasts,[slice(count,None),slice(None,count)]):
+                if y[:,z].shape[1]:
+                    change=additions(x,y[:,z],np.ones_like(y[None,:,z]),idx[:,z])
+                    bank=add(bank,change)
+            w.append(coefficients(bank))
     return np.stack(w)
 
 
