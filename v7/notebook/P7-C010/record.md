@@ -43,3 +43,15 @@ Clock paused after 65.19833056 engaged minutes. Budget still owed 174.80166944 m
 In [hiring](inherit/README.md), arms meant to help the recovery of an old practice could instead extinguish demand. A challenge found two constructive interventions. [Active Hex lessons](curves/choice/README.md) place the value of a second witness in its joint distribution with the first. A reversal from buying to erasing a witness is far less common once one lets the buyer choose which question to ask. All work within the same time budget.
 
 **Next.** What did a payer acquire when a financial claim and actual delivery always traveled together? Separate the two powers before any new training. Try to price information and choose whom to trust while holding financial settlement fixed. Compare voluntary revision and supplied standards. The old physical and financial labels might have acted as substitutes. Keep benefits of forecasts separate from claims about actual motives.
+
+
+
+## Checkpoint at 176.535414795 engaged minutes
+
+**In progress**, 63.464585205 minutes remaining at 23:19:16 UTC. [Reproduction and freezes](reproduce.md).
+
+[Split rights](rights/readout.md) can make agents offer more for a right that never earned income than for the one that did. Independent practical experience with the two rights reversed this. The linear calculation missed an important asymmetry. A serious challenger reproduces both the personal purchases and cross-authority sales by misallocating income. Its challenge to the response at zero and to the monetary slope exposed a weakness even in the successful study.
+
+A second internal challenge asked what would happen if every earlier occasion was priced exactly when encountered. The [rotating buyer](rotation/README.md) can knowingly purchase a sequence that results in paying for an unremunerated attribute. Internal proof checks exposed both a useful asymmetry in how many corrections are needed and a way to bound an eventual mistaken interest with [positive fees](rotation/floor.md). [Existing work](sources.md) constrains the scope of mathematical novelty. Substituting actual [learned features](turn/README.md) found a large, repeatable paired direction effect and much less regular agreement on which plans to buy. A few paid changes on copies help predict an entire decision. Both arms seen, no held-out block carried forward. All internal reviews within this time budget by Codex (GPT-6).
+
+**Next.** A fully informed authority can choose among externally supplied agendas. Test invention or selection of *the content of correction itself*. Allow a real cost and an uninformed learner, and force the explanation to compete with a cheap shortcut. Ask whether an unnecessary service price survives when the same machine can choose a truthful, more useful revision. Aim to find the strongest direction with material consequences for interpreting the acquired concern.

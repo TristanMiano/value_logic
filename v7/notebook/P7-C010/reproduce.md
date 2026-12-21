@@ -130,3 +130,20 @@ python "$r/office/scope.py" "$o/fix"
 - `648454f9f` froze [26 predictions](office/test.md) before keys 71100–71291, following keys 0–47. `contracts.py` with an additional `read` argument reads saved raw offer arrays only. The invoice and reversal comparisons use seen data and motivate the prospective correction study. Initial attempts to run the price pilot stopped at an argument collision. It was corrected before the freeze.
 - `b4307e6cc` froze the [correction design](office/repair.md) and 29 predictions before keys 73500–73691. `repair.py` takes the same optional `read` argument for saved individual measures. `scope.py` additionally splits the observed results by the demanding test. The subgroup criteria are exploratory. In the tables, `single` personal lessons also label direct evaluation, `joint_rate` evaluates grants alone and `full` in the results is the strict conjunction. A zero in an incidence column need not imply a zero premium.
 - A separate internal check by Codex (GPT-6) reconstructed the 26 contrasts from raw offers and the 29 from individual measures. It also challenged the pointwise interpretation with arithmetic shortcuts. This is a check on analysis, not an independent repetition of training.
+
+
+
+## Separating rights and choosing a sequence of lessons
+
+```powershell
+python "$r/rights/study.py" "$o/split"
+python "$r/rights/follow.py" "$o/split" "$o/split"
+python "$r/rotation/check.py" "$o/rotation"
+python "$r/turn/experiment.py" "$o/loop"
+```
+
+[Authority](rights/tables) and [neural sequence](turn/tables) CSVs are under `tables` in their respective output directories. The [exact controls](rotation) go directly into `rotation`. Expect several minutes each for the two main neural studies. An extra `read` argument to `study.py` or `experiment.py` rebuilds tables from the saved individual summaries. No notebooks need to be executed and no credentials are required.
+
+- `862c83a22` fixed [31 margins](rights/test.md) before new keys 76400–76591. Corrected a float mask in combining two pilot rates before the freeze. `follow.py` reruns seven selected conditions on the same 192 histories, verifies both main authority events for each buyer, and adds the exploratory null, negative-script and settlement comparisons.
+- The [exact rotation](rotation/README.md) study came from a challenge to the one-question calibration story. Separate internal review by Codex (GPT-6) reran all three tables and independently checked the planner and discount bounds. It also proposed the extension to [positive fee floors](rotation/floor.md).
+- `21e4b5f3d` fixed [33 bounds](turn/test.md) before keys 78400–78655. Earlier keys 0–47 only. `loop_units.csv` holds 128 independent pairs, single binary indicators in separate even/odd fields and pair means for other tests. `loop.csv` contains exploratory measures too. `agreement` there is an upper bound on **disagreement**. `price_diff` gives the paired absolute difference in final service price on the forward four-step-per-edge course. `same` fixes the original quote exactly, `real` uses the original learned quote. Every real and common-quote replay in the sample met the rank condition. No plan loss here comes from the infeasibility flag. Independent checks of the policy evaluation and timing alternatives include the redundancy of the delayed .08 criterion.
