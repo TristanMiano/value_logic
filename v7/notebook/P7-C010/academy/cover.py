@@ -49,6 +49,13 @@ def solve(A,D,Z,protection='each',radius=0.,allow=None,accuracy=1.e-9):
         bounds=[(0.,None)]*m+[(None,None)],method='highs-ds',
         options={'dual_feasibility_tolerance':accuracy,'primal_feasibility_tolerance':accuracy})
     if not opt.success:
+        # Blank is always feasible. Try the interior solver on identical rows.
+        print('dual solver inconclusive',opt.message,n,m,flush=True)
+        opt=linprog(obj,A_ub=Aineq,b_ub=bineq,A_eq=Aeq,b_eq=beq,
+            bounds=[(0.,None)]*m+[(None,None)],method='highs-ipm',
+            options={'presolve':False,'dual_feasibility_tolerance':accuracy,
+            'primal_feasibility_tolerance':accuracy,'ipm_optimality_tolerance':1.e-10})
+    if not opt.success:
         raise ValueError(opt.message)
     mix=np.zeros(A.shape[1])
     mix[allow]=opt.x[:-2]
