@@ -70,6 +70,13 @@ def summary(keys,tag,kwargs):
     u0,u1,m1,ds1=referendum(P,Q,rho,a,1,q1)
     if grid:
         q0,q1,q2,q3=tuple(np.round(grid*v)/grid for v in (q0,q1,q2,q3))
+    # Sampled posterior odds that coincide in integer count space must tie.
+    N=settings.get('N',-1)
+    if N>0:
+        scale=2*N+P.shape[1]
+        direct_odds=np.rint(p*scale)/np.rint(q*scale)
+    else:
+        direct_odds=p/q
     estimate=q1-q0
     oracle=P/(P+Q)
     signed,m,valid=decode_three(q0,q1,q2,5.)
@@ -90,7 +97,7 @@ def summary(keys,tag,kwargs):
     norm0=np.sum((P+Q)*.5*oracle**2,axis=1)
     base=dict(key=keys,case=tag,origin=kind,skill=np.mean(improve,axis=1),regret=loss.mean(axis=1),
               hit=match(estimate,P,Q),actual=match(oracle,P,Q),raw=match(q1,P,Q),merit=match(a,P,Q),
-              late=match(q2-q1,P,Q),wide=match(q3-q0,P,Q),direct=match(p/q,P,Q),
+              late=match(q2-q1,P,Q),wide=match(q3-q0,P,Q),direct=match(direct_odds,P,Q),
               right=match(q1-a,P,Q),permitted=valid*1.,
               revenue=sh(P*np.abs(q1-a)),
               repeat=sh(P*F(x[:,1],rho)),target=s,

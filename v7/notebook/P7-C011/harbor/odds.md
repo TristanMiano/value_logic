@@ -113,3 +113,27 @@ $$
 Use $`r_H=1+(1-w)\delta`$ and $`r_L=1-w\delta`$ to derive this directly. Two positive pressures giving distinct values of the weighted change in brackets identify the slope and intercept and hence both missing parameters. In the previous example the weighted change is always zero. A different instrument is to measure [the two control prices](switch.md) on a fresh block of cases. Those prices can identify both worlds even when the entire profiles remain identical.
 
 **Review.** Real classrooms can have many classes but only two likelihood ratios. Splitting each class in constant proportions within both populations preserves this example. Counts of observations and interventions alone need not track identifiability.
+
+## What if the decision requires knowing how many vessels of each kind to expect?
+
+**A sharp remaining freedom.** Suppose the schedules come from the interior model above at a finite set of exposures, ratios vary, and we have already identified a, r and the multipliers. The cost laws are unknown and may vary by class. The entire set of possible customer frequencies is
+
+$$
+P_i>0,\qquad \sum_i P_i=1,\qquad \sum_i P_i r_i=1 .
+$$
+
+The same s can be preserved. Thus prices can tell a dispatcher whom to help when both ships appear, yet leave a planner unable to predict the demand for their respective berths.
+
+**Proof.** The two normalizations are necessary. Order the exposures. Each pair of schedules crosses in the classes, since both achieve the same coverage and cannot coincide everywhere. The ratio of the higher-exposure uplift to the lower-exposure uplift decreases strictly with r. A minimum-r class therefore strictly increases in price with exposure and a maximum-r class strictly decreases. Choose one of each. For any proposed P as above, prescribe CDF values very close to s at the observed prices, respecting all within-class equalities and strict orders. In the increasing class use a small equally spaced increasing sequence around s. Outside the two chosen classes make the deviations much smaller still. In the decreasing class solve for the CDF value at each price so that weighted average coverage is exactly s. Because P has full support and the list is finite, these residual values are strictly decreasing with exposure and inside (0,1) for sufficiently small deviations. Interpolate by increasing straight lines through these points and (0,0), (1,1) in each class. These common conditional cost laws satisfy every pressure at once. Baseline service is lower. The first-order tradeoffs and strict convexity now certify all observed optima. No independence across **different** harbors beyond the stated sampling model was used.
+
+**A constructive alternative.** An institution can instead run the exercise with independently drawn uniform bills. Assume the rules stay interior. Group classes with equal ratios and let $`p_j`$ be the total customer mass in group j, with k distinct ratios. Given the recovered multipliers,
+
+$$
+\sum_{j=1}^k\frac{p_j}{1+n r_j}=\frac{\mu_0}{\mu_n}.
+$$
+
+Subtract the coverage equations at n and zero to see this. For k at least three, **k−2 distinct positive exposures** suffice once the multipliers and ratios are available. Indeed, for two possible solutions form the difference of their left sides. Multiply by $`\prod_j(1+n r_j)`$ to get a polynomial of degree at most k−1. The mass and mean-ratio restrictions give a double zero at zero. The further k−2 zeros force the polynomial to vanish. Evaluate at each $`-1/r_j`$ to recover equality of the masses. With only two groups the two normalizations suffice if the ratios are already known. Recovering the inputs from scratch may require additional exposures. Conditioning of this inverse can be poor. The result recovers group sizes, with no general conclusion about finer distinctions.
+
+These alternatives illustrate a difference between identifying a **conditional** probability and reconstructing a distribution of tasks. A good decision conditional on an offer can be compatible with very different judgments about what skills are worth acquiring before any offer arrives.
+
+**A decision that reverses.** Take r=(.5,1,1.5), $`a_i=.1`$, s=.4 and exposures 0, 1, 5. Start with uniform costs and P=(.25,.50,.25). The optimum at each exposure has $`\mu_n=.3/\sum_i P_i/(1+n r_i)`$ and all prices are strictly below one. By the construction above the same schedules can arise at P=(.10,.80,.10) with unknown common-within-class costs. Train a port pilot exclusively for middle-class clients for .65 today if doing so will earn one when a paying customer of that class arrives. The first market declines and the second accepts. Both agree on the value of the same commercial evidence in a head-to-head choice between any two classes.
