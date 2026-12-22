@@ -46,6 +46,8 @@ def panel(items,seed,generations=512,pop=48,n=192,device='cuda',take=None):
     gate=vals(lambda s:1. if s.capacity else 0.)
     patch=vals(lambda s:{'random':0.,'patch':1.,'mix':.5}[s.mode])[:,None,None]
     amount=vals(lambda s:s.weight)[:,None,None]
+    centered=vals(lambda s:float(getattr(s,'centered',False)))[:,None]
+    displacement=vals(lambda s:1./getattr(s,'beta',4.))[:,None,None]
     subsidy=vals(lambda s:s.transfer)[:,None,None]
     link=vals(lambda s:s.link)[:,None,None]
     alt=(vals(lambda s:int(s.alternate))>0)[:,None,None]
@@ -67,7 +69,7 @@ def panel(items,seed,generations=512,pop=48,n=192,device='cuda',take=None):
         q=.28+.44*u[...,1]
         R=.03+.19*u[...,2]
         p=torch.where(u[...,0:1,3]<patch,p[...,0:1],p)
-        r=q-torch.log(p/(1-p))*.25
+        r=q-torch.log(p/(1-p))*displacement
         gross=torch.where(alt,.22+.38*u[...,2],R/p+.5*q*q)
         R=torch.where(alt,p*(gross-.5*q*q),R)
         H=p*q
@@ -76,6 +78,7 @@ def panel(items,seed,generations=512,pop=48,n=192,device='cuda',take=None):
         Y=R-amount*S
         data=torch.stack([R,H,p,S],dim=-1).reshape(b,2*n,4)
         x=scale(data)*vis[:,None,:]
+        x[:,:,1]-=.625*centered*x[:,:,2]
         v=profiles(g,x).reshape(b,pop,n,2)
         # Regret to the best observed option is used only for convenience.
         # Ranking equals ranking by total reproduction credits R-lambda*S.
