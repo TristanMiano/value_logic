@@ -51,7 +51,9 @@ def waiver(g,fee,mechanism,selection):
             u=u*k+(1-k)*q/(p+q)
         entitled=(u*a+(1-u)*d)/24.
         if mechanism==1:
-            take=entitled+fee<closed
+            # Roundoff on exact ties at fee zero. For the five study fees
+            # check_contrasts in fees.py certifies all nonzero gaps > 1e-5.
+            take=entitled+fee<closed-1e-12
         elif mechanism>1:
             take=forecast(g,e,mechanism-1)>fee
         else:
