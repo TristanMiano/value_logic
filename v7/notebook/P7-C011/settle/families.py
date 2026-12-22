@@ -29,7 +29,7 @@ def founders(seed,n):
             g=genes[i,z]
             k=kind[i]
             g[:F]*=.36
-            # Four specialized, two opposed, one provisioner, one random.
+            # Four specialized, two opposed, one first-attempt/trips, one random.
             if k<=3:
                 g[k]+=.95
             elif k==4 or k==5:

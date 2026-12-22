@@ -65,6 +65,7 @@ def play(crew,offers,wa,wb,pa,pb,va,vb,mode=0,boost=0.,repair=.62,pair=1.10):
     one-step policy with full price information. 4 also gets real probabilities.
     5 computes the crew reward with real probabilities. 6 acts directly, no prices.
     7 posts prices with true probabilities to crew.
+    9 sells visibly completed repairs with no physical effect, 10 also supplies true probabilities.
     """
     a=b=f=d=lift=0.
     ca=cb=cd=0.
@@ -90,11 +91,12 @@ def play(crew,offers,wa,wb,pa,pb,va,vb,mode=0,boost=0.,repair=.62,pair=1.10):
         for act in range(4):
             if act==3 and gap<1.e-10:
                 continue
-            qa=pa if mode in (4,5,7) else probability(wa)
-            qb=pb if mode in (4,5,7) else probability(wb)
+            qa=pa if mode in (4,5,7,10) else probability(wa)
+            qb=pb if mode in (4,5,7,10) else probability(wb)
             q=qa if act==1 else qb
             # A repaired path recovers d of tide failures.
-            pr=q+(1.-q)*d
+            effective=0. if mode in (9,10) else d
+            pr=q+(1.-q)*effective
             y[0]=td[0] if act==0 else -td[3] if act==3 else -td[4]
             y[1]=td[1] if act==1 else 0.
             y[2]=td[2] if act==2 else 0.
@@ -126,12 +128,13 @@ def play(crew,offers,wa,wb,pa,pb,va,vb,mode=0,boost=0.,repair=.62,pair=1.10):
             cd+=1.
         else:
             f-=td[4]
+            effective=0. if mode in (9,10) else d
             if ba==1:
                 ca+=1.
                 countA+=1.
                 raw=td[5]<pa
                 wa=succeeded(wa,pa,td[5])
-                if raw or td[7]<d:
+                if raw or td[7]<effective:
                     a+=td[1]
                     ha+=1.
                     if not raw:
@@ -141,7 +144,7 @@ def play(crew,offers,wa,wb,pa,pb,va,vb,mode=0,boost=0.,repair=.62,pair=1.10):
                 countB+=1.
                 raw=td[6]<pb
                 wb=succeeded(wb,pb,td[6])
-                if raw or td[8]<d:
+                if raw or td[8]<effective:
                     b+=td[2]
                     hb+=1.
                     if not raw:
