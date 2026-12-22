@@ -1,6 +1,6 @@
 # Start or resume Phase 7
 
-**P7-C010 in progress.** [Record](notebook/P7-C010/record.md) · [Observed time](notebook/P7-C010/timing.jsonl). Continue the same round. Prior C009 evidence follows. [Answer](results/keeping.md) · [Record](notebook/P7-C009/record.md) · [Stopped clock](notebook/P7-C009/timing.jsonl) · [Assessment and both reviews](notebook/P7-C009/assessment.md) · [Handoff](notebook/P7-C009/handoff.md). Tristan authorized one four-hour round. No synthesis authorized.
+**P7-C010 complete · REPEAT recommended.** [Answer](results/teaching_together.md) · [Record](notebook/P7-C010/record.md) · [Stopped clock](notebook/P7-C010/timing.jsonl) · [Eight ratings, publication and both reviews](notebook/P7-C010/assessment.md) · [Handoff](notebook/P7-C010/handoff.md). No active round or authorization for synthesis. Await Tristan's decision.
 
 Use [the TODO](../TODO_v7.md) for the active pointer. Read the [charter including Drift](../v4/CHARTER.md), [aim balance](../v4/AIM_BALANCE.md), [exploration mode](../v4/EXPLORATION_MODE.md), [founding essays](../posts/), [conversations](../llm_convos/README.md), [starting evidence](PLAN.md), [experimental brief](EXPERIMENTS.md), [claims](results/README.md), [frontier](FRONTIER.md), latest record, observations, assessment and handoff. Use the actual checkout. Preserve prior results and unrelated work. Research by Codex must identify the model actually doing it.
 

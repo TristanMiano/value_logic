@@ -2,6 +2,16 @@
 
 **Current answer.** Opponents can acquire a costly interest in the same outcome, and sometimes in preserving the disposition to choose it. Whether they do depends on what their experience distinguishes, which revisions they can consider and who decides. They can agree about which fact should be taught and disagree about who should teach it. Stronger agreement, more accurate beliefs and greater fidelity to original goals can move in different directions.
 
+## P7-C010 · Does greater ability make agents acquire the same ends?
+
+**[Read the answer](teaching_together.md)** · [Eight ratings, publication and signed reviews](../notebook/P7-C010/assessment.md) · [Record](../notebook/P7-C010/record.md) · [Evidence and checks](../notebook/P7-C010/reproduce.md) · [Handoff](../notebook/P7-C010/handoff.md)
+
+Protecting opposed interests can make two bidders agree every time. Protecting the joint outcome can require nearly half the choices to disagree. Increasing capacity can strengthen or eliminate a costly common priority depending on which alternatives the learner can recognize or revise. A price paid to put a judge in charge can diagnose a new grader more reliably than a historical interest.
+
+- [Choosing a private question](../notebook/P7-C010/academy/enrollment.md) · [Class size and exact protection](../notebook/P7-C010/academy/checks.md) · [Minimum dissent](../notebook/P7-C010/academy/dissent.md)
+- [The order of true lessons](../notebook/P7-C010/turn/README.md) · [Who sets the new price?](../notebook/P7-C010/academy/teacher.md) · [What does one price miss?](../notebook/P7-C010/academy/range.md)
+- [Hex and new customers](../notebook/P7-C010/hex/payer.md) · [Evolving teachers](../notebook/P7-C010/inherit/README.md) · [A practice that pays to continue](../notebook/P7-C010/bench.md)
+
 ## P7-C009 · Would an agent pay to change what it values in order to get more of it?
 
 **[Read the answer](keeping.md)** · [Assessment and signed reviews](../notebook/P7-C009/assessment.md) · [Record](../notebook/P7-C009/record.md) · [Evidence and checks](../notebook/P7-C009/reproduce.md) · [Handoff](../notebook/P7-C009/handoff.md)

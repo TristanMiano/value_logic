@@ -1,5 +1,18 @@
 # Phase 7 · Open questions
 
+[P7-C010 answer](results/teaching_together.md) · [Assessment and both signed reviews](notebook/P7-C010/assessment.md) · [Handoff](notebook/P7-C010/handoff.md)
+
+**After C010 · REPEAT recommended. No active clock.** Who would pay to install a standard that could change their own ends? Prior analyses below remain live where unresolved.
+
+| Status | New evidence | Next observation and rival |
+|---|---|---|
+| A learned owner chooses the teacher · open | A [crossed grader](notebook/P7-C010/academy/teacher.md) changed 96.9% of classifications. Owners selecting questions for money can [undo](notebook/P7-C010/academy/enrollment.md) a shared price. | Forecast the same buyer's private choice before any evidence, then its independent purchase of a criterion after it learns the substitutes. Test identical assigned records, paid controls and loss of all power. |
+| Shared and joint interests · exact conditional | [Preserving the joint outcomes](notebook/P7-C010/academy/dissent.md) in favorable plans can require near half disagreement, even at fixed individual courses. [Sharing cash](notebook/P7-C010/academy/share.md) changes what a school can guarantee. | Will users choose protection? Change the coupling in a second implementation. Price it against controls at fees scaled to actual effects. |
+| Which capability is missing? · conditional | [Correction order](notebook/P7-C010/turn/README.md) and [recognition](notebook/P7-C010/substitutes.md) give opposing answers to what widening changes. | Forecast which low-cost change in the same agent reverses or preserves a priority at matched inference, training cost and initial skill. |
+| Testing can erase what a test tells us · conditional | [Hiring](notebook/P7-C010/inherit/README.md) and [Hex](notebook/P7-C010/hex/payer.md) separate payment, information and usefulness to later users. | Allow those losing information to invent an alternative exam and those losing influence to veto it. Compare fresh search, scripts and copying under deletion. |
+
+## Prior starting points
+
 [P7-C009 answer](results/keeping.md) · [Assessment and both signed reviews](notebook/P7-C009/assessment.md) · [Handoff](notebook/P7-C009/handoff.md)
 
 **After C009 · REPEAT recommended. No active clock.** Will agents pay to discover what sustains their own judgments, then independently protect a standard they have acquired?

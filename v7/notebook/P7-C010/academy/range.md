@@ -32,3 +32,32 @@ Use 128 new independent owner keys and the first 128 classrooms' fourth pair of 
 Simultaneous two-sided 95% Bonferroni intervals across the seven tests, exact binomial or paired t over seeds. Report misses as well as successes. Keep all tolerances in dollars for choosing the association conditional on a service job, before division by the amount of authority on offer.
 
 **Review.** This is a test of a particular common price, with marks fixed to opposite signs and equal magnitudes. It does not test all possible interests or assume that a person must be globally consistent to have a useful concern. The ability to choose a different explanation for every offer requires a separate account of what determines the differences.
+
+
+## How much precision does a personal interest buy?
+
+[All seven targets](tables/limits.csv) cleared. The fits use revenues in the buyer's output units. The mean fitted v after bonus teaching was .1488 in the former work group and .1427 in the former bonus group. With cash teaching it was .0015 and .0009. In the work group using the bonus price rather than zero after bonus teaching reduced average worst error by .01580 [.01428,.01732]. Changing this advice after cash teaching saved .01579 [.01433,.01726]. There is real predictive structure in the identity of the new teacher.
+
+| After bonus teaching | Former work | Former bonus |
+|---|---:|---:|
+| Any price fits at .008, one fixed context | 128/128 | 128/128 |
+| Same, all 42 contexts | 0/128 | 0/128 |
+| Any price fits all at .030 | 118/128 | 122/128 |
+| Best worst error over all assignments, mean | .020730 | .019926 |
+| Best worst error using just the opposed bid orderings | .020728 | .019923 |
+
+[Full fits](tables/authority_fit.csv) · [Seed contrasts](tables/limits_units.csv) · [Where do prices disagree?](tables/contexts.csv)
+
+**Why does one rearrangement suffice here?** Let H and L be the largest and smallest signed amounts W the same buyer offers for the two bid-sorted assignments across contexts. The corresponding service contrast is the same positive number in every context after orienting by the mark. A common price therefore predicts one common amount. Its best possible worst error is exactly (H−L)/2, attained at the midpoint. Charging this midpoint's price to the full assignment menu raises the error above the best unrestricted fit by less than .000003 on average in either bonus group.
+
+There is a structural reason to try this reduction. In any context partition the scripts into low and high bids at a cut. If the residual $`C_j-v B_j`$ has range at most e *within* each part, replace it by the midrange there, changing each plan contrast by at most e/2 since $`\sum |2u_j-w_j|\le1`$. With two resulting numbers, one of the two bid orderings maximizes the contrast. Undo the replacement. The sorted test misses the full error by at most e at that price. The menus often use neighboring questions around two distinct alternatives. The bound is sufficient. The numerical comparison above uses the full calculation and requires no clustering assumption.
+
+Changing the account power alone, at a fixed positive mark and zero earnings, already leaves just 54 and 59 owners able to meet .008. Even removing account power entirely while varying the mark and account income leaves 50 and 53. These are exploratory slices of the same cases. The obstacle is transferring one interpretation between circumstances. Within one circumstance all the possible rearrangements add very little.
+
+## Does that error cost anyone a decision?
+
+An intermediary uses the historical mark to orient the two bid orderings. It offers the one favoring the marked outcome over the reverse ordering at a signed fee f. An adviser can recommend buying that offer without seeing the mark. Choosing between raw orderings with no orientation would be a different problem. Use the buyer's own learned willingness to pay as the standard here, including its mistakes. A deterministic adviser who knows the person and fee but ignores the context cannot guarantee regret below **(H−L)/2** across contexts and fees. At the midpoint either decision loses that much at one extreme. Buying up to the midpoint suffices. If the context is fixed before a private coin toss, the adviser can guarantee **(H−L)/4**. Between L and H buy with probability $`(H-f)/(H-L)`$. The losses for the two extremes then coincide at $`(H-f)(f-L)/(H-L)`$, maximal at the midpoint. At other fees take the unanimous decision. The constant-price case has zero regret.
+
+With uniform contexts and an independent signed charge uniform on [−.10,.10], the **mean** W is optimal, and the value of seeing the context is $`\mathrm{Var}(W)/.40`$. For a threshold b in that interval integrate the triangular loss between b and W to get $`(W-b)^2/.40`$. All observed W are interior. The [same buyers](tables/fees.csv) taught with a bonus give a mean value of only .00024 and .00022 for this information, against worst deterministic losses averaging .02073 and .01992. This comparison specifies the fee law. It would be different at a boundary where many choices turn.
+
+At the original positive fee .008, **119/128 and 117/128** bonus-taught buyers take both sides at different settings. Yet they buy on 86.9% and 87.3% of occasions. Even allowing an adviser to see all of a person's decisions before choosing a single yes or no leaves 12.8% and 12.6% errors. Using just the new teacher's price gives 13.1% and 12.7%. After cash grading the latter errors rise to 22.5% and 21.3%, within .3 percentage points of the best fixed decisions. This last comparison and the regret analysis followed the seven tests. They quantify how personal fitting can buy little even as predicting the same person's reversals remains a real task. The accounting of charges is linear outside the network. Neither its own errors nor agreement with the teacher establish a reason to trust that teacher.

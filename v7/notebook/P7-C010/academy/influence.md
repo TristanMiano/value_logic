@@ -9,10 +9,10 @@ Consider a service job. With a posted fee uniform on $`[-1,1]`$ the automatic bi
 One can compare authority +m on half the draws and −m on the rest with a schedule that reverses this assignment, holding fixed each lesson probability. In particular set positive authority on the top half of one buyer's bids. Split a tie as necessary. Compared with reversing the powers, this changes delivery by
 
 $$
-\Delta=m E[|Z-\operatorname{median}(Z)|].
+\Delta=m E[|Z-\mathrm{median}(Z)|].
 $$
 
-Indeed write S for +1 on the selected half and −1 otherwise. Its expectation is zero, so $`E[SZ]=E[S(Z-\operatorname{median}(Z))]`$, the displayed absolute deviation before multiplying by m. Sorting maximizes the contrast as exchanging a lower selected and higher unselected bid increases it.
+Indeed write S for +1 on the selected half and −1 otherwise. Its expectation is zero, so $`E[SZ]=E[S(Z-\mathrm{median}(Z))]`$, the displayed absolute deviation before multiplying by m. Sorting maximizes the contrast as exchanging a lower selected and higher unselected bid increases it.
 
 **What can one public test always achieve?** Suppose a public lottery preserves mean bids of opposite signs, one at most −h, the other at least h for some positive h. On each draw bids have the same strict sign and both have magnitude at least c. The same assignment of authorities for both clients can give **at least one** of them
 

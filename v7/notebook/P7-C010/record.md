@@ -1,6 +1,6 @@
 # P7-C010 · Does increasing capability change what agents come to care about?
 
-**IN PROGRESS** · December 21, 2026 Pacific · Codex (GPT-6) · [Clock](timing.jsonl) · [Questions and ratings](../../../TODO_v7.md) · [Procedure](../../CONTINUE.md) · [Last assessment](../P7-C009/assessment.md) · [Handoff](../P7-C009/handoff.md)
+**COMPLETE · REPEAT recommended** · [Answer](../../results/teaching_together.md) · [Assessment, eight ratings and signed reviews](assessment.md) · [Handoff](handoff.md) · December 21, 2026 Pacific · Codex (GPT-6) · [Clock](timing.jsonl) · [Questions and ratings](../../../TODO_v7.md) · [Procedure](../../CONTINUE.md) · [Last assessment](../P7-C009/assessment.md) · [Handoff](../P7-C009/handoff.md)
 
 **Authority and balance.** Tristan Miano requested one four-hour recurrence following the recommendation on Q6 and Q8 with Q3, Q5 and Q1, and all eight coverage ratings updated alongside publication assessments going forward. Verified PR #77 merged on main at beae7908b, C009 stopped at 240.07169737 engaged minutes. No time carries. Windows boot 2026-12-21 17:05:34.500 UTC. Start with 240 engaged minutes remaining. Rough forecast 180 minutes experiments, 45 definitions and proofs, 15 literature, plus 25 minutes uncredited overhead. Reallocate for discoveries. No concurrent credit or synthesis. No fixed empirical fraction.
 
@@ -66,3 +66,19 @@ A second internal challenge asked what would happen if every earlier occasion wa
 **Follow the complication.** An objection about consent after a random draw led to the [unknown interest threshold](academy/lottery.md), [client-level obstruction](academy/preserve.md) and [192-class trial](academy/checks.md). The collapse of exact individual protection led to a continuous impossibility check and exact positive certificates. A reviewer found a nine-direction exception to the stronger frequency-only argument. The [power to choose when a lesson has effect](academy/influence.md) links these results back to the earlier owner studies. A strikingly good apparent classifier of prior interests was challenged with a [separate intervention on who grades the evidence](academy/teacher.md). A control on the bank's power prompted wider tests. [What has strong precedents?](academy/context.md)
 
 **Remaining appraisal.** Put the new results in contact with the earlier regimes and customer-selection experiments. Identify the best supported quantitative answers, how much they advance the actual charter, and which rival or experiment should lead a subsequent authorized round. Separate the achievements of public education, individual pricing and the origin of ends. Stop only at a substantive boundary after the active minimum.
+
+
+## Final comparison and close
+
+**Stopped** on December 22 at 00:32:00 UTC (December 21 Pacific). 250 observations from December 21 at 20:06:20 UTC. Same Windows host and boot (17:05:34.500 UTC), monotonic span 15,940.0065654 seconds. The clock's boot field reads `unknown` on Windows. I checked startup time separately, nonnegative intervals, common runtime, and agreement of each interval with UTC within .966 seconds at one-second UTC resolution. Reconstructing adjacent pairs and the twelve appended deductions (897.91 seconds) gives the same total as `clock.py`. Excluded intervals and corrections together remove 25.40510502 minutes. No extra credit for overlapping work, waiting, reviews in parallel or publication.
+
+| Kind | Credited nanoseconds | Minutes |
+|---|---:|---:|
+| Definitions, proofs and assessment | 4,958,247,259,900 | 82.63745 |
+| Literature | 587,031,039,300 | 9.78385 |
+| Empirical | 8,870,421,964,900 | 147.84037 |
+| **Total** | **14,415,700,264,100** | **240.26167** |
+
+The [final price comparison](academy/range.md) separates how well an interest prices one person's whole menu from what it costs to ignore context. All seven fresh bounds cleared. Two follow-ups on fixed schools ask [whether sharing the money changes protection](academy/share.md) and [how often a joint concern would require actual disagreement](academy/dissent.md). I checked the latter on 110 cases against a separate transportation program. The implications for the price of a diagnostic test change the [next recommendation](handoff.md). No unseen data are held in reserve. The question of voluntary authority over the criterion remains open. The present round closes with no authorization for another or for synthesis.
+
+**Signed review pointers.** [AIM_BALANCE §6 and EXPLORATION_MODE §9](assessment.md#signed-reviews) by Codex (GPT-6), December 21 Pacific, cover this record and its linked investigations. The interpretation changed materially after testing exposed buyers against graders who taught a different preference. The prospective controls now include a check that even a known interest could afford to reveal itself.
