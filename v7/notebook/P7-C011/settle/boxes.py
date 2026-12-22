@@ -116,6 +116,21 @@ def audit():
         assert all(((i>>role[j])&1)>=((j>>role[j])&1) for i,j in enumerate(menu))
         _,actual=records(alt)
         assert np.array_equal(actual,np.maximum(h,n-h))
+        # Closed-form prefix rule. Rank the two signs of each role, stopping
+        # at the first repeated role. The possible gapped job is in that prefix.
+        ranks=np.argsort(-w.ravel())
+        order=[]
+        minus=set()
+        for literal in ranks:
+            job=literal//2
+            if job in order:
+                break
+            order.append(job)
+            if literal%2==0:
+                minus.add(job)
+        prefix=order[:order.index(job)+1]
+        protected=[a for a in prefix if a==job or a in minus]
+        R=2**(3-len(order))
         seen.add(tuple(sorted(n)))
         if np.any(n-h>h):
             wins+=1
@@ -131,6 +146,8 @@ def audit():
                 assert sum(total)==(counts-h)@gap
                 if counts is not m:
                     assert min(total)>=0.
+            assert (m-b)@gap==R*(gap[job]-min(gap[prefix]))
+            assert (p-b)@gap==R*(gap[job]-min(gap[protected]))
             strict+=int((p-b)@gap>0.)
             local_only+=int((m-p)@gap>0.)
             compare+=1
