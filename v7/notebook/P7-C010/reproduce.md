@@ -147,3 +147,33 @@ python "$r/turn/experiment.py" "$o/loop"
 - `862c83a22` fixed [31 margins](rights/test.md) before new keys 76400–76591. Corrected a float mask in combining two pilot rates before the freeze. `follow.py` reruns seven selected conditions on the same 192 histories, verifies both main authority events for each buyer, and adds the exploratory null, negative-script and settlement comparisons.
 - The [exact rotation](rotation/README.md) study came from a challenge to the one-question calibration story. Separate internal review by Codex (GPT-6) reran all three tables and independently checked the planner and discount bounds. It also proposed the extension to [positive fee floors](rotation/floor.md).
 - `21e4b5f3d` fixed [33 bounds](turn/test.md) before keys 78400–78655. Earlier keys 0–47 only. `loop_units.csv` holds 128 independent pairs, single binary indicators in separate even/odd fields and pair means for other tests. `loop.csv` contains exploratory measures too. `agreement` there is an upper bound on **disagreement**. `price_diff` gives the paired absolute difference in final service price on the forward four-step-per-edge course. `same` fixes the original quote exactly, `real` uses the original learned quote. Every real and common-quote replay in the sample met the rank condition. No plan loss here comes from the infeasibility flag. Independent checks of the policy evaluation and timing alternatives include the redundancy of the delayed .08 criterion.
+
+
+## Public questions, private owners
+
+Use the same environment, with one script per fresh process. Output folders here are independent. The first, sixth and thirteenth commands need only the Python standard library. Runs involving training take longer. With the same machine and installation the decision checks are deterministic.
+
+```powershell
+python "$r/academy/verify.py" "$o/algebra"
+python "$r/academy/market.py" "$o/school" 256
+python "$r/academy/challenge.py" "$o/school"
+python "$r/academy/sponsor.py" "$o/sales"
+python "$r/academy/alternatives.py" "$o/sales"
+python "$r/academy/prove.py"
+python "$r/academy/classes.py" "$o/seats"
+python "$r/academy/construct.py" "$o/seats"
+python "$r/academy/prove.py" "$o/seats/tables"
+python "$r/academy/receipt.py" "$o/control"
+python "$r/academy/grader.py" "$o/control"
+python "$r/academy/placebo.py" "$o/control"
+python "$r/academy/signs.py"
+```
+
+Compare the resulting `tables` to [the compact copies](academy/tables). The ninth command is also a standard-library check. `market.py`, `sponsor.py` and `classes.py` accept `score` after the listed arguments for rescoring the existing bank instead of retraining. The checks with no input arguments use committed tables. `alternatives.py` reads the displayed rounded sales coefficients. The owner experiments take the committed pair plans as *fixed instruments*. If regenerating a bank in a different environment, the exact claims concern the original bits only. For new optimization runs check the support, residuals, welfare and observed prices. Multiple maximizing schedules can exist and tiny menu changes can matter. `prove.py` reconstructs rational prices from the saved binary64 numbers without retraining, an optimizer or third-party packages.
+
+- `11701dc15` froze [23 comparisons](academy/test.md) before 83200–83455. `public.py` has since gained an optional old service duty defaulting to zero. `challenge.py` checks distances after refusal and how much can be attributed to task identity. Tie-sensitive signs, additional thresholds and same-side exchanges are development evidence.
+- `261139cd6` froze [12 comparisons](academy/grant.md) before 86200–86711. The first scoring attempt stopped before any results from a dimensional mismatch, 512 offsets with 256 first markets. Rescored the unchanged bank using exactly the 256 intended even keys. `alternatives.py` follows up on the same cases with analytic price quantization and other private values. `coarse` in `offers.csv` means 64 questions with 14 price steps, `learn64_grant` uses 7. `many` and `fine` use 512 questions at 7 and 14 steps. `discount` is on the same clients.
+- `81cd81220` froze [12 comparisons](academy/pledge.md) before 88500–89267. On one sign-constrained classroom the simplex solver was inconclusive, even though the blank made the program feasible. Added an interior-method fallback with the same constraints and rescored the same bank before reading results. `construct.py` then searched these *seen* examples for rational certificates. The exceptional nine-question plan and a separate algebraic verification came from an internal check by Codex (GPT-6). `precise.csv` holds exact binary64 coefficients for the proofs. `rooms.csv` contains the same numbers rounded like other tables.
+- `9a78193f3` froze [14 tests](academy/matching.md) before owner keys 92000–92191. `a61b8e5f6` froze [11 more](academy/grade.md) before 93800–93927. An original bonus of one is the paid history, zero is former work income in `replacement.csv`. In that file grade one gives the quarter-mark bonus, zero only cash, and n equal to −1 marks the initial network. `placebo.py` reuses the second set to vary financial authority in response to a reviewer counterexample. The same initial authority events reproduced. Scripts labeled `paid` and `both` here refer to model-implied choices at the stated fees. No actual people or payments were involved.
+
+**Review.** Reproduction is conditional on the specified tasks, script and learner distributions. I included adverse decisions and the numerical repairs next to their checks. Rerunning these observations would not make any of them fresh. [Review and open questions](assessment.md)
