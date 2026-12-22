@@ -57,4 +57,4 @@ def pilot():
 
 
 if __name__=='__main__':
-    pilot()
+    raise SystemExit("Discarded pilot. Use probe.py. See sampling.md for the invalid sampler.")

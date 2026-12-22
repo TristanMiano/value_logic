@@ -42,12 +42,14 @@ def copies(root):
             (dest/f.name).write_text(s,encoding='utf8',newline='\n')
 
 
-def audit(root,tag):
+def audit(root,tag,skip=False):
+    os.environ["PYTHONPATH"]=str(Path(__file__).resolve().parents[2]/"P7-C010")+os.pathsep+os.environ.get("PYTHONPATH","")
     def call(name,*args):
         subprocess.run([sys.executable,'-B',str(root/tag/(name+'.py')),str(root/tag/'results'),
                         *args],check=True)
     if tag=='inherit':
-        call('market','1000','1128')
+        if not skip:
+            call('market','1000','1128')
         call('review')
         call('bonus')
         call('check')
@@ -68,4 +70,4 @@ if __name__=='__main__':
         for n in (2047,2048,32015):
             print(n,n/2,demo(n),np.random.default_rng(100).binomial(n,.5,100000).mean())
     else:
-        audit(root,sys.argv[2])
+        audit(root,sys.argv[2],'skip' in sys.argv)
