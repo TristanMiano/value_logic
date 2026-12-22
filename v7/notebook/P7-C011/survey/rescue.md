@@ -19,7 +19,7 @@ The first numerator counts the only adults still valuing surveys. The second fol
 
 ## The tipping point
 
-Take $`h<t<S/U`$, which gives $`g>0`$. The review tendency u decreases for every positive x and u. The physical price initially shrinks if u exceeds h. Two effects compete. While the price is common, reproduction selects for the reviewers who will keep it available. When it is rare, there is little selection between the two kinds of people and the opportunity for recovery may pass.
+Take $`h<t<S/U`$, which gives $`g>0`$. The [full range of teaching arrangements](phase.md) includes a regime in which a positive seed can also restore a lasting mixture of deletion and retention. The review tendency u decreases for every positive x and u. The share starting with the positive price initially shrinks if u exceeds h. Two effects compete. While the price is common, reproduction selects for the reviewers who will keep it available. When it is rare, there is little selection between the two kinds of people and the opportunity for recovery may pass.
 
 **Result.** At $`0<u\le h`$ any positive seed x eventually produces $`x\to1,u\to0`$. For u slightly **above** h there is a strictly positive critical share $`x_c(u)`$. Below it the bid disappears and $`u_\infty>h`$. Above it the bid eventually fills the population. At the boundary the bid goes to zero and u tends to h. To leading order,
 
@@ -35,7 +35,7 @@ $$
 u-u'=\frac{u\,g(u)x}{K+A(u)x}
 $$
 
-shows that x is summable. Therefore x tends to zero. If the limit u is strictly above h, once x is small enough this outcome is robust. Indeed for any $`d>0`$ with $`u>h+2d`$, as long as $`u\ge h+d`$ the ratio $`x'/x\le 1-Qd/K`$. The sum of future drops in u is at most $`C x K/(Qd)`$ for an upper bound C on $`u g(u)/K`$. If below d this bound certifies the assumption forever. This also constructs a loss for sufficiently small initial x at any fixed u above h. For u close enough to h, continuity gives recovery from a fixed positive feasible x.
+shows that x is summable. Therefore x tends to zero. If the limit u is strictly above h, once x is small enough this outcome is robust. Indeed for any $`d>0`$ with $`u\ge h+2d`$, as long as $`u\ge h+d`$ the ratio $`x'/x\le 1-Qd/K`$. The sum of future drops in u is at most $`C x K/(Qd)`$ for an upper bound C on $`u g(u)/K`$. If below d this bound certifies the assumption forever. This also constructs a loss for sufficiently small initial x at any fixed u above h. For u close enough to h, continuity gives recovery from a fixed positive feasible x.
 
 Larger x at the same u gives strictly larger next x and strictly smaller next u, by differentiation. Each comparison persists, since the u update is strictly increasing in u and the x update decreasing in u. Two different seeds cannot both have limiting u equal to h. After one step their positive u gap retains at least the factor
 
@@ -43,7 +43,7 @@ $$
 \frac{K(K+tUx)}{[K+(S+Dt)x]^2}
 $$
 
-at each step, using the smaller x in the comparison and differentiating in u. These factors have a positive product for summable x. The two open outcomes and monotonicity now give the unique boundary. For fixed t the feasible initial shares also obey $`(1-u)x\le1-u/t`$, since high steadfast bidders cannot outnumber their entire family. There is slack near the claimed small boundary.
+at each step, using the smaller x in the comparison and differentiating in u. These factors have a positive product for summable x. The two open outcomes and monotonicity now give the unique boundary. For a state immediately after one transmission, feasibility requires $`x\le1-c=1-u/t`$. The preceding adults, weighted by reproduction, had share x steadfast and retaining the positive bid, and share c financial. The groups are disjoint. Conversely these shares, with the remainder steadfast at zero, can be obtained by choosing starting masses inversely weighted by the positive reproductive weights. There is slack near the claimed small boundary.
 
 **Proof of the size.** On the boundary let $`y=u-h`$. Along the trajectory both x and y decline to zero and
 
@@ -62,7 +62,16 @@ u=\frac{Qx-(K+Sx)x'}{x(Q+Dx')},\qquad
 t=\frac{(K+A(u)x)u'/u-K}{Ux}.
 $$
 
-So three consecutive positive price shares suffice when u is positive, or two dates of full choice records giving both u and its successor. One can also test a small random sample of owners on a **common installed price**. Their willingness to pay to change it reveals c even at x equal to zero. Together with positive x behavior this identifies t. If nobody has s and the only observation is that nobody with a zero price changes it, c and t are completely concealed. Substitution into the formulas shows why a noisy inverse using only shares may be a poor experiment. When x is small, the effect of t at fixed u on $`x''`$ is of order $`x^2`$. A controlled test of active revision can remain informative regardless of that frequency.
+So three consecutive positive price shares suffice when u is positive, or two dates of full choice records giving both u and its successor. One can also test owners sampled uniformly from the whole population on a **common installed price** s. The probability of paying to remove it equals c, even at x equal to zero. A finite sample estimates that probability. At positive x the observed deletion fraction among holders gives u, so knowing a positive c identifies $`t=u/c`$. When c is zero, the two teaching channels give the same behavior. When x is zero, observing only the unaltered zero bidders conceals both c and t. Installing s on a copy can then identify c from the response law but does not by itself identify t.
+
+A noisy inverse using only shares may be a poor experiment. Holding the initial x and u fixed while varying t, one has the same next x and
+
+$$
+\frac{\partial x''}{\partial t}
+=-\frac{Q U u x x'(K+Ux')}{[K+A(u)x][K+A(u')x']^2}.
+$$
+
+The effect on the second generation is therefore of order $`x^2`$ at fixed $`0<u<1`$ as x gets small. By comparison the installed-price response probability $`u/t`$ does not shrink with x. This comparison assumes the exact two-type model and observation of the initial u.
 
 **Review.** The exact limit and inverse concern a deterministic model with no innovations. Independent finite populations, prices outside these two types, a reversible response to a new opportunity, and independent choice to pay for a restoration are empirical questions. The derivation suggests asking about a disposition to judge a price when the price itself has disappeared. That question is distinct from asking whether a vanished interest would reappear unprompted.
 
