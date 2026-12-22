@@ -50,14 +50,14 @@ def routine(out):
     rows=run(range(110001,110129),arms,bins=[(0,1),(0,100),(100,200),(200,300),(300,400),(400,500),(500,600)])
     assert len(rows)==128*len(arms)*7
     assert rows[rows.end==1].groupby("seed").p.std().max()<1.e-10
-    rows.to_csv(out/'history.csv',index=False,float_format='%.10g')
-    rows.groupby(['arm','start','end']).mean().drop(columns='seed').to_csv(out/'mean.csv',float_format='%.10g')
+    rows.to_csv(out/'history.csv',index=False,lineterminator='\n',float_format='%.10g')
+    rows.groupby(['arm','start','end']).mean().drop(columns='seed').to_csv(out/'mean.csv',lineterminator='\n',float_format='%.10g')
     last=rows[rows.start==500]
-    last.to_csv(out/'end.csv',index=False,float_format='%.10g')
+    last.to_csv(out/'end.csv',index=False,lineterminator='\n',float_format='%.10g')
     tests=contrast(last)
     assert all(len(x)==128 for _,x,_ in tests)
     results=report(tests)
-    results.to_csv(out/'tests.csv',index=False,float_format='%.10g')
+    results.to_csv(out/'tests.csv',index=False,lineterminator='\n',float_format='%.10g')
     print(results.round(6).to_string(index=False))
 
 
