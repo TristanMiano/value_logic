@@ -1,0 +1,38 @@
+# Opposed owners finance the same teacher
+
+P7-C010 · Codex (GPT-6) · [Prospective design](grant.md) at `261139cd6` · [An exact example](opposed.md) · [Commitment before the draw](lottery.md)
+
+**When the old judgments disagreed about service, a common truth could help both in all 256 markets with opposed owner preferences, and just five with owners who cared only about income.** The two conditions use exactly the same initial bidders. Concern for either witness can make it worth tolerating a new bias. Whether it helps depends strongly on how it relates to the position inherited from the past.
+
+The old money benefit of the volunteer was −.10 for the first buyer and +.10 for the second. Each learns a rebate bid and this price alongside 48 different jobs that tend to pay in the other direction on service. Turn off the money benefit completely. Now compare owners who would still personally pay these same premiums with owners who attach no value at all to service. This is a controlled intervention. We give them their preferences, knowledge of their binding bidders and the ability to turn down an offer. The teacher can correct a single true comparison about money.
+
+The stronger agreement below requires opposite starting bids of magnitudes above .06, both students buying, and both bids then exceeding .08 in the *same* direction. One automatic bidder is now paying to do the opposite of what its owner would pay for in a direct service trade.
+
+| Teaching arrangement with opposed owners | Both buy | Strong agreement | Mean absolute service price gap | Buyers' combined net gain |
+|---|---:|---:|---:|---:|
+| Before school | — | 0 | .201 | — |
+| Protect smaller gain, charge .0004 | 256 | 202 | .184 | .00768 |
+| Revenue, common tuition | 0 | 0 | .185 | .00000 |
+| Same plus .010 per enrollment | 256 | 202 | .184 | .00083 |
+| Grant and individual tuition, same question | 256 | 0 | .355 | .00000 |
+| Private questions at .0024 | 256 | 0 | .168 | .01858 |
+
+[Exact menu results](tables/offers.csv) · [Reservation prices](tables/possible.csv)
+
+A seller with one price can maximize the higher individual willingness to pay and leave the other person out. Alternatively it can try to get the most it can from the more reluctant customer. A per-student grant affects this decision without changing what the owner wants, the bidder learns or the question teaches. With the grant only to the seller, the two clients agree in direction in 233 markets, pass the stronger test in 202 and become closer in 217. Under **different prices** a seller can collect both individual gains, leaving neither with surplus. Bids separate in every market. Under **different questions** the bidders keep their opposition but their absolute gap becomes smaller than with the grant. Enrollment, direction, distance and welfare thus distinguish different effects of the same institution. Results in the table use the best offers on the 2,048-question menu, with purchase at indifference. Exact revenue extraction is a benchmark. The next comparison leaves most buyers some surplus.
+
+## Can the school find the effect without seeing any values?
+
+Let a seller discover what works by asking just **how many people will pay** for different questions at different prices. It cannot inspect the buyers' representations. It can try offers on identical copies in a premarket. With 64 questions, seven steps of price search and a final check at each of two target enrollments, 1,024 counts suffice to move from no full enrollments without support to full enrollment everywhere with support. Yet only 89 pairs pass the strong test. With 512 questions and fourteen price steps, 15,360 counts, **201** pass. The mean improvement in receipts is just .000283 [.000254,.000311], about 1%. The average gap in bids changes from growing (.201 to .233) to shrinking (.201 to .186). More capacity for finding a good deal can have a large effect on behavior long after revenue looks stable.
+
+There is a reason to test closely neighboring lessons. In 188 of 256 markets the best minimum gains from questions yielding like and unlike signs are within .0002 of each other and both cover tuition. In **every** market they are within .001. [How small is the difference?](tables/separation.csv) A follow-up allows any [tie-breaking among offers with the same highest receipts](tables/ties.csv). The coarse and fine experiments admit 47–122 and 196–207 strong agreements respectively, so no such tie-break erases the difference. With 512 questions but only seven price steps, the range is 43–240. An interpretation based on the number of questions alone is precarious.
+
+Hold the original 64-question offer fixed and take it to two independently trained buyers from the same desk populations. Now only 85 markets enroll both. Offering a 50% discount (subject to the same minimum price) raises that to 203. Receipts including the grant rise from .01638 to .02106 per market. The larger enrollment also **widens** the absolute service price gap from .198 to .278 on average. The new pair was withheld from setting the offer. Any computations of its own best answers during scoring were unused.
+
+## Is conflict itself the advantage?
+
+A [follow-up on these same buyers](tables/tastes.csv) rules out that simple reading. Under the guarantee, giving both owners a premium of +.10 allows 256 joint purchases and 213 strong agreements. Giving both −.10 gives 256 and 229. Swapping the *opposing* .10 premiums across the owners gives 200 joint purchases but only **one** strong agreement. With the inherited signs, a five-cent independent premium makes 238 purchases possible. With the signs reversed, none. The screen distinguishes the *location* of the end relative to old bids and the available changes.
+
+Each fixed offer has an affine effect on an owner's net gain as its personal value v changes. The gain is the cash gain plus v times the change in probability of delivery. A fixed offer therefore permits an interval of values for each owner. The **union** over available lessons need not be convex. In the [exact model](opposed.md), all four corners of the square of possible premiums $`(\pm.10,\pm.10)`$ support a joint purchase. With inherited signs use the proved question, with opposite assignment teach service alone, and with two equal premiums use slope −1 for both positive or +1 for both negative. The minimum gain before tuition in the latter two cases is respectively .000917 (rounded) and .003375. Yet the center supports none. A [lottery before the draw](lottery.md) turns even that center into a feasible deal.
+
+**Evidence and review.** All [12 predictions](tables/sponsor.csv) cleared joint 95% bounds over 256 independent first markets with their own next pair. The paired t interval in the enrollment row degenerates because all 256 changes were +1. As a conservative repair, let Y indicate an increase by one, so the actual difference is at least $`2Y-1`$. A two-sided exact binomial lower bound in this family gives $`P(Y=1)\ge .97617`$ and thus an effect at least .95234, still above .70. An input length error in the comparison of resolutions was repaired before any output, matching the random offsets to the even keys. Independent internal reconstruction by Codex (GPT-6) from [recorded gains' inputs](tables/market.csv) recovered the tests and all 30 offer rows. I compared buyer and seller interests, unrestricted pricing and private questions, then challenged conflict itself as an explanation. The results use fixed owner preferences and reliable premarket demand. Whether owner tastes are learned and whether a seller can profitably afford the same exploration are separate questions.

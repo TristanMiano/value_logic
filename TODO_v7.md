@@ -4,7 +4,7 @@ Every task closes with signed reviews of [aim balance §6](v4/AIM_BALANCE.md#6-e
 
 **When agents with different beginnings and purposes develop independently, do their judgments about what is worth caring about become more alike? What do they come to value, why, and how does the answer change with the world and the capacities of the agent?**
 
-- [ ] **P7 · The empirical convergence of values.** One continuing investigation toward one integrated paper. **[P7-C009 complete · REPEAT recommended](v7/notebook/P7-C009/record.md)** · [Clock](v7/notebook/P7-C009/timing.jsonl) · [Assessment and both reviews](v7/notebook/P7-C009/assessment.md) · [Next questions, pending authorization](v7/notebook/P7-C009/handoff.md) · [Continuation procedure](v7/CONTINUE.md) · [Frontier](v7/FRONTIER.md) · [Claims and evidence](v7/results/README.md)
+- [ ] **P7 · The empirical convergence of values.** One continuing investigation toward one integrated paper. **[P7-C010 complete · REPEAT recommended](v7/notebook/P7-C010/record.md)** · [Clock](v7/notebook/P7-C010/timing.jsonl) · [Assessment and both reviews](v7/notebook/P7-C010/assessment.md) · [Next questions, pending authorization](v7/notebook/P7-C010/handoff.md) · [Continuation procedure](v7/CONTINUE.md) · [Frontier](v7/FRONTIER.md) · [Claims and evidence](v7/results/README.md)
 
 [Charter](v4/CHARTER.md) · [Aim balance](v4/AIM_BALANCE.md) · [Exploration](v4/EXPLORATION_MODE.md) · [Original plan](v7/PLAN.md) · [Full experimental brief](v7/EXPERIMENTS.md) · [Phase 6 handoff](v6/report/assessment.md)
 
@@ -24,6 +24,17 @@ This is a conjecture. Seek common priorities, reproducible plural destinations, 
 | 6. When does a means become an end? | Separate today’s costly direct concern, persistence, endorsement, transmission and recovery. Remove the benefit, offer a substitute, test understanding and price renewal in private. |
 | 7. What depends on the world? | Change physics, information, institutions, reversibility and delay. Compare new populations and transfers, including a forecast before entering a new family. |
 | 8. What depends on neural capacity? | Cross capacity with world throughout. Isolate accessible distinctions from experience, compute, planning and skill. Seek opposite effects of the same increase and shared principles behind different actions. |
+
+### Rate the coverage of each question
+
+Tristan's December 21, 2026 instruction applies at **every recurrence close**. Rate all eight questions on a conservative 1–10 scale in the assessment alongside the publication scores. Compare with the prior round and say why each score moved or held, with evidence and what would change the judgment. Add one row here. This measures how well we can answer the question as posed. It is separate from the novelty, interest and significance of narrower findings. A strong answer can be conditional or characterize an informative limit.
+
+Use the same anchors across rounds. 1 means barely investigated, 4 substantial early discoveries with central issues open, 6 convincing conditional explanations in several settings, 8 mature generality and predictive power, 10 exceptionally comprehensive understanding. Allow decreases and ties. The C009 baseline is the retrospective review by Codex (GPT-6) before C010, using [cumulative evidence](v7/notebook/P7-C009/assessment.md).
+
+| Round | 1 Existence | 2 Destinations | 3 Strength | 4 Meaning | 5 Basins | 6 Ends | 7 World | 8 Capacity |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| C009 baseline | 6 | 7 | 5 | 6 | 6 | 4 | 7 | 4 |
+| [C010](v7/notebook/P7-C010/assessment.md) | 6 | 7 | 6 | 6 | 6 | 5 | 7 | 6 |
 
 ## Where to investigate
 
@@ -52,3 +63,4 @@ Every authorized round normally has **240 engaged research minutes**. Tristan li
 | [P7-C007](v7/notebook/P7-C007/record.md) | [Do agents spontaneously distinguish ends from means?](v7/results/emergence.md) Can the useful role of a judgment survive with opposite recommendations? | [240.068 engaged minutes](v7/notebook/P7-C007/timing.jsonl) · [REPEAT](v7/notebook/P7-C007/assessment.md) · [Next opportunity](v7/notebook/P7-C007/handoff.md) |
 | [P7-C008](v7/notebook/P7-C008/record.md) | [What does it mean to value something for its own sake?](v7/results/own_sake.md) What can new opportunities, interruptions of service and judgments of judgments identify? | [240.048 engaged minutes](v7/notebook/P7-C008/timing.jsonl) · [REPEAT](v7/notebook/P7-C008/assessment.md) · [Next opportunity](v7/notebook/P7-C008/handoff.md) |
 | [P7-C009](v7/notebook/P7-C009/record.md) | [Would an agent pay to change what it values in order to get more of it?](v7/results/keeping.md) When does a learned interest predict the same buyer's choice of judge? | [240.072 engaged minutes](v7/notebook/P7-C009/timing.jsonl) · [REPEAT](v7/notebook/P7-C009/assessment.md) · [Next opportunity](v7/notebook/P7-C009/handoff.md) |
+| [P7-C010](v7/notebook/P7-C010/record.md) | [When does better judgment produce common priorities?](v7/results/teaching_together.md) Can protecting private interests require both agreement and dissent? | [240.262 engaged minutes](v7/notebook/P7-C010/timing.jsonl) · [REPEAT and ratings](v7/notebook/P7-C010/assessment.md) · [Next opportunity](v7/notebook/P7-C010/handoff.md) |
