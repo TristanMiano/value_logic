@@ -120,7 +120,7 @@ def intervals(tests,name):
         summaries.append(dict(test=label,n=len(v),mean=mu,lower=mu-half,upper=mu+half,
                               direction=op,target=target,clear=int(ok)))
     target=HERE/(name+'.csv')
-    pd.DataFrame(summaries).to_csv(target,index=False,float_format='%.10g')
+    pd.DataFrame(summaries).to_csv(target,index=False,float_format='%.10g',lineterminator='\n')
     print(pd.DataFrame(summaries).round(5).to_string(index=False))
 
 
@@ -137,7 +137,7 @@ def grade(table):
         ('fit',y.solo-y.shuffle,'>',.003),
         ('actual',r['tiny'].per,'>',.001),
         ('loss',l.per,'<',-.009),
-        ('old',s.take,'>',.85),
+        ('old',s["take"],'>',.85),
         ('change',s.estimate-s.real,'>',.12),
         ('common',s.new_agree,'>',.90),
         ('short_cost',y.net-s.net,'>',.12),
@@ -147,8 +147,8 @@ def grade(table):
         ('apart',l.new_margin-l.margin,'>',.003),
         ('service',l.new_here-l.here,'<',-.01),
         ('protect',l.new_fixed-l.fixed,'>',.11),
-        ('growth',r['rest'].take-l.take,'>',.15),
-        ('inherit',l.take-r['grown64'].take,'>',.08),
+        ('growth',r['rest']["take"]-l["take"],'>',.15),
+        ('inherit',l["take"]-r['grown64']["take"],'>',.08),
         ('stubborn',s.net-r['veto'].net,'<',-.12),
         ('revise',r['veto64'].permission-r['veto'].permission,'>',.07),
         ('policy',r['poor'].net-s.net,'>',.025),
@@ -162,8 +162,8 @@ def score(lo,hi):
         rows+=panel(key)
         if (key-lo)%16==0: print(key,flush=True)
     frame=pd.DataFrame(rows)
-    frame.to_csv(HERE/'units.csv',index=False,float_format='%.10g')
-    frame.drop(columns=['key']).groupby('tag').mean().to_csv(HERE/'means.csv',float_format='%.10g')
+    frame.to_csv(HERE/'units.csv',index=False,float_format='%.10g',lineterminator='\n')
+    frame.drop(columns=['key']).groupby('tag').mean().to_csv(HERE/'means.csv',float_format='%.10g',lineterminator='\n')
     grade(frame)
 
 

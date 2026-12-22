@@ -84,6 +84,6 @@ if __name__=='__main__':
         data+=panel(key)
         if (key-12700)%16==0:print(key,flush=True)
     frame=pd.DataFrame(data)
-    frame.to_csv(HERE/'informed_units.csv',index=False,float_format='%.10g')
-    frame.drop(columns=['key']).groupby('tag').mean().to_csv(HERE/'informed_means.csv',float_format='%.10g')
+    frame.to_csv(HERE/'informed_units.csv',index=False,float_format='%.10g',lineterminator='\n')
+    frame.drop(columns=['key']).groupby('tag').mean().to_csv(HERE/'informed_means.csv',float_format='%.10g',lineterminator='\n')
     grade(frame)
