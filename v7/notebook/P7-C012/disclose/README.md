@@ -30,6 +30,8 @@ All **27** planned intervals clear their margins in this constructed family. The
 | Who actually benefits? | Relative to the default, expected change to buyer earnings including payments is +.0998 on owner traffic and −.1663 on employee traffic, counting nonpurchases as zero. Same initial assignments and decisions. |
 | Does the rule endure? | On owner traffic, 1,022 pay at every opportunity and 1,024 pay at the final offer after twelve updates. On employee traffic, 32 renew at the end. Only active work earns fresh feedback in this comparison. |
 
+**Correction for exact ties in two secondary controls.** The descriptive raw forecast, profitable and overturn flags in the original output used strict floating-point comparisons even for analytical indifference at .10. Use the [audit](ties.csv) for those fields. Of 171 narrow-network sales, 163 are ties at tolerance $10^{-10}$ for the smaller of the two parties’ own expected gains, 6 strictly beneficial to both and 2 negative for one. For 832 short-course sales the counts are 23, 804 and 5. The empirical purchases are unchanged. The correction affects no planned contrast or other arm. One unit can produce apparent demand almost entirely on decisions at indifference.
+
 ### What was the buyer still paying for?
 
 - **A costly default.** All 1,024 on owner traffic would now have a worker willing to choose the early rule even for free. The employee's mean minimum compensation has gone to −.053. If an observable, binding free choice replaces the assigned two-report default, no transfer is needed to get this outcome. This is a calculation on the learned quotes. Strategic misrepresentation would be a different game.
@@ -67,6 +69,7 @@ python three.py
 python enquiry.py
 python appointments.py run SCRATCH
 python appointments.py score SCRATCH
+python ties.py SCRATCH
 python ports.py
 ```
 

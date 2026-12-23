@@ -22,7 +22,7 @@ def order(p,q,a,b,c,m):
 
 
 def balanced(m):
-    """Mirror optimum on the four locations, c=.5 and p as in transport.md.
+    """Mirror construction on the four locations, c=.5 and p as in transport.md.
     Make successor bids .5 ± m on old/changed groups. Residual claims get
     perfect reports. Good prior of owner conditional on hit location is 90%.
     """
