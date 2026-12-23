@@ -16,7 +16,7 @@ k_i=p_i^2v_i^2/(2F),\qquad
 U_v(i)=s_i(v-v_i/2).
 $$
 
-The expected fee **per success** equals half the worker's valuation. Paying per attempt is essential to this pricing rule.
+The expected fee **per success** equals half the worker's valuation. Charging per attempt gives squared reliability. With the same uniform fee payable only on success, a worker with a positive success chance tries below $v_i$, so $s_i=p_i v_i/F$ and the same cost per success holds. Then the reliability ratio itself replaces its square in the comparisons below.
 
 Let $h>c>0$ be the incumbent H and candidate C prices. Put $x=c/h$ and $r=(p_H/p_C)^2$, with $p_C>0$. H gets more light iff $r>x$. By subtraction, H prefers its own work iff $r>2x-x^2$. For every such pair of prices there is an open interval
 
