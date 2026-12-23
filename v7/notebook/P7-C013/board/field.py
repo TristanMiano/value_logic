@@ -247,7 +247,7 @@ def save(file,rows):
 
 def cp(hit,n,tail):
     return (beta.ppf(tail, hit,n-hit+1) if hit else 0.,
-            beta.isf(tail, n-hit,hit+1) if hit<n else 1.)
+            beta.isf(tail, hit+1,n-hit) if hit<n else 1.)
 
 
 def one_bound(a, tail, rate):
