@@ -43,7 +43,7 @@ This price is computed against voluntary registration. Without any registry the 
 |---:|---:|---:|---:|---:|
 | 3 | .3360 | .1783 | .003348 | .002330 |
 | 4 | .4000 | .1110 | .002877 | .002115 |
-| 5 | .4376 | 0 | .002051 | .002051 |
+| 5 | .4376 | 0 | .002051 | .001730 |
 | 6 | .4582 | 0 | .001074 | .001074 |
 
 With four uses, a .20 quote and individual cost .014, it is uneconomical to register. A .30 quote *does* induce registration. The buyer who would spend .20 on an empty day can spend money to tell when to refuse at .30. Add a fifth use and this buyer spends in both cases, even in the absence of work. At the same time demand for a permanent institutional change weakens.
