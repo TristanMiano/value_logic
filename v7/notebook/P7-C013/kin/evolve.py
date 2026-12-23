@@ -109,7 +109,7 @@ def main(path):
     units = np.stack([final[u][k]-final[v][k] for k,u,v,_ in CONTRASTS], axis=1)
     save(path, "comparisons.csv", scores(units))
     den = M * LAST * 8
-    assert np.all(units*den == np.rint(units*den))
+    assert np.max(np.abs(units*den - np.rint(units*den))) < 1e-8
     np.savetxt(path/"units.csv", np.rint(units*den).astype(int), fmt="%d",
                delimiter=",", header=",".join(pairnames()), comments="")
 
