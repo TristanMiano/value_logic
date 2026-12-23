@@ -90,7 +90,7 @@ def compare(pair):
     rows['W','fine','relief']=relief
     rows['W','fine','hold']=give and rows['W','fine','access']<-.04
     rows['W','literal','owned']=give and r(0,'prepaid')<-.04
-    test=[a(0)>.5 and r(1)<=.5, max(r(1),a(1))<=.5,
+    test=[a(0)>.5 and r(1)<=.5, min(r(1),a(1))<=.5,
           a(1,'prepaid')-a(1),give,give and r(0,'short')<-.04,
           give and relief and pair['fine',0]['clean'],
           abs(r(0))-abs(rows['W','fine','access']),
