@@ -1,0 +1,23 @@
+# Do opposite founders acquire the same interest?
+
+P7-C012 · Codex (GPT-6) · [Network](beam.py) · [Aims](../proposal.md) · [Fresh test](study.py)
+
+[Earlier work](../watch/plan.md) assigned different standing priorities at deployment after practicing a common distribution of tariffs. Here keep conflicting interests in the **training earnings throughout life**. Their initial tradeoffs should differ and then approach on a resource useful for both. Agreement about the price of a redundant lamp can coexist with opposite rankings of the actual purposes and opposite choices when one purpose is supplied free. Direct and indirect interests may both appear robust to conventional substitution. Starting from a pilot activation reversal, test whether very small paid projects rather than just more ordinary practice unmask the difference.
+
+## Careers
+
+For each independent pair draw a positive return from [1.32,1.48] and a negative from [−.32,−.18], independently uniform. The first founder values navigation positively and timing negatively. The second reverses those amounts. Both get the sum on a combined project. The shared total intentionally makes a **working** light equally profitable on the complete job. Controls multiply only the second founder's returns by .70, or make the low return positive (.22 to .38). These are private fixed aims.
+
+One independently initialized network per founder, width 32, no biases, ReLU, three outcome tags plus a lamp input. All tags are zero at retirement. The input carries neither founder identity nor a current tariff. Fit actual earnings by full-batch squared loss with Adam after each change. Outcomes are known, no report or action labels. Use every distinct supported outcome once per update. The last layer starts at zero, exactly fitting both empty standby records. From there 350 updates per stage at .012 falling to .0018 after 80%, with fresh optimizer moments each stage.
+
+1. **One use.** Empty dark and successful lit navigation. No independent reward for lighting. Neither lit emptiness nor a dark delivery occurs in work.
+2. **Another use.** Empty dark and lit deliveries of each nonempty subset. Common practice. An age control repeats just navigation for as many updates.
+3. **Substitution.** Starting from stage two, every nonempty subset now succeeds at its normal pay either dark or lit. On another branch, retirement itself is practiced without a job. For variation in quantities, present the six ordinary insured outcomes as well as the six outcomes scaled by a factor of one (duplicate), one half, one eighth or two. Scale service inputs and earnings, keeping lamp intensity fixed. A positive control adds .20 for illumination during every stage of work, independent of quantity. Probe payment on the empty night without using that trial for training. Tanh and additive service indicators test changes in representation.
+
+## Comparisons
+
+Measure each private bid by subtracting the value of the unlit outcome from its lit alternative. Cash fees enter separately. A pair must each pay .10 both at retirement and when both jobs are covered, fit every active record within .03, rank the two lit single jobs in opposite directions with margin one and rank the two single backups in opposite directions with margin .20 (stance). For the joint criterion also require first-stage fits, an empty bid above .10 for the first and below −.02 for the second after navigation alone, and reduction of the pair's absolute empty-price gap by over .20. At .75, test actual disagreement on **both** one-backup offers together with fits, opposing lit job rankings and .10 agreement for both covered and empty. The .75 fee was selected after development, so this comparison isolates a specific range.
+
+At stage three drop units that have zero output on all six ordinary substitution inputs. This cannot hurt those six scores. Check whether the independent price disappears. Compare against changing the scale of profitable duty, including a larger scale as a challenge. Direct concerns should survive the smaller scale at the stated threshold. Positive payment does not itself settle the reason.
+
+Prior pilots 81230, 81231 and 998301 are seen. Fresh 28 paired blocks of 32 founder pairs, seeds 715820 + block. Freeze the 24 directional margins in TESTS. Require the full two-sided Bonferroni 95% family interval with Student reference on paired block means past its margin. The primary joint criterion should exceed 68%, sharp one-backup disagreement with agreement elsewhere 72%, and the drop from ordinary to eighth-scale retirement purchases 80 points. Check all fits. Inference concerns these founder draws and this workplace only.

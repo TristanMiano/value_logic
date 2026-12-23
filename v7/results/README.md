@@ -2,6 +2,12 @@
 
 **Current answer.** Opponents can acquire a costly interest in the same outcome, and sometimes in preserving the disposition to choose it. Whether they do depends on what their experience distinguishes, which revisions they can consider and who decides. They can agree about which fact should be taught and disagree about who should teach it. Stronger agreement, more accurate beliefs and greater fidelity to original goals can move in different directions.
 
+## P7-C012 · Would you keep the lighthouse lit after the last ship?
+
+**[Read the answer](usefulness.md)** · [Eight ratings, publication and signed reviews](../notebook/P7-C012/assessment.md) · [Record](../notebook/P7-C012/record.md) · [Evidence and checks](../notebook/P7-C012/replay.md) · [Handoff](../notebook/P7-C012/handoff.md)
+
+Lifelong opponents can learn to buy the same former means, including when all listed uses have gone. Restoring useful work can erase that price. A worker's private judgment, the office's decision to keep it and selection among families respond to different pressures. [Three changing advisers](../notebook/P7-C012/shift/council.md) can together impart a fact useful to a fourth judge even when each alone would mislead it. [Familiar estimates](../notebook/P7-C012/shift/standard.md) can recover much of that benefit too.
+
 ## P7-C011 · Which values spread, and which would agents choose?
 
 **[Read the answer](choosing_to_change.md)** · [Eight ratings, publication and signed reviews](../notebook/P7-C011/assessment.md) · [Record](../notebook/P7-C011/record.md) · [Evidence and checks](../notebook/P7-C011/replay.md) · [Handoff](../notebook/P7-C011/handoff.md)

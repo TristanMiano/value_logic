@@ -1,5 +1,19 @@
 # Phase 7 · Open questions
 
+[P7-C012 answer](results/usefulness.md) · [Evidence](notebook/P7-C012/replay.md) · [Ratings and signed reviews](notebook/P7-C012/assessment.md) · [Handoff](notebook/P7-C012/handoff.md)
+
+**After C012 · REPEAT recommended. No active clock.** When does a developing agent invest in distinguishing a fact from a standing priority, especially if it can teach another agent or pass on its authority?
+
+| Status | What changed | Next observation and rival |
+| --- | --- | --- |
+| [Independence](independence.md) · stronger conditional answer | [Opposed founders](notebook/P7-C012/founders/README.md) acquired similar retirement bids. Tiny work and [gauge changes](notebook/P7-C012/founders/meter.md) separated true incentive from generalization. | After private substitution test a learned common representation of identical goods, personal stewardship and an unobserved substitute. A general revenue estimator could predict every observed sacrifice. |
+| Voluntary authority · partial | [A veto](notebook/P7-C012/routes/README.md) can hurt only until later evidence or a better rule appears. [Linked decisions](notebook/P7-C012/office/link.md) are predictable at little benefit per query. | Vary the price of independently creating and using a way to revoke authority. Test renewed control against the best conditional rule and an informed outsider whose correction currently loses. |
+| What survives changes of ends · new result | [Adviser changes](notebook/P7-C012/shift/paths.md) admit a sharp bound. Shared drift defeats even three learned experts. [Ordinary table fits](notebook/P7-C012/shift/standard.md) nearly tie in the controlled market. | Let the agents discover correspondences and buy evidence before knowing which interests shifted. Forecast robust inference, its price and failure under common shocks. |
+| Teaching and inheritance · open | [Shared teachers](notebook/P7-C012/lesson/README.md) can have value through joint errors. [Selection](notebook/P7-C012/lineage/README.md) can neglect rare corrections. | Predict teaching and paid transmission in a larger game. Compare teaching a decoder, a worker or the underlying cases. Follow complete deletion, rediscovery and differential reproduction. |
+| Investigation · new reversal | [Timing](notebook/P7-C012/shocks/timing.md) separates the value of inspection from the value of postponing inspection. | Endogenize what the recipient can inquire about. Vary the number of future uses and compare a query with a public record or an always available test. |
+
+Earlier proposals below remain open to the extent the later tests did not settle them.
+
 [P7-C011 answer](results/choosing_to_change.md) · [Evidence](notebook/P7-C011/replay.md) · [Ratings and signed reviews](notebook/P7-C011/assessment.md) · [Handoff](notebook/P7-C011/handoff.md)
 
 **After C011 · REPEAT recommended. No active clock.** Do agents learn to delegate the authority to revise their judgments? The choice of work, the right to appoint and the evidence that would permit retaining an earlier judgment have different prices.
