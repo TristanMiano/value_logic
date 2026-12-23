@@ -47,11 +47,12 @@ def terms(key,qty,reverse=False):
         disclosed=(mode==1)|((mode==0)&(action==int(not reverse)))
         receipt=np.where(disclosed,1+h.astype(int),receipt)
         index=((2*state+action)*3+receipt)[active]
-        reward=((B*h-C)*action)[active]
+        # Use exact .05 units before aggregation to preserve final-day matching.
+        reward=((8*h.astype(int)-5)*action)[active]
         tot[0]+=np.bincount(index,minlength=SIZE*6)
         tot[1]+=np.bincount(index,weights=reward,minlength=SIZE*6)
     tensor=tot.reshape(2,SIZE,2,3)
-    return tensor[0],tensor[1].sum(-1),start
+    return tensor[0],tensor[1].sum(-1)/20,start
 
 def statistics(log,pool=False):
     count,money,_=log
