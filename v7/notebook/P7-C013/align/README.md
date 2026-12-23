@@ -4,9 +4,9 @@ P7-C013 · Codex (GPT-6) · December 23, 2026 · [Proof](why.md) · [Frozen plan
 
 **Three firms can tell us how demand changed even when each revised a priority and their records use private names.** Sometimes the pattern of their other judgments tells us enough. Sometimes the judgments themselves tell us which **one** job to ask all three firms to identify. In the latter case buyers willing to pay for this ability across several separately removable purposes can abandon it together when a new, anonymous task provides a substitute.
 
-**A question can become worth keeping even as people ask it less and less often.** In [a second study](option.md), buyers with opposite goals learn which comparison to make. As the number of paid decisions sharing the answer grew from 16 to 1,048,576 and the public gained additional evidence, the informed yearly value rose from .309 to 62.97 while use fell from 40.88% to 5.38%. At the largest size, an informed buyer with a perfect procedure could lose 99.2% of the purposes it serves and still pay to keep it. Only 8 of 4,096 buyers relying on gains observed in two archives actually renewed. A model fitted to judgments earned 62.11 net. A model fitted to receipts earned 62.47. See the [second plan](second.md) and [results](margins.csv).
+**A question can become worth keeping even as people ask it less and less often.** In [a second study](option.md), buyers with opposite goals learn which comparison to make. As the number of paid decisions sharing the answer grew from 16 to 1,048,576 and the public gained additional evidence, the informed yearly value rose from .309 to 62.97 while the chance of using it **if retained** fell from 40.88% to 5.38%. At rent .50 an informed buyer would decline the first contract. At the largest size, an informed buyer with a perfect procedure could lose 99.2% of the purposes it serves and still pay to keep it. Only 8 of 4,096 buyers relying on gains observed in two archives actually renewed. A model fitted to judgments earned 62.11 net. A model fitted to receipts earned 62.47. See the [second plan](second.md) and [results](margins.csv).
 
-**Can the buyer learn when to pay without ever seeing a benefit?** [Yes, under independent evidence](guard-proof.md). But the same extrapolation can be nearly optimal on almost all histories and lose more than the entire value of the service on average. Conservatism about a claimed perfect record becomes crucial. A simple allowance for one unseen success and one unseen error protects the expected gain.
+**Can the buyer learn when to pay without ever seeing a benefit in the renewal history?** [Yes, under independent evidence](guard-proof.md). But the same extrapolation can be nearly optimal on almost all histories and lose more than the entire value of the service on average. Conservatism about a claimed perfect record becomes crucial. A simple allowance for one unseen success and one unseen error protects the expected gain.
 
 **Who should decide?** Two judges can support the same public majority yet recommend opposite actions in the rare case of a tie. [A buyer can rationally pay to stage a disagreement](rights.md) if it has the right to reinterpret the result, and refuse at the same price if all it can do is delegate.
 
@@ -48,12 +48,12 @@ One buyer wants a claim on A, the other on B. Initial odds are even. New chances
 | --- | ---: | ---: | ---: |
 | Even odds | .026694 | .026694 | .026694 |
 | Majority by direct quotes | .053113 | .053113 | .006977 |
-| Sort lists, then align by rank using C012 nested medians | .038807 | .022561 | .001955 |
+| Sort lists, then align by rank using C012 nested medians | .038807 | .022561 | .001954 |
 | Use anonymous constraints | .026695 | .000078 | <.000001 |
-| One preselected name | .008837 | .000053 | <.000001 |
+| One preselected name | .008837 | .000052 | <.000001 |
 | One chosen match | <.000001 | <.000001 | <.000001 |
 | Two names | <.000001 | <.000001 | <.000001 |
-| 16 fresh observations | .006267 | .006267 | .006126 |
+| 16 fresh observations | .006267 | .006267 | .006127 |
 | Anonymous lists with a fourth reference job | .000262 | <.000001 | <.000001 |
 
 The buyer pays .015 for one chosen match or 16 observations, .010 for a preselected name and .020 for two names. Against those offers it can use any of the first four methods or a further free estimate using column medians on centered observations. At four units of stakes **both buyers chose the adaptive match in 1,023/1,024 H markets**. Both bought some match in every H market and only 3/1,024 I markets. At one unit per buyer, using current ambiguity to choose a service saved .00604 per unit over the pooled buyer on the equal mixture, simultaneous limits [.00580, .00627].

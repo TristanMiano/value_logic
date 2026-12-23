@@ -24,7 +24,7 @@ $$
 \mathbb E[AB]=G,\qquad C^2=H/n+(1-1/n)G .
 $$
 
-The expectations are conditional on the list. Indeed, in a square, two uniformly drawn positions with replacement coincide with probability $1/k$, and otherwise yield a uniform distinct pair. A draw from each of two disjoint blocks always yields a distinct pair. Thus with $k=4,n=32$, either $2(A^2+B^2)-3AB$ or $(31A^2-24C^2)/7$ estimates $H$ without bias. The first is unchanged in expectation by independent centered errors of variance $\sigma^2$ on each average if we subtract $4\sigma^2$. The argument also works for vectors by applying it to every linear combination. The off-diagonal entries of the resulting matrix measure shared *signed* consequences. They do not in general reveal joint opportunities when different people disagree over signs.
+The expectations are conditional on the list. Indeed, in a square, two uniformly drawn positions with replacement coincide with probability $1/k$, and otherwise yield a uniform distinct pair. A draw from each of two disjoint blocks always yields a distinct pair. Thus with $k=4,n=32$, either $2(A^2+B^2)-3AB$ or $(31A^2-24C^2)/7$ estimates $H$ without bias. The first is unchanged in expectation by independent centered errors of variance $\sigma^2$ on each average if we subtract $4\sigma^2$. The argument also works for vectors by applying it to every linear combination. The off-diagonal entries of the resulting matrix measure shared *signed* consequences. In our musician simulation, one handling sign applies across all active uses on a given day, so those products would even give the joint incidence for pairs. They do not in general reveal joint opportunities when different people disagree over signs.
 
 ## Predicting a private choice
 
@@ -45,6 +45,8 @@ Local reviewers have their own practical interests. They receive a unit gain or 
 All seven prespecified margins cleared, using simultaneous 95% intervals. At 256 the lower confidence limit on paired success is 98.9%, including with noise. Comparing the beginner and experienced grades applied a correct formula to two different lists. It even produced a mean inferred failure probability above one for the second twin, and predicted *both* people would pay. Counting the magnitude of the mean missed how often gains and losses cancel. Assuming independence between uses made both people appear to value playing directly at about .20.
 
 **A much cheaper test when feasible.** Changing only the tariff from .50 to .75 also got both people right in every market. Mean absolute error in premium was .0066, compared with .0112 with two short judgments and 256 reviewers. The tariff directly reveals the probabilities the musician uses. Others' experience is useful when repricing is impossible or when we also want evidence about the accuracy of those beliefs.
+
+The tariff result is guaranteed under these numerical ranges. In cents write $x=30q_i$ for a singleton with ordinary failure probability $q_i$, let $X$ be this bid rounded to cents and $Y$ the new rounded bid. Thus $X\ge9$. Predict purchase if $8\sum Y>13\sum X$. For the first person $Y$ rounds $11x/6$, so $8Y-13X\ge (5X-34)/3>0$. For the second $Y$ rounds $3x/2$ and is at most $\lfloor1.5X+1.25\rfloor$. Hence $8Y-13X$ is at most $8-X$ for even $X$ or $4-X$ for odd $X$, strictly negative. In contrast the judgment-based reader can fail with a finite panel.
 
 ## How well do their interests have to match?
 

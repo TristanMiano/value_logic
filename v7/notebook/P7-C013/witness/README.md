@@ -6,7 +6,7 @@ Two schools can teach opposite goals and give the same perfectly informed answer
 
 ## Why disagreement carries information
 
-Use the [two indistinguishable worlds](../blind/moments.md) in the eleven-hand game. The first has an opponent that favors the higher numbered hands. In the second the frequencies are reflected about uniform play, and the teacher's own priorities are reversed. The change in opponent and in goal cancel perfectly in expected scores. A student, however, earns .75 more by playing 0 than 5 in the first world, and .75 less in the second.
+Use the [two indistinguishable worlds](../blind/moments.md) in the eleven-hand game. The first has an opponent that favors the higher numbered hands. In the second the frequencies are reflected about uniform play, and the teacher's own priorities are reversed. The change in opponent and in goal cancel perfectly in expected scores. The teachers use F and its reverse as in the [ring](../ring/README.md). A student using W earns .75 more by playing 0 than 5 in the first world ($15/44$ versus $-18/44$), and .75 less in the second. The two worlds are equally likely, so an uninformed fair guess has mean zero before learning the world.
 
 Each teacher now practices on an independent set of $m$ plays in the current world. A score for hand $i$ averages numbers equal to ±1, except when the rival plays $i$, which earns zero. Given enough independent teachers observing the same rival distribution $p$, the mean report $\mu_i$ and variance $V_i$ therefore tell us
 
@@ -15,6 +15,14 @@ p_i=1-\mu_i^2-m(V_i-\sigma^2)
 $$
 
 for independent additive report error with variance $\sigma^2$. Every term has a meaning even if the students do not know which actions the teacher rewards. The equality requires a fixed rule across these teachers. [Randomizing experience](../exposure/README.md) offers a route for mixed rules. The formula is an identification argument. Estimation with finite evidence can be much more efficient if the student knows it is choosing between two particular worlds and uses **which errors occur together** across different hands.
+
+**What if the reader knows neither practice length nor the noise scale?** With a regular tournament, each clean score vector sums to zero. Even with independent, unequal errors across coordinates, for population covariance $C$ of the reports we have $C\mathbf 1=(\sigma_i^2)_i$. The clean covariance kills constants. Subtract that diagonal. Summing the individual identities above yields
+
+$$
+m=\frac{n-1-\|\mu\|^2}{\operatorname{tr}C-\mathbf 1^\top C\mathbf 1}
+$$
+
+when the remaining trace is positive. Here $n$ is the number of hands and all teachers use the same rule and practice length. Zero clean variance leaves $p_i=1-\mu_i^2$. With exact population information and a generic strategy, the recovered $p$ and $\mu=Tp$ even determine the tournament. Distinct candidates disagree on some row except on a finite union of proper hyperplanes of the simplex. The two particular arithmetic strategies here need no genericity assumption. Finite data, correlations between reporting errors or nearly equal subset sums can make this approach unreliable in practice.
 
 ## Why study experience and who supplies it?
 
@@ -47,7 +55,7 @@ That reversal predicts a more useful test. Keep the number of reports fixed at o
 | 256 | 79.11% | 83.38% | 84.36% | 83.03% | 78.90% | 68.34% |
 | 1,024 | 79.30% | 83.12% | 84.88% | 83.11% | 79.24% | 59.95% |
 
-There were 32,768 fresh independent assignments for each practice length, paired across the columns. At 1,024 games four independent teachers with 64 hearings apiece led every other listed split by at least 1.75 percentage points. This is a comparison among the listed allocations, with truth known only to the grader. If the implementation simply replays the first report verbatim the gain from repeat visits disappears.
+There were 32,768 fresh independent assignments for each practice length, paired across the columns. At 1,024 games four independent teachers with 64 hearings apiece had an observed lead over every other listed split of at least 1.75 percentage points. The simultaneous lower bound on the smallest lead was 1.14 points. This is a comparison among the listed allocations, with truth known only to the grader. If the implementation simply replays the first report verbatim the gain from repeat visits disappears.
 
 ## What did players learn to buy?
 

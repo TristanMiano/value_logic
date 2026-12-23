@@ -43,14 +43,14 @@ Now allow paying a positive constant $b$ to search one more old record. Favor th
 
 Use the trial parameters $\rho=1/(1+\exp(-1))$, $c=4$, $f=.10$, $r=.50$. At 1,048,576 jobs, $m=56$, $\tau=.00012725$ and $J=30.33$. The 1,024-calendar archive lacks any tie with probability .878. It leaves expected losses of at least 13.31 under binding and 26.63 with permission to reverse. The different baselines matter. Access with reversal offers a larger opportunity to an informed buyer.
 
-Allow a staged tie, then .10 per independent outcome check. Before paying for setup the buyer can plan to stop when convinced in either direction. The [calculation](rights.py) gives these break-even setup prices, net of subsequent checks.
+For the following setup prices take a 50–50 prior, as after an archive with no tie. Allow a staged tie, then .10 per independent outcome check. Before paying for setup the buyer can plan to stop when convinced in either direction. The [calculation](rights.py) gives these break-even setup prices, net of subsequent checks.
 
 | Contract | Best fixed number of checks | Fixed plan bid | Sequential bid | Keep testing at these agreement margins |
 | --- | ---: | ---: | ---: | --- |
 | Binding | 17 | 12.85 | 13.89 | −4 through 4 |
 | Readable | 21 | 27.52 | 28.89 | −5 through 5 |
 
-A price of 20 therefore gets paid only if the buyer can reinterpret the recommendation. The buyer is deciding whether to create a new source of evidence **before** buying access to a judge. We have priced both testing and subsequent discretion.
+A price of 20 therefore gets paid only if the buyer can reinterpret the recommendation. Even the upper bound $J/2$ for binding is below 20, while the readable fixed plan with 21 checks clears 20. The buyer is deciding whether to create a new source of evidence **before** buying access to a judge. We have priced both testing and subsequent discretion.
 
 **Method.** The lead of agreements over disagreements is the posterior log odds here. At posterior probability $p$ of alignment the immediate payoff is the positive part of $\tau(ng(p-.5)-f)-r$ under binding. Replace $p-.5$ by $|p-.5|$ with reversal. Compare stopping with the expected value one step ahead less .10, using agreement probability $p\rho+(1-p)(1-\rho)$. This is ordinary [Bayesian sequential testing](https://www.math.ucla.edu/~tom/Stopping/sr4.pdf). Beyond the finite grid the gain from perfect information is already below one more check's cost. The grid radius exceeds $\log(\tau ng/.10)+1$, bounding that gain by $\tau ng$ times the smaller posterior probability. Iterating from immediate stopping and perfect information gives lower and upper values agreeing to $10^{-9}$ in floating arithmetic. Fixed plans need only consider costs up to $wJ$. Small examples in the script also verify equality of the complete judgment laws and the opposite signs of the gains with rational arithmetic.
 

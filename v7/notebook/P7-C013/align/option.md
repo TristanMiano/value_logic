@@ -58,6 +58,8 @@ Each of the 4,096 trained buyers now gets historical calendars of its own. We us
 | 4,096 | 34 | 9.95% | 4.278 | 29.54% | 90.60% | 100% |
 | 1,048,576 | 56 | 5.38% | 62.970 | 0.20% | 12.35% | 100% |
 
+Exercise and values in the table average over 4,085 perfect fitted policies and 11 with error rate $h=1/6$. With perfect service alone, the last row would give 5.3936% and 63.0841. At 16 jobs the value before rent is below .50, so exercise is conditional on installation. Five of the 4,096 shifted controls have $h=.5$. Their finite payoffs are included, outside the strict $h<.5$ assumption for asymptotic retention.
+
 For a perfect procedure in the last row, the chance of any disagreement with the majority on a single calendar is .0001302. Any rule requiring evidence of gain on **both** archives can renew with probability at most .00416. Even with one pooled archive the bound is .12483. These follow from the probability of at least one disagreement in each sample. With the actual fitted procedures only **8 of 4,096** table learners renewed. Extending each archive to 8,192 calendars raised that to 1,045. The pooled cutoff rose from 506 to 3,634. Historical access and estimation are free in this comparison.
 
 **What the judgment model learns.** Let $R$ be the signed recommendation. With $m>1$ independent clues in the above sense,
