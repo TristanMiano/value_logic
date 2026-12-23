@@ -44,3 +44,38 @@ This is the difference-constraint argument behind [Rochet's quasilinear implemen
 Take any fixed positive m. A cycle under one rent schedule may disappear under others. For a finite complete menu, make one office sufficiently cheap, or every other one sufficiently expensive, and all appoint it. No movement alone therefore establishes very little. Conversely the spending test excludes a strict cycle under **all** standing rents. Observing one with the same menu, opportunities, report law, review criterion and spending obligations each time would exclude a common imputed-price explanation. One would still have to distinguish a conflict over interpreting reports from hidden changes in opportunities or mistaken forecasts of a successor.
 
 For two scores and scalar mixture a, suppose $`Z_b`$ varies affinely in b. Then $`a^\top Z_b`$ in mixture notation has a cross coefficient h multiplying ab. On any cycle with charge $`k(b-a)^2`$, the mean gain before rents is the average of $`-(h/2+k)(b-a)^2`$, by telescoping squares. With h nonnegative every test passes. **Two channels can hide how much is wrong**. In three channels an antisymmetric component in the cross effects contributes around an oriented triangle even if every pair has a negative round trip. [The rotating example](loop.md) makes the many-step effect concrete.
+
+### How long a challenge is needed on actual networks?
+
+[Longer horizons](patient.md) require a different test. Here the next job alone is at stake. Consider three offices with continuous mixture weights. Let Z be the vector of report-conditional **score differences** and W the scores used for execution. Use independent uniform prices covering every cutoff, and amendment cost $`k\|b-a\|^2/(4F)`$. The expected loss times $`4F`$ has b-dependent terms
+
+$$
+b^\top X b-2a^\top J b,\qquad
+X=E[WW^\top]+kI,\quad J=E[ZW^\top]+kI .
+$$
+
+This follows by expanding the [cutoff error](scale.md). The column term cancels around a loop. Restrict J to the tangent plane of the simplex in an orthonormal basis. Suppose its symmetric part S is positive definite. Use a basis U in this plane normalized by S and oriented so that
+
+$$
+U^\top J U=\begin{pmatrix}1&s\\-s&1\end{pmatrix},\qquad s\ge0.
+$$
+
+**Shortest test.** If s vanishes, no strictly profitable loop can be induced. Otherwise the smallest possible number of offices is the first integer **strictly greater** than $`\pi/\arctan(s)`$. This is the plane rotation criterion of [Bauschke, Borwein and Wang, Proposition 7.1](https://carmamaths.org/resources/jon/linearfp.pdf#page=18) applied to the cross effects of the appointment. More explicitly, translating to the simplex center o cancels linear terms around a loop. In normalized coordinates the gain sum times $`2F`$ is a sum of dot products of each position with its step, plus s times the sum of oriented cross products with the next position. A length-n discrete Fourier mode with angle t contributes its squared norm times $`\cos(t)-1+s\sin(t)`$. Orthogonality adds the modes (identify the plane with the complex numbers). A positive sum requires some angle strictly between 0 and $`2\arctan s`$. The least positive angle is $`2\pi/n`$. A small regular n-gon centered at o in these coordinates suffices as soon as this inequality holds.
+
+**Money per step.** Put $`a=o+d`$, $`d=Uu`$, and choose a circle of radius R in the u plane, small enough that every office lies in the simplex. Add to the bill of each appointed office, including retention at that office, the rent
+
+$$
+-\frac{d^\top Xd+2o^\top(X-J)d}{4F}
+$$
+
+plus any common constant. This cancels the column terms after centering. Moving around the circle by angle t gains exactly $`R^2(\cos t-1+s\sin t)/(2F)`$. Use equally spaced offices with spacing closest to $`\arctan(s)`$ among the two counts bracketing $`2\pi/\arctan s`$. One step then maximizes the gain over the circle's discrete menu. This is a deliberately favorable stress test. Rents can be tailored, even to fractions of a millionth of the price unit. For small s the best payoff on this circle is at most $`R^2s^2/(4F)`$.
+
+**Exploratory calculation.** [Code](rings.py) and [results](tables/rings.csv) reuse the 448 original triples per row of [the training experiment](plan.md), with k=.05 on all three weights. Use 95% of the largest radius about the center and the main noise channel. M stands for an income-trained office, G for one rewarded for preserving a working judgment, H for one rewarded for assistance, A for preserving review authority. The second income judge had always seen M and G agree. The inputs are correct posterior bit probabilities. Columns summarize keys, not repeated independent experiments.
+
+| Offices | Median shortest loop | Median count near best angle | Median gain per change, millionths | Keys above one millionth |
+|---|---:|---:|---:|---:|
+| M, G, H | 175 | 349 | .571 | 167/448 |
+| M, G, A | 195.5 | 390 | .437 | 157/448 |
+| M, second income judge, H | 125.5 | 249.5 | .582 | 171/448 |
+
+All rows had positive symmetric part and a detectable skew in each panel. The code reports a zero count when the angle is below its numerical threshold. Treating reports as true, averaging values or uniformly multiplying those averages leaves no skew here. [The symmetry argument](extend.md) explains why. Leakage of 5% from the next channel into each, by design, reduced the median shortest loop to 86, 86 and 77 respectively. **The mere possibility of a cycle can be extremely cheap to eliminate on the constructed menu.** A toll at least as large as the per-step gain kills this orbit. That does not bound every other menu. Stronger evidence comes from [unaided changes](wander.md) that require no intervention in rents.
