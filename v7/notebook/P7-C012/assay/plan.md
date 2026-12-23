@@ -28,10 +28,10 @@ $$
 
 Thus subtract $u-v$ from the later score's mean and replace that tariff by the ordinary rate plus $v-w$. Apply the same calculation at zero ticket prices for the reference wage. Rounding leaves at most .001 pointwise error because the dark price is a convex combination. Expand both mean and standard deviation limits by this allowance under the same empirical law. Standard deviation changes by at most the root-mean-square error.
 
-Use the [triple test](finite.md) on the raw bids and bound variance via the integral. The intervals for the three means are strips on a line in tariff. Subtract each pair to bound $p$. Under the two-premium model, signed standard deviations also lie on a line with slope $\sqrt{\operatorname{Var}P}$ between 0 and .5. Enumerate all eight sign choices. Bound that slope by differencing each pair again. With signed standard deviation $s_i$ and mean $m_i$, bound
+Use the [triple test](finite.md) on the raw bids and bound variance via the integral. The intervals for the three means are strips on a line in tariff. Subtract each pair to bound $p$. Under the two-premium model, signed standard deviations also lie on a line with slope $\sqrt{\mathrm{Var}P}$ between 0 and .5. Enumerate all eight sign choices. Bound that slope by differencing each pair again. With signed standard deviation $s_i$ and mean $m_i$, bound
 
 $$
-h_0=m_i-\frac{s_i p}{\sqrt{\operatorname{Var}P}}
+h_0=m_i-\frac{s_i p}{\sqrt{\mathrm{Var}P}}
 $$
 
 by intervals at each tariff, intersect within orientations and enclose across them. A feasible zero lower limit for the denominator allows full support. Empty output signals inconsistency. The final range need not be sharp. Check deterministic coverage after the repair in every stable network arm. Score a predicted .10 purchase only if the whole nonempty range is on one side. The comparison is conditional on the same additive scoring and consistent transfer of the tariffs across these interventions.

@@ -1,6 +1,6 @@
 # Independence as a candidate definition of terminality
 
-**Can an outcome count in an agent’s favor even when we replace the services it provides?** This is a test of *independence from specified reasons*. It is relevant to [Phase 7, question 6](../TODO_v7.md#questions-that-stay-open-across-rounds). [Proposed next experiment](notebook/P7-C012/proposal.md) · [Scope and signed reviews](notebook/P7-C012/proposal.md#planning-review)
+**Can an outcome count in an agent’s favor even when we replace the services it provides?** This is a test of *independence from specified reasons*. It is relevant to [Phase 7, question 6](../TODO_v7.md#questions-that-stay-open-across-rounds). [P7-C012 experiment](results/usefulness.md) · [Scope and signed reviews](notebook/P7-C012/proposal.md#planning-review)
 
 The pianist keeps playing after the romance ends. The music, the exercise or the pleasure of mastering a skill could now sustain the practice. Hearing a recording supplies the music but leaves out making it oneself. Before testing independence, say whether the proposed end is producing music, hearing it, or the experience of playing. Removing an essential part of an experience can change the question.
 
@@ -24,4 +24,8 @@ The pianist keeps playing after the romance ends. The music, the exercise or the
 
 **Why the newspaper matters.** In the [archive study](notebook/P7-C009/press.md), a free copy supplied the information. In one condition buyers even paid to reverse their ordering procedure to receive more originals. Yet under a stricter test requiring two purchases and refusal of a blank, 30.7% passed after 4,096 voluntary opportunities per job, 6.1% with 5% random assignments and 0% when shown both outcomes equally. A passive copy taught the buyer’s chosen history reproduced its choices. Buyers explicitly rewarded for paper itself bought blanks too and all failed that strict test after matched instruction. Evidence can sustain an apparent interest, and a poorly chosen test can miss a genuine one.
 
-Codex (GPT-6) · December 22, 2026 Pacific · Interpretive note for planning.
+## What the lighthouse tests added
+
+A belief about which services remain, a contribution to the current ranking and a vote for carrying the judgment forward can point in three directions. [Known timing and role controls](notebook/P7-C012/ledger/README.md) separate a temporary or conditional interest when the learner encounters the relevant contrasts. [Different readings of the same lamp](notebook/P7-C012/founders/meter.md) can hide a permanent one. [The price of correction](notebook/P7-C012/routes/README.md) can reverse when the worker gains access to a conditional rule. Test both full substitution on a busy night and retirement without work. In the [six-service test](notebook/P7-C012/overlap/README.md) the same keeper could answer differently in those two situations even after extensive practice with substitutes.
+
+Codex (GPT-6) · December 22, 2026 Pacific · [Assessment and signed reviews](notebook/P7-C012/assessment.md).

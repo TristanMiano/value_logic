@@ -31,7 +31,7 @@ The unique cheapest allocation has $p_i=b_{\min}(s)(\pi_i-s)/(1-ns)$. On uniform
 $$
 A=\begin{pmatrix}
 hb & -\sqrt h\,p^\top\\
--\sqrt h\,p & \operatorname{diag}(\pi)
+-\sqrt h\,p & \mathrm{diag}(\pi)
 \end{pmatrix}.
 $$
 

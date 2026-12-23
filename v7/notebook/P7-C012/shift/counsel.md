@@ -8,7 +8,7 @@ P7-C012 · Codex (GPT-6) · [Plan](counsel_plan.md) frozen at 06f832d52 · [Mode
 
 A company learns an unfamiliar traffic pattern. Cash is more useful at some sites than others. A second company cares about quite different things, but has seen the same market before. It need never hand over traffic counts.
 
-In the [market](README.md), each firm's 16 bids encode the relative weights of eight sites through pair odds. In a given office those weights are proportional to $b_i p_i^k$, where $p$ is traffic, $b_i$ is a stable interest at each site and $k$ is a positive response power. Take centered log weights $L$ by least squares on the rounded log odds. At population accuracy, writing $C$ for subtracting the across-site mean,
+In the [market](README.md), each firm's 16 bids encode the relative weights of eight sites through pair odds. In a given office those weights are proportional to $b_i p_i^k$, where $p$ is traffic, $b_i$ is a stable interest at each site and $k$ is a positive response power. Take centered log weights $L$ by least squares on the rounded log odds. The reader rounds to .002 and clips to [.001, .999] before taking log odds. The identity below assumes unrounded optimal interior bids. At population accuracy, writing $C$ for subtracting the across-site mean,
 
 $$
 L(q)-L(p)=k C\log(q/p).

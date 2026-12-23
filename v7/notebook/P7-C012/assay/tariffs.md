@@ -31,7 +31,7 @@ We assume optimizing choices, linear transferable money, a common prior before t
 **Step 1.** For any nonconstant $Z_b$, $J_b$ peaks uniquely at $m_b=\mathbb E Z_b$. To the left it is the expected positive shortfall below the threshold and to the right the expected excess above it. The slopes have strictly opposite signs near the mean. Also
 
 $$
-v_b=\operatorname{Var}(Z_b)=2\int J_b(t)\,dt.
+v_b=\mathrm{Var}(Z_b)=2\int J_b(t)\,dt.
 $$
 
 Translate the lower endpoint to zero and integrate each hinge to obtain half its squared argument. The formula works even if every price is zero. In that case the judgment is constant and the peak supplies no mean. With varying $P$ at most one of three $Z_b$ can be constant, since subtracting two gives a nonzero multiple of $P$.
@@ -42,7 +42,7 @@ $$
 m_b=A+bp,\qquad v_b=D+2bC+b^2 V,
 $$
 
-the coefficients are $A=\mathbb EH$, $p=\mathbb EP$, $D=\operatorname{Var}(H)$, $C=\operatorname{Cov}(H,P)$ and $V=\operatorname{Var}(P)$. Fit the line and quadratic, checking consistency. This part is a standard random-coefficient identification, compare [Hermann and Holzmann, Proposition 2](https://arxiv.org/pdf/2107.03245#page=4).
+the coefficients are $A=\mathbb EH$, $p=\mathbb EP$, $D=\mathrm{Var}(H)$, $C=\mathrm{Cov}(H,P)$ and $V=\mathrm{Var}(P)$. Fit the line and quadratic, checking consistency. This part is a standard random-coefficient identification, compare [Hermann and Holzmann, Proposition 2](https://arxiv.org/pdf/2107.03245#page=4).
 
 **Step 3.** The least-squares slope of $H$ on $P$ is $k=C/V$ and the remaining variance is $D-C^2/V$. It is zero exactly when a fixed pair fits almost surely. In that case
 

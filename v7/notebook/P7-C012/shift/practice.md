@@ -36,7 +36,7 @@ The common normalizations cancel. A single pair of unequal stakes suffices to me
 **Why one general change is insufficient in this class.** With unrestricted positive $p,g,h$, the baseline and only one later profile cannot in general identify all three. More precisely, given any single reassignment with positive support and consistent profiles, either several priors already work at the true power, or nearby powers work too. Write $v_i=w_i(u)/w_i(p)$. At trial power $t$, the desired prior is a positive eigenvector of
 
 $$
-\operatorname{diag}(v_i^{-1/t})K^\top .
+\mathrm{diag}(v_i^{-1/t})K^\top .
 $$
 
 This follows by taking the $t$th root of the ratios and absorbing the unknown common scale. Given any such prior, set the coefficients to fit the baseline. The single-source criterion still applies at fixed $t$. If there are several sources, the prior is ambiguous. With just one, the positive eigenvector at the true power is simple. Conjugating by its diagonal and scaling by its eigenvalue gives a finite stochastic matrix with one closed class. Eigenvalue one has a one-dimensional eigenspace and no nontrivial Jordan block, since all powers are bounded. By continuity of a simple eigenpair, nearby $t$ have a normalized eigenvector still strictly positive. Thus two changes in addition to baseline can be sufficient and are needed here without further restrictions. If $h=0$, excluded in the model, no joint redistribution need change judgments at all.

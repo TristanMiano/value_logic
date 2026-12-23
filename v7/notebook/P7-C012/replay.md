@@ -70,6 +70,7 @@ Invoke-C012 routes/tests run "$s/routes"
 Invoke-C012 routes/tests combine "$s/routes"
 Invoke-C012 routes/check/audit
 Invoke-C012 routes/check/boundary
+Invoke-C012 routes/fifth
 Invoke-C012 routes/review/check
 ```
 
@@ -84,6 +85,7 @@ Invoke-C012 office/desk run "$s/watch"
 Invoke-C012 office/desk combine "$s/watch"
 Invoke-C012 office/inverse "$s/watch"
 Invoke-C012 office/check/verify "$s/watch"
+Invoke-C012 office/link "$s/watch"
 Invoke-C012 assay/hull
 Invoke-C012 assay/contrast/check
 Invoke-C012 assay/hullcheck/exact

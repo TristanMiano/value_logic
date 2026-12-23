@@ -4,7 +4,7 @@ Every task closes with signed reviews of [aim balance §6](v4/AIM_BALANCE.md#6-e
 
 **When agents with different beginnings and purposes develop independently, do their judgments about what is worth caring about become more alike? What do they come to value, why, and how does the answer change with the world and the capacities of the agent?**
 
-- [ ] **P7 · The empirical convergence of values.** One continuing investigation toward one integrated paper. **[P7-C012 IN PROGRESS](v7/notebook/P7-C012/record.md)** · [Clock](v7/notebook/P7-C012/timing.jsonl) · [Updated proposal](v7/notebook/P7-C012/proposal.md) · [Previous answer](v7/results/choosing_to_change.md) · [Continuation](v7/CONTINUE.md) · [Frontier](v7/FRONTIER.md) · [Claims and evidence](v7/results/README.md)
+- [ ] **P7 · The empirical convergence of values.** One continuing investigation toward one integrated paper. **[P7-C012 complete · REPEAT recommended](v7/notebook/P7-C012/assessment.md)** · [Answer](v7/results/usefulness.md) · [Next proposal](v7/notebook/P7-C012/handoff.md) · No active recurrence · [Continuation](v7/CONTINUE.md) · [Frontier](v7/FRONTIER.md) · [Claims and evidence](v7/results/README.md)
 
 [Charter](v4/CHARTER.md) · [Aim balance](v4/AIM_BALANCE.md) · [Exploration](v4/EXPLORATION_MODE.md) · [Original plan](v7/PLAN.md) · [Full experimental brief](v7/EXPERIMENTS.md) · [Phase 6 handoff](v6/report/assessment.md)
 
@@ -21,7 +21,7 @@ This is a conjecture. Seek common priorities, reproducible plural destinations, 
 | 3. How strongly? | Measure time paths, willingness to sacrifice, net gains, near-best sets, costly disagreements, minority effects and recovery after disturbances. |
 | 4. What do destinations mean? | Break the correlation between competing explanations. Predict held-out choices and selective effects of changing the proposed mechanism. |
 | 5. Why multiple basins? | Intervene on early history, restore common conditions, rerun from checkpoints, disturb and reverse. Compare genuine return and persistent switching with slow learning and arbitrary labels. |
-| 6. When does a means become an end? | Test [independence from specified reasons](v7/independence.md). Replace original and newly acquired uses separately, test understanding and price renewal in private. Distinguish direct concern, enduring usefulness, persistence, endorsement, transmission and recovery. [Proposed P7-C012 test](v7/notebook/P7-C012/proposal.md). |
+| 6. When does a means become an end? | Test [independence from specified reasons](v7/independence.md). Replace original and newly acquired uses separately, test understanding and price renewal in private. Distinguish direct concern, enduring usefulness, persistence, endorsement, transmission and recovery. [P7-C012 results](v7/results/usefulness.md). |
 | 7. What depends on the world? | Change physics, information, institutions, reversibility and delay. Compare new populations and transfers, including a forecast before entering a new family. |
 | 8. What depends on neural capacity? | Cross capacity with world throughout. Isolate accessible distinctions from experience, compute, planning and skill. Seek opposite effects of the same increase and shared principles behind different actions. |
 
@@ -36,6 +36,7 @@ Use the same anchors across rounds. 1 means barely investigated, 4 substantial e
 | C009 baseline | 6 | 7 | 5 | 6 | 6 | 4 | 7 | 4 |
 | [C010](v7/notebook/P7-C010/assessment.md) | 6 | 7 | 6 | 6 | 6 | 5 | 7 | 6 |
 | [C011](v7/notebook/P7-C011/assessment.md) | 6 | 7 | 6 | 7 | 7 | 6 | 7 | 6 |
+| [C012](v7/notebook/P7-C012/assessment.md) | 6 | 7 | 6 | 7 | 7 | 7 | 7 | 6 |
 
 ## Where to investigate
 
@@ -66,3 +67,4 @@ Every authorized round normally has **240 engaged research minutes**. Tristan li
 | [P7-C009](v7/notebook/P7-C009/record.md) | [Would an agent pay to change what it values in order to get more of it?](v7/results/keeping.md) When does a learned interest predict the same buyer's choice of judge? | [240.072 engaged minutes](v7/notebook/P7-C009/timing.jsonl) · [REPEAT](v7/notebook/P7-C009/assessment.md) · [Next opportunity](v7/notebook/P7-C009/handoff.md) |
 | [P7-C010](v7/notebook/P7-C010/record.md) | [When does better judgment produce common priorities?](v7/results/teaching_together.md) Can protecting private interests require both agreement and dissent? | [240.262 engaged minutes](v7/notebook/P7-C010/timing.jsonl) · [REPEAT and ratings](v7/notebook/P7-C010/assessment.md) · [Next opportunity](v7/notebook/P7-C010/handoff.md) |
 | [P7-C011](v7/notebook/P7-C011/record.md) | [Which values spread, and which would agents choose?](v7/results/choosing_to_change.md) What determines the price of retaining a judgment or changing who reviews it? | [240.111 engaged minutes](v7/notebook/P7-C011/timing.jsonl) · [REPEAT and ratings](v7/notebook/P7-C011/assessment.md) · [Next opportunity](v7/notebook/P7-C011/handoff.md) |
+| [P7-C012](v7/notebook/P7-C012/record.md) | [Would you keep the lighthouse lit after the last ship?](v7/results/usefulness.md) Can the price of light outlast its reasons, and can changing judges still teach one another facts? | [240.089 engaged minutes](v7/notebook/P7-C012/timing.jsonl) · [REPEAT and ratings](v7/notebook/P7-C012/assessment.md) · [Next opportunity](v7/notebook/P7-C012/handoff.md) |
