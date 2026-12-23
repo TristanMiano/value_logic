@@ -49,4 +49,6 @@ The legal rights here are richer than in the [165-decision price interview](mark
 
 **When a useful practice almost never has an exception, evidence of independence can become particularly expensive.** Both vote differences shrink with $1-p$. Add independent uniform disturbances within .01 to each decision. For balanced owners believing need averaged .21, joint success was 84.38%. At perceived need averaging .79, it fell to 52.34%. Nine votes per decision recovered 73.93% there. [All variants](tables/votes.csv) include the unequal case. Repetition attacked independent noise, and would leave a common misunderstanding of the trigger intact.
 
+[A subsequent bound](gap.md) gives the exact tolerable size of persistent errors when every appointment could have a practical use.
+
 **Review.** These results concern trust in contingent rights under stable valuations. They neither assume an innate terminal end is required for a competent policy nor infer its spontaneous emergence from performance. The [signed review](README.md#review) addresses the value of a legal intervention, limits of repeated choice and a test with fewer assumptions about what changes when a mandate becomes ceremonial.
