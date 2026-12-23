@@ -46,7 +46,7 @@ Its limit at infinity is $c\Pr(P=0)$. In particular, if a no is evidence against
 **Proof.** Before $N_*$ the subtracted value is zero, so every positive-part contribution is nondecreasing. At the threshold $gN_*+c=c/p$, giving the formula by the zero mean of $P-p$. After the threshold, subtracting the now linear baseline leaves
 
 $$
-T_N=\mathbb E[c(1-P)-gNP]_+ .
+T_N=\mathbb E\bigl([c(1-P)-gNP]_+\bigr).
 $$
 
 Each summand is nonincreasing and bounded by $c$. Take the limit. For integer opportunities a maximum is at one of the two neighboring counts, allowing ties and plateaus. The continuous extension also describes varying the stakes of future successes at fixed trial cost. At the peak the value is determined by evidence **across the trial threshold**. Well away from it, two teachers with very similar everyday performance can command very different prices.

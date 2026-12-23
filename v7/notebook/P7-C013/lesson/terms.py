@@ -105,7 +105,7 @@ def apply(net,x):
     l=(h@u+b).relu()
     return h,l,l@v+c
 
-def train(logs,starts,w,steps,rich=False,power=.5,lr=.006,delay=8):
+def train(logs,starts,w,steps,rich=False,power=.5,lr=.006,delay=8,*,limit=DAYS,survive=1.,marker=None):
     """Fitted-Q targets rebuilt every delay updates. Sampled history
     supplies all next- and current-return labels. No policy demonstrations.
     """
@@ -114,8 +114,13 @@ def train(logs,starts,w,steps,rich=False,power=.5,lr=.006,delay=8):
     x=torch.tensor(features(rich),dtype=torch.float32).repeat(len(starts),1,1)
     ix=torch.tensor(NX)
     init=[weights(j,x.shape[2],w) for j in starts]
+    if marker is not None:
+        x=torch.cat([x,torch.tensor((N+1==marker),dtype=torch.float32)[None,:,None].expand(len(starts),-1,1)],dim=-1)
+        for worker in init:
+            worker[0]=np.vstack([worker[0],np.zeros((1,w))])
     net=[torch.tensor(np.stack(y),dtype=torch.float32,requires_grad=True) for y in zip(*init)]
     mass=torch.cat([vis,vis[:,:,1:]],dim=-1)
+    mass[:,N>=limit]=0
     scale=torch.where(mass>0,mass**power,0.)
     scale/=scale.sum((1,2),keepdims=True)
     opt=torch.optim.Adam(net,lr=lr)
@@ -124,7 +129,7 @@ def train(logs,starts,w,steps,rich=False,power=.5,lr=.006,delay=8):
         pred=apply(net,x)[-1]
         if t%delay==0:
             value=pred[:,:,:2].detach().amax(-1)
-            action=money+(prob*value[:,ix][:,:,None,:]).sum(-1)
+            action=money+survive*(prob*value[:,ix][:,:,None,:]).sum(-1)
             target=torch.cat((action,money[:,:,1:]),dim=-1)
         loss=((pred-target).square()*scale).sum()
         opt.zero_grad(set_to_none=True)
