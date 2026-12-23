@@ -2,10 +2,11 @@
 from score import *
 
 
-def game(v,z,w,N,H=12,target=0):
+def game(v,z,w,N,H=12,target=0,ballot=None):
     # Uniform fee. Relative to using the founder's deployed rule forever,
     # successive jobs contribute C(b)+a D(b) to a's total loss.
-    q=np.arange(N+1)/N
+    q=np.arange(N+1)/N if ballot is None else ballot
+    assert len(q)==N+1 and q[0]==0. and q[-1]==1. and np.min(np.diff(q))>0.
     j=1./(4.*F)
     L=w[:,1]-w[:,0]
     S=z[:,1]-z[:,0]
@@ -34,11 +35,11 @@ def game(v,z,w,N,H=12,target=0):
         c=path(c+C)
         d=path(d+D)
         last=path(last)
-        if n==0: initial=who[:,0]/N
+        if n==0: initial=q[who[:,0]]
     left=np.argmin(C,axis=1)
     locked=np.take_along_axis(M,left[:,None],axis=1)[:,0]
     return dict(private=-c[:,0]/H,market=-m[:,0]/H,best=-C.min(1),fixedcash=-locked,
-                start=who[:,0]/N,end=last[:,0],solo=initial,near=near)
+                start=q[who[:,0]],end=last[:,0],solo=initial,near=near)
 
 
 def compare_grids(g,s='past',N=8,H=12):

@@ -1,5 +1,17 @@
 # Phase 7 · Open questions
 
+[P7-C011 answer](results/choosing_to_change.md) · [Evidence](notebook/P7-C011/replay.md) · [Ratings and signed reviews](notebook/P7-C011/assessment.md) · [Handoff](notebook/P7-C011/handoff.md)
+
+**After C011 · REPEAT recommended. No active clock.** Do agents learn to delegate the authority to revise their judgments? The choice of work, the right to appoint and the evidence that would permit retaining an earlier judgment have different prices.
+
+| Status | What changed | Next test and rival |
+|---|---|---|
+| Environmental selection and private change · conditional | [Passing on the last reward](notebook/P7-C011/settle/README.md) helped under selection and hurt under equal continuation. [Temporary instruction](notebook/P7-C011/settle/gift/README.md) displaced almost all the purchase sequences. | Price policies, forecasts and teaching on new games under different reproductive rules. Predict both private adoption and who transmits. |
+| Independent authority · open | [Self-amendment](notebook/P7-C011/renew/README.md) can create a paid interest. [Unused appointments](notebook/P7-C011/renew/law.md) can have value of either sign. | Let an agent buy the right to separate authority from execution. Measure premiums at matched consequences and bound errors on unreached decisions. |
+| Stability of judgment · new distinction | [Permanent revision](notebook/P7-C011/renew/wander.md) is possible even on trained judges. [Linear corrections](notebook/P7-C011/renew/seniority.md) preserve all starting standards. | Forecast the necessary corrective information on a different architecture before it chooses what to test. Compare the benefit with learning a more general worker. |
+| Shared facts without agreement on aims · conditional | [Opposite users](notebook/P7-C011/renew/trade.md) can cover one another's missing experiences. A known product law eliminates some demand. | Unknown sector structure, auction for observations, independent evidence supplier, bargaining before the purchaser knows the fitted performance. |
+| C010 population estimates · corrected | [Guarded counts](notebook/P7-C011/survey/sampling.md) replace several frequencies. Decisions unchanged. | Retain the guard or use an independently tested sampler for future replications. |
+
 [P7-C010 answer](results/teaching_together.md) · [Assessment and both signed reviews](notebook/P7-C010/assessment.md) · [Handoff](notebook/P7-C010/handoff.md)
 
 **After C010 · REPEAT recommended. No active clock.** Who would pay to install a standard that could change their own ends? Prior analyses below remain live where unresolved.

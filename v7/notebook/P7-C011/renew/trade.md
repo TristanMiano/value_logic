@@ -46,7 +46,7 @@ At 4,096 the gap for opposed buyers between the first two rates is 35.34 percent
 Write $`d(y)`$ for the difference in the buyer's mean judgment at report y between the two regimes. Let B be the set of **newly revealed** sectors and Y a uniform report. The ex ante value to this buyer of seeing the missing audits on the same one-job price distribution is
 
 $$
-\frac{1}{8F}\sum_{j\in B}\operatorname{Var}_Y
+\frac{1}{8F}\sum_{j\in B}\mathrm{Var}_Y
 \left[d(Y)\mathbf{1}_{Y\in j}\right].
 $$
 

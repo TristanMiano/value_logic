@@ -42,8 +42,8 @@ To see this, expand the left side. Besides the squared step, the cross term is $
 Write the weights as $`(1-a,a)`$ on (M,G). Use $`D_0=E[(G-M)^2]`$, an adjustment cost $`k(b-a)^2/(4F)`$ and
 
 $$
-T=\operatorname{Var}(e_M-e_G),\qquad
-r=\frac{\operatorname{Var}(e_M)-\operatorname{Cov}(e_M,e_G)}{T}.
+T=\mathrm{Var}(e_M-e_G),\qquad
+r=\frac{\mathrm{Var}(e_M)-\mathrm{Cov}(e_M,e_G)}{T}.
 $$
 
 For T positive and r interior, completing the square gives
