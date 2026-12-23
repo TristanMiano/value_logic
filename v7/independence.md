@@ -4,6 +4,8 @@
 
 The pianist keeps playing after the romance ends. The music, the exercise or the pleasure of mastering a skill could now sustain the practice. Hearing a recording supplies the music but leaves out making it oneself. Before testing independence, say whether the proposed end is producing music, hearing it, or the experience of playing. Removing an essential part of an experience can change the question.
 
+**Breadth of usefulness as a source of independence.** Tristan Miano’s hypothesis is that a pursuit can become independent of *any one* reason precisely because it serves many purposes. The pianist might keep playing through the loss of any single benefit, yet stop if all disappeared together. How often those benefits disappear together and how much it costs to continue both matter. [Test whether broad usefulness also leaves a lasting interest](notebook/P7-C012/proposal.md#how-many-purposes-does-the-light-serve) once every identified use has a substitute.
+
 ## Three different claims
 
 | Candidate meaning | What would count as evidence? | Where can the claim fail? |
