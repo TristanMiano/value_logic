@@ -24,7 +24,7 @@ $$
 
 **Proposition.** For *every* prior and forecast about need, the value of seeing the forecast before tuning is nondecreasing in the cap $d$ **if and only if** $r$ is nondecreasing on $[0,b]$.
 
-This is a condition on observable fees for this mechanism. The more general criterion in terms of convex differences in optimized payoffs is established in [Whitmeyer, Theorem 3.1](https://arxiv.org/pdf/2210.04418#page=9). See also [Epstein's earlier sufficient condition](https://media.rff.org/documents/RFF-DP-05-19.pdf#page=8). We give the direct reduction because it also locates a pair of forecasts that can overturn the breadth prediction.
+This is a condition on observable fees for this mechanism. The more general criterion in terms of convex differences in optimized payoffs is established in [Whitmeyer, Theorem 3.1](https://arxiv.org/pdf/2210.04418#page=9). See also [Epstein's earlier sufficient condition](https://people.bu.edu/lepstein/files-research/Epstein-Irreversibility-IER1980.pdf#page=7) and [Gilotte and de Lara, Proposition 7](https://feem-media.s3.eu-central-1.amazonaws.com/wp-content/uploads/NDL2005-028.pdf#page=10). We give the direct reduction because it also locates a pair of forecasts that can overturn the breadth prediction. [A further derivation](review/README.md) gives the sharp boundary at a fixed prior and recovers the signal law at first crossings even when the criterion fails.
 
 **Sufficiency.** When $r$ is nondecreasing, integrate just the positive marginal gains. Then $V_{d'}-V_d$ for a cap increase is an integral of positive parts of affine functions of $q$, hence convex. Its mean over posterior beliefs is at least its value at their mean. This inequality says exactly that seeing the forecast has gained value.
 
