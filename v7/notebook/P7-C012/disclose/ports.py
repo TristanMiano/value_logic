@@ -72,7 +72,7 @@ def market(p,q,b,k,w):
                 deal=give-ask>1.e-10,material=give-ask>.025,
                 fixed=(give>.10)&(ask<.10),moves=G<g-1.e-10,
                 mutual=(give<-.025)&(ask>.025),
-                allow=both.any(0),block=sell.any(0),
+                allow=both.any(0),block_possible=sell.any(0),
                 reversal=both.any(0)&sell.any(0),
                 separates=H>h+1.e-10,
                 contrary=(G<g-1.e-10)&(H>h+1.e-10)&(give>.01),

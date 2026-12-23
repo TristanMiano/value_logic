@@ -73,3 +73,7 @@ python many/check.py
 ```
 
 [Block means](blocks.csv) · [Architecture summaries](policies.csv). [redraw.py](redraw.py) checks both exact codes and independently enumerated fixed schedules against the integrated payoff function. The extra architecture and outage contrasts use the same two-wage task. None of the comparisons establishes a concern with occupational identity or a change in ultimate purpose.
+
+### Does the result require analytic gradients?
+
+[Retrying choices for sampled paychecks](sample/README.md) produced 332 paid codes among 512 starts. All 332 would also refuse a profitable .040 reload. At the same initial weights, 234 met the code test on both sampled calendars. **52 of those 234 changed which wage they cleared.** A reliable organization can coexist with an unreliable choice of convention. On ordinary records alone an observer who knew the shared slope could price all 1,992 test offers after 2,048 opportunities. If the worker can respond differently to a blank, that inference fails. Access to paired trials improves the ability to price restoration with fewer structural assumptions.
