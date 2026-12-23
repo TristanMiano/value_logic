@@ -2,6 +2,12 @@
 
 **Current answer.** Opponents can acquire a costly interest in the same outcome, and sometimes in preserving the disposition to choose it. Whether they do depends on what their experience distinguishes, which revisions they can consider and who decides. They can agree about which fact should be taught and disagree about who should teach it. Stronger agreement, more accurate beliefs and greater fidelity to original goals can move in different directions.
 
+## P7-C011 · Which values spread, and which would agents choose?
+
+**[Read the answer](choosing_to_change.md)** · [Eight ratings, publication and signed reviews](../notebook/P7-C011/assessment.md) · [Record](../notebook/P7-C011/record.md) · [Evidence and checks](../notebook/P7-C011/replay.md) · [Handoff](../notebook/P7-C011/handoff.md)
+
+A firm can benefit from a priority it rejects for itself. A paid adjustment can become a criterion for the next paid adjustment. Four learned committees can change their minds indefinitely while another use of exactly the same facts keeps every judge in place. The powers over later appointments include choices the sponsor would pay to preserve even though nobody exercises them. [Correction to C010 population counts](../notebook/P7-C011/survey/sampling.md).
+
 ## P7-C010 · Does greater ability make agents acquire the same ends?
 
 **[Read the answer](teaching_together.md)** · [Eight ratings, publication and signed reviews](../notebook/P7-C010/assessment.md) · [Record](../notebook/P7-C010/record.md) · [Evidence and checks](../notebook/P7-C010/reproduce.md) · [Handoff](../notebook/P7-C010/handoff.md)
