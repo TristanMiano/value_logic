@@ -30,7 +30,7 @@ $$
 B\delta>m-\tfrac12\min(m,c\rho).
 $$
 
-At three jobs the threshold on $\delta$ is $0.08/0.75$, about .107. The optimal vote switches from paying for the stamp on half the releases to declining every one. The fee for interpreting purposes also pays for noticing release. At one job the verdict practice was already worth checking on its stamp branch, since $c\rho>m$. The change of code then leaves cancellation intact. Billing independently for the two fields breaks this implication. At $q=.5$ a factual writer needs the role on both recommendations. On either one it can save only $c\rho/2$ by also requesting release status. At three jobs this is .02, below .10. [Enumeration](tables/best.csv) checks the other strategies as well.
+At three jobs the threshold on $\delta$ is $0.08/0.75$, about .107. The optimal protocol switches from paying for the stamp on half the releases to declining every one. The fee for interpreting purposes also pays for noticing release. At one job the verdict practice was already worth checking on its stamp branch, since $c\rho>m$. The change of code then leaves cancellation intact. Billing independently for the two fields breaks this implication. At $q=.5$ a factual writer needs the role on both recommendations. On either one it can save only $c\rho/2$ by also requesting release status. At three jobs this is .02, below .10. [Enumeration](tables/best.csv) checks the other strategies as well.
 
 **Identifying the code.** Fix a deterministic household and no role information at the reader beyond the reader's own role. If both role changes can occur, perfect active accuracy forces the same message for the same river state across teachers. Otherwise the two states could not have disjoint nonempty message sets for a given reader. For an unselected test over houses with active accuracy $A$, the share $F$ using this code with a correct reader in both occupations satisfies, for $\delta>0$,
 
@@ -39,6 +39,27 @@ F\geq 1-\frac{1-A}{\min(1/4,\delta)}.
 $$
 
 The other codes have accuracy at most $\max(3/4,1-\delta)$ by the proof above. An imperfect reader on the factual code makes at least one error in four equally probable state and worker-role pairs. Mixtures with the best alternative reach the bound for $A$ above that alternative. For example, the active accuracy .98487 in the [D population](tables/history.csv) alone forces at least .9394 on this test, close to .9466 measured by inspecting the protocols. This identifies shared *content within each house*, up to labeling. It leaves room for complete disagreement between houses over which way to read a stamp.
+
+## Does the record still work?
+
+Suppose the successor unexpectedly needs to act after all promised jobs have been covered. The archivist had its ordinary chance to inspect the file. Keep the reader and the original distribution of occupations fixed. Let $A'$ be its accuracy with a record issued under release, $A$ its original active accuracy, and $L$ the probability that the same writer on the same case issues the same message under both circumstances. Then
+
+$$
+|A'-L|\le 1-A.
+$$
+
+Fix the household and both occupations. A reader that uses the message is either a copy or an inversion of it. If the active choice was correct, the restored choice is correct exactly when the message stayed the same. Hence a discrepancy costs at least an active error. A constant reader has accuracy one half both times, so the bound holds for every possible match rate then too. Averaging preserves the bound.
+
+The [late means](tables/history.csv) give $L=1-W-R+2J$, where $W$ and $R$ are the active and release stamp rates and $J$ is the rate of stamping on both (column *paired*). This post-trial probe uses the held-fixed teacher and worker relation, even where that relation was predictable. [Checking all protocols](check_content.py) gives the following intervals for the observed populations, rounded outward. These are deterministic bounds, with no claim of sampling coverage.
+
+| Case | $L$ | Restored accuracy |
+| --- | ---: | ---: |
+| N, three jobs and aligned occupations | .987 | [.973, 1] |
+| D, independently varying occupations | .562 | [.546, .578] |
+| D, separate fees | .995 | [.979, 1] |
+| D, .52 wage per retired stamp | .609 | [.594, .625] |
+
+The wage raises issuance over both other D arms. It pays even for identical stamps in every case, which would lose every distinction the worker needed. This test measures what the old reader can still do. Retraining, a different decoder or a lesson for another purpose could change the outcome.
 
 ## Can a stranger use the fact?
 

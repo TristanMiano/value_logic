@@ -29,7 +29,7 @@ Each of 384 matched towns per path starts evenly spread over all locally permitt
 | Assigned choice then choice | .418 | .880 | .998 | 100% |
 | Assigned archive then choice | .337 | .946 | .998 | 100% |
 
-Means in generations 160–191. All accuracy columns are interventions on the same populations at those dates. The last averages purchases, not accuracy conditional on sale. The client buys by the town's own accuracy, so a mean below .95 can accompany substantial demand. The last two paths reached equally accurate teaching on chosen questions, with different ability to read an unaccompanied message. The earlier practice can still matter after it ceases to affect who buys.
+Means in generations 160–191. All accuracy columns are interventions on the same populations at those dates. The last averages purchases. The sales and net receipts in the history table always describe the voluntary offer, even in periods when access was assigned. The assignment costs are counted separately below. The client buys by the town's own accuracy, so a mean below .95 can accompany substantial demand. The last two paths reached equally accurate teaching on chosen questions, with different ability to read an unaccompanied message. The earlier practice can still matter after it ceases to affect who buys.
 
 **Reduce the number of uses temporarily** from eight to one during generations 192–319 in the second row. No sale pays at one use. Restore eight. In generations 416–447, 6.87% bought compared with 44.37% on the uninterrupted path. Unused private alternatives can spread and make an old lesson less valuable to a stranger. These are finite trajectories. Further mutation and rediscovery could change them.
 
