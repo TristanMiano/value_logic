@@ -63,3 +63,17 @@ $$
 $$
 
 These are linear for fixed $c,m$. Empty cells impose nothing. At $m>0$ every feasible allocation is implementable by the two reports, and aggregation proves optimality among all experiments meeting these **bid margins**. When there is no feasible allocation, the margin is too large for the model. At $m=0$ they are weak sign constraints. For common benefits the sharpness proof gives the same supremum despite ties. If price lies within $w$ of $c$ and bid error is at most $d$, the intended actions hold whenever $w+d<m$ on all positive cells. For a price distribution centered at $c$ independent of the reports, the objective is then the actual expected harm. The program restricts **both** old and new actions, including the unchanged branches. It does not optimize over hidden changes of action inside the price band.
+
+## What the two offices can agree to pay
+
+Give both parties a separate copy of the dividend and job charge, and allow a transfer $h>0$ from owner to worker to restrict the worker to the first report. Both must agree **before seeing any evidence**. For a particular experiment write $D_p$ for the owner's gross advantage of restricting and $-D_q$ for the worker's loss. Strict joint acceptance requires $-D_q<h<D_p$. Under the worker's prior, using the extra information improves its earnings weakly, hence $-D_q\ge0$.
+
+**Corollary.** At a fixed job price, some pair of binary reports permits this strict agreement exactly when $0<h<H(c)$. The supremum of the sum of the two parties' assessed gains over all report pairs is $H(c)$.
+
+Indeed $D_p\le H(c)$ for all experiments. In the construction approaching $H(c)$ the successor gives up only $e\sum_{ij}T_{ij}$ by foregoing the more informative orders, since only the nearly balanced main branches switch and their new net margins in successor mass units are $e T_{ij}$. The cost thus tends to zero. Merging messages does not change it. This proves both claims. The sum uses **each party's own beliefs**. It is not a social welfare calculation under a common distribution.
+
+### What if the evidence could help both?
+
+Even with the **identical final report**, reframing the earlier question can reverse demand. In the [four-site table](coast.md), use a uniform price within .04 of .50. Grouping by south versus north gives the owner .21 and the worker .05 before the second message. Instead ask first whether this is an ordinary north case. Release the full four-way classification later. The worker takes on the pooled complement and declines on ordinary north. The owner then gets −.10 before the refinement and .01 after it. The worker gets 1/30 and then 7/60. Both would pay to hear the rest. This alternative second message may have three possible contents in the pooled branch. It preserves the final experiment and the first binary budget. The two coarse reports are not ordered by informativeness.
+
+The same comparison explains a second potential misreading. In the original south/north design, the average absolute gap in posterior success chances drops from .32 to .256 under $p$ and to .30476 under $q$. The ordinary reports leave a gap $16/35$ and confirmations eliminate it. Yet dispatch agreement falls from 100% to 44% under $p$ and one third under $q$. A smaller mean distance between judgments can coexist with more consequential disagreement.
