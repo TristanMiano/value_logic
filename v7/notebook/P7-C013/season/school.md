@@ -61,6 +61,8 @@ A fresh season earns about 6.6 before these improvements. The stakes per season 
 
 **What has converged?** With enough public evidence the learners selected a class of questions. Indeed under common renaming of the field by an affine transformation, the two towns have unchanged laws. The affine group permutes the 20 lines transitively. Given top selection and uniform tie breaking, independent learners thus have probability exactly 1/20 of picking the same partition. The signal can disclose a rare failure of a usually useful priority, and help them buy a way of stopping. Convergence on a particular teaching objective is much weaker. We supplied the ability to synthesize arbitrary binary tasks, read parity, search for agreement and authorize a veto. The study neither shows autonomous invention of that mechanism nor establishes a new interest in being overruled.
 
+**What the raw advantage led to.** [Learning from successful cancellations](rotate.md) recovers a relationship that can be reused to produce every optimal common question. Testing more of the relationship can help or hurt the person buying one lesson.
+
 ## Reproduce the linked studies
 
 Python 3.13, NumPy 2.2.5 and SciPy 1.15.3. In this directory use a fresh output path. Read [the theorem](README.md), [fixed teachers](college.md), [larger jobs](line.md) and [the change of teacher](switch.md) for the assumptions. First two files of results plus the switch check are deterministic. The last uses seeds by size, district and learner.
