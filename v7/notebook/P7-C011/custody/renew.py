@@ -42,10 +42,18 @@ def evolve(origin,items,n=SIZE,steps=ROUND,pop=48,offers=32,device='cuda',h=6):
         v=torch.bmm(w[...,:5].reshape(b,pop*h,5),feature).reshape(b,pop,h,32)
         y=torch.tanh(v+w[...,5:6])
         return direct+(y*w[...,6:7]).sum(2)
+    # Optional additional input domain for the late competence experiment.
+    variant=None
+    if any(hasattr(s,'alternate') for s in items.values()):
+        alt=field(lambda s:s.alternate())
+        variant=((alt-.5).transpose(1,2),field(lambda s:s.alternate()[:,s.goal]))
+        ordinary=(feature,gain)
     calendar=None
     if any(hasattr(s,'schedule') for s in items.values()):
         calendar=field(lambda s:s.schedule(steps,offers),torch.bool)
     for i in range(steps):
+        if variant is not None:
+            feature,gain=variant if i%4==1 else ordinary
         score=val()
         # For each sale choose a package or independently enforceable pair.
         u0=repeat(u(n,offers,5))
