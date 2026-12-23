@@ -21,7 +21,7 @@ This is a conjecture. Seek common priorities, reproducible plural destinations, 
 | 3. How strongly? | Measure time paths, willingness to sacrifice, net gains, near-best sets, costly disagreements, minority effects and recovery after disturbances. |
 | 4. What do destinations mean? | Break the correlation between competing explanations. Predict held-out choices and selective effects of changing the proposed mechanism. |
 | 5. Why multiple basins? | Intervene on early history, restore common conditions, rerun from checkpoints, disturb and reverse. Compare genuine return and persistent switching with slow learning and arbitrary labels. |
-| 6. When does a means become an end? | Separate today’s costly direct concern, persistence, endorsement, transmission and recovery. Remove the benefit, offer a substitute, test understanding and price renewal in private. |
+| 6. When does a means become an end? | Test [independence from specified reasons](v7/independence.md). Replace original and newly acquired uses separately, test understanding and price renewal in private. Distinguish direct concern, enduring usefulness, persistence, endorsement, transmission and recovery. [Proposed P7-C012 test](v7/notebook/P7-C012/proposal.md). |
 | 7. What depends on the world? | Change physics, information, institutions, reversibility and delay. Compare new populations and transfers, including a forecast before entering a new family. |
 | 8. What depends on neural capacity? | Cross capacity with world throughout. Isolate accessible distinctions from experience, compute, planning and skill. Seek opposite effects of the same increase and shared principles behind different actions. |
 

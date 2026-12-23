@@ -4,6 +4,8 @@
 
 **After C011 · REPEAT recommended. No active clock.** Do agents learn to delegate the authority to revise their judgments? The choice of work, the right to appoint and the evidence that would permit retaining an earlier judgment have different prices.
 
+**[P7-C012 proposal for discussion](notebook/P7-C012/proposal.md)** · Would you keep the lighthouse lit after the last ship? Test [independence](independence.md) by replacing two uses separately, then predict who will pay to preserve the light and who will let someone change that judgment. No round authorized.
+
 | Status | What changed | Next test and rival |
 |---|---|---|
 | Environmental selection and private change · conditional | [Passing on the last reward](notebook/P7-C011/settle/README.md) helped under selection and hurt under equal continuation. [Temporary instruction](notebook/P7-C011/settle/gift/README.md) displaced almost all the purchase sequences. | Price policies, forecasts and teaching on new games under different reproductive rules. Predict both private adoption and who transmits. |
