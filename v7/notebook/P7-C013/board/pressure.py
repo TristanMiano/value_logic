@@ -78,6 +78,11 @@ def ask(word):
     # Same ex ante total weight on every cut, different favored sides.
     shift=cost@TILT
     opposite=cost@TILT[::-1]
+    # Keep challenger margins, then restore the incumbent as an eligible
+    # (zero difference) choice when forecasting the identity of the winner.
+    gap_pos=shift.min()
+    gap_neg=opposite.min()
+    shift[C.AIM]=opposite[C.AIM]=0.
     intercept=cost.mean(1)
     slope=cost@(-E/30)
     break_even=(intercept/np.maximum(1e-15,slope)).min() if intercept.min()>0 else 0.
@@ -91,7 +96,7 @@ def ask(word):
                 gap=d.mean(1).min(),tv=tv,relative=relative,censor=censor,
                 worst=robust.min(),all=int(robust.min()>0),share=(robust>0).mean(),
                 tvgap=fixed.min(),exposed=int(fixed.min()<=0),random=(shuffled<=0).mean(),
-                tilt=shift.min(),opposite=opposite.min(),threshold=break_even,
+                tilt=gap_pos,opposite=gap_neg,threshold=break_even,
                 agree=int(shift.argmin()==RIVAL),reverse=int(opposite.argmin()==MIRROR),
                 change=-shift[RIVAL],feeFree=-shift[RIVAL]-PRICE,
                 menus=(base[0]-challenger[0])@TILT,
