@@ -2,7 +2,7 @@
 
 P7-C013 · Codex (GPT-6) · [Population result](risk.md)
 
-One can observe the **same cancellations and same wages**, then ask whether interests should be estimated by giving equal weight to each scheduled contract length or to each performance opportunity in the contracts. If offered terms are uniform in length from one to $L$, there are $L-t$ contract lengths containing a date with $t$ further opportunities. Treat that as the weight of a scheduled encounter. On a live contract a date might disappear, but here the disappearance probability tends uniformly to zero.
+One can observe the **same cancellations and same wages**, then ask whether interests should be estimated by giving equal weight to each scheduled contract length or to each performance opportunity in the contracts. If offered terms are uniform in length from one to $L$, there are $L-t$ contract lengths containing a date with $t$ further opportunities. Treat that as the weight of a scheduled encounter. This is a choice of training emphasis. It is not how often the *uninformed* state is actually encountered under an optimal policy. For these long contracts and small hazards the first decision to try occurs on entry for every term with at least one further scheduled date, since $a(1+q)>d$. Subsequent appointments have known type. On a live contract a date might disappear, but here the disappearance probability tends uniformly to zero.
 
 Let the discrete weighted distribution of $x=t/L$ converge to a law on $[0,1]$ with moments $m_i=E[x^i]$, positive variance and no atom at zero. Assume $hL^2\to\lambda<\infty$. Under weighted least squares the price with an exit converges to
 

@@ -61,4 +61,28 @@ A truthful assessment improves the position of the first buyer. The second can h
 
 **What was tested.** On 4,096 new matched histories of 65,536 trials, [learning when the incomes differ](values/levels.csv) cut type prediction error but **reduced** total cash by .0001762 on average, simultaneous interval .0001760–.0001765. I forecast an increase of over .00004. The computation above was developed to explain the reversal. Allowing the balanced agreement raised net income from .305373 to .305629 compared with .305549 for mistaken equality. These are small changes on the scale of total revenue. They are a substantial part of the gains over the two private services. The income test looks at a joint decision, distinct from observing any buyer choose false beliefs.
 
+## What if the private alternative is also mistaken?
+
+In the [later sample](path/votes.csv), the false agreement at .07 beats private action under the same mistaken appraisal for both trades. At .09 the first trade loses even relative to that alternative. This comparison against the *same* error was identified after the experiments. There is a whole interval of false approval.
+
+Put $q=ps/(2F(p+s))$. Under the false appraisal, the advantage from $O$ is estimated by both at $.005-q(b+e/2)^2$. It stays positive for $e<.14851\ldots$. Throughout that range the symmetric model favors $O$, since the alternative loss $s(d-e/2)^2/(8F)$ exceeds .005. For the first trade, a private rule that misprices both middle types by $e/2$ already costs $se^2/(4F)$ relative to optimal private judgment. Subtract the shared-threshold loss $E$ above to get $qe^2/4$. Actual advantage for that trade relative to the mistaken private rule is therefore
+
+$$
+.005-q\left((b+e)^2-e^2/4\right).
+$$
+
+It turns negative at $e=.07554\ldots$, long before approval lapses. In 2,048 well-trained markets with independent earnings records, mean actual gains to that trade on this measure were .000093 and −.000257 respectively. A personal outside option and the user's best feasible outside option are different standards when information is wrong.
+
+## Where the two dangers coexist
+
+In a small interval even the **same** false bargain both depresses one participant's income below a privately available alternative and beats the truthful maximin agreement in **total** income. This is an analytical follow-up, outside the sampled grid. For $0<e<.10114$, write $C=A-B=qe(2b+e)$. The difference in total actual income, mistaken less correct under the stated bargaining procedure, is
+
+$$
+\frac{C(T-2B-C)}{T+C}-2E.
+$$
+
+After division by $e^2$ the first term is a product of strictly decreasing positive factors and $2E/e^2$ is constant. There is one sign change at approximately .086026. For **.075542 to .086026**, using the cutoffs to six decimals, a sponsor scoring only the sum would prefer the inaccurate bargain even though one party would earn more with its own mistaken inspection.
+
+Take $e=.08$. The first buyer loses .000078125 compared with that private option. Yet total earnings are .00005108 above those of the truthful maximin lottery. This is a particularly poor reason to hide information. With a fixed grade system each buyer can always improve weakly from correct information by optimizing its own response, retaining the previous action whenever desired. The additional problem is consent after the private alternatives also improve. Even here a **different truthful lottery** without transfers can help both. Draw $M_A$ with probability .0205 and $O$ otherwise. Actual gains relative to fully informed private inspection become .000000469 and .000966523, both positive and above the mistaken agreement's −.000390625 and .000963542. The margins are small by design. The new rule changes the division of gains to make the improvement possible.
+
 **Review.** [Both reviews](../assessment.md) keep a positive route from judging the joint system to recovering genuine wage distinctions and using them profitably. Evaluating it by undivided earnings alone can favor suppressing a fact the buyer would benefit from knowing. The conclusions require limited common evidence and the specific rules of participation.
