@@ -42,6 +42,9 @@ def evolve(origin,items,n=SIZE,steps=ROUND,pop=48,offers=32,device='cuda',h=6):
         v=torch.bmm(w[...,:5].reshape(b,pop*h,5),feature).reshape(b,pop,h,32)
         y=torch.tanh(v+w[...,5:6])
         return direct+(y*w[...,6:7]).sum(2)
+    calendar=None
+    if any(hasattr(s,'schedule') for s in items.values()):
+        calendar=field(lambda s:s.schedule(steps,offers),torch.bool)
     for i in range(steps):
         score=val()
         # For each sale choose a package or independently enforceable pair.
@@ -49,8 +52,9 @@ def evolve(origin,items,n=SIZE,steps=ROUND,pop=48,offers=32,device='cuda',h=6):
         split=(u0[...,0]<prob)&(i>=delay)
         left=(u0[...,1]*32).long()
         right=(u0[...,2]*32).long()
-        left=torch.where(hidden,(left&(~mark))|((left&1)*mark),left)
-        right=torch.where(hidden,(right&(~mark))|((right&1)*mark),right)
+        restrict=hidden if calendar is None else hidden&(~calendar[:,i])
+        left=torch.where(restrict,(left&(~mark))|((left&1)*mark),left)
+        right=torch.where(restrict,(right&(~mark))|((right&1)*mark),right)
         # In the 'unpack' arm only 0 versus a single clause is offered.
         left=torch.where(broad,0,left)
         right=torch.where(broad,(1<<(u0[...,4]*5).long()),right)
