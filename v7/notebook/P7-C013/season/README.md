@@ -72,3 +72,35 @@ $$
 $$
 
 Subtract $1-1/(pB)$. The difference is $[1-1/(pB)+T/p]/(B-1)$, positive and less than $1/B$ since $0<T<(1-p)/B$. This proves both claims.
+
+## When a positive result barely matters
+
+[Full arithmetic](calendar.csv) · Run `python check.py DEST` with Python 3.13 here. The check enumerates root sets at four uses, verifies their permutation symmetry, checks every competing size by high-precision arithmetic and reconstructs the actual gains. A separate calculation using the factorial moments of the number of empty dates gave the same first three conditional probabilities.
+
+| Dates | Cancel given all empty | Unconditional chance of cancellation | Expected net gain per season | Gain with deterministic notice only |
+|---:|---:|---:|---:|---:|
+| 7 | 0 | 0 | 0 | 0 |
+| 8 | .00000048 | .00000000188 | .00000000000000013 | 0 |
+| 9 | .50098 | .00196 | .000218 | 0 |
+| 10 | .75073 | .00293 | .000718 | .000438 |
+| 12 | .93773 | .00366 | .002070 | .002000 |
+
+All entries for $k=4,d=2$. Mixing in even one independent season in a million destroys the incentive at eight. A mixture with independent weight $\epsilon$ has gradient test for full cancellation $(1-\epsilon)E[Z]+\epsilon m^r$. At eight this falls below one by that point, and all other tests are already strictly below it. At nine it takes just over 50% contamination to remove the incentive for any inquiry. The exact cutoff can be an unreliable measure of economic strength.
+
+**What if messages have to be deterministic?** Take the polynomial law and $r\ge kd$. Its $1/p$ seasons are equiprobable. The best net gain in .20 units is
+
+$$
+\max(0,rp-H_2(p)),
+$$
+
+where $H_2$ is binary entropy in bits. The first strictly profitable date count becomes **$kd+2$**, if available, since $1<-(1-p)\log_2(1-p)/p<2$ for $p\le1/16$. For instance use $p<-\ln(1-p)\le p/(1-p)$.
+
+To verify this, after each deterministic report choose a single best schedule. The report need only specify that schedule. In a cell $C$ that skips $s$ dates its gross gain less the information cost, divided by cell probability, is $E[\log_2 Z_S\mid C]+\log_2 P(C)$. It is at most $\log_2 E[Z_S\,;\ C]$ by Jensen's inequality. For $0<s<kd$ this is negative. For $s\ge kd$ every nonzero polynomial gives gain at most $4(d-1)-3s<-s$, so a cell containing even one such atom loses on average before charges, even if it includes the empty season. A positive gain must separate the zero polynomial, paying at least $H_2(p)$ and optimally skipping every date then. On the complement, $E[Z_S\mid\text{work}]\le m^s/(1-p)<1$ for positive $s$, so further inquiry cannot help. A truthful one-bit notice of a fully empty season attains the bound.
+
+The **price convention matters**. An examiner charging .10 only on an actual certificate of a completely empty season would be worth hiring even on one date, if there is no other cost. The next [teaching problem](college.md) asks how one could learn whether to hire at a flat advance fee. Who would pay for a service that helps them *stop* doing what usually pays?
+
+## What is new here?
+
+The [consideration set](https://doi.org/10.1093/restud/rdy037) and [geometric optimization](https://www.philadelphiafed.org/-/media/FRBP/Assets/working-papers/2021/wp21-30.pdf#page=12) results of Caplin, Dean and Leahy and of Armenter, Müller-Itten and Stangebye already give the attention criterion. The [polynomial construction](https://cs-people.bu.edu/mbun/courses/599_S22/notes/lec8.pdf#page=4) is standard. The candidate contribution here is the sharp guarantee **across all laws matching the short histories**, the attainable degree of independence on the exceptional comparison, and how it changes with the rules for obtaining evidence.
+
+**Review.** [Both reviews](../assessment.md) distinguish conditional entrenchment of an activity, the ability to pay for an exception and direct interest. The renter optimizes a supplied criterion, knows the law and makes a single advance decision. Small posterior changes can matter. No learning over time or infinite sum of costs is assumed.

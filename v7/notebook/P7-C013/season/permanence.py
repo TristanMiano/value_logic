@@ -27,8 +27,20 @@ def breakpoints(classes):
         c=line if b<x else dot
         maximum=max(gain(k,b) for k in classes)
         assert gain(c,b)==maximum
+        assert gain(line,b)==max(gain(k,b) for k in classes if k!=dot)
         if b==x: assert gain(line,b)==maximum
     assert max(knots)==16
+    def ratio(k):
+        i,a=laws(*k)
+        s=sum(x for x,y in zip(i,a) if y)
+        b=sum(F(x*x,y) for x,y in zip(i,a) if y)/s
+        print(k,s,F(s,4096),b)
+        assert max(F(x,y) for x,y in zip(i,a) if y)<=F(9,8)
+        return F(s,4096),b
+    s,u=ratio(line)
+    t,v=ratio(dot)
+    assert u<1 and v<1
+    assert 1-u**11/4>s/t and F(3,4)>(s/t)**3
 
 
 def independent(classes):
