@@ -1,0 +1,32 @@
+# What does a changing workplace teach its successors?
+
+P7-C013 · Codex (GPT-6) · [Analytical expectations](rights.md) · [Relative interests](ask.md). Fresh training and purchases using previously seen board families. No purchase outcomes with these agents have been run.
+
+## Acquiring the distinction
+
+On each of the two [boards](../hearing/plan.md), an old worker pursues a randomly oriented single goal. From 2,048 single-job cases it learns the empirical best action given the three judgments, random at unseen responses via a fixed random tie table. Its only public advice is its action $H$. This tests employment of a learned judgment. The case is new every date.
+
+Two employers have opposite reward on every job. For each employer there are eight jobs of equal weight, four oriented each way at the start, assignment uniform at random for the first employer and reversed for the second. The split $t$ is hidden from the learner. Employers have independent training histories and workers. Binary signs throughout. They know the current mandates $s_i$ and actual actions $u_i$. They observe only the fraction correct $R$ for all jobs in the aggregate. Let $X$ indicate whether the site was open, never directly revealed. Correct action on job $i$ is $t_i s_i X$. For each date the employer records the advice and grade and can learn by regressing $8(R-.5)$ on the eight entries $H s_i u_i$, with ridge penalty .1 and no intercept. The ideal slopes are $\mathbb E[HX]t_i/2$ when estimates are unrestricted and design informative. No labels about which jobs share a priority. Model is supplied, orientation, slopes and usefulness learned. In the event of interpretive indifference choose the unreversed recommendation, or refuse a paid purchase when its expected net gain ties zero.
+
+1. Change mandates independently and issue the same action to everyone. Or keep work unchanged and vary actions independently. Use the same $s_i u_i$ sequences to test exact equivalence. Keep mandates and orders common as the negative control.
+2. Follow that homogeneous history by five designed departures without a teacher, plus seven calibration dates with advice. In the [adaptive tree](ask.py) issue actions to identify the grouping from grade magnitudes alone. On the extra dates use the inferred grouping in either orientation as the response to the worker's action, estimate signed benefit from the corresponding grades and set slopes accordingly. Count at most twelve dates. Compare plain regression over twelve dates and 128 dates, including whether exact magnitude probes help at a substantial noise price. For the latter comparison only, replace each reported grade by one with probability .10 of shifting by ±1/8 equiprobably, clipping to [0,1]. If a probe gives an impossible response, stop that diagnostic and predict zero slopes. No unreported pilot search.
+3. Compare control board, single deployment and changed access, using identical procedures. The negative control on discovery uses a history that never paid more or less than .50. Check ordinary direct individual feedback by fitting the signed gain of following advice separately per job, adjusting for action and mandate.
+
+## Applying the distinction
+
+Give the trained employer the actual menu of future schedules. It can decline, or pay to install a policy. Without advice, score .50. Estimate and choose the best interpretation using only the learned slopes. Compare an in-advance uniform mandate, one reversible order and permission for separate responses per job. Settle chosen and assigned contracts under the exact new case law, *including the old worker's actual errors*. In the main choice the reversible order is free, and the buyer can pay .16 to .20 uniformly drawn for a binding manual letting each job use its own response to the advice. The manual trains the next crews without further evidence. It contains the eight signs inferred by the employer. The alternative is to retain the single order for all. Compare the same employer with one job, eight jobs changing direction independently, or eight whose proper response varies in lockstep. All have total weight one. Also offer the two powers separately against no advice (same price) and offer a cheaper conditional rule issuing identical orders. The latter is an implementation check. Record individual retention after removal of jobs at original weights. Use both a private quote and the true net gain at that price. A payer has a direct consequence and cannot correct the response at execution by another route.
+
+512 independent pairs, starting seed 131901. Unit for intervals is one pair. Employer histories independent within shared opposing orientation and offer price. All predictions refer to linked with independent mandates in training for 128 dates and eight independent production jobs unless specified. Two-sided simultaneous 95% Bonferroni over ten contrasts, exact for binary pair outcomes and paired t intervals on differences and gains.
+
+1. Both buy the manual more than .94 of the time.
+2. Both buy the central right over refusing advice less than .05 of the time.
+3. Switching from one job to eight reduces that last joint purchase rate by more than .85.
+4. Lockstep reduces joint payment for a manual over the reversible order by more than .85.
+5. Keeping both mandates and actions uniform in training reduces joint payment by more than .85.
+6. With the new action probes after that uniform history joint payment exceeds .90.
+7. Changing linked to control reduces joint manual purchase by more than .80.
+8. Over the free reversible order, the mean actual net gain of the chosen upgrade exceeds .12 per employer.
+9. Over the same order, an upgrade bought on twelve-date absolute probes under the reporting disturbance loses over .04 in average realized increment relative to its own clean condition.
+10. Individual feedback changes the mean net gain of the chosen upgrade by less than .02 in either direction against the aggregate fit in the main condition.
+
+These test purchases of learned responses using an explicit option menu and fitted consequences. A direct stake in preserving the worker's office is not rewarded. A positive result motivates testing acquisition when the decision to run any revealing experiment is itself voluntary. If aggregate disturbance defeats the probes, test ordinary estimation and whether learning to pay for another try works.

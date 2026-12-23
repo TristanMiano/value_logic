@@ -16,7 +16,7 @@ Yes. **The sum is odd.** A positive unit and a negative unit are equally odd. Ea
 
 Write $x_i$ for whether file $i$ matters and $A$ for the zero-one matrix of group memberships, one row per query. Assume all patterns are possible. Assume any signs per occurrence and that each observed score is the sum of the signed entries. Work modulo two.
 
-**Proposition.** A target bit $x_i$ can be recovered for every situation and every assignment of signs exactly when the single-file row $e_i$ is a sum of some rows of $A$ modulo two. More generally, the height of agreement that can be guaranteed concerns precisely functions of $Ax$ modulo two, even if the reader is given every **integer** total.
+**Proposition.** A target bit $x_i$ can be recovered for every situation and every assignment of signs exactly when the single-file row $e_i$ is a sum of some rows of $A$ modulo two. More generally, a function can be recovered for every assignment of signs exactly when it depends on $x$ only through $Ax$ modulo two, even if the reader is given every **integer** total.
 
 **Proof.** The parities of the reports are $Ax$. For necessity, let each reviewer balance all active signs as evenly as possible, favoring a surplus of one positive if the number is odd. The resulting integer vector is just this vector of parities. Every two patterns with the same parities could give those exact numbers. A linear target is constant on these classes exactly if it vanishes on the kernel, equivalently if it is a sum of rows. This gives both necessity and sufficiency. If the individual assignments are fixed in advance, constrained across offices, or accessible through other channels, the claim about necessity may fail.
 
