@@ -61,7 +61,7 @@ For the interval data above one can take $\delta=\max_i\log(b_i/r_i)-\min_i\log(
 
 The differential of $\log V$ in log beliefs is $T-I$. Ignoring constant vectors its inverse is $-M$. Thus $\kappa$ is the **exact infinitesimal worst amplification**, attained to first order by perturbing log beliefs along $M$ times an extremizing indicator and normalizing. This uses familiar [oscillation norms](https://arxiv.org/abs/1307.4649) and [Markov fundamental matrices](https://www.sciencedirect.com/science/article/pii/S0024379501003202). The inverse here concerns the beliefs behind two sets of judgments.
 
-**Why the qualification matters.** Take two sites, $K$ with rows $(1/2,1/2)$ and $(0,1)$, and $p=(x,1-x)$. Then $v_2/v_1=2+x/(1-x)$. At $x=1/2$, $\kappa=3$. Ratio measurements in $[2.99,3.01]$ give a true log-odds radius $.01005034$ around that center and a bound $.01008412$. But if the interval reaches down to 2 and above it, $x$ can be arbitrarily close to zero. A unique inverse for exact feasible data gives no finite uniform log-odds guarantee for this mechanism.
+**Why the qualification matters.** Take two sites, $K$ with rows $(1/2,1/2)$ and $(0,1)$, and $p=(x,1-x)$. Then $v_2/v_1=2+x/(1-x)$. At $x=1/2$, $\kappa=3$. Ratio measurements in $[2.99,3.01]$ give a true log-odds radius $.01005034$ around that center and a bound $.01008412$ using $\delta=\log(300/299)$, the larger absolute endpoint change in log odds against the fixed reference. But if the interval reaches down to 2 and above it, $x$ can be arbitrarily close to zero. A unique inverse for exact feasible data gives no finite uniform log-odds guarantee for this mechanism.
 
 ## Optimal design for this error criterion
 

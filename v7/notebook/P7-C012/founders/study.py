@@ -20,7 +20,9 @@ def measure(seed,m=M):
     both=b.career('both').examine()
     fields={}
     def add(tag,x):
-        for k,y in x.items():fields[tag+'_'+k]=y
+        for k,y in x.items():
+            assert tag+'_'+k not in fields
+            fields[tag+'_'+k]=y
     r1=data(first,a,'one')
     repeat=data(base,a,'one')
     r2=data(both,a,'both')

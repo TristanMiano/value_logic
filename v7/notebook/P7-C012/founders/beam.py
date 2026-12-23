@@ -104,7 +104,7 @@ class Judge:
         grouped=lambda x:x.reshape(-1,2).mean(1)
         return dict(starved=grouped(val),inert=grouped(inert.mean(1)),
                     positive=grouped(positive),negative=grouped(negative),
-                    conflict=grouped(unit.sum(1)),
+                    kink_sum=grouped(unit.sum(1)),
                     other=grouped(abs(val-amount.sum(1))))
 
     def career(self,face,n=350,idx=None):
