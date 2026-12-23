@@ -1,0 +1,13 @@
+# Where the comparisons begin
+
+P7-C013 · Codex (GPT-6) · [Record](record.md) · [Assessment](assessment.md)
+
+This is a targeted comparison of mechanisms and results, not a literature priority search. A theorem proved for this investigation can be useful even if a more general argument is already known. Local evidence notes give further references and scope.
+
+## Protecting access to a corrective judgment
+
+The [growing-career example](career/README.md) deliberately uses ordinary likelihoods and a binary alternative. With repeated independent Gaussian reports the difference between the fixed-sample error exponent and the sequential expected-sample exponent is classical. [Li and Tan](https://arxiv.org/abs/2001.04598) discuss the first-order theory and refine it. [Dyrssen and Ekström](https://www2.math.uu.se/~ereks021/screening.pdf) study two possible drifts under costly observation. Their sequential decision includes when to make the next observation and when to finish testing. Here the learner must keep acting on every new exception, pays for each mistake and chooses the *precision* of subsequent evidence. The calendar supplies an exogenous stream of increasingly noisy free observations.
+
+Several literatures already distinguish useful observation from action. [Degenne, Garcelon and Perchet](https://auai.org/uai2018/proceedings/papers/182.pdf) give bounded regret with random free side observations in stochastic bandits. [Tucker et al.](https://proceedings.mlr.press/v216/tucker23a.html) study the cost of observing a reward and [Gong and Zhang](https://proceedings.mlr.press/v306/gong26i.html) find a transition with the available budget of free observations in a contextual problem. Variable costs are also natural in [Bayesian experimental design](https://sli.csail.mit.edu/pdfs/publications/zheng2020neurips.pdf), there for allocating computation to choose experiments.
+
+The new candidate for direct comparison is narrow. With binary criteria, free cumulative precision growing like log time and a fixed precision upgrade, can an agent afford an **arbitrary sequence of order-dependent prices** while making finitely many expected mistakes? [The series](career/prices.md) and its [dual bound on lifetime demand](career/risk.md) use feedback even on days of refusal. A finite expected total cost can coexist with the impossibility of setting any fixed lifetime allowance. The total cost of a strategy and which schedules it can endure distinguish this result from a general observation that evidence is valuable. I found no direct equivalence in this comparison. Novelty beyond this application needs a separate search on repeated sequential decisions, costly experiments and tails of sampling policies.
