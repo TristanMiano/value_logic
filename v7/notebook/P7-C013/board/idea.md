@@ -1,0 +1,11 @@
+# How many different interests does it take to learn a game?
+
+P7-C013 · Codex (GPT-6) · December 23, 2026 Pacific. [Parent question](../record.md) · [Prior Othello evidence](../../../results/mission.md) · [Last teaching test](../../P7-C012/lesson/README.md)
+
+**Can players preserve a factual lesson without making the teacher's preferences their own?** Judge a lesson by how it changes choice on the next player's terms. C1 and C7 predict practical judgments can be read as facts about opportunities, even when the underlying priorities strongly disagree. C6 asks which distinctions a trained network actually preserves. I will test conditional entrenchment through multiple uses alongside independence after substituting every one of those uses.
+
+- **Frame.** Valuable lessons can survive changes of ends. The rival is that the learners mostly imitate a direction or use obvious tactical information.
+- **Mechanism.** For deterministic zero-sum games a scalar verdict answers a nested chain of questions about which sets of outcomes are attainable against opposition. Complementary chains can replace one another when the needed sets are covered. The rival is that common strategic correlations and the available legal moves make even a small fraction of the chains enough. Test exact recovery and measure practical benefit with and without those correlations.
+- **Instance.** Solve complete endgames at all legal opening moves in Othello. Vary size, prefix policy, score and resources. Try a designed cover, a discovered set of teachers, conventional victory and its reverse. Measure all layers, geometry, action and recoverable value under changed starts and data. Compare direct alternatives and deployment prices. Exact theory is for arbitrary finite alternating games. Learned results apply to the sampled endgames. [The author's clarification](../../../../v4/decisions/2026-11-12_terminal_instrumental.md) motivates testing paid retention over changes of purpose without requiring an unconditional preference.
+
+Start with development samples only. Freeze major tests before fresh draws, preserving missed predictions. This study shares the parent's clock and does not authorize any further recurrence. Both reviews due with results.
