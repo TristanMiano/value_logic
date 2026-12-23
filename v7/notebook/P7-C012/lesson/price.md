@@ -42,10 +42,10 @@ This is a menu application of [Fishburn’s additive independence](https://ideas
 
 ## If workers can adapt to the question
 
-An announced condition can itself change the behavior under investigation. Let $`H_R,H_S`$ be the best expected **service** scores net of costs under sharing and splitting when the threshold is hidden. For arrangement j let $`V_{jk}`$ be the corresponding maximum if k is known before the work is chosen. Let $`a_j=\operatorname{mean}_k V_{jk}-H_j`$ be the price of learning the rule early. The decisions may include choosing a teacher, a reader or a worker. If the matched hidden problem has $`H_R=H_S`$, the premium satisfies
+An announced condition can itself change the behavior under investigation. Let $`H_R,H_S`$ be the best expected **service** scores net of costs under sharing and splitting when the threshold is hidden. For arrangement j let $`V_{jk}`$ be the corresponding maximum if k is known before the work is chosen. Let $`a_j=\frac{1}{n}\sum_{k=1}^n V_{jk}-H_j`$ be the price of learning the rule early. The decisions may include choosing a teacher, a reader or a worker. If the matched hidden problem has $`H_R=H_S`$, the premium satisfies
 
 $$
-e=\operatorname{mean}_k p_k-a_R+a_S .
+e=\frac{1}{n}\sum_{k=1}^n p_k-a_R+a_S .
 $$
 
 This follows by substitution. Price the information with the arrangement fixed so the stable premium cancels. For example, matching the available workers and costs, and preserving their individual distributions for every fixed set of appointments, ensures equality under a hidden uniform threshold. If either condition is suspect, measure or bound the hidden difference. A public pair of prices alone can falsely suggest that the sponsor has acquired an interest in school identity. The option to adapt to the funding rule may simply be more useful under one arrangement.
