@@ -110,8 +110,9 @@ def main(path):
     save(path, "comparisons.csv", scores(units))
     den = M * LAST * 8
     assert np.max(np.abs(units*den - np.rint(units*den))) < 1e-8
-    np.savetxt(path/"units.csv", np.rint(units*den).astype(int), fmt="%d",
-               delimiter=",", header=",".join(pairnames()), comments="")
+    with (path/"units.csv").open("w", newline="", encoding="utf-8") as f:
+        np.savetxt(f, np.rint(units*den).astype(int), fmt="%d",
+                   delimiter=",", header=",".join(pairnames()), comments="")
 
 
 if __name__ == "__main__":
