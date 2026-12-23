@@ -22,8 +22,8 @@ This is a form of [policy evaluation under additive rewards](https://proceedings
 
 $$
 t_iB'_i=(K+M)/v-n/2,\qquad
-K\sim\operatorname{Bin}(v,.5+g),\quad
-M\sim\operatorname{Bin}(v(n-1),.5)
+K\sim\mathrm{Bin}(v,.5+g),\quad
+M\sim\mathrm{Bin}(v(n-1),.5)
 $$
 
 with independent counts. On each date the diagonal term has sign $L$. Conditional on this and on $W_i$, the other signs $LW_iW_k$ are still independent and fair. Add the contributions and average. The expected clipped assessment of a fixed manual is $q$ times the expectation of the clipped variable above. For 512 jobs and 256 fresh dates, clipping turns .45 into .22166 in this expression, regardless of the achieved $q$. This explains why the [replay](recheck.py) misses useful opportunities near the price threshold.
@@ -39,11 +39,11 @@ ga+\rho\,2\sigma\phi(g/\sigma),\qquad
 a=2\Phi(g/\sigma)-1.
 $$
 
-**Proof.** There is a simple finite-sample identity. Conditional on the original record, each new contribution has the old value with probability $\rho$ and has expectation $G_n$ otherwise. Thus $\mathbb E[F\mid\text{training}]=\rho A_n+(1-\rho)G_n$. The old empirical price is the **unclipped** one. For concentration, the adjusted training and review estimates of one component now converge to a joint normal pair $U,U'$ with means $g$, variances $\sigma^2$ and correlation $\rho$. Indeed their covariance is $\rho$ times the training variance. Any two different components have vanishing cross-covariances. Apply the same fixed-dimensional central limit and exchangeability argument to the two paired variables per component. The sign discontinuity at zero has vanishing effect and uniform second moments control the tails. The limit is $\mathbb E[\operatorname{sgn}(U)U']$. Regress $U'$ on $U$ in the limiting law to obtain the formula. At $g=0,c=2$, a price of .18 can appear worth paying against a wholly opposed review with over 64% common history. At $\rho=1$ the review exactly repeats the original untruncated price.
+**Proof.** There is a simple finite-sample identity. Conditional on the original record, each new contribution has the old value with probability $\rho$ and has expectation $G_n$ otherwise. Thus $\mathbb E[F\mid\text{training}]=\rho A_n+(1-\rho)G_n$. The old empirical price is the **unclipped** one. For concentration, the adjusted training and review estimates of one component now converge to a joint normal pair $U,U'$ with means $g$, variances $\sigma^2$ and correlation $\rho$. Indeed their covariance is $\rho$ times the training variance. Any two different components have vanishing cross-covariances. Apply the same fixed-dimensional central limit and exchangeability argument to the two paired variables per component. The sign discontinuity at zero has vanishing effect and uniform second moments control the tails. The limit is $\mathbb E[\mathrm{sgn}(U)U']$. Regress $U'$ on $U$ in the limiting law to obtain the formula. At $g=0,c=2$, a price of .18 can appear worth paying against a wholly opposed review with over 64% common history. At $\rho=1$ the review exactly repeats the original untruncated price.
 
 ## Letting the reviewer edit the proposal
 
-Now take independent review data but allow it to reverse the instructions on up to a fraction $\lambda$ of the jobs *using the same data on which it grades the amended manual*. Imagine it limits each fitted effect to the feasible interval $[-.5,.5]$ and uses that same estimate for grading. At $g=0$ the products of a fixed manual with those clipped review effects converge in empirical distribution to the symmetric law of $C=\operatorname{clip}(\sigma_v Z,-.5,.5)$, with $\sigma_v=1/(2\sqrt{c_v})$ and $v/n\to c_v>0$. This holds even for random independent manuals. Given the original signs, the pair convergence and boundedness argument is uniform over the four possible sign choices at any two coordinates.
+Now take independent review data but allow it to reverse the instructions on up to a fraction $\lambda$ of the jobs *using the same data on which it grades the amended manual*. Imagine it limits each fitted effect to the feasible interval $[-.5,.5]$ and uses that same estimate for grading. At $g=0$ the products of a fixed manual with those clipped review effects converge in empirical distribution to the symmetric law of $C=\mathrm{clip}(\sigma_v Z,-.5,.5)$, with $\sigma_v=1/(2\sqrt{c_v})$ and $v/n\to c_v>0$. This holds even for random independent manuals. Given the original signs, the pair convergence and boundedness argument is uniform over the four possible sign choices at any two coordinates.
 
 Reverse the entries with the most negative estimated contributions. For $0\le\lambda\le .5$ the new assessment tends to
 

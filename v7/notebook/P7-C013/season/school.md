@@ -11,13 +11,13 @@ Use the [two towns](college.md). Either type is equally likely. Only in one is c
 Let $Y$ be $+1$ for an even number of positive judgments and $-1$ for odd. Write $\mu_A,\mu_I$ for its conditional means in the two types of town. Since every one- and two-date law agrees, the alternating changes imply that total variation between the two report laws is $|\mu_A-\mu_I|/2$. If $Y'$ comes from another independent season in the same town, then
 
 $$
-\operatorname{Cov}(Y,Y')=(\mu_A-\mu_I)^2/4.
+\mathrm{Cov}(Y,Y')=(\mu_A-\mu_I)^2/4.
 $$
 
 This **unpaid** measure gives the exact ranking for one archive and this midpoint contract. It even gives the value in money if the stakes are known. It does not identify which answer should induce purchase. Swapping the association between laws and savings would reverse the correct answer while preserving all these pairs. For that let $R$ be the saving in a further independent season of the town, 2.40 if all work is gone, zero otherwise. With the flat fee set to $E[R]$, hiring on $Y=1$ rather than never gains
 
 $$
-\frac12\operatorname{Cov}(Y,R)
+\frac12\mathrm{Cov}(Y,R)
 =\frac{\ell}{4}(\mu_A-\mu_I),
 \qquad \ell=(v_A-v_I)/2.
 $$

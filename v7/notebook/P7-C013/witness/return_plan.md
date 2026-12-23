@@ -10,9 +10,9 @@ Use 640 pairs of independent buyers (seed 13033000) and compare matched revision
 
 **Fixed comparisons.** One family of eleven nominal 95% Bonferroni simultaneous two-sided intervals. Equal-tail exact binomial for rates, paired t over independent histories on differences. Do not count replays as more buyers.
 
-1–3. At each experience length the four-teacher probability lies within .02 of .8461.  
-4–7. At 1,024 games four beats one, two, eight and sixteen by more than .03, .003, .003 and .03 respectively.  
-8. At 1,024 games four beats using all different teachers by over .20.  
-9. Both opposing players buy the four-teacher service at .12 in more than .30 of pairs.  
-10. Raising its price to .18 reduces the share jointly buying it by more than .20.  
+1–3. At each experience length the four-teacher probability lies within .02 of .8461.
+4–7. At 1,024 games four beats one, two, eight and sixteen by more than .03, .003, .003 and .03 respectively.
+8. At 1,024 games four beats using all different teachers by over .20.
+9. Both opposing players buy the four-teacher service at .12 in more than .30 of pairs.
+10. Raising its price to .18 reduces the share jointly buying it by more than .20.
 11. A recognized fixed reference at .03 displaces both players' purchases of the four-teacher service in more than .98 of all pairs, measured by both choosing the reference. Expected but exploratory other contrasts include the direct data and duplicate. If the billing prediction fails, separate the return from information, incentives to inquire, practice noise and the cost of finding the best use of a budget. If it holds, let the learners fund their own trials and test their choices after simultaneous substitution.

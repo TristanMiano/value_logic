@@ -9,9 +9,9 @@ A player fighting the same rival under one rule likes a specialist. A player buy
 Consider a game of $n$ hands. A teacher judges what each hand would have earned against $m$ observed moves of its rival. Let $T_{ij}$ be its prize when it plays $i$ against $j$. Center every column and row at zero. Conditional on the rival's strategy $p$, the observations are independent draws from $p$. Write $u$ for uniform play, $P=I-\mathbf 1\mathbf 1^\top/n$, $x=p-u$ and $\hat x$ for the centered empirical frequencies. With the uniform prior on the simplex,
 
 $$
-\operatorname{Cov}(x)=cP,\qquad
-\operatorname{Cov}(\hat x)=acP,\qquad
-\operatorname{Cov}(x,\hat x)=cP,\qquad
+\mathrm{Cov}(x)=cP,\qquad
+\mathrm{Cov}(\hat x)=acP,\qquad
+\mathrm{Cov}(x,\hat x)=cP,\qquad
 c=\frac{1}{n(n+1)},\quad a=1+\frac{n}{m}.
 $$
 
@@ -27,7 +27,7 @@ $$
 For a student's entire centered payoff matrix $G$, the fraction of total squared prediction error removed is
 
 $$
-B(T,G)=\frac{\operatorname{tr}(GH_T G^\top)}{\operatorname{tr}(GG^\top)}
+B(T,G)=\frac{\mathrm{tr}(GH_T G^\top)}{\mathrm{tr}(GG^\top)}
 $$
 
 provided $G$ has nonzero energy. We predict the rival-dependent *mean* payoff. Predicting the next realized payoff would add irreducible variance.

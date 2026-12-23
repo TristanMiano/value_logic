@@ -16,18 +16,18 @@ This follows from the ordinary central limit theorem on the experience of one te
 
 **Proof of necessity.** Give all teachers indices. Conditional on one of the worlds, assign fresh independent histories as new indices are needed. For a cap $B$ it suffices to preassign $B$ histories in order of first request. Compare this experiment with an artificial one in which the same histories are drawn but never used. Every answer in the latter is just $\mu$ plus reporting error. The student's transcript law $Q$ there is identical for both worlds. Crucially, under this reference the next chosen index is independent of the hidden histories, even when it depends on every earlier answer.
 
-Use relative entropy in the direction *from the reference experiment*. Conditional on the histories, past transcript and student randomization, the two answers are Gaussians with common covariance $\sigma^2 I$. Their divergence is the squared difference in means divided by $2\sigma^2$. Under the reference that squared difference has expectation $\operatorname{tr}(\Sigma_h)/m$ at any requested index. Sum the conditional divergences over at most $B$ replies and discard hidden histories. The chain rule and data processing give
+Use relative entropy in the direction *from the reference experiment*. Conditional on the histories, past transcript and student randomization, the two answers are Gaussians with common covariance $\sigma^2 I$. Their divergence is the squared difference in means divided by $2\sigma^2$. Under the reference that squared difference has expectation $\mathrm{tr}(\Sigma_h)/m$ at any requested index. Sum the conditional divergences over at most $B$ replies and discard hidden histories. The chain rule and data processing give
 
 $$
 D(Q\Vert P_h)\le
-\frac{B\operatorname{tr}(\Sigma_h)}{2m\sigma^2}.
+\frac{B\mathrm{tr}(\Sigma_h)}{2m\sigma^2}.
 $$
 
 Pinsker's inequality and the triangle inequality put the total variation between the two transcript laws at most
 
 $$
 \frac{\sqrt B}{2\sigma\sqrt m}
-\left(\sqrt{\operatorname{tr}\Sigma_+}+\sqrt{\operatorname{tr}\Sigma_-}\right).
+\left(\sqrt{\mathrm{tr}\Sigma_+}+\sqrt{\mathrm{tr}\Sigma_-}\right).
 $$
 
 The advantage above a half is at most half that distance. Thus even a very good policy for choosing the next inquiry needs a positive constant times $m$ reports to meet the target. The proof does not assume that adaptive selection leaves the chosen judge representative *in the real world*.

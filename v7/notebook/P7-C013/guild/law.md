@@ -45,7 +45,7 @@ $$
 
 for **every** trade. If $S<D$, all optimal deterministic groupings distinguish empty. Publicly rotating which specialty is pooled shares this loss equally. The optimal loss is attainable by an ex ante voluntary group contract precisely when $\min(D,S)\le .010(1-1/m)$, comparing with private inspection. Each participant can bear that same average loss by the described symmetric agreements. Weak participation and no subsequent withdrawal are assumed. Taking a fresh private service once the grade has arrived is not on this menu.
 
-For these stakes an individual with no information at all could instead use the unconditional mean. At any parameters compare its loss $\operatorname{Var}(v_i)/(2F)$ separately with .010. For $m=2,k=4$ that variance is $s(2b^2+(b+d)^2)-s^2(3b+d)^2$, giving loss about .0319, so private inspection dominates. The voluntary comparison to private service remains a necessary condition even where no inspection would be cheaper.
+For these stakes an individual with no information at all could instead use the unconditional mean. At any parameters compare its loss $\mathrm{Var}(v_i)/(2F)$ separately with .010. For $m=2,k=4$ that variance is $s(2b^2+(b+d)^2)-s^2(3b+d)^2$, giving loss about .0319, so private inspection dominates. The voluntary comparison to private service remains a necessary condition even where no inspection would be cheaper.
 
 **Two pressures.** Increasing the breadth of use makes joint retirement rare. For fixed $m$, $D<S$ exactly when
 

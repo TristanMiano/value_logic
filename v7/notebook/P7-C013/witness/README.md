@@ -19,7 +19,7 @@ for independent additive report error with variance $\sigma^2$. Every term has a
 **What if the reader knows neither practice length nor the noise scale?** With a regular tournament, each clean score vector sums to zero. Even with independent, unequal errors across coordinates, for population covariance $C$ of the reports we have $C\mathbf 1=(\sigma_i^2)_i$. The clean covariance kills constants. Subtract that diagonal. Summing the individual identities above yields
 
 $$
-m=\frac{n-1-\|\mu\|^2}{\operatorname{tr}C-\mathbf 1^\top C\mathbf 1}
+m=\frac{n-1-\|\mu\|^2}{\mathrm{tr}C-\mathbf 1^\top C\mathbf 1}
 $$
 
 when the remaining trace is positive. Here $n$ is the number of hands and all teachers use the same rule and practice length. Zero clean variance leaves $p_i=1-\mu_i^2$. With exact population information and a generic strategy, the recovered $p$ and $\mu=Tp$ even determine the tournament. Distinct candidates disagree on some row except on a finite union of proper hyperplanes of the simplex. The two particular arithmetic strategies here need no genericity assumption. Finite data, correlations between reporting errors or nearly equal subset sums can make this approach unreliable in practice.

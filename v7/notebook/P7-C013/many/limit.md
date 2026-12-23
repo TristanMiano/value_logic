@@ -20,7 +20,7 @@ $$
 B_i=\frac nm \sum_{j=1}^m H_j V_{ji}(R_j-\tfrac12).
 $$
 
-Unlike the first [regression test](../license/plan.md), this learner uses the known population second moments of randomized actions. Each estimate has expectation $g t_i$. Install the manual $d_i=\operatorname{sgn}(B_i)$, which applies the advice in that direction when the mandate is positive and in the reverse direction otherwise. Either tie convention works. The buyer predicts its advantage over no advice as $A_n=\sum |B_i|/n$. Its **actual** advantage is $G_n=g\sum d_i t_i/n$. A feasible variant truncates each fitted effect to $[-.5,.5]$ before pricing. This preserves the manual for nonzero estimates.
+Unlike the first [regression test](../license/plan.md), this learner uses the known population second moments of randomized actions. Each estimate has expectation $g t_i$. Install the manual $d_i=\mathrm{sgn}(B_i)$, which applies the advice in that direction when the mandate is positive and in the reverse direction otherwise. Either tie convention works. The buyer predicts its advantage over no advice as $A_n=\sum |B_i|/n$. Its **actual** advantage is $G_n=g\sum d_i t_i/n$. A feasible variant truncates each fitted effect to $[-.5,.5]$ before pricing. This preserves the manual for nonzero estimates.
 
 ## The price and its loss under the most damaging substitutions
 

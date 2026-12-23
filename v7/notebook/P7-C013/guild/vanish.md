@@ -34,7 +34,7 @@ The trials have mean-zero Gaussian earnings noise of standard deviation $\sigma=
 **Independent histories.** The difference in estimated gains is asymptotically normal. In particular, for a standard normal $Z$,
 
 $$
-\sqrt n\,\alpha\ \xrightarrow{\mathrm{law}}\ 
+\sqrt n\,\alpha\ \xrightarrow{\mathrm{law}}\
 \frac{\sqrt{2V}}{2S}|Z|,
 $$
 

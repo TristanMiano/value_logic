@@ -17,7 +17,7 @@ $$
 
 where $\Phi$ is the standard normal distribution function. Subtract the common mean from each report to form $X$. A test attaining the limit chooses plus when the average of $X^\top\Delta X$ exceeds the midpoint of the two expected values. At fixed positive charge per observation the cost of a given accuracy strictly between a half and one is therefore asymptotic to a constant times $m^2$ in this experiment.
 
-**Attainment.** The report covariance in world $h$ is $V_h=\sigma^2 I+\Sigma_h/m$. Thus the difference in expected statistics is $\operatorname{tr}(\Delta(V_+-V_-))=\lVert\Delta\rVert_F^2/m$. In either world the variance converges to $2\sigma^4\lVert\Delta\rVert_F^2$ by the centered Gaussian moment identity and boundedness of the sample component. Third absolute moments are uniformly bounded. The central limit theorem for independent rows of this triangular array gives the result for finite positive $\rho$. Chebyshev gives consistency for infinite $\rho$. For $\rho=0$ the impossibility argument below forces every decision rule to have success tending to one half.
+**Attainment.** The report covariance in world $h$ is $V_h=\sigma^2 I+\Sigma_h/m$. Thus the difference in expected statistics is $\mathrm{tr}(\Delta(V_+-V_-))=\lVert\Delta\rVert_F^2/m$. In either world the variance converges to $2\sigma^4\lVert\Delta\rVert_F^2$ by the centered Gaussian moment identity and boundedness of the sample component. Third absolute moments are uniformly bounded. The central limit theorem for independent rows of this triangular array gives the result for finite positive $\rho$. Chebyshev gives consistency for infinite $\rho$. For $\rho=0$ the impossibility argument below forces every decision rule to have success tending to one half.
 
 ## Why no other reader escapes the cost
 
@@ -33,11 +33,11 @@ $$
 for every fixed finite $p\ge 1$, where
 
 $$
-b_h(x)=\frac{x^\top\Sigma_h x-\sigma^2\operatorname{tr}(\Sigma_h)}
+b_h(x)=\frac{x^\top\Sigma_h x-\sigma^2\mathrm{tr}(\Sigma_h)}
 {2\sigma^4}.
 $$
 
-Here the error estimate means a bound in the indicated norm. Indeed, Taylor expand the exponential as a function of $U$ at zero. Its third derivatives on the bounded support are dominated by a polynomial in $\lVert x\rVert$ times an exponential in $\lVert x\rVert$, integrable to every fixed power against $\phi$. The fourth moment of a centered average is $O(m^{-2})$ by independence and the vanishing of terms with an unpaired centered summand. This bounds the third absolute moment by $O(m^{-3/2})$. Jensen gives $f_h/\phi\ge\exp(-\operatorname{tr}(\Sigma_h)/(2m\sigma^2))$, uniformly away from zero.
+Here the error estimate means a bound in the indicated norm. Indeed, Taylor expand the exponential as a function of $U$ at zero. Its third derivatives on the bounded support are dominated by a polynomial in $\lVert x\rVert$ times an exponential in $\lVert x\rVert$, integrable to every fixed power against $\phi$. The fourth moment of a centered average is $O(m^{-2})$ by independence and the vanishing of terms with an unpaired centered summand. This bounds the third absolute moment by $O(m^{-3/2})$. Jensen gives $f_h/\phi\ge\exp(-\mathrm{tr}(\Sigma_h)/(2m\sigma^2))$, uniformly away from zero.
 
 For one draw under minus, write $L=f_+/f_--1$. Then $\mathbb E_- L=0$ exactly and
 
