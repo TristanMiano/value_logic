@@ -9,12 +9,15 @@ A light says nothing new about the work, the fee, or what the musician likes. It
 3. [Voluntary renewal with recurring rights of appeal](appeal.md) and [a preference for withholding prices](precision.md) separate rights today from rules about those rights. These are analytic examples. [Which part follows from existing work?](../sources.md)
 4. [The prediction for a veto](veto.md) and [the time course of authorization](lifetime.md). Voters themselves now estimate which powers to keep. Even the strongest measured survival is compatible with almost-sure eventual collapse. [Checking a proposed convention together](rule.md) gives a positive alternative when a unilateral change has no chance.
 
+5. [A public expiry date](notice.md) can destroy support for a practice even with an unchanged distribution of lifetimes. The same public warning given a fixed number of terms ahead leaves room for voluntary support.
+
 ## Replay
 
 Run from this directory, sending new outputs to available scratch space. The final integer is a thread count. Inside each panel the school index pairs the conditions. Precision in the reports is lower than in the files. Python with NumPy, pandas and Numba on CPU.
 
 ~~~text
 python check.py
+python notice.py
 python appeal.py
 python inference.py
 python market.py fresh1.csv --threads 8

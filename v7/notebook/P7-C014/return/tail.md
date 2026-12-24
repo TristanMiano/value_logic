@@ -66,4 +66,6 @@ If discrepancies are capped at a price $M$, the expected capped absolute price g
 
 The tools are classical. Compare [Brownian exit on a line](https://math.mit.edu/~sheffield/2019600/Lecture20.pdf#page=38) and [Lawler and Limic on planar walks](https://www.math.uchicago.edu/~lawler/srwbook.pdf#page=145). The application concerns a bilateral conflict that the exercise of authority creates. Without appointments, the common shocks preserve the initial difference exactly. With a single completely specified archive and only one direction of variation the earlier result gives eventual equality instead.
 
+[The bounded follow-up](circle.md) tests how much of the conflict survives curvature and finite limits on the private attributes.
+
 **Review.** The large disagreements can remain after the practical conflict about who should judge has been settled. This is an exact result for an idealized grid policy. Neither unbounded stakes in real societies nor eventual behavior of the fitted neural networks can be inferred from it. A bounded choice set, a finite horizon or limited supply of reviewers can change the practical size of the effect.
