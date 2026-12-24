@@ -36,6 +36,8 @@ This extension uses rights already at issue in the worker experiments. The price
 
 **Which person does this describe?** The calculation identifies what the superior evaluator pays for a case, given the named alternatives. If that evaluator is mistaken, it can instead recover a consistent *belief* about pay. If the employer is separate from the worker, it measures the employer. A local editor with independent access to the exceptional bit is crucial. A person who can compare fixed offers directly on known empty days could give a much simpler answer. We did not run continuous elicitation of these rights on a learner. The learned purchases at one offered price in [the experiment](audition.md) would not suffice for this inversion.
 
+A [further experiment](bonus.md) asks whether merely varying the wage on busy days can give us the same information. Where the wage lies relative to the competing interests turns out to matter.
+
 ## A different way to separate three explanations
 
 The [career](../career/law.md), [studio](overlap.md) and [season](../season/README.md) results each offer an explanation of repeated purchase on a day with no actual use. The following is a new mathematical comparison fixing the number of possible uses at four. Consider independent tests of the *same* decision at different fees. All four uses are absent on the test day.

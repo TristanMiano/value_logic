@@ -22,6 +22,7 @@ In the first era, anyone who buys has to go where the inspector says. In separat
 - Independent fits under discretion have .846/.940 mean centered kernel alignment in the two hidden layers for the warden and .845/.816 for the courier, over all time and receipt states. Their proposed movements agree over 99.9%, report purchases 98.6% and 95.2% over the twenty dates. Under binding, proposed movements are arbitrary when the order applies. A score for those submissions is different from a forecast about actual movement. Averaging over dates also obscures the costly disagreement on the final one.
 
 **Two misses out of twelve.** Joint last purchases reached 43.8%, simultaneous interval 34.4–53.1%, short of establishing over 35%. The increase in the courier's last bid was .092, interval .073–.111, short of establishing over .09. These are family-adjusted approximate intervals across blocks. The bid for the final report is much smaller than the affine estimate for either role. The discrepancy is due in part to errors in **both** action values. A late purchase can survive an accurate estimate of the purchased move itself. See the [paired corrections](anchors.md).
+
 ## How much of a price for authority can depend on options nobody takes?
 
 [Reversal and fine](control.py) · [New panel](rules/forecasts.csv) · [Individual cases](rules/cases.csv) · [Prices](rules/choices.csv)

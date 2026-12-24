@@ -25,6 +25,7 @@ e=\frac{128}{139}\sqrt{\frac{2\log(9/.05)}{N}}.
 $$
 
 This gives simultaneous coverage of at least 95% over the new draws for the nine directional claims under the model. Exact conditional averaging removes noise in opponents' future hands. It supplies no extra observations to a live pupil. A [separate check](limit.py) compares the batch implementation with direct rotation of individual tuples. This method can be loose, especially when almost every message is unique.
+
 ## What the four comparisons tell us
 
 [Directional bounds](action/info.csv) · [Differences](action/gaps.csv) · 4,194,304 independent opponents. Each row's report changes how much the next player can win at **the same conventional game**. F wins on a different set of hand differences. Each teacher saw exactly the same 128 observations. Both pupils use the same method, linear conversion designed for additive noise, a maximum and uniform tie breaking. Columns are bounds on expected match score, on a −1 to +1 scale. The lower column is attainable using this fixed rule. The upper column allows every response to the displayed report.

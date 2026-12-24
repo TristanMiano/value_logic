@@ -67,6 +67,10 @@ Invoke-RecurrenceStudy studio roles test 4
 Invoke-RecurrenceStudy studio audition audited 6
 Invoke-RecurrenceStudy studio history path 5
 Invoke-RecurrenceStudy studio audit
+Invoke-RecurrenceStudy studio bonus offer 4
+Invoke-RecurrenceStudy studio cent offer
+Invoke-RecurrenceStudy studio middle offer 4
+Invoke-RecurrenceStudy studio threshold offer
 Invoke-RecurrenceStudy lesson venue work 5
 Invoke-RecurrenceStudy lesson check
 Invoke-RecurrenceStudy lesson last paired 7

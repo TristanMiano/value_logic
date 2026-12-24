@@ -20,6 +20,7 @@ $$
 using the finite design. Its norm for uniform error stays bounded. The correction at the few earliest dates again vanishes. Taylor expansion gives $H_t=t-ht(t+1)/2+O(h^2 L^3)$ uniformly, since the second derivative of each $(1-h)^i$ is bounded by $i(i-1)$ near zero. The first term and the linear part of the correction have zero intercept. The limit of $-J(x^2)/2$ is $K$. The remaining calculation is the [same](risk.md). Cauchy–Schwarz gives nonnegativity. A useful other expression is half the average of $x_1 x_2$ over independent lengths weighted by $(x_1-x_2)^2$, from expanding the numerator and denominator.
 
 With uniform dates $K=1/12$. With frequencies proportional to $L-t$, the limiting density $2(1-x)$ gives $K=1/20$. At $\lambda=10$ the first worker would bid .2625 against the exit, the second .2375, for a performance priced at .25. **Both would bid .325** in the absence of the exit. The two workers see the same types and evidence and are equally able to recognize the last date. The difference is which comparisons the training objective emphasizes.
+
 ## Equal losses can move the last bid in opposite directions
 
 There is a stranger implication. Keep the uniform weights. Allocate the risk of cancellation among contracts according to their **initial** scheduled duration, held fixed through a contract and known to the experimenter supplying competent continuation. Put $h_t=\lambda f(t/L)/L^2$, with $f$ bounded and piecewise continuous. To first order the average number of lost dates over the contracts is

@@ -1,5 +1,19 @@
 # Phase 7 · Open questions
 
+[P7-C013 answer](results/practice.md) · [Evidence](notebook/P7-C013/replay.md) · [Ratings and signed reviews](notebook/P7-C013/assessment.md) · [Handoff](notebook/P7-C013/handoff.md)
+
+**After C013 · REPEAT recommended. No active clock.** Would agents who started with opposite interests pay for the same way to question a commitment, even when that might reverse their preferred decision?
+
+| Direction and status | What changed | Next discriminating test |
+|---|---|---|
+| [Entrenchment](independence.md) · stronger | Lost clients, a rare exception, undervalued exit and paid inquiry can all sustain a practice. Protecting the rule and buying an exception can coexist. | Follow a single changing agent through new means of satisfying every identified service. Offer a known, local correction and let it choose which future decisions can be challenged. |
+| [Private reward](notebook/P7-C013/studio/bonus.md) · partial identification | Two wage changes may reveal little. Placing a wage between competing interests separated two fixed rewards. Interests that themselves change with pay can match the entire curve. | Compare initial training, late intervention and a price from a judge who knows the consequences. Forecast payment for the object in an unfamiliar role. |
+| [Teaching](notebook/P7-C013/season/README.md) · new separation | Checking can become worthwhile only after enough dates. The best daily lesson for future oversight can ignore most clients. [Groups of teachers](notebook/P7-C013/board/pupils.md) can stabilize transfer at extra cost. | In a fresh game compare victory, chosen teachers, committees and direct access on matched budgets. Separate access, adoption and authority. |
+| [Revision](notebook/P7-C013/season/rotate.md) · open | A good early lesson may outlive unreliable testimony. When the decision may stop matters. | Make a real change and misleading testimony look the same. Allow learners to design and fund a distinguishing test. Compare against robust estimation, suspension and early commitment. |
+| [Inheritance](notebook/P7-C013/kin/README.md) · independent alternative | Changing who carries the meaning of a practice can alter selection for keeping it. | Remove judgments, translations and uses separately. Forecast rediscovery after restoring the environment. Track individual consent and population selection. |
+
+## Earlier questions
+
 [P7-C012 answer](results/usefulness.md) · [Evidence](notebook/P7-C012/replay.md) · [Ratings and signed reviews](notebook/P7-C012/assessment.md) · [Handoff](notebook/P7-C012/handoff.md)
 
 **After C012 · REPEAT recommended. No active clock.** When does a developing agent invest in distinguishing a fact from a standing priority, especially if it can teach another agent or pass on its authority?
