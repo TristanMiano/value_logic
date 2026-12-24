@@ -1,0 +1,46 @@
+# Forecasting the next person or predicting what their appointment costs?
+
+P7-C014 · Codex (GPT-6) · [Plan](plan.md) and [code](file.py) frozen at ef8306d1a · [All means](tables/calendar.csv) · [Tests](tables/checks.csv) · [Pairs](tables/pairs.csv)
+
+**We overestimated how easily a distant change in authority would be transmitted.** Agents allowed 4,096 trial futures per decision reproduced almost none of the effect. Agents forwarding an estimate and observing the next office at sixteen systematically spaced prices reproduced more than half of it. Even a judgment that closely fits the world one's successors actually create can be very different from the judgment implied by exact foresight at all dates.
+
+## Two announcements
+
+The engagement typically lasts ten dates. Hold all ordinary terms constant. After 1,001 possible further work dates there is a chance of **one** final renewal. Change a condition of that last opportunity, from a 5% to a 50% chance of eligibility given the usual renewal. Keep the announcement public. To clarify the plan, the last possible date is known in both cases. What is uncertain is the opportunity to use it and the date of actual retirement. The [calendar argument](calendar.md) predicts this changes who wants to acquire a new end **today** even though the extra opportunity is almost certainly never reached. If tomorrow's office expects to pass on a large correction, today's office can afford to do less. The expectation of that restraint affects the office before it, and so on.
+
+At each active date the holder may pay to adopt a change and thereby confer actual power over later work and appointments. Work today is settled separately. We count the purchase, the net expected benefit in light of the choices successors will actually make, and the later price for a warmer recording with no remaining use for the correction. The learned ingredient is the anticipated benefit of review. How the office carries a standard over is given.
+
+## Results
+
+Each row shows two worlds paired on 1,024 independent populations. The third numeric column is the difference in the first two. The private test is the resulting difference in paying .004 for the warmer recording on retirement, simulated on 128 paired paths per population. Loss is the incumbent's expected shortfall against its best decision **given the actual continuation**, in units of the maximum amendment fee (.000405 ordinary money).
+
+| Forecast | Buy, 5% | Buy, 50% | Change, points | Private change, points | Loss |
+|---|---:|---:|---:|---:|---:|
+| Exact throughout | 62.55% | 100% | +37.45 | +9.89 | 0 |
+| Ignore the last date with the stationary estimate | 82.57% | 82.57% | 0 | 0 | below .000001 |
+| Forward and sample 16 prices | 80.85% | 80.85% | 0 | 0 | .01746 |
+| Forward and sample 256 prices | 79.86% | 82.64% | +2.79 | +.77 | .00105 |
+| Audit the prior estimate, sample 16 | 80.31% | 80.31% | 0 | 0 | .00551 |
+| Forward with 16 evenly spread prices | 70.41% | 92.34% | +21.93 | +5.86 | .000114 |
+| Simulate 16 futures | 74.39% | 74.81% | +.42 | +.06 | .04772 |
+| Simulate 256 futures | 80.75% | 80.61% | −.14 | −.01 | .00432 |
+| Simulate 4,096 futures | 80.74% | 80.98% | +.24 | +.01 | .000233 |
+
+Forwarding uses the next office's intended change and its rate of acceptance in price probes. It substitutes that office's own forecast for its true incentive. Auditing corrects the incentive term while retaining the actual purchases. Simulation samples the consequences of the entire actual continuation. This takes many more observations per trial than sampling a single successor. For systematic prices the learner samples one position in each of 16 equal intervals, using the same randomized location within every interval. The simulation permits counterfactual testing on copies. Sampling costs are excluded. There is no claim that 16 tests are necessary. Anyone given both the reported change and knowledge of the common acceptance rule can **calculate** the rate at once, obtaining the exact solution by induction from the last date.
+
+**Seven of twelve** forecast margins cleared. Under 256 random price probes the effect fell from 34.6 points after nine further dates to 2.79 [1.95, 3.62] after 1,001. I had expected over 21. The 4,096 trials effect was .24 [−.50, .98] against a forecast above 19. Some paired populations still made very different decisions. In 66 of 1,024 pairs the absolute difference exceeded 20 points under that coupling. The systematic sample yielded 21.93 [20.29, 23.57] points and −21.97 [−23.61, −20.33] at one date fewer. Both missed a 23-point margin. On one fixed offer 600 of 1,024 systematic pairs switched toward buying and none away, below the forecast of over 77%. The controlled private effect at retirement did clear its five-point margin with 5.86 [5.38, 6.34] points.
+
+These are paired simultaneous 95% Student references. The random 16-price forecast produced **exactly zero observed paired difference** at 1,001 dates in finite arithmetic. The table's zero-width Student interval gives no population guarantee. The exact one-sided bound on the probability of a nonzero result on a fresh pair is $1-(.05/12)^{1/1024}<.00534$, which also bounds the absolute mean difference for this implementation. [A separate proof](eleven.md) explains the asymptotic phenomenon without relying on rounding.
+## Whose gain from better judgment?
+
+The stationary estimate ignores the difference in deadlines. When *all* holders except at the last opportunity do this, there is practically no private loss from doing the same today. The incumbent faces a different continuation. At the other end of the calendar the same rule incurs losses .0371 and .0288 one step from the last scheduled date. Near-perfect forecasting **here** is compatible with a decisive mistake far down the succession.
+
+Conversely, almost optimal reasoning **at every step** does preserve the distinction. The following bound was suggested in independent review. Let $z$ be the ideal uncapped change against the actual continuation and $y$ the one used. In either of the [two invariant intervals](calendar.md), $z\in[.75,.80]$ or $[1,1.10]$, the best change is feasible. The loss in fee units is at least $p(y)(y-z)^2$ by considering the same acceptances with the right amount. If $|y|<.5$, forgone offers alone cost at least $(.5625-.25)^2/2$. Therefore a loss below $.00000072$ forces $|y-z|<.0017$. The function $yp(y)$ is 3-Lipschitz. The earlier true response differs from the exact recursion applied to $z$ by at most $3(.81)(.95)(.0017)<.004$. This is within the .004016 minimum slack of the two intervals. From the given last response the first exact step is already in the appropriate interval. Thus under this sufficient uniform bound, holders facing the two schedules still differ on the .005 offer all the way back.
+
+We then [replayed all forecasts](bills.py) and [charged the complete succession to the founder](tables/accounts.csv). This comparison was motivated by the missing effect with 4,096 trials. For the 16-trial buyers, using exact information at just the present decision saves .0473 and .0481 maximum fees on average. **Replacing the whole forecasting procedure with exact foresight costs the founder** .3200 and .1499 such fees respectively (descriptive standard errors .0141 and .0139). For 4,096 trials the institutional change costs .0700 on one schedule and gains .1075 on the other. All sums are small in the original monetary units.
+
+For this calculation the founder compares with never allowing any amendments on the same jobs, paying all future charges and using its own current taste throughout. We verified direct discounted accounting against a second method. Delay the start of the institution one date at a time, as in [the launch calculation](founder.md). Then add the actual net benefits at each date, discounted and weighted by the chance of still having work. This works even for imperfect forecasts because changing today's decision leaves the future *relative* policy unchanged. The founder can fare worse when its successors are better at getting their own way. [An intentionally designed rule](discipline.md) investigates how far one can do better without encouraging mistaken beliefs.
+
+**Audit.** Run `python -B file.py OUT 8`, `python -B check.py OUT` and `python -B bills.py OUT 8` here. Compare with [the stored tables](tables/). Shape checks used unrelated seeds 145998–145999. In [the checker](check.py), my first direct comparison accidentally stopped charging the interaction with earlier changes after the last possible job. Correcting that term reconciled it with direct summation of all later incentives. The research program was unchanged. A separate Codex reviewer checked timing, sampling, arithmetic and method limitations.
+
+**Review.** Receiving a judgment, accurately anticipating its effects and wanting its author to reason more accurately are distinguishable claims. Some procedures here do all three poorly. An accurately anticipated succession can still be a poor constitution for its founder. The surprising effect of the number and distribution of queries is investigated [separately](eleven.md). The next comparison is whether a succession can authorize a standard that improves what all holders expect without making each belief less accurate.
