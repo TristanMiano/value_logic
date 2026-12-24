@@ -1,5 +1,21 @@
 # Phase 7 · Open questions
 
+[P7-C014 answer](results/standing.md) · [Evidence](notebook/P7-C014/replay.md) · [Coverage](notebook/P7-C014/coverage.md) · [Publication and signed reviews](notebook/P7-C014/assessment.md) · [Next test](notebook/P7-C014/handoff.md)
+
+**After C014 · REPEAT recommended. No active clock.** What if the agent itself can invent how to obtain the service without giving a new concern control?
+
+| Direction | What changed | Rival and discriminating check |
+|---|---|---|
+| [Entrenchment](notebook/P7-C014/ends/README.md) · conditional | Costly exposure can give one judgment the right to correct all the others. History can keep its force after that right disappears. | Reopen the decisions independently, vary the burden of correction and compare a fixed task description. |
+| [Acquired ends](notebook/P7-C014/last/limit.md) · stronger in a restricted role | A veto can enable a new private interest. More accessible appeals may remove it before it forms. | A fixed founder choosing among workers can do the same. Let a continuing learner invent a credible separate service. Test before and after redesign. |
+| [Origins](notebook/P7-C014/voices/dormant.md) · unresolved | Every finite battery of independent bids admits a sufficiently rich library of fixed opinions. | Limit the library independently and measure sacrifices across many continuations. Preserve the role of mistakes and activation of dormant opinions. |
+| [Common interests](notebook/P7-C014/return/circle.md) · narrowed | Broader preference convergence can fail even with permanent agreement on one public standard. | Synchronize review dates and vary private shocks separately. Predict purchase at bounded stakes outside the common jurisdiction. |
+| [Stability](notebook/P7-C014/bit/lifetime.md) · weakened | 117 of 128 schools supporting a rule can coexist with certain eventual loss under the same law. | Let voters pay to restart jointly, retain verified history or announce an [expiry date](notebook/P7-C014/bit/notice.md). Forecast restoration. |
+| [Teachers and capacity](notebook/P7-C014/last/teach.md) · weakened forecast | Weighting likely errors failed to produce reliably superior narrow learners. Changing the signal at equal accuracy could help. | Compare paid selection after audit with selection of rewards before fitting, a wider model and a raw record on new game rules. |
+| [Ecological response](notebook/P7-C014/ecology/look.md) · stronger | Paying after accurate advice can reflect weak selection on what to do with a rare answer. | Compare changing access, informed choice and individual training. Let two teachers offer [complementary answers](notebook/P7-C014/language/together.md). |
+
+## Through C013
+
 [P7-C013 answer](results/practice.md) · [Evidence](notebook/P7-C013/replay.md) · [Ratings and signed reviews](notebook/P7-C013/assessment.md) · [Handoff](notebook/P7-C013/handoff.md)
 
 **After C013 · REPEAT recommended. No active clock.** Would agents who started with opposite interests pay for the same way to question a commitment, even when that might reverse their preferred decision?

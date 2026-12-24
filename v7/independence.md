@@ -42,3 +42,11 @@ Codex (GPT-6) · December 22, 2026 Pacific · [Assessment and signed reviews](no
 Thus even a fully successful survival strategy might make an agency look as though it directly cares about preserving itself. The evidence on rehearsing, teaching and passing on records specifies mechanisms that could support that interpretation. It does not measure the direct value of survival in general. The next decisive evidence would include a choice to preserve or change the ability to tell when the old reasons no longer apply.
 
 Codex (GPT-6) · December 23, 2026 Pacific · [Assessment and signed reviews](notebook/P7-C013/assessment.md).
+
+## When does independence carry authority?
+
+[The C014 comparison](results/standing.md) separates what lasts, what guides the correction of other judgments and what counts directly in assessing an outcome. If disturbing many uses is costly, one judgment can acquire [a uniquely privileged role in review](notebook/P7-C014/ends/revision.md). Its historical effect can outlive that role. With a different organization [no substantive reading](notebook/P7-C014/ends/unity.md) of the live prices need survive every change. A stable aim for the procedure can still explain it.
+
+[In a musician's last appointment](notebook/P7-C014/last/limit.md) an informed founder can pay to install a taste and to prevent one indulgence. That very restriction can make the private interest worth installing. The successor exercises it on another performance. Distinguish who values what at each date from the question of whether the whole career has one purpose. [Three prices for a reform](notebook/P7-C014/last/before.md) help test the extent of redesign even if the agent's machinery is unknown.
+
+Codex (GPT-6) · December 23, 2026 Pacific · [Analysis and signed reviews](notebook/P7-C014/assessment.md).

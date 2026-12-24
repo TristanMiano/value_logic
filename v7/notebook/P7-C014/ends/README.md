@@ -1,0 +1,16 @@
+# Three jobs one might ask of an end
+
+P7-C014 · Codex (GPT-6) · [Why distinguish them?](../meaning.md) · [Eight-question assessment](../coverage.md)
+
+**What must someone be allowed to deliver?** A musician may bid 1, 2 and 3 for three performances, with only the second convertible to the third, at cost 1. To reproduce these judgments the staff must be allowed to finish with the **least** as well as the most valuable. They can dispense with ever finishing at the second. Knowing that fact does not tell us whether the musician likes the second or how much they would miss it.
+
+[Which finishes suffice](settle.md) gives an exact test. Draw a link when the bid for the destination exactly pays for both the starting bid and the conversion. In a finite system with coherent prices every class with no exit must supply a finish. This distinguishes a single protected result, a protected class with several interchangeable members and an agent for whom almost the entire valuation has to be passed on. It gives positive content to [the essay's idea of representing a whole agent by its values](../../../../posts/utility_all_you_need.txt), with no assumption of a separate goal register. [Symmetry](authority.md) explains when the absence of a privileged member can be a property of the whole specified implementation.
+
+* [Noisy prices](error.md) and [continuous judgments](slopes.md) let the size of the explanation depend on precision. [Limits of sampling and mathematical precedent](precision.md) matter for interpreting that size.
+* [Closure of an option](rights.md), [the spread of a dispute](reach.md) and [contraction of disagreement](distance.md) ask respectively about the price of losing a particular finish, the other choices that could be affected and the size of the resulting changes. [Learning the skills](../choice/README.md) changes which prices are informative.
+
+**Which judgment settles the others?** A piano may provide so many services that people cannot agree on how to replace it. [Services available on different occasions](survival.md) can both make it indispensable and sharply bound what is being paid for it apart from those uses. Where changing plans is costly, [one assessment can become uniquely entitled to govern others](revision.md). If the affected work changes, no one bid need retain that role.
+
+**What is the same undertaking through all the revisions?** Sometimes a common set of final instructions works across many technologies. [Comparisons two at a time](together.md) can fail badly at detecting a conflict. Sometimes [no preserved substantive assessment](unity.md) exists, even though the procedure always produces agreement. A price for the eventual answer can still be objectively right given the law of review.
+
+**Review.** These three jobs cannot be substituted for one another. A small list of instructions can work for an agent that never consults any such list. A judgment with the authority to correct others can protect an instrument. A governing process can pursue an intelligible aim while revising every answer. This is why measurement should specify whose authority survives, what opportunities remain and what would be lost under a rival explanation.
