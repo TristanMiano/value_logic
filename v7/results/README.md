@@ -2,6 +2,14 @@
 
 **Current answer.** Opponents can acquire a costly interest in the same outcome, and sometimes in preserving the disposition to choose it. Whether they do depends on what their experience distinguishes, which revisions they can consider and who decides. They can agree about which fact should be taught and disagree about who should teach it. Stronger agreement, more accurate beliefs and greater fidelity to original goals can move in different directions.
 
+## P7-C013 · When a useful means starts to look like an end
+
+**[Read the answer](practice.md)** · [Eight ratings, publication and signed reviews](../notebook/P7-C013/assessment.md) · [Record](../notebook/P7-C013/record.md) · [Reproduction](../notebook/P7-C013/replay.md) · [Handoff](../notebook/P7-C013/handoff.md)
+
+- **General usefulness can create graded [independence](../independence.md).** Broad use can make it worth keeping a learned rule even when it sometimes demands a costly action for no benefit. Of 1,024 narrow [studio workers](../notebook/P7-C013/studio/README.md), 372 continued buying after a best readout on their features. With enough comparison trials all 372 paid to protect the rule and separately to make an exception.
+- **We can test for a separate interest under explicit assumptions.** In a [prospective test](../notebook/P7-C013/studio/bonus.md), changing the pay for useful work allowed perfect classification of two fixed private rewards in 256 matched histories. A developing interest can evade the test. In a separate experiment, improving [the alternative](../notebook/P7-C013/lesson/README.md) undid most purchases on the last day.
+- **A useful teacher can teach when a practice should stop.** A [partial daily objective](../notebook/P7-C013/season/college.md) revealed more about the need for oversight than getting daily earnings exactly right. Under [a specified sampling law](../notebook/P7-C013/season/one.md), learning enough to benefit takes less evidence than recovering the whole family of optimal lessons. Retaining raw records can be stronger when examples are plentiful.
+
 ## P7-C012 · Would you keep the lighthouse lit after the last ship?
 
 **[Read the answer](usefulness.md)** · [Eight ratings, publication and signed reviews](../notebook/P7-C012/assessment.md) · [Record](../notebook/P7-C012/record.md) · [Evidence and checks](../notebook/P7-C012/replay.md) · [Handoff](../notebook/P7-C012/handoff.md)

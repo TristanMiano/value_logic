@@ -1,6 +1,6 @@
 # Start or resume Phase 7
 
-**[P7-C012 complete](notebook/P7-C012/record.md)** · [Stopped clock](notebook/P7-C012/timing.jsonl) · [Answer](results/usefulness.md) · [Assessment and both reviews](notebook/P7-C012/assessment.md) · [Handoff](notebook/P7-C012/handoff.md). REPEAT recommended. No active clock. Wait for Tristan to authorize a new recurrence. Treat evidence through C012 as seen.
+**[P7-C013 complete](notebook/P7-C013/record.md)** · [Stopped clock](notebook/P7-C013/timing.jsonl) · [Answer](results/practice.md) · [Assessment and both reviews](notebook/P7-C013/assessment.md) · [Handoff](notebook/P7-C013/handoff.md). REPEAT recommended. No active clock. Treat all results through C013 as seen. Await authorization before a new recurrence or synthesis.
 
 Use [the TODO](../TODO_v7.md) for the active pointer. Read the [charter including Drift](../v4/CHARTER.md), [aim balance](../v4/AIM_BALANCE.md), [exploration mode](../v4/EXPLORATION_MODE.md), [founding essays](../posts/), [conversations](../llm_convos/README.md), [starting evidence](PLAN.md), [experimental brief](EXPERIMENTS.md), [claims](results/README.md), [frontier](FRONTIER.md), latest record, observations, assessment and handoff. Use the actual checkout. Preserve prior results and unrelated work. Research by Codex must identify the model actually doing it.
 
