@@ -20,7 +20,7 @@ $$
 
 It can only decrease. If $v_j$ stays fixed, every term in the minimum is nonincreasing. If it rises, the new bid strictly exceeds $u_j$. It therefore has a tight destination outside $j$, making the new margin zero. In particular better means never turn an individually optional terminal instruction into an indispensable one under the old tastes. As [the covering calculation](slopes.md) shows, any previously sufficient list remains sufficient at the same precision.
 
-For the actual school, let $w_i$ be the best value available without permission to finish at $j$, transit unchanged. Its actual loss is
+For the actual school, let $w_i$ be the best value available without permission to finish at $j$, transit unchanged. Assume a finite remaining finish for every start, for instance a guaranteed outside option. Its actual loss is
 
 $$
 \ell_i=\max(0,u_j-d(i,j)-w_i).
@@ -28,13 +28,13 @@ $$
 
 At $j$ this too cannot rise. Elsewhere the school may have acquired a means of using the piece, and now much more depends on the right. The price of losing the entire permission before learning where the next job starts, under ordinary expected value, is the mean of the actual losses over that distribution. The question of *keeping* the permission compares it with the upkeep bill.
 
-**Example.** Four starting points are equally common. Just the first piece is worth one at completion. All other settlement rewards are zero, as is a separate guaranteed option of declining. It costs two to turn a piece into any distinct one, then only .1. At the first piece the guaranteed stake in the right falls from one to .2, since in the new system a trip to another piece costs .1 and that piece already has a **bid** of .9. The actual school still loses one at the first piece if barred from ending there. At the other three it now loses .9 instead of nothing. The permission has risen in value from .25 to .925. An annual fee of .5 leads the school to adopt the right only after the improvement. In general the factor of increase can approach the reciprocal of the initial frequency of this piece's job even though the school has never developed a new taste.
+**Example.** Four starting points are equally common. Just the first piece is worth one at completion. All other settlement rewards are zero, as is a separate guaranteed option of declining. It costs two to turn a piece into any distinct one, then only .1. At the first piece the guaranteed stake in the right falls from one to .2, since in the new system a trip to another piece costs .1 and that piece already has a **bid** of .9. The actual school still loses one at the first piece if barred from ending there. At the other three it now loses .9 instead of nothing. The permission has risen in value from .25 to .925. An annual fee of .5 leads the school to adopt the right only after the improvement. In general the factor of increase can approach the reciprocal of the initial frequency of this piece's job even though the school has never developed a new taste. This is also the sharp upper bound when that frequency is positive and unchanged and the old expected loss was positive. Indeed $w_i\ge w_j-d(i,j)$ by transit, so $\ell_i\le\ell_j$ everywhere. The new largest loss cannot exceed the old loss at $j$. The old mean includes at least that old loss times the frequency of $j$.
 
 Here the preserved **right** was initially a means to a fixed taste. Giving up the right in the old economy need not have meant caring less about the piece. Paying to preserve it in the new one need not mean caring more. This is one reason to test the idea of degrees of terminality in terms of *which changes the commitment withstands*.
 
 ## A criterion for entrenchment that is conditional on the reason for use
 
-Vary the set of jobs that lose **all** benefits from having that permission while retaining their original probabilities, e.g. by adding perfect alternatives there. Keep costs, remaining jobs, future beliefs and the fee unchanged. Let $b_i$ be probability times $\ell_i$, and $B$ the sum. Against arbitrary loss of $k$ jobs, a fee $F$ is worth paying strictly in every case exactly when
+Vary the set of jobs that lose **all** benefits from having that permission while retaining their original probabilities by giving perfect nontransferable substitutes keyed to those initial jobs alone. A substitute available to all on reaching the destination could wipe out the other uses too. Keep costs, remaining jobs, future beliefs and the fee unchanged. Let $b_i$ be probability times $\ell_i$, and $B$ the sum. Against arbitrary loss of $k$ jobs, a fee $F$ is worth paying strictly in every case exactly when
 
 $$
 B-\sum_{h=1}^k b_{(h)}>F,

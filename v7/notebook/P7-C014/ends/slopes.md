@@ -28,7 +28,7 @@ This calculation belongs with [max-plus covering](https://arxiv.org/abs/math/040
 
 On $[0,L]$, take cost $c|x-y|$ with $c>0$. Then a feasible price curve $v$ has slope of magnitude at most $c$ almost everywhere. A stretch rising at the full rate $c$ can be explained entirely by the cost of reaching its right end. A flat stretch may require an entire continuum of finishing points even though all of them tie. To preserve indifference between starts one must save the agent the cost of moving far from any of them.
 
-**Slope law.** For every such curve, including those with infinitely many changes of direction,
+**Slope law.** [Berger and Xu’s approximation theorem implies the same leading constant after a change of axes](precision.md). The proof here works directly with bids. For every such curve, including those with infinitely many changes of direction,
 
 $$
 \lim_{\epsilon\downarrow 0}\epsilon N(\epsilon)

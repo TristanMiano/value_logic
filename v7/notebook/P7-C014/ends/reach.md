@@ -68,3 +68,14 @@ $$
 Apply the same proof of the upper bound. Approximate degenerate segments by generic ones so that winner ties occur only at finitely many points. In a maximizing cell perturb the old price by a small multiple of the maximizing binary cut. This attains the ratio. With a disconnected panel a zero denominator and positive numerator means that agents who agree on **all** the old offers can separate on some new ones involving the same physical deliveries. Restrict attention to gaps positive in the denominator and the ratio can be unbounded, by perturbing one agent's old prices within the cell. If every zero denominator has zero numerator, ignore those cuts.
 
 This last observation matters for an experiment that only asks whether two people would pay to keep a single practice. In a three-place system let the test compare $a,b$. Add an inexpensive journey from $a$ to $c$. The difference between the people over $c$ was always real, but the old offer could not express it. A repeat of that very same offer now can.
+## If a perfect result is only worth so much
+
+The second reader suggested the following sharper prediction. Require all settlement prices in $[0,B]$, $B>0$. Then in Theorem 4 replace $E_j$ by
+
+$$
+E_j^B=\{i\in E_j:d(i,j)<B\}.
+$$
+
+Indeed, first mix each old price list slightly with a constant in the interior of the range. Prices have span less than $B$, so further destinations cannot win. For attainment use the same construction on places strictly within the distance bound. Price all remaining places at $-B+\tau$, where $\tau>0$ is much smaller than every retained distance's gap to $B$. Make all perturbations still smaller in absolute value. No clipped place benefits from reaching $j$. In the old constraints from a clipped place $i$ to a retained $k$, the unperturbed offer via $k$ is worth at most $-B$ by the triangle inequality. Other inequalities involving a clipped place are strict by the order of prices and positive costs. The selected places still choose $j$. Raise $j$ by less than $\tau$ and sufficiently little to preserve winners, and shift both lists into the required range.
+
+**Consequently for four or more deliveries some pair of agents can come to disagree more on average exactly when at least one journey becomes cheaper and now costs less than $B$.** For sufficiency take such an improved pair with least new cost. Any equally cheap last leg at the old price from a distinct intermediate point would require a strictly improved and cheaper first leg by the old triangle inequality. This contradicts minimality. Thus the new destination is eligible for both itself and this start. Necessity follows from the formula, as does impossibility with fewer deliveries. This is a possibility result even when the improvement is tiny. It offers no lower bound on the frequency or absolute stakes of the disagreement.
