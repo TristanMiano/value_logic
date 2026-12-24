@@ -94,6 +94,41 @@ def check_files():
     print("Replayed means and checked 11 test intervals on 1536 worlds")
 
 
+def check_renewals():
+    import appeal
+
+    root = Path(__file__).resolve().parent
+    units = np.genfromtxt(root / 'votes.csv', delimiter=',', names=True)
+    assert np.array_equal(units['world'], np.arange(100000, 101024))
+    grid = np.arange(-70, 71) / 100.
+    for ix in range(1024):
+        k = 100000 + ix
+        outcomes = appeal.run(k)
+        ct, free, coarse, high = [outcomes[v] for v in appeal.CASES]
+        assert not high['kept']
+        assert ct['score'] + 1e-13 >= coarse['score']
+        contrasts = (ct['both'], free['both'] - ct['both'], ct['capped'],
+                     coarse['both'] - ct['both'], ct['gain'] - coarse['gain'])
+        np.testing.assert_allclose(tuple(units[ix])[1:], contrasts, atol=1e-11)
+        if ix >= 32:
+            continue
+        # Enumerate all 78 authorized features at every signed grid value.
+        for args, world in arm('main', records(k)):
+            m, f, s, fee, _ = args
+            u = (2 * ((m - s) @ f / len(s))[:, None] * grid - 1.5 * grid**2) / 16
+            veto = grid**2 / 16 > .0006
+            benefit = np.maximum(u - fee, u - veto * (.0006 + grid**2 / 16))
+            result = appeal.vote(args, world, 'grid')
+            assert abs(benefit.max() - result['score']) < 1e-12
+    with (root / 'boundaries.csv').open(encoding='utf8') as src:
+        for row in csv.DictReader(src):
+            x = units[row['name']]
+            d = student.ppf(.995, len(x) - 1) * x.std(ddof=1) / np.sqrt(len(x))
+            np.testing.assert_allclose([float(row[t]) for t in ('mean', 'lower', 'upper')],
+                                       [x.mean(), x.mean() - d, x.mean() + d], atol=1e-9)
+    print("Checked 1024 renewal worlds, 5 intervals and 64 full grid searches")
+
+
 if __name__ == '__main__':
     z = 2 * ((np.arange(4096)[:, None] >> np.arange(12)) & 1) - 1
     grid = features(z)
@@ -106,3 +141,4 @@ if __name__ == '__main__':
                 count += 1
     print("Interpolated and integrated", count, "paired office configurations")
     check_files()
+    check_renewals()
