@@ -45,6 +45,10 @@ $$
 
 So representability and successful training both matter. Even a single unit reporting an analog sum rather than the required binary decision can give a more capable downstream decoder the whole answer. The boundary belongs to the specified interface. In a separate [direction proof](direction.md) the comparison with zero information holds at every finite horizon for any fixed informative binary channel. Switching channels across dates can reverse the early effect. A capacity intervention and its timing cannot be treated as an increase in intelligence in general.
 
+[Do the founders want the same teacher?](teach.md) The weight chosen for a class of errors can change the interests of later musicians. Only one of eight forecasts held in the new test. A different way of purchasing a better lesson preserves predictive accuracy exactly.
+
+[A restriction can cause acquisition](limit.md). Let founders pay to prevent one exercise of the new preference, give them a separate way to do the work, and solve for the amount of change they choose.
+
 ## Replay
 
 From this directory with Python, NumPy, PyTorch CPU, pandas and SciPy. Give new files a scratch location. The checker uses the saved data here.

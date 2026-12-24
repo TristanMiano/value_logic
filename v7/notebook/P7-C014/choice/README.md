@@ -35,6 +35,12 @@ Would individuals buy their new skills again? Offer to retain the latest improve
 
 The first column integrates over every target. Later ones use the 32 distinct pairs per history to estimate the probability of a separating test and the [exact decision rule](rights.md). Take an offered delivery at the first target and allow each person to pay .50 to restore the network. When a cut was sufficient and the distinction was previously hidden, the program verified that the second accepts and the first refuses. The initial ability to exploit what is offered, and the opportunity cost of paying for restoration, are known. This gives an attainable family of distinguishing private purchases. The test designer used the candidate targets to exhibit a separating offer. Best accuracy grants access to every such query. No musician here learned how to select an audit or decided whether it should have that power.
 
+## Does the old judgment still have a use?
+
+[Fixed goals and different skills](classes.md) can make identical goals poor predictors of similar choices. [A small editing fee](friction.md) can uncover distinctions that looked completely lost. [Neural bidders](learner.md) sometimes agree because neither has learned much. The reversal with practice in [the next task](echo.md) puts pressure on a simple story about width. [Changing the old payment](spread.md) identifies remaining effects elsewhere even when it has lost its force on the original pair. [Relearning](return.md) can seem fast just because the older bid is already favored.
+
+We then offered a [paid trial of a hypothetical update](purchase.md). [Refits of every layer](stability/README.md) show why a new willingness to buy an old lesson need not mean improvement in the memory. The buyer's free alternative deteriorated. One must measure the opportunity cost as well as what the trained judge can say.
+
 ## How to check it
 
 In this directory run `python -B trial.py DEST 4` and `python -B verify.py` with the [project environment](../../P7-C013/replay.md). Compare the tables under DEST with [trials](trials/). The [second calculation](verify.py) checked all 2,704 pairs of partitions on five items by enumerating responses, and all 10,240 combinations of an undirected simple graph on five vertices and a pair of vertices by enumerating cuts. The 600-item sign example in [Proposition 5](classes.md) was exploratory. The exact observation in each experiment concerns the defined delivery choices.

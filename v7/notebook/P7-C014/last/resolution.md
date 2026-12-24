@@ -25,7 +25,7 @@ For the fixed private comparison between the last performances at $+1$ and $-1$,
 $$
 \begin{aligned}
 \mathbb E Z&=(x_0/4)\prod_t\mathbb E Q_t,\\
-\operatorname{Var}(Z)&=(x_0^2/16)
+\mathrm{Var}(Z)&=(x_0^2/16)
 \left[\prod_t\mathbb E Q_t^2-\left(\prod_t\mathbb E Q_t\right)^2\right].
 \end{aligned}
 $$

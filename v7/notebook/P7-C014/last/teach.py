@@ -88,7 +88,7 @@ def analyze(df, dest):
     def test(label,y,threshold,tol=None):
         assert len(y)==256 and np.isfinite(y).all()
         m = np.mean(y)
-        span = t.isf(.025/8,255)*np.std(y,ddof=1)/16 if np.ptp(y)>0 else 0.
+        span = t.isf(.025/8,255)*np.std(y,ddof=1)/16 if np.ptp(y.astype(float))>0 else 0.
         ok = abs(m)+span < tol if tol else m-span > threshold
         trials.append(dict(name=label,mean=m,lo=m-span,hi=m+span,
                            threshold=threshold,tolerance=tol,passed=int(ok)))

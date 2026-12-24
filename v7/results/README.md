@@ -2,6 +2,15 @@
 
 **Current answer.** Opponents can acquire a costly interest in the same outcome, and sometimes in preserving the disposition to choose it. Whether they do depends on what their experience distinguishes, which revisions they can consider and who decides. They can agree about which fact should be taught and disagree about who should teach it. Stronger agreement, more accurate beliefs and greater fidelity to original goals can move in different directions.
 
+## P7-C014 · How much have we explained?
+
+**[When does a useful means get to decide what counts as success?](standing.md)** · [Eight answers](../notebook/P7-C014/coverage.md) · [Publication and signed reviews](../notebook/P7-C014/assessment.md) · [Study map and replay](../notebook/P7-C014/replay.md) · [Record](../notebook/P7-C014/record.md) · [Handoff](../notebook/P7-C014/handoff.md)
+
+* [Reasons and authority](../notebook/P7-C014/meaning.md). A judgment can uniquely direct others under costly review. A different complete procedure admits no nonconstant preserved answer under the specified interventions. An aim for the procedure remains possible.
+* [Changing the judge](../notebook/P7-C014/last/limit.md). Restricting a private purchase can make the taste worth acquiring. Announcing better access before the appointment can reverse the effect of a later change. [Exposure and decision rights](../notebook/P7-C014/last/before.md) explain why.
+* [Measuring convergence](../notebook/P7-C014/return/circle.md). On 8,868 of 16,384 bounded histories a common requirement is permanently met while the remaining private conflict exceeds the initial total dispute. [New common interests](../notebook/P7-C014/voices/common.md) can also leave previous conflicts intact.
+* [Selection](../notebook/P7-C014/ecology/README.md), [teaching](../notebook/P7-C014/teacher/README.md) and [reconsideration](../notebook/P7-C014/bit/README.md). Evidence only helps if the agent retains a way of responding. [Seven forecast misses](../notebook/P7-C014/last/teach.md) show the risk of assuming we know which teaching incentives will yield a valuable capacity.
+
 ## P7-C013 · When a useful means starts to look like an end
 
 **[Read the answer](practice.md)** · [Eight ratings, publication and signed reviews](../notebook/P7-C013/assessment.md) · [Record](../notebook/P7-C013/record.md) · [Reproduction](../notebook/P7-C013/replay.md) · [Handoff](../notebook/P7-C013/handoff.md)

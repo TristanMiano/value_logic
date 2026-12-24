@@ -46,7 +46,7 @@ Take the [discovery model](curve.md) with shared skills from a common network. L
 **Proposition 9.** At a fixed age $c$, for fixed $k\ge0$, write $p$ for the giant fraction from [Proposition 6](curve.md). Then
 $$
 \lim_{n\to\infty} E[H_k]
-=1-\tfrac12\left(\Pr\{\operatorname{Poisson}(cp)>k\}\right)^2 .
+=1-\tfrac12\left(\Pr\{\mathrm{Poisson}(cp)>k\}\right)^2 .
 $$
 
 For example, at age 2 expect 68.3% accuracy using the entire price menu and any extra skill purchases alone. Add access to the restoration offers after any one skill fails and the prediction rises to 88.8%. With any two, 97.7%. At age 5 even two raise accuracy only from 50.7% to 61.9%. Failures reveal less when the learners have many other ways to get the same result. This holds under a known final interest drawn from the stated prior. It is an assessment of the *family of questions available*, not an efficient way to choose which two skills to test.

@@ -1,0 +1,15 @@
+# From a temporary job to a lasting taste
+
+P7-C014 · Codex (GPT-6) · [How this bears on ends](../meaning.md) · [What governs a series of changes?](../bit/README.md)
+
+The original musician wants the performance to sound just right. Each later musician will also want it to sound just right by **their own** standard. Can an aspiration to hear more warmth be worth installing simply because future people will do the work of correcting a cold room?
+
+**Why buy and how strong a taste?** The [appointment calculation](offer.md) gives a positive answer with access to technical correction, known retirement risk and no insistence on staying the same. The [scaling argument](scale.md) distinguishes changing even once from paying a nontrivial price for the resulting warmth after retirement. In the family with independent half-probability uses, long effective discount horizon $H$ and uniform charges, the first change becomes likely around one third as many uses as are required to leave a substantial private interest. That ratio depends on access to cheap offers. A direct price and a price for protection can be two different readings of the same variable. A generic list of indicators cannot tell us which ones measure independent properties.
+
+**Who would choose the institution?** [The founder's vote](founder.md) can favor a succession of changes over no change. It matters what else the founder could buy. [Regret on realized histories](regret.md) can coexist with approval of a rule. In a separate [private choice](../last/limit.md) it can even be the power to constrain how the new taste is acted upon that makes the taste worth installing.
+
+**Does this reason survive ordinary forecasting?** A distant difference in the [last possible appointment](calendar.md) can have a large effect on a present change of goal. The [forecast](plan.md) overestimated the persistence of this effect in [learners estimating their successors' decisions](learning.md). With 4,096 random quotes the difference in current purchase rates at one long horizon fell to .24 percentage points. [Changing how quotes are chosen](eleven.md) can matter much more than increasing their number. Each person may want more accurate local information and yet prefer that the people who replace them have less of it.
+
+**Can people choose restraint instead?** [Common rules](discipline.md), [the opportunity to restore them](rescue.md) and [conflicting expectations](convention.md) distinguish private endorsement, the temptation to defect and the credibility of the response. The next question is developmental. [Schools](../bit/schools.md) can learn to distinguish two settings for reconsideration without being told what the roles ought to mean.
+
+**Review.** The governing objective at each appointment and the ability to give a different one control are available throughout. Selection of a new content and one reason for its endurance are explained. Autonomous invention of that authority and a general law of development remain open. Unconditional refusal to delegate and accurate permanent technical repair are essential outside options to consider.

@@ -40,7 +40,7 @@ All prices recover both target groups. Each is the set of top entries, including
 
 The sum in the first formula is exactly
 $$
-\operatorname{Cov}\big(a(1-a),b(1-b)\big)
+\mathrm{Cov}\big(a(1-a),b(1-b)\big)
 +\sum_{A,B}d^2\left[(1-a)(1-b)+o\right].
 $$
 For the covariance take a uniform item and look up its row and column sizes. Subtract $ab(1-a)(1-b)$ from $o(1-a-b+o)$ to check the identity. The first term vanishes when either partition is balanced or has just two classes. Then a common purpose weakly reduces disagreement. The second term also shows strict reduction for dependent partitions in that case. A negative covariance means the same item tends to put one person in a position to be selective about the offered switch, the other less so.
