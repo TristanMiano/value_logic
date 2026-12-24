@@ -77,6 +77,8 @@ The .0006 joint rate was 15.63% [12.70, 18.55]. Coarser settings increased joint
 
 ## What was learned about ends?
 
+[The joint offer check](common.md) asks how far the two offices came together on the same shows. It uses the seen worlds.
+
 The successors give a new answer on a contrast that all original objectives ignored. Accurate accounts and a clean veto separate this from a correction used only to predict earnings. A habit of overbidding on matches alone gives no reason to pay to preserve those bids in another office. The ability to apply the standard to decisions about decisions is **provided**. The learned content and whether to give it that power are selected. A fixed planner valuing the entire constitutional process could implement the same policies. This study cannot privilege a single interpretation of the whole agent or establish unconstrained invention. It explains how a useful means can acquire direct authority and why **greater usefulness can prevent that transition**.
 
 The [C011 comparison to preferences as heuristics](../../P7-C011/renew/near.md) applies. Integrating bid errors and fitting a correction are familiar tools. The candidate contribution is the predicted change of direction under a priced distinction between correcting an estimate and handing it authority.
