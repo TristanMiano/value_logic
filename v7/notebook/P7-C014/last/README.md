@@ -53,8 +53,11 @@ From this directory with Python, NumPy, PyTorch CPU, pandas and SciPy. Give new 
 python ears.py fresh.csv
 python terms.py fresh.csv fresh
 python check.py
+python resolution.py new_costs.csv
 ~~~
 
 [Training code at a7647ab96](ears.py) · [Outputs packed by sensor](sensors.csv) · [Career summaries](careers.csv) · [Independent physical loss calculation](check.py). The check reconstructs the information channels, private bid gaps and costs without the reduced recursion, then tests the fixed-belief alternative and the conditional swap. A second Codex reader independently recomputed all 1,536 schedules, including the deployment draws. Some candidate gains and prices had been explored analytically before the design was frozen. The sensory panel was new. The proof for arbitrary stationary binary sensors and the counterfactual contract were developed after the panel.
+
+**How much of the same judgment survives?** [A later analysis](resolution.md) tests all continuous readings of the live ideal and measures how much harder it became to predict the final price, given better physical knowledge.
 
 **Review.** The advance is a way to make better physical knowledge change the price an agent would pay for an otherwise useless private outcome, in opposite directions under an identified economic intervention. The changed preference is real at the level of the office given the authority. The exact comparator equals the best sensor. Nothing requires a special learned concept of an end. No convergence on a preferred side, claim about learning without a supplied succession mechanism or universal claim about capacity follows.
