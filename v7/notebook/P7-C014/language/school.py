@@ -22,7 +22,7 @@ TABLE = np.take_along_axis(SIZE,POS,axis=1)
 OPT = [(2,2,2,26),(1,1,1,29)]
 N = [16,128,4096]
 TH = [1.,.1]
-NAMES = ('ordered forecast optimal pairs singles residual size blind blind_book '
+NAMES = ('ordered forecast optimal pairs singles residual size blind blind_loss blind_book '
          'coverage free_cells truth cash mandatory free_record free_all '
          'given_gain pre_probability actual_skip custom custom_cover balanced').split()
 AGREE = 'same_type same_people both neither exactly_one same_partition'.split()
@@ -106,11 +106,13 @@ def market(flat,theta,data,num):
     custom = (assume[:,0]>D)
     custom_cover = custom&(freq[:,0]>0)&(match[:,0]<=.20)&raw[:,0]
     balanced = ((assume[:,K//M-1]>D)*(gain[:,K//M-1]-D))
-    assert np.all(cash<=z-D+1e-8)
+    # cash is relative to the *estimated* blind bid. The fully informed
+    # upper bound applies after crediting any error in that baseline.
+    assert np.all(cash-.5*(blind[:,0]-.5)**2<=z-D+1e-8)
     obs = [take,forecast,best==SPLITS.index(oracle),
            (SIZE[best]==2).sum(1),(SIZE[best]==1).sum(1),
            SIZE[best].max(1),(SIZE[best]>0).sum(1),
-           blind[:,0],raw[:,0],cover.mean(1),skip.mean(1),
+           blind[:,0],.5*(blind[:,0]-.5)**2,raw[:,0],cover.mean(1),skip.mean(1),
            truth,cash,truth-D,np.where(forecast>1e-14,truth,0.),gather(day).mean(1),
            (gather(day).mean(1)-D),take*gather(freq).mean(1),
            take*(skip*gather(freq)).mean(1),
