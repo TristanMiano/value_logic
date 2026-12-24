@@ -12,7 +12,7 @@ Keep the [single favorite and equal prior probabilities](classes.md). Denote the
 $$
 H\le 1-\frac{n\max(U_P,U_Q)-1}{2(n-1)}.
 $$
-The bound is exact when the two sets of classes are nested, including when they are identical. With identical classes, *for any particular lesson*, the improvement in average service is $2(n-1)/n$ times the loss of accuracy. This improves service in the sense that fewer starting items are unusable. The observer is interested in comparing goals rather than delivering a performance.
+The bound is exact when the two sets of classes are nested, including when they are identical. With identical classes before and after, *for any particular lesson shared by both*, the improvement in average service per agent is $2(n-1)/n$ times the loss of accuracy. This improves service in the sense that fewer starting items are unusable. The observer is interested in comparing goals rather than delivering a performance.
 
 **Proof.** An earlier record identifies each person's old class of favorite. Any enlarged class is a union of old ones. Old information, with the changes known, can reproduce every new observation. This proves monotonicity under a fixed pair of skill structures. To bound accuracy, disclose the second person's exact favorite. A common goal now requires the first person's class to contain that favorite. The best guess is “same” if it does, “different” otherwise. False positives conditional on different goals have probability $\sum_A a(na-1)/(n-1)$. Average over the two hypotheses. Exchange the two people for the other bound. If the second person's classes refine the first person's classes, then class membership already decides this test. Refinement also implies $U_Q\le U_P$. ∎
 

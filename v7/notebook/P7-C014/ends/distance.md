@@ -28,7 +28,7 @@ G(z')\le \frac{\lfloor n^2/4\rfloor}{n-1}G(z).
 $$
 Both bounds are sharp. For each fraction $\rho\in(0,1]$ the second factor times $\rho$ is sharp subject to $R(z')=\rho R(z)>0$.
 
-**Proof.** At $i$, use a maximizing new destination for $v$ in the other person's maximization. This bounds $z'_i$ above by the old difference there. Exchanging people gives the lower bound. Equivalently the operator is monotone and commutes with adding one constant to the whole list. Both properties matter.
+**Proof.** At $i$, use a maximizing new destination for $v$ in the other person's maximization. This bounds $z'_i$ above by the old difference there. Exchanging people gives the lower bound. Equivalently the operator is monotone and commutes with adding one constant to the whole list. Both properties matter. This contraction belongs to the established family of oscillation bounds, see for example [Gaubert and Qu](https://arxiv.org/abs/1307.4649) on Hopf's oscillation seminorm. The additional question here concerns *average* pairwise disputes and the [exact set of old choices that can acquire a new use](reach.md).
 
 Sort $z$ and let $a_k$ be the gap from the $k$th to the next value. Its contribution to the sum of absolute differences is $k(n-k)a_k$. The gaps sum to the range. The smallest and largest multipliers possible are $n-1$ and $\lfloor n^2/4\rfloor$. Apply the first to the old list and the second to the new.
 
