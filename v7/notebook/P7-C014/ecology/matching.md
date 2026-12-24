@@ -35,7 +35,7 @@ $$
 
 By hypothesis this sums to zero around each triangle. Take a third crop $a$. We may produce an $M$ with only the $au$ and $ua$ entries nonzero. Give $a$ a certain yield of 3, $u$ a yield of 2 with probability .7 and 4 otherwise, and every other crop independent equal chances of 1 and 5. All remaining pairs split in expectation. Hence $Md_f$ is a nonzero multiple of the coordinate vector at $a$. The triangle through $a$ and any other two vertices $i,j$ forces $K_{ai,f}=K_{aj,f}$, using $ai$ and $aj$ as the names of the two offers touching $a$ regardless of their orientation. Consequently $K_{ef}$ takes one common value on the edges incident to $a$.
 
-Repeat with every crop outside $f$. Any two such stars share an edge, and together they cover every edge except $f$. Thus for fixed $f$, the entries $K_{ef}$ for $e\ne f$ are a constant $c_f$. Symmetry gives $w_e c_f=w_f c_e$. All $c_f/w_f$ equal $1-s$ for some $s$. Row sums determine the diagonal and nonnegativity gives the stated range. This argument needs all pairs, arbitrary changes of opponents on each and the given set of yield contests. It is a criterion for **stable loop measurements**, not a claim that evolution employs this matching rule.
+Repeat with every crop outside $f$. Any two such stars share an edge, and together they cover every edge except $f$. Thus for fixed $f$, the entries $K_{ef}$ for $e\ne f$ are a constant $c_f$. Symmetry gives $w_e c_f=w_f c_e$. All $c_f/w_f$ equal $1-s$ for some $s$. Row sums determine the diagonal and nonnegativity gives the stated range. This argument needs all pairs, arbitrary changes of opponents on each and the given set of yield contests. It is a criterion for **stable loop measurements**. How such matching might evolve is open.
 
 For the three crops in the experiment, a single contest with $L\ne0$ suffices. Each change at $f$ leaves the price on $f$ fixed. It changes the sum of all prices by the change in left probability times $L$ times the signed difference of the two off-diagonal entries in column $f$. For example, changing the probability on CA by $\delta$ changes the sum by
 
@@ -47,7 +47,7 @@ Both directions are experimentally meaningful. If all differences vanish the sum
 
 ### A reversal with no change in crops
 
-For uniform pairs take $K$ with zero diagonal and equal off-diagonals. Rivals always have a different pair. Then $s=-1/2$. Each crop still appears as often as before. The independent yield comparisons are identical. Yet the sum of optimal bids now has **opposite sign**. The private penalty for forcing a common scale is one quarter of the full-sharing penalty. This reverses the direction of the *sum*, not necessarily all three choices.
+For uniform pairs take $K$ with zero diagonal and equal off-diagonals. Rivals always have a different pair. Then $s=-1/2$. Each crop still appears as often as before. The independent yield comparisons are identical. Yet the sum of optimal bids now has **opposite sign**. The private penalty for forcing a common scale is one quarter of the full-sharing penalty. The direction of the *sum* reverses. Individual choices can stay the same.
 
 ### How little context would repair scalar scores?
 

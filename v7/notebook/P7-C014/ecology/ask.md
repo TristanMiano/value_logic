@@ -37,9 +37,9 @@ The last two columns ask what happens on **the same retirement trial** with all 
 | 16 synchronized one time in eight, otherwise independent | .0517 | .0468 | 99.8% | 0% |
 | 16 independent, direct benefit 1.35, prize scale .10 | .0002 | .0081 | 100% | 99.9% |
 
-All five blind upkeep bids averaged within .001 of .50. The 16-client pressures differ mainly in how much it pays to reconsider. Lowering the inspection fee to .04 made 72.1% buy in the mixed case against 1.7% in the independent one. [Switching](check/change.csv) the independent population to perfect synchrony left 94.5% paying for the obsolete practice after 32 generations. After 128 generations none did. This is replacement across generations. It is not a change made by a single informed individual.
+All five blind upkeep bids averaged within .001 of .50. The 16-client pressures differ mainly in how much it pays to reconsider. Lowering the inspection fee to .04 made 72.1% buy in the mixed case against 1.7% in the independent one. [Switching](check/change.csv) the independent population to perfect synchrony left 94.5% paying for the obsolete practice after 32 generations. After 128 generations none did. These are changes by replacement across generations. Each individual inherits a fixed rule.
 
-All eleven predictions cleared their approximate simultaneous 95% margins. Frequencies of 0 or 100% with identical sample contrasts have a zero estimated standard error. Treat them as sample descriptions. In the independent case the natural probability of all clients being inactive is $4^{-16}$. We forced that probe. Under the trained policy class a response to intermediate activity extrapolates to zero. The claims concern the probe, not a frequent mistake of the same size in the usual habitat. Reproduction used expected earnings, so no random training examples of the exceptional day were required.
+All eleven predictions cleared their approximate simultaneous 95% margins. Frequencies of 0 or 100% with identical sample contrasts have a zero estimated standard error. Treat them as sample descriptions. In the independent case the natural probability of all clients being inactive is $4^{-16}$. We forced that probe. Under the trained policy class a response to intermediate activity extrapolates to zero. The probe measures a counterfactual response. Mistakes of this size could be rare in the usual habitat. Reproduction used expected earnings, so no random training examples of the exceptional day were required.
 
 ## An observer's problem
 
@@ -59,7 +59,7 @@ In particular $I(0)=\mathbb E[(-X)_+]$. A family willing to pay to reconsider ev
 | After learning upkeep is free | 0 | .03226 | .00749 | .03231 |
 | After learning upkeep costs .55 | .07184 | 0 | .07177 | .00746 |
 
-The inquiry bid is nonnegative, so mutation and selection can leave a residual positive bid when inspecting is worthless. The two exact optimal prices agree only for the specified history. Observing all conditional responses, revealed rewards or the other markets gives additional evidence.
+The inquiry bid is nonnegative, so mutation and selection can leave a residual positive bid when inspecting is worthless. The comparison matches just the two prices before seeing upkeep. Observing all conditional responses, revealed rewards or the other markets gives additional evidence.
 
 In principle observing $I(c)$ for every price and knowing $\mu$ recovers the distribution of $X$. The right derivative of $I(c)+(\mu-c)_+$ is $-\Pr(X>c)$, by differentiating the positive part from the right and bounding the difference quotients by one. This is the familiar [option price argument](prior.md). Prices in [0,1] give the positive tail. Covering the negative tail requires enabling subsidies or a suitable alternative. The argument assumes perfect information, uncensored willingness to pay, credible acting ability and expected-net-income evaluation. Even a whole distribution cannot tell us *which* service generated each benefit if service identities are hidden.
 

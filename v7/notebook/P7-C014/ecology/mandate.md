@@ -14,7 +14,7 @@ Can a learner discover when it needs to check? The aggregate number of wins is a
 
 ## Votes and earnings
 
-Each of 256 independent blocks has one separately trained buyer of each type. Training and validation use 512 and 256 prior habitats per authority and record length. Each pilot samples 32,768 opportunities per arm for additional recruits. Actual voting uses 128 fresh habitats per type and exposure in each block. The unit of analysis is the whole block, averaging both types. Paired offers of private and common authority reuse the same test archive. They use separately learned predictors. These are alternatives evaluated for matched buyers, **not** sequential votes on a single history.
+Each of 256 independent blocks has one separately trained buyer of each type. Training and validation use 512 and 256 prior habitats per authority and record length. Each pilot samples 32,768 opportunities per arm for additional recruits. Actual voting uses 128 fresh habitats per type and exposure in each block. The unit of analysis is the whole block, averaging both types. Paired offers of private and common authority reuse the same test archive. They use separately learned predictors. These are alternatives evaluated for matched buyers. Every vote starts with the old rule in force.
 
 | Records and power | Buy archive | Center, sharing intact | Center, independent offers | Mean net gain over keeping, in units of $g$ |
 |---|---:|---:|---:|---:|

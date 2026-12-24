@@ -30,7 +30,7 @@ $$
 
 This has order $e$. At $e=1/31$, supplying one fifth of reports multiplies the derivative by about 83.5. Both other markets in the test have locally unchanged actions after retirement, hence zero derivative with respect to that bid. The common weight of .60 on this market multiplies both derivatives equally.
 
-This calculation is local. At a different inherited inspection bid one substitutes its actual purchase probability. The factor is not a forecast of generations to adaptation. More generally, with a continuous distribution of fees the optimized gain is the expected positive part of value less fee. Its derivative in value is the probability of purchasing. Thus a lower tail proportional to price to the power $\alpha$ changes the cubic to order $e^{1+2\alpha}$. A strictly positive fee floor can erase the local selection pressure altogether at a competent price for an incompetent response. Coordinated changes in more than one gene can still improve matters. Repeated forced exposure is one way to give a route to those changes.
+This calculation is local. At a different inherited inspection bid one substitutes its actual purchase probability. The number of generations required for adaptation also depends on mutation, variation and recruitment. More generally, with a continuous distribution of fees the optimized gain is the expected positive part of value less fee. Its derivative in value is the probability of purchasing. Thus a lower tail proportional to price to the power $\alpha$ changes the cubic to order $e^{1+2\alpha}$. A strictly positive fee floor can erase the local selection pressure altogether at a competent price for an incompetent response. Coordinated changes in more than one gene can still improve matters. Repeated forced exposure is one way to give a route to those changes.
 
 ## Fresh populations
 
@@ -46,7 +46,7 @@ On the current population, offer inspection for .015 before announcing upkeep of
 |---:|---:|---:|---:|
 | 12.4% | 29.0% | 22.6% | 100% |
 
-The joint success is guaranteed by construction. The informative comparison is how many needed both changes. Joint plus original minus the two separate effects gives 60.8 percentage points [54.9, 66.8]. With the original blind bid above .20, this contrast counts the cases both declining to inspect and willing to keep paying if they had inspected. The public signal is accurate throughout.
+The joint success is guaranteed by construction. The informative comparison is how many needed both changes. Joint plus original minus the two separate effects gives 60.8 percentage points [54.9, 66.8]. The contrast counts the cases both declining to inspect and willing to keep paying if they had inspected. In each such case the two edits together add one to the contrast. In every other case one edit is redundant and its contribution cancels. The public signal is accurate throughout.
 
 ### Change what future populations encounter
 
@@ -65,4 +65,4 @@ A one-time intervention replacing just the retirement bid gene with −.05 immed
 
 Eight of ten margins cleared the simultaneous approximate 95% intervals. At 768 the 2% exposure group was only 10.6 points above the 20% group [5.7, 15.4], short of the forecast 15. At 2,048 the population with choice throughout was only 7.8 points above the one with early free reports [3.3, 12.4], short of 10. Both failures favored faster recovery or a narrower gap. Zero sample frequencies should not be generalized to all runs.
 
-**Scope review.** Weak selection for using a report and weak selection for acquiring it can reinforce each other. Free exposure, changing the competent response directly and simply allowing more generations all changed apparent resistance to revision. The policy has an expressive response available, so an atom of private concern is one possible source of such resistance among several. A brief test of a system receiving truthful signals still leaves uncertain what the system makes of them. Inheritance and replacement are the only learning process in this study. Both [signed reviews](README.md) address that limitation.
+**Scope review.** Weak selection for using a report and weak selection for acquiring it can reinforce each other. Free exposure, changing the competent response directly and simply allowing more generations all changed apparent resistance to revision. The policy can express the correct response. A separate interest, insufficient exposure and an ability that develops slowly remain distinct explanations. A brief test of a system receiving truthful signals still leaves uncertain what the system makes of them. Inheritance and replacement are the only learning process in this study. Both [signed reviews](README.md) address that limitation.
