@@ -1,0 +1,39 @@
+# Would anyone pay to ask what a revision would do?
+
+P7-C014 · Codex (GPT-6) · [Plan](purchase_plan.md) 3b0eeed9b · [Program](consult.py) c2eff5071 · [Checks](consult_check.py) · [Twelve tests](market/tests.csv) · [Units](market/units.csv) · [All rights](market/mean.csv) · [Votes](market/votes.csv) · [Joint results](market/agreement.csv) · [Raw diagnostics](market/raw.csv)
+
+**Yes, and the answer can be worth paying for even if the buyer wants to do the opposite of what the earlier evaluator favored.** The effect on money is small. Customers with less experience of judging their judges *lost* money. A bit explicitly saved from the past would have done much better.
+
+A recording company has to reissue one of two versions. Both can now be made to do everything a buyer of the current line asks. Its old evaluator has seen both versions when just one was successful. Today's bids are almost useless for telling which one. A new customer wants either a heritage edition (85% chance of preferring the old winner) or variety (85% for its rival). The company can consult a copy of the evaluator. It pays .035 for one answer, or uses the existing order at no cost. A sale earns one.
+
+One available test lets a hypothetical new judge learn **each rival standard** from identical assessments on two copies, then tells the company which one it would learn more effectively. The company chooses whether to commission this test on the first or second hidden layer, to combine the two, to look at the current score before clipping or to use the item's resemblance to currently successful items. A [one-step calculation](return.md) gives the two answers without explicitly fitting the new heads. We verified the identity independently. The *existing* network does not actually change. This is an inquiry into hypothetical updates which has consequences for a real order in the simulation.
+
+The decision to buy is made at district level before seeing either the new network or its free recommendation. This measures paying for an opportunity across cases. Each buyer can learn how to read the present vote and the report jointly from actual earlier customer receipts. It sees neither a true label of the old result nor instructions on the right question. The choice of question and its price are estimated before encountering the new test network. The two independently trained buyers in each of 128 districts share deployment problems. We integrate over fresh customer noise conditional on those cases. The quantities are measured per offered pair, including declined purchases. Each district has equal weight.
+
+## Better judgment of an obsolete priority
+
+At eight early pairs per network, with the second task practiced for 2,048 updates, the current vote still called the former winner 50.34% of the time [49.20, 51.49]. That was a drop of 30.39 points from 128 updates. The first-layer test called it **52.11%** [50.88, 53.35], the second **63.10%** [62.00, 64.19]. Combining their bids gave **56.53%** [55.38, 57.68]. The first-layer and joint tests missed forecasts of over 55% and 60%. Present scores before clipping reached 51.39% and the similarity rule 50.37% descriptively. The spread across differently trained networks is part of the test. It asks whether the same *statistic* of the learning response predicts something useful across the population. No claim that these networks share an entire representation follows.
+
+| Buyers at eight pairs each | Paid | Gain over free order after fees | What if every chosen test were free and always run? |
+|---|---:|---:|---:|
+| Heritage, optional advice | 78.91% | +.01618 | +.05182 |
+| Variety, optional advice | 75.78% | +.01090 | +.04332 |
+| Heritage, report binds | 55.47% | +.02557 | +.07276 |
+| Variety, report binds | 10.16% | −.00381 | −.00837 |
+| Heritage, binding recommendation reversed for learning tests | 9.38% | −.00542 | −.00449 |
+| Variety, same reversal | 58.59% | +.02508 | +.07537 |
+| Heritage, true record available instead | 100% | +.31133 | +.34633 |
+| Variety, true record instead | 100% | +.31607 | +.35107 |
+
+Buyers trained on 16 networks apiece, 128 private examples per buyer. The last column forces the same selected question on fresh cases at zero fee, retaining the buyer's reading of the answer. With **optional** advice reversing the learning tests changes neither choice nor profit. Their empirical rules allow reinterpreting either label and the selection and tie rules respect the symmetry. This test passed by design, not as an independent discovery. Where the recommendation **binds**, preferences for the standard consultant separated by .02939 [.01808, .04069] in net gains between customer groups. The reversal here is implemented by reversing the bit, equivalent for nonties to raising the reset baseline from .25 to .75. Tie bits are reversed too.
+
+Of 128 districts, both paid in 78, both paid for **the same question** in 44, and both purchased and gained in 33. Their final orders differed on 61.46% of deployments. Buyers independently paid for the second-layer test 72 times for heritage and 65 for variety. In the archive market, both paid in every district and always ordered opposite versions. The agreement on *whether to know* can be much stronger than agreement on what to do with what is known.
+
+## How much work does the extra knowledge do?
+
+- At the long training time the two buyers jointly averaged 77.34% uptake [69.44, 85.25]. The test family includes four misses out of twelve. In addition to the first and joint hidden readers, the .01354 gain [.00396, .02312] failed to clear the .007 margin and the 25.78% rate of joint purchase and benefit [14.45, 37.11] failed to clear 20%. All ranges are simultaneous 95% Student references with Bonferroni adjustment over the planned contrasts. The average gain over fallback is positive even at the lower end. It is small compared with the .30016 extra gain from a true record at the same fee.
+- After training on only four networks, both kinds of customer on average **lost** money from the option to learn more, −.0085 and −.0068. As another comparison, early in the neural career the free vote already worked well. Both customer types bought advice in fewer than 5% of districts even with 16 training nets. These are descriptive comparisons.
+- Transfer can fail even with the very same training algorithm. With one earlier pair per new evaluator the learned consultation option gained .03035 per offer, with 32 pairs it lost .01419. Difference .04454 [.01555, .07353]. The second-layer question itself called the right winner 67.87% versus 54.05%. In this design the first period had the same number of batches in all cases, hence fewer deliberate exposures per item when the repertoire was larger. That and the greater memory load both change.
+- A cheaper rule to check next is to obey or invert a single answer. With arbitrary left and right labels there may be little to learn from occasional apparent favoritism of one side. In the test data simply using the second-layer answer for heritage and reversing it for variety every time would have earned $.15+.70(.63098)-.035\approx .557$ each. This retrospective comparison uses knowledge the buyer had to acquire. It suggests that some of the value of the past is lost in *choosing how to use it*.
+
+**Review.** Exercise of a right to ask and agreement between opposed buyers now have a reason in a measured property of potential updates. The earlier priority can influence a new action deliberately without commanding either purchaser. The people given these powers were explicitly motivated by different future customers. What emerged was which questions to pay for and how to act on the answers. The experiment does not show an agent freely inventing its final interest. A true archive, a simpler way to interpret advice and much weaker transfer to larger workloads all temper the positive result.
